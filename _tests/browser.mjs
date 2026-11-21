@@ -836,7 +836,8 @@ try {
   // TECH69AP-2026-11-21 — le numéro du cabinet ne s'affiche qu'aux heures d'ouverture (demande du Dr Majoulet, 21/11).
   // Dimanche 15 novembre, 10 h 30, sur chaque page à 390 px et sur 5 pages à 1 366 px : aucun texte affiché ne contient le numéro (mentions légales
   // exceptées : identification de l'éditeur), aucun lien d'appel du cabinet n'est rendu, aucune parenthèse ne reste vide ; tout encadré d'alerte qui
-  // proposait l'appel montre les trois urgences 24h/24 de Paris et le 15, chaque numéro gardant 44 px de zone tactile ; la barre fixe de ces pages
+  // désigné par data-ferme="urgences" (un signe à examiner le jour même) montre les trois urgences 24h/24 de Paris et le 15, celui de l'OACR la seule
+  // Fondation Rothschild, les encadrés « sous 24-48 h » rien ; chaque numéro garde 44 px de zone tactile ; la barre fixe de ces fiches
   // porte « Urgences 24h/24 ». Jeudi 12, 10 h 30 : le numéro est affiché et aucun élément « cabinet fermé » ne l'est.
   {
     const LARGES = ['index', 'contact', 'urgences-ophtalmologiques', 'decollement-retine', 'ophtalmologue-boulogne-billancourt'];
@@ -867,13 +868,31 @@ try {
               if (slug !== 'mentions-legales' && NUM.test(texte)) out.push('le numéro du cabinet reste affiché');
               const vide = texte.match(/.{0,30}(\(\s*\)|\(\s*[;,]|[:,]\s*\.)/);
               if (vide) out.push(`ponctuation orpheline après masquage du numéro : « ${vide[0]} »`);
+              // encadrés d'alerte : selon data-ferme, les trois urgences et le 15, la seule Fondation Rothschild (OACR), ou rien (« sous 24-48 h »)
               for (const box of document.querySelectorAll('.alert-urgence')) {
-                if (!box.querySelector('a[href="tel:+33184191166"]')) continue;
-                const bloc = box.querySelector('.urgences-ferme, [data-urgences-ferme]');
-                if (!bloc || !rendu(bloc)) { out.push('encadré d’alerte sans les urgences 24h/24 à la place du bouton d’appel'); continue; }
-                const tels = [...bloc.querySelectorAll('a[href^="tel:"]')].map(a => a.getAttribute('href'));
-                for (const t of ['tel:+33140021680', 'tel:+33148036884', 'tel:+33158412300', 'tel:15']) if (!tels.includes(t)) out.push(`urgences 24h/24 de l’encadré sans ${t}`);
+                const mode = box.getAttribute('data-ferme');
+                // la liste déjà écrite sous l'encadré (404, /decollement-retine) tient lieu de bloc : la consigne du 15 s'y ajoute, rien n'est répété
+                const ecrite = mode ? document.querySelector('.hors-horaires') : null;
+                if (ecrite && box.querySelector('.urgences-ferme')) out.push('liste des urgences répétée dans l’encadré alors qu’elle est écrite juste dessous');
+                const bloc = ecrite || box.querySelector('.urgences-ferme, [data-urgences-ferme]');
+                const tels = bloc && rendu(bloc) ? [...bloc.querySelectorAll('a[href^="tel:"]')].map(a => a.getAttribute('href')) : null;
+                if (!mode) { if (tels) out.push('encadré « sous 24-48 h » (sans data-ferme) avec les urgences 24h/24 et le 15'); continue; }
+                if (!tels) { out.push(`encadré data-ferme="${mode}" sans le bloc « cabinet fermé »`); continue; }
+                const attendus = mode === 'rothschild' ? ['tel:+33148036884'] : ['tel:+33140021680', 'tel:+33148036884', 'tel:+33158412300', 'tel:15'];
+                if (tels.join() !== attendus.join()) out.push(`encadré data-ferme="${mode}" : numéros ${tels.join(', ')} (attendus ${attendus.join(', ')})`);
+                for (const a of bloc.querySelectorAll('.urgences-ferme a[href^="tel:"], .urgences-ferme-15 a')) {
+                  if (!/^Appeler /.test(a.getAttribute('aria-label') || '') || !(a.getAttribute('aria-label') || '').includes(a.textContent.replace(/\u00a0/g, ' '))) out.push(`${a.getAttribute('href')} sans libellé qui nomme le service appelé`);
+                  if (getComputedStyle(a).textDecorationLine !== 'underline') out.push(`${a.getAttribute('href')} non souligné (rien ne le signale comme lien)`);
+                }
+                // « Appeler le cabinet » seul dans son paragraphe (tête des fiches à deux niveaux) : « Urgences 24h/24 » prend sa place et mène à la liste
+                const tete = box.querySelector('.alert-actions');
+                if (tete && tete.querySelector('a[href="tel:+33184191166"]') && [...tete.children].filter(c => !c.hasAttribute('data-si-ferme')).length === 1) {
+                  const liens = [...tete.querySelectorAll('a')].filter(rendu);
+                  if (liens.length !== 1 || liens[0].getAttribute('href') !== '#' + bloc.id || !liens[0].textContent.includes('Urgences 24h/24')) out.push('« Urgences 24h/24 » absent à la place du bouton d’appel, ou sans lien vers la liste');
+                }
               }
+              const reste = texte.match(/.{0,40}appelez le cabinet pour un rendez-vous en urgence/i);
+              if (reste) out.push(`consigne d’appeler le cabinet alors qu’il est fermé : « ${reste[0]} »`);
               if (innerWidth < 700) {
                 for (const a of document.querySelectorAll('.urgences-ferme a[href^="tel:"], [data-urgences-ferme] a[href^="tel:"]')) {
                   if (!rendu(a)) continue;
@@ -886,8 +905,9 @@ try {
                   if (bot - top + 1 < 44) out.push(`${a.getAttribute('href')} : ${Math.round(bot - top + 1)} px de zone tactile (< 44)`);
                 }
                 const barre = document.querySelector('.sticky-rdv');
-                const attendue = slug === 'urgences-ophtalmologiques' || (slug !== 'index' && !!document.querySelector('.alert-urgence a[href="tel:+33184191166"]'));   // l'accueil garde le seul rendez-vous en ligne
+                const attendue = slug === 'urgences-ophtalmologiques' || (slug !== 'index' && !!document.querySelector('.alert-urgence[data-ferme]'));   // l'accueil garde le seul rendez-vous en ligne
                 if (slug === 'index' && barre && barre.querySelector('.sticky-urgences')) out.push('barre fixe de l’accueil avec « Urgences 24h/24 » (elle garde le seul rendez-vous en ligne, décision du 29/10)');
+                if (barre && !attendue && slug !== 'index' && barre.querySelector('.sticky-urgences')) out.push('barre fixe avec « Urgences 24h/24 » sur une page sans encadré « le jour même »');
                 if (barre && getComputedStyle(barre).display !== 'none' && attendue) {
                   const u = barre.querySelector('.sticky-urgences');
                   if (!u || !rendu(u)) out.push('barre fixe sans « Urgences 24h/24 »');
