@@ -9009,8 +9009,8 @@ body.page-pathologies .hub-sub { font-size: 1.1rem; }
       en débord de la colonne (812 px) sur ordinateur, texte en ardoise (10,4:1) ; ni cuivre (rendez-vous), ni ambre (urgence).
    C. Second étage replié (« Pour aller plus loin ») : chaque partie en volet, même mécanisme que la FAQ (nav.js TECH69AS) ;
       sans JavaScript et à l'impression, tout reste ouvert. */
-article.pathology-content .enbref--reponses { padding: 20px 24px 6px; }
-article.pathology-content .enbref--reponses h2.h-sub { margin: 0 0 4px; font-size: 1.05rem; }
+article.pathology-content .enbref--reponses { margin: 28px 0 32px; padding: 16px 0 4px; background: none; border: 0; border-top: 2px solid var(--prusse); border-bottom: 1px solid var(--border); border-radius: 0; }
+article.pathology-content .enbref--reponses h2.h-sub { margin: 0 0 4px; font-size: 1.2rem; }
 article.pathology-content .enbref--reponses dl { margin: 0; }
 article.pathology-content .enbref--reponses dl > div { padding: 12px 0 14px; border-top: 1px solid var(--border); }
 article.pathology-content .enbref--reponses dl > div:first-child { border-top: 0; }
