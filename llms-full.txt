@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-11-21
+Dernière mise à jour : 2026-11-22
 
 ## Identité et coordonnées
 
@@ -1110,6 +1110,8 @@ Le protocole habituel est :
 
 1. **Phase d’induction** : 3 à 4 injections mensuelles pour contrôler l’œdème et les néovaisseaux.
 2. **Phase d’entretien « Treat & Extend »** : intervalle progressivement adapté (de 6 à 16 semaines) selon la réponse observée sur l’OCT à chaque visite.
+
+Une injection intravitréenne permet d’administrer un médicament dans le vitré, le gel transparent à l’intérieur de l’œil, au contact de la rétine. L’aiguille, ultra-fine, entre en arrière du limbe, en pars plana.
 
 Les études ont montré qu’un traitement régulier permet **de stabiliser voire d’améliorer la vision** dans la majorité des cas (essais [MARINA (NEJM, 2006)](https://doi.org/10.1056/NEJMoa054481) et [ANCHOR (NEJM, 2006)](https://doi.org/10.1056/NEJMoa062655)). Un suivi à long terme est nécessaire car la maladie reste chronique.
 
@@ -3009,6 +3011,10 @@ Le vitré est un gel transparent qui remplit la cavité oculaire. Avec l’âge 
 - **Corps flottants d’apparition récente** : condensations vitréennes projetées dans l’axe visuel. Le patient décrit des « mouches », des « filaments », un « moustique », une « toile d’araignée ».
 - **Anneau de Weiss** : structure annulaire flottante correspondant au détachement péri-papillaire (visible au fond d’œil).
 
+**Décollement postérieur du vitré.** Avec l’âge, le gel vitréen se décolle de la surface de la rétine. Là où une adhérence est anormalement forte, il tire sur la rétine.
+
+**Corps flottants et éclairs.** Mouches, filaments ou anneau qui bougent avec le regard ; éclairs lumineux brefs, souvent latéraux.
+
 #### Signes qui évoquent une complication (déchirure ou décollement)
 
 ##### Drapeaux rouges
@@ -3608,6 +3614,10 @@ Les étapes sont :
 4. **Aspiration** des restes corticaux.
 5. **Implantation de la LIO** souple dans le sac capsulaire.
 6. **Hydratation des incisions**, étanchéité vérifiée.
+
+**Phacoémulsification.** La pupille est dilatée ; le cristallin est fragmenté par ultrasons à travers une petite incision de la cornée, puis aspiré.
+
+**Implant.** Un implant souple et permanent remplace le cristallin opacifié, dans le sac capsulaire.
 
 #### Suites opératoires et récupération
 
@@ -5258,6 +5268,8 @@ La **rétinopathie diabétique** est une complication fréquente et spécifique 
 
 Détails cliniques et traitements dans la fiche sur la [rétinopathie diabétique](https://docteurmajoulet.com/retinopathie-diabetique).
 
+**Œdème maculaire diabétique.** Épaississement de la macula par accumulation de liquide et d’exsudats, à partir de capillaires qui fuient.
+
 #### Rythme du suivi
 
 Au cabinet, un dépistage **au moins une fois par an** est proposé, avec un suivi plus rapproché selon le bilan. Le rythme du fond d’œil est fixé selon le type de diabète, son équilibre, les traitements et l’état de la rétine. Un bilan régulier reste nécessaire même en l’absence de symptôme.
@@ -6100,6 +6112,10 @@ La prise en charge est multidisciplinaire (ophtalmologue, orthoptiste, strabolog
 #### Freination de la myopie évolutive
 
 La myopie de l’enfant progresse par **allongement de l’œil**, et chaque dioptrie supplémentaire augmente le risque à l’âge adulte de décollement de rétine, de glaucome et de maculopathie myopique — d’où l’intérêt de freiner son évolution dès qu’elle est rapide (≥ 0,5 D par an), particulièrement entre 6 et 12 ans.
+
+**Œil normal.** Les rayons venant de loin se focalisent exactement sur la rétine.
+
+**Myopie.** L’œil est trop long : les rayons se focalisent en avant de la rétine ; l’image de loin est floue.
 
 Les moyens de freination validés réduisent la progression de la myopie d’**environ la moitié en moyenne**, avec des écarts selon la méthode et la dose : **verres de freination** (DIMS ou HAL), **orthokératologie**, **atropine à faible dose** (plus efficace à 0,05 % qu’à 0,01 %), lentilles souples à défocalisation périphérique. S’y ajoutent les mesures d’hygiène visuelle : le temps passé dehors (1 à 2 heures par jour), qui retarde surtout l’apparition de la myopie, et des pauses lors du travail de près. Le choix se fait selon l’âge, la vitesse de progression et le mode de vie de l’enfant.
 
