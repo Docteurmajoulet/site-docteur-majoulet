@@ -208,30 +208,51 @@ try {
 
   // TECH58-2026-09-20 : agrandir le texte après chargement, sans redimensionner la fenêtre.
   // TECH69B-2026-10-25 : /myopie passe de 683 à 520 px — sans carte autour du texte, son tableau tient à 683 px même agrandi.
+  // TECH69AR-2026-11-22 (garde adaptée) : les tableaux des fiches s'empilent sur téléphone (table.empile) ; texte agrandi,
+  // ils ne débordent plus, donc plus d'arrêt clavier ni de défilement de côté. Le défilement au clavier (TECH5F) reste
+  // contrôlé sur le seul tableau en colonnes du site, /confidentialite, plus bas.
   for (const profile of [{ slug: 'amblyopie', width: 375 }, { slug: 'myopie', width: 520 }]) {
-    await scenario(`tableau ${profile.slug} : texte agrandi puis rétabli`, profile.width, async (page, context) => {
+    await scenario(`tableau ${profile.slug} : empilé, sans débordement, texte agrandi puis rétabli`, profile.width, async (page, context) => {
       const table = page.locator('.table-scroll').first();
       const cdp = await context.newCDPSession(page);
-      assert.equal(await table.getAttribute('tabindex'), null, 'le tableau tient initialement sans arrêt clavier supplémentaire');
-      await cdp.send('Page.setFontSizes', { fontSizes: { standard: 32, fixed: 26 } });
-      await page.waitForFunction(() => {
-        const element = document.querySelector('.table-scroll');
-        return element.scrollWidth > element.clientWidth + 1 && element.getAttribute('tabindex') === '0';
+      const etat = () => page.evaluate(() => { const e = document.querySelector('.table-scroll'); return { deborde: e.scrollWidth > e.clientWidth + 1, tab: e.getAttribute('tabindex'), page: document.documentElement.scrollWidth > innerWidth, empile: getComputedStyle(e.querySelector('table')).display }; });
+      for (const [standard, fixed] of [[16, 13], [32, 26], [16, 13]]) {
+        await cdp.send('Page.setFontSizes', { fontSizes: { standard, fixed } });
+        await page.waitForTimeout(150);
+        const e = await etat();
+        assert.equal(e.empile, 'block', `tableau empilé à ${standard} px`);
+        assert.equal(e.deborde, false, `le tableau ne déborde pas à ${standard} px`);
+        assert.equal(e.tab, null, `pas d’arrêt clavier sur un tableau qui tient à ${standard} px`);
+        assert.equal(e.page, false, `pas de défilement de côté de la page à ${standard} px`);
+      }
+      assert.equal(await table.getAttribute('aria-label'), 'Tableau');
+    }, profile.slug);
+  }
+  {
+    await scenario('tableau confidentialite : arrêt clavier seulement quand le tableau déborde (TECH5F)', 375, async (page, context) => {
+      const cdp = await context.newCDPSession(page);
+      const coherent = () => page.waitForFunction(() => {
+        const e = document.querySelector('.table-scroll');
+        const deborde = e.scrollWidth > e.clientWidth + 1;
+        return deborde === (e.getAttribute('tabindex') === '0') && deborde === /défilement horizontal possible/.test(e.getAttribute('aria-label'));
       }, undefined, { timeout: 2000 });
-      assert.match(await table.getAttribute('aria-label'), /défilement horizontal possible/);
+      for (const [standard, fixed] of [[16, 13], [32, 26], [16, 13]]) {
+        await cdp.send('Page.setFontSizes', { fontSizes: { standard, fixed } });
+        await coherent();
+      }
+      // Aucun tableau du site ne déborde plus : le débordement est provoqué pour vérifier le chemin clavier.
+      await page.evaluate(() => { document.querySelector('.table-scroll table').style.minWidth = '760px'; });
+      await page.waitForFunction(() => document.querySelector('.table-scroll').getAttribute('tabindex') === '0', undefined, { timeout: 2000 });
+      const table = page.locator('.table-scroll').first();
       await table.focus();
       assert.equal(await focused(table), true, 'le tableau reçoit le focus');
       await page.keyboard.press('ArrowRight');
       await page.waitForFunction(() => document.querySelector('.table-scroll').scrollLeft > 0, undefined, { timeout: 2000 });
-      await cdp.send('Page.setFontSizes', { fontSizes: { standard: 16, fixed: 13 } });
-      await page.waitForFunction(() => {
-        const element = document.querySelector('.table-scroll');
-        return element.scrollWidth <= element.clientWidth + 1 && !element.hasAttribute('tabindex');
-      }, undefined, { timeout: 2000 });
-      assert.equal(await table.getAttribute('aria-label'), 'Tableau');
+      await page.evaluate(() => { document.querySelector('.table-scroll table').style.minWidth = ''; });
+      await page.waitForFunction(() => !document.querySelector('.table-scroll').hasAttribute('tabindex'), undefined, { timeout: 2000 });
       await page.keyboard.press('Tab');
       assert.equal(await focused(table), false, 'Tab permet de poursuivre la lecture');
-    }, profile.slug);
+    }, 'confidentialite');
   }
   // TECH61-2026-09-21 : l’en-tête ne doit pas masquer le seul bouton de rendez-vous disponible.
   for (const width of [375, 683]) {
