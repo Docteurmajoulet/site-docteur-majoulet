@@ -1820,12 +1820,6 @@ Chirurgie vitréo-rétinienne mini-invasive (25G / 27G)
 
 La **vitrectomie** consiste à retirer le **vitré**, le gel transparent situé à l’intérieur de l’œil, pour accéder à la rétine et traiter certaines maladies rétiniennes, comme un décollement de rétine, une membrane épirétinienne ou un trou maculaire. Réalisée par voie **mini-invasive** (micro-orifices de 0,4 à 0,5 mm), elle se fait **en ambulatoire sous anesthésie locorégionale**.
 
-**Un avis sur une intervention de la rétine**
-
-Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife, à Boulogne-Billancourt. Les interventions libérales ont lieu à la Clinique Jouvenet, Paris 16.
-
-[Préparer votre consultation rétine](https://docteurmajoulet.com/contact#avis-retine)
-
 #### Qu’est-ce que le vitré ?
 
 Le vitré est un **gel transparent** composé à 98 % d’eau, de fibres de collagène et d’acide hyaluronique. Il occupe la cavité postérieure de l’œil, entre le cristallin et la rétine. Avec l’âge, il se liquéfie et peut se détacher de la rétine : c’est le **décollement postérieur du vitré (DPV)**. Dans les pathologies rétiniennes, le vitré peut :
@@ -1873,6 +1867,8 @@ Cause fréquente : **rétinopathie diabétique proliférante**, déchirure réti
 - **Ambulatoire** — Sortie le même jour
 
 ##### Ma pratique
+
+Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
 
 - **Décollement de rétine** : indentation sclérale avant 45 ans, si le cristallin naturel est en place et la déchirure accessible à l’indentation ; vitrectomie dans les autres cas. Chaque dossier est jugé au cas par cas.
 - **Gaz, dans le décollement** : le plus souvent du C2F6, très rarement du C3F8.
@@ -1960,17 +1956,6 @@ La vitrectomie mini-invasive moderne est une chirurgie sûre, mais comme toute c
 - **Anomalies réfractives** après huile de silicone (rare).
 - **Œdème maculaire** post-opératoire.
 
-#### Pour aller plus loin — données scientifiques
-
-La vitrectomie a connu deux évolutions majeures depuis les années 2000 : le passage aux **micro-incisions transconjonctivales auto-obturantes** (25G en 2002, 27G en 2010) et la systématisation du **pelage de la membrane limitante interne** (MLI) dans la chirurgie maculaire.
-
-- **Pelage MLI dans le trou maculaire** : le pelage de la MLI colorée (au bleu brillant) améliore significativement le taux de fermeture anatomique, qui dépasse aujourd’hui **90 %** en un seul temps opératoire (méta-analyse Spiteri Cornish et al., *Cochrane Database Syst Rev*, 2013).
-- **Cataracte post-vitrectomie** : chez le patient phaque de plus de 50 ans, la cataracte nucléaire progresse dans 98 % des yeux à 1 an et 100 % à 2 ans dans l’essai Vitrectomy for Macular Hole Study (Cheng et al., *Am J Ophthalmol*, 2001 ; Thompson, *Am J Ophthalmol*, 2004), ce qui motive la proposition fréquente d’une chirurgie combinée phaco-vitrectomie.
-- **Endophtalmie** : une revue systématique de 21 études (148 643 vitrectomies) retrouve une fréquence de l’ordre de **3 pour 10 000** en 20G et pas de sur-risque avec les micro-incisions 23-25G lorsque les incisions sont obliques, donc auto-étanches (Govetto et al., *Ophthalmology*, 2013).
-- **Positionnement post-opératoire** dans le trou maculaire : la posture face vers le bas n’influence pas la fermeture des trous < 400 µm (essai randomisé de Guillaubey et al., *Am J Ophthalmol*, 2008) ; pour les grands trous (≥ 400 µm), l’essai PIMS (Pasu et al., *JAMA Ophthalmol*, 2020) retrouve une fermeture comparable mais une meilleure acuité à 3 mois avec le face-vers-le-bas, et les méta-analyses d’essais randomisés (Hu et al., *Acta Ophthalmol*, 2016 ; Ye et al., *BMC Ophthalmol*, 2019) concluent de même. La durée prescrite reste adaptée à la taille du trou et au tamponnement retenu.
-
-Les références ci-dessus sont citées à titre indicatif pour le lecteur averti et ne se substituent pas à l’information remise en consultation.
-
 #### Questions fréquentes
 
 ##### Combien de temps dure une vitrectomie ?
@@ -2017,11 +2002,30 @@ Oui. La vitrectomie (codes CCAM BGFA009 / BGFA003 / BGFA008 selon l’indication
 
 **Non.** La vitrectomie est pratiquée un œil à la fois, et les deux yeux ne sont jamais opérés au cours du même temps opératoire. Un délai d’au moins quelques semaines est respecté entre les deux yeux lorsqu’une bilatéralisation est nécessaire, afin de limiter les conséquences fonctionnelles (vision transitoirement basse avec la bulle de gaz) et de sécuriser la prise en charge en cas de complication.
 
+#### Pour aller plus loin — données scientifiques
+
+##### Données scientifiques
+
+La vitrectomie a connu deux évolutions majeures depuis les années 2000 : le passage aux **micro-incisions transconjonctivales auto-obturantes** (25G en 2002, 27G en 2010) et la systématisation du **pelage de la membrane limitante interne** (MLI) dans la chirurgie maculaire.
+
+- **Pelage MLI dans le trou maculaire** : le pelage de la MLI colorée (au bleu brillant) améliore significativement le taux de fermeture anatomique, qui dépasse aujourd’hui **90 %** en un seul temps opératoire (méta-analyse Spiteri Cornish et al., *Cochrane Database Syst Rev*, 2013).
+- **Cataracte post-vitrectomie** : chez le patient phaque de plus de 50 ans, la cataracte nucléaire progresse dans 98 % des yeux à 1 an et 100 % à 2 ans dans l’essai Vitrectomy for Macular Hole Study (Cheng et al., *Am J Ophthalmol*, 2001 ; Thompson, *Am J Ophthalmol*, 2004), ce qui motive la proposition fréquente d’une chirurgie combinée phaco-vitrectomie.
+- **Endophtalmie** : une revue systématique de 21 études (148 643 vitrectomies) retrouve une fréquence de l’ordre de **3 pour 10 000** en 20G et pas de sur-risque avec les micro-incisions 23-25G lorsque les incisions sont obliques, donc auto-étanches (Govetto et al., *Ophthalmology*, 2013).
+- **Positionnement post-opératoire** dans le trou maculaire : la posture face vers le bas n’influence pas la fermeture des trous < 400 µm (essai randomisé de Guillaubey et al., *Am J Ophthalmol*, 2008) ; pour les grands trous (≥ 400 µm), l’essai PIMS (Pasu et al., *JAMA Ophthalmol*, 2020) retrouve une fermeture comparable mais une meilleure acuité à 3 mois avec le face-vers-le-bas, et les méta-analyses d’essais randomisés (Hu et al., *Acta Ophthalmol*, 2016 ; Ye et al., *BMC Ophthalmol*, 2019) concluent de même. La durée prescrite reste adaptée à la taille du trou et au tamponnement retenu.
+
+Les références ci-dessus sont citées à titre indicatif pour le lecteur averti et ne se substituent pas à l’information remise en consultation.
+
 ##### Auteur et révision médicale
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
 Indications maculaires : [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021) ; [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 29 octobre 2026.
+
+**Un avis sur une intervention de la rétine**
+
+Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife, à Boulogne-Billancourt. Les interventions libérales ont lieu à la Clinique Jouvenet, Paris 16.
+
+[Préparer votre consultation rétine](https://docteurmajoulet.com/contact#avis-retine)
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -2122,6 +2126,8 @@ La **rétinopexie pneumatique** (injection d’une bulle de gaz en consultation,
 
 ##### Ma pratique
 
+Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
+
 - **Indentation sclérale** lorsque trois conditions sont réunies : moins de 45 ans, cristallin naturel en place et déchirure accessible à l’indentation. Dans les autres cas, je réalise une **vitrectomie**. Chaque dossier est jugé au cas par cas.
 - **Gaz** : le plus souvent du C2F6, très rarement du C3F8.
 - **Cataracte** : je ne l’opère pas en même temps que le décollement, sauf si elle est déjà gênante.
@@ -2191,13 +2197,23 @@ Diagnostic OCT et chirurgie par vitrectomie avec pelage
 
 Une **membrane épirétinienne (MER)** est une fine pellicule qui se forme à la surface de la rétine, le plus souvent dans sa partie centrale, la **macula**. En se contractant, elle plisse la rétine : les lignes droites paraissent déformées et la vision peut baisser progressivement.
 
-Il existe deux types de membranes épirétiniennes : certaines restent stables pendant des années, d’autres progressent. Une membrane qui ne gêne pas est simplement surveillée, par un OCT tous les 6 mois. On opère lorsque la membrane gêne : baisse de l’acuité visuelle, métamorphopsies (les lignes droites paraissent déformées) ou macropsie (les objets paraissent plus grands). Le Dr Majoulet propose alors une **vitrectomie avec pelage de la membrane**. L’opération se fait en ambulatoire, à la Clinique Jouvenet (Paris 16e), et dure 30 à 45 minutes. En règle, aucun gaz n’est laissé dans l’œil, donc pas de posture après l’opération ni de restriction pour l’avion ; chaque dossier est jugé au cas par cas. Si le cristallin est encore en place, la cataracte est souvent opérée dans le même temps. La vision récupère progressivement, sur 3 à 6 mois : le but de l’opération est d’abord de stopper sa dégradation.
+#### En bref
 
-**Un avis sur une intervention de la rétine**
+**Est-ce grave ? :**
 
-Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife, à Boulogne-Billancourt. Les interventions libérales ont lieu à la Clinique Jouvenet, Paris 16.
+Il existe deux types de membranes épirétiniennes : certaines restent stables pendant des années, d’autres progressent.
 
-[Préparer votre consultation rétine](https://docteurmajoulet.com/contact#avis-retine)
+**Que faire maintenant ? :**
+
+Une membrane qui ne gêne pas est simplement surveillée, par un OCT tous les 6 mois. On opère lorsque la membrane gêne : baisse de l’acuité visuelle, métamorphopsies (les lignes droites paraissent déformées) ou macropsie (les objets paraissent plus grands).
+
+**Comment ça se soigne ? :**
+
+Le Dr Majoulet propose alors une vitrectomie avec pelage de la membrane. L’opération se fait en ambulatoire, à la Clinique Jouvenet (Paris 16e), et dure 30 à 45 minutes.
+
+**Ce que je fais :**
+
+En règle, aucun gaz n’est laissé dans l’œil, donc pas de posture après l’opération ni de restriction pour l’avion ; chaque dossier est jugé au cas par cas. Si le cristallin est encore en place, la cataracte est souvent opérée dans le même temps. La vision récupère progressivement, sur 3 à 6 mois : le but de l’opération est d’abord de stopper sa dégradation.
 
 #### Qu’est-ce qu’une membrane épirétinienne ?
 
@@ -2268,10 +2284,21 @@ Une **chirurgie combinée cataracte + MER** est fréquemment proposée chez les 
 
 ##### Ma pratique
 
+Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
+
 - **L’opération** : vitrectomie et pelage de la membrane. Si le cristallin est encore en place, j’opère souvent la cataracte dans le même temps.
 - **Gaz** : pas de gaz en règle ; chaque dossier est jugé au cas par cas.
 - **Anticoagulants** : en règle, il n’est pas nécessaire de les arrêter ; la conduite est fixée par le protocole d’anesthésie.
 - **Arrêt de travail** : sa durée dépend de votre métier et de la technique utilisée.
+
+###### Principes techniques appliqués
+
+- **Indication posée sur le retentissement fonctionnel** (acuité, métamorphopsies, gêne quotidienne) confronté à l’OCT (classification de Govetto), jamais sur la seule image morphologique.
+- **Vitrectomie 25G** en routine, avec induction d’un décollement postérieur du vitré si nécessaire.
+- **Pelage systématique MER + MLI** sous coloration par bleu brillant — la double étape limite le risque de récidive, validée par les méta-analyses récentes.
+- **Pas de tamponnement gazeux** en règle pour une MER isolée, chaque dossier étant jugé au cas par cas — donc **pas de posture** post-opératoire et aucune restriction de vol.
+- **Chirurgie combinée phaco-vitrectomie** proposée au cas par cas chez le patient phaque de plus de 50 ans, pour éviter une seconde opération de la cataracte, fréquente dans les 1 à 2 ans.
+- **Information du patient sur la dynamique de récupération** : l’amélioration visuelle se poursuit jusqu’à 6 à 12 mois ; une stabilisation à 3 mois n’est pas la valeur finale.
 
 #### Le parcours d’une opération de la membrane épirétinienne, étape par étape
 
@@ -2323,30 +2350,6 @@ Ces repères ne remplacent pas les consignes personnalisées remises à la sorti
 - **Récidive rare** (< 5 %) lorsque le pelage associe MER + MLI.
 - Complications rares : **déchirure rétinienne** peropératoire (environ 2 %, jusqu’à 3 % lorsque le vitré doit être décollé pendant l’intervention), **décollement de rétine** post-opératoire (< 1 %), **endophtalmie** (< 0,1 %).
 
-#### Approche du Dr Majoulet
-
-##### Principes techniques appliqués
-
-- **Indication posée sur le retentissement fonctionnel** (acuité, métamorphopsies, gêne quotidienne) confronté à l’OCT (classification de Govetto), jamais sur la seule image morphologique.
-- **Vitrectomie 25G** en routine, avec induction d’un décollement postérieur du vitré si nécessaire.
-- **Pelage systématique MER + MLI** sous coloration par bleu brillant — la double étape limite le risque de récidive, validée par les méta-analyses récentes.
-- **Pas de tamponnement gazeux** en règle pour une MER isolée, chaque dossier étant jugé au cas par cas — donc **pas de posture** post-opératoire et aucune restriction de vol.
-- **Chirurgie combinée phaco-vitrectomie** proposée au cas par cas chez le patient phaque de plus de 50 ans, pour éviter une seconde opération de la cataracte, fréquente dans les 1 à 2 ans.
-- **Information du patient sur la dynamique de récupération** : l’amélioration visuelle se poursuit jusqu’à 6 à 12 mois ; une stabilisation à 3 mois n’est pas la valeur finale.
-
-#### Pour aller plus loin — données scientifiques
-
-- **7 à 11 %** — Prévalence après 60 ans
-- **10 à 30 %** — Atteinte bilatérale
-- **+1 à 2/10** — Gain moyen d’acuité ; le but est de stopper la dégradation
-- **Govetto et al.** (*Am J Ophthalmol*, 2017) ont proposé la classification OCT en 4 stades utilisée en routine, reposant sur la conservation de la dépression fovéolaire et la présence d’*ectopic inner foveal layers* — marqueurs pronostiques désormais validés.
-- La **supériorité du pelage combiné MER + MLI** sur le pelage isolé de la MER, en termes de réduction du risque de récidive, est documentée par plusieurs méta-analyses (Chang et al., *PLoS One*, 2017 ; Azuma et al., *Retina*, 2017). L’impact fonctionnel additionnel à long terme reste débattu.
-- Les études suggèrent qu’un **pelage précoce** (avant désorganisation fovéolaire importante, stades 1-2 de Govetto) est associé à un meilleur gain visuel et à une récupération plus prévisible.
-- **Cataracte post-vitrectomie** : chez le patient phaque > 50 ans, la cataracte progresse dans plus de 95 % des yeux dans les 2 ans qui suivent la vitrectomie (Cheng et al., *Am J Ophthalmol*, 2001), ce qui motive la fréquente chirurgie combinée.
-- **Complications de la vitrectomie 25G** : dans une série prospective de 1 409 yeux opérés en chirurgie réglée (membrane, trou, corps flottants…), déchirures peropératoires dans 1,8 % des cas — 2,8 % lorsque le décollement du vitré est induit pendant l’intervention — et décollement de rétine secondaire dans 0,6 % (Mura et al., *Br J Ophthalmol*, 2016).
-
-Références indicatives pour le lecteur averti ; elles ne se substituent pas à l’information remise en consultation.
-
 #### Questions fréquentes des patients
 
 ##### Faut-il toujours opérer une membrane épirétinienne ?
@@ -2385,11 +2388,32 @@ L’évolution d’une MER peut être lente et rester stable pendant des années
 
 Oui. La vitrectomie avec pelage de membrane est un acte inscrit à la CCAM, **pris en charge par l’Assurance Maladie** sur la base du tarif conventionnel. Le Dr Majoulet exerce en secteur 2, à honoraires libres : son dépassement d’honoraires est de **600 €** pour une opération de la rétine seule et de **1 000 €** pour une chirurgie combinée, où la cataracte est opérée dans le même temps. Les honoraires de l’anesthésiste et les frais de la clinique sont facturés à part. Montants au 28 octobre 2026. Aucun dépassement n’est appliqué aux bénéficiaires de la complémentaire santé solidaire (C2S). Un devis détaillé (base de remboursement et dépassement d’honoraires) est remis avant toute intervention.
 
+#### Pour aller plus loin — données scientifiques
+
+##### Données scientifiques
+
+- **7 à 11 %** — Prévalence après 60 ans
+- **10 à 30 %** — Atteinte bilatérale
+- **+1 à 2/10** — Gain moyen d’acuité ; le but est de stopper la dégradation
+- **Govetto et al.** (*Am J Ophthalmol*, 2017) ont proposé la classification OCT en 4 stades utilisée en routine, reposant sur la conservation de la dépression fovéolaire et la présence d’*ectopic inner foveal layers* — marqueurs pronostiques désormais validés.
+- La **supériorité du pelage combiné MER + MLI** sur le pelage isolé de la MER, en termes de réduction du risque de récidive, est documentée par plusieurs méta-analyses (Chang et al., *PLoS One*, 2017 ; Azuma et al., *Retina*, 2017). L’impact fonctionnel additionnel à long terme reste débattu.
+- Les études suggèrent qu’un **pelage précoce** (avant désorganisation fovéolaire importante, stades 1-2 de Govetto) est associé à un meilleur gain visuel et à une récupération plus prévisible.
+- **Cataracte post-vitrectomie** : chez le patient phaque > 50 ans, la cataracte progresse dans plus de 95 % des yeux dans les 2 ans qui suivent la vitrectomie (Cheng et al., *Am J Ophthalmol*, 2001), ce qui motive la fréquente chirurgie combinée.
+- **Complications de la vitrectomie 25G** : dans une série prospective de 1 409 yeux opérés en chirurgie réglée (membrane, trou, corps flottants…), déchirures peropératoires dans 1,8 % des cas — 2,8 % lorsque le décollement du vitré est induit pendant l’intervention — et décollement de rétine secondaire dans 0,6 % (Mura et al., *Br J Ophthalmol*, 2016).
+
+Références indicatives pour le lecteur averti ; elles ne se substituent pas à l’information remise en consultation.
+
 ##### Auteur et révision médicale
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
 Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne et la traction vitréomaculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 21 novembre 2026.
+
+**Un avis sur une intervention de la rétine**
+
+Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife, à Boulogne-Billancourt. Les interventions libérales ont lieu à la Clinique Jouvenet, Paris 16.
+
+[Préparer votre consultation rétine](https://docteurmajoulet.com/contact#avis-retine)
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
