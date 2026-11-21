@@ -955,7 +955,9 @@ def check(root):
             if 'consult' in _txt and any(w in _txt for w in _bd_urg) and 'tel:' not in _blk and 'class="alert-actions"' not in _blk:
                 E(f'{name} : encadré d’alerte qui prescrit une consultation rapide sans moyen d’agir (ni lien tel:, ni p.alert-actions) — TECH21BD')
         if pg.slug in _BD_PAGES:
-            _s, _e = _t.find('<div class="alert-urgence">'), 0
+            # TECH69AP : l'encadré peut porter data-ferme="urgences" (un signe à examiner le jour même)
+            _mbd = re.search(r'<div class="alert-urgence"(?: data-ferme="urgences")?>', _t)
+            _s, _e = (_mbd.start() if _mbd else -1), 0
             if _s < 0: E(f'{name} : encadré <div class="alert-urgence"> attendu (lot BD)')
             elif not ('class="alert-actions"' in _t[_s:] and 'href="tel:+33184191166"' in _t[_s:] and 'href="/urgences-ophtalmologiques">Urgences' in _t[_s:]):
                 E(f'{name} : bloc p.alert-actions du lot BD incomplet (téléphone du cabinet + « Urgences : conduite à tenir »)')
@@ -1174,7 +1176,25 @@ def check(root):
         _liste = re.search(r'var URGENCES_PARIS = \[(.*?)\];', _nav, re.S)
         _js = re.findall(r"'(\+33\d{9})'", _liste.group(1)) if _liste else []
         if not _js or _js != [n for n in _page if n != '15']: E(f'nav.js : urgences 24h/24 affichées cabinet fermé ({_js}) différentes de celles de /urgences-ophtalmologiques ({_page}) — TECH69AP')
-        if '15' not in _page or "lienTel('15', '15')" not in _nav: E('cabinet fermé : la consigne du 15 manque dans /urgences-ophtalmologiques ou dans nav.js — TECH69AP')
+        if '15' not in _page or "lienTel('15', '15'," not in _nav: E('cabinet fermé : la consigne du 15 manque dans /urgences-ophtalmologiques ou dans nav.js — TECH69AP')
+    # (d) Quel encadré d'alerte reçoit quoi, cabinet fermé (relecture du 21/11 : le 15 n'a pas sa place sous un encadré « sous 24-48 h ») :
+    #     data-ferme="urgences" sur les encadrés qui portent un signe à examiner le jour même ; data-ferme="rothschild" sur l'OACR
+    #     (la Fondation Rothschild seule, sans le 15 : règle du Dr Majoulet) ; rien sur les encadrés « sous 24-48 h ». La liste fait foi.
+    _FERME69AP = {'baisse-brutale-vision': 'urgences', 'dechirure-retine-corps-flottants': 'urgences', 'decollement-posterieur-vitre': 'urgences',
+                  'decollement-retine': 'urgences', 'flashs-phosphenes-myodesopsies': 'urgences', '404': 'urgences', 'pathologies': 'urgences',
+                  'cataracte': 'urgences', 'myopie-forte': 'urgences', 'luxation-cristallin-implant': 'urgences', 'chirurgie-retine': 'urgences',
+                  'neovaisseaux-choroidiens-myope-fort': 'urgences', 'secheresse-oculaire': 'urgences', 'index': 'urgences',
+                  'occlusion-artere-centrale-retine': 'rothschild'}
+    for name, pg in pages.items():
+        _vus = re.findall(r'<(?:div|section) class="alert-urgence[^"]*" data-ferme="([a-z]+)"', pg.txt)
+        _slug = name[:-5]
+        _att = _FERME69AP.get(_slug)
+        if _slug == 'index' and 'class="alert-urgence' not in pg.txt: _att = None   # accueil d'avant la refonte : pas d'encadré d'alerte
+        if _vus != ([_att] if _att else []): E(f'{name} : data-ferme des encadrés d’alerte = {_vus}, attendu {[_att] if _att else []} (un seul encadré par page, selon la liste) — TECH69AP')
+        if re.search(r'\bdata-ferme="(?!urgences"|rothschild")', pg.txt): E(f'{name} : valeur de data-ferme inconnue de nav.js — TECH69AP')
+    if exists('nav.js'):
+        _nav2 = open(os.path.join(root, 'nav.js'), encoding='utf-8').read()
+        if ".alert-urgence[data-ferme]" not in _nav2 or "mode === 'rothschild'" not in _nav2: E('nav.js : le bloc « cabinet fermé » ne suit plus data-ferme (urgences ou rothschild) — TECH69AP')
     # ---- cohérence des versions
     if len(css_versions) != 1: E(f'main.css référencé avec {len(css_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in css_versions.items()))
     if len(js_versions) != 1: E(f'nav.js référencé avec {len(js_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in js_versions.items()))
