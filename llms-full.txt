@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-11-21
+Dernière mise à jour : 2026-11-22
 
 ## Identité et coordonnées
 
@@ -1020,11 +1020,23 @@ Formes sèche et humide, symptômes et traitements
 
 La **Dégénérescence Maculaire Liée à l’Âge (DMLA)** est une maladie dégénérative qui touche la **macula**, zone centrale de la rétine responsable de la vision précise, de la lecture et de la reconnaissance des visages. C’est la **première cause de malvoyance** dans les pays industrialisés chez les personnes de plus de 65 ans.
 
-**Votre suivi rétinien à Boulogne-Billancourt**
+#### En bref
 
-Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife. L’OCT, examen d’imagerie de la rétine, et les injections intravitréennes sont réalisés sur place lorsqu’ils sont indiqués.
+**Est-ce grave ? :**
 
-[Préparer votre rendez-vous au cabinet](https://docteurmajoulet.com/contact#preparer-consultation)
+La DMLA n’entraîne jamais de cécité complète : la vision périphérique est toujours préservée. Elle altère la vision centrale (lecture, visages, conduite).
+
+**Que faire maintenant ? :**
+
+Une déformation nouvelle des lignes droites ou une tache centrale récente : une consultation est nécessaire dans les 24 à 48 heures, avec OCT sur place.
+
+**Comment ça se soigne ? :**
+
+Forme humide : injections intravitréennes d’anti-VEGF, le traitement de référence. Forme sèche : aucun traitement médicamenteux n’est autorisé en France à ce jour, mais des essais cliniques sont en cours.
+
+**Ce que je fais :**
+
+Les injections dans la salle dédiée du cabinet, aux normes ISO 7 ; l’OCT réalisé sur place, le jour même de l’injection, lorsqu’il est prévu.
 
 #### Symptômes et signes d’alerte
 
@@ -1101,6 +1113,8 @@ Le traitement de référence est l’**injection intravitréenne (IVT) d’anti-
 
 ##### Ma pratique
 
+Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
+
 - **Les injections** : dans la salle dédiée du cabinet, aux normes ISO 7.
 - **L’OCT** : réalisé sur place, le jour même de l’injection, lorsqu’il est prévu.
 - **Après l’injection** : collyre antiseptique pendant 3 jours.
@@ -1165,6 +1179,12 @@ Oui. Une **déformation nouvelle des lignes droites** ou une tache centrale réc
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
 Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 21 novembre 2026.
+
+**Votre suivi rétinien à Boulogne-Billancourt**
+
+Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife. L’OCT, examen d’imagerie de la rétine, et les injections intravitréennes sont réalisés sur place lorsqu’ils sont indiqués.
+
+[Préparer votre rendez-vous au cabinet](https://docteurmajoulet.com/contact#preparer-consultation)
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -2383,11 +2403,23 @@ Comprendre le diagnostic, l’opération et la récupération
 
 Un **trou maculaire** est une ouverture dans toute l’épaisseur de la rétine, au centre de la **macula**, la zone qui permet de voir les détails. Il entraîne une baisse de la vision centrale et des déformations de l’image. L’examen OCT et la chirurgie par vitrectomie sont expliqués dans cette fiche.
 
-**Un avis sur une intervention de la rétine**
+#### En bref
 
-Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife, à Boulogne-Billancourt. Les interventions libérales ont lieu à la Clinique Jouvenet, Paris 16.
+**Est-ce grave ? :**
 
-[Préparer votre consultation rétine](https://docteurmajoulet.com/contact#avis-retine)
+Il entraîne une baisse de la vision centrale et des déformations de l’image. Plus la chirurgie est précoce (moins de 6 à 12 mois d’évolution) et plus le trou est de petite taille, meilleur est le résultat fonctionnel final.
+
+**Que faire maintenant ? :**
+
+Si vous constatez une baisse de vision centrale ou des déformations visuelles, un examen OCT rapide permet de confirmer le diagnostic et de planifier la chirurgie.
+
+**Comment ça se soigne ? :**
+
+Le seul traitement ayant fait la preuve de son efficacité est la chirurgie : en ambulatoire, sous anesthésie locorégionale, environ 40 minutes.
+
+**Ce que je fais :**
+
+Vitrectomie, pelage de la membrane limitante interne et bulle de gaz, le plus souvent du SF6 ; posture pendant 48 heures ; contrôles à J7, à 1 mois et à 3 mois.
 
 #### Qu’est-ce qu’un trou maculaire ?
 
@@ -2396,22 +2428,6 @@ Avec l’âge, le gel vitréen qui remplit la cavité postérieure de l’œil s
 **Trou maculaire.** Une ouverture dans toute l’épaisseur de la rétine, au centre de la macula.
 
 D’autres causes plus rares existent : **myopie forte** (trou maculaire myopique, parfois associé à un décollement de rétine), **traumatisme oculaire contusif**, **post-vitrectomie** ou secondaire à une membrane épirétinienne.
-
-#### Classification du trou maculaire à l’OCT
-
-La classification moderne repose sur la mesure en **tomographie par cohérence optique (OCT)** du diamètre minimal du trou :
-
-##### Trou maculaire de petite taille (< 250 µm)
-
-Acuité visuelle souvent peu altérée. Taux de fermeture chirurgicale élevé (> 95 %). La chirurgie est recommandée dès le diagnostic pour obtenir le meilleur gain visuel.
-
-##### Trou maculaire de taille moyenne (250 à 400 µm)
-
-Acuité visuelle habituellement comprise entre 1/10 et 3/10. Taux de fermeture chirurgicale de l’ordre de 90 à 95 %. La récupération visuelle post-opératoire est progressive sur plusieurs mois.
-
-##### Trou maculaire de grande taille (> 400 µm)
-
-Le taux de fermeture reste élevé (≈ 90 %) jusqu’à 650 µm environ, puis diminue (≈ 75-80 % avec un pelage simple). Des techniques avancées de pelage de la **membrane limitante interne (MLI)** — notamment la technique du **lambeau inversé de MLI** — sont utilisées pour améliorer les résultats dans les grands trous et les trous chroniques.
 
 #### Symptômes d’un trou maculaire
 
@@ -2440,6 +2456,8 @@ Le seul traitement ayant fait la preuve de son efficacité est la chirurgie. Ell
 
 ##### Ma pratique
 
+Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
+
 - **L’opération** : vitrectomie, pelage de la membrane limitante interne et bulle de gaz. Si le cristallin est encore en place, j’opère souvent la cataracte dans le même temps.
 - **Gaz** : SF6 ou C2F6, le plus souvent du SF6.
 - **Posture** : pendant 48 heures après l’opération, face vers le bas un maximum de temps le jour, et sur le ventre la nuit.
@@ -2447,6 +2465,16 @@ Le seul traitement ayant fait la preuve de son efficacité est la chirurgie. Ell
 - **Contrôles** : à J7, à 1 mois et à 3 mois.
 - **Anticoagulants** : en règle, il n’est pas nécessaire de les arrêter ; la conduite est fixée par le protocole d’anesthésie.
 - **Arrêt de travail** : sa durée dépend de votre métier et de la technique utilisée.
+
+###### Principes techniques appliqués
+
+- **Vitrectomie 25G** en routine, 27G réservée à des indications sélectionnées.
+- **Coloration systématique de la MLI au bleu brillant** — agent de coloration peu toxique pour la rétine, préféré au vert d’indocyanine (ICG).
+- **Pelage MLI étendu** sur environ 2 diamètres papillaires autour du trou.
+- **Technique du lambeau inversé de MLI** (Michalewska 2010) pour les **grands trous > 400 µm** et les trous chroniques : amélioration documentée du taux de fermeture (méta-analyses 2019-2021) au prix d’une récupération fonctionnelle parfois plus lente.
+- **Choix du gaz** adapté : SF6 18-20 % pour les trous petits/moyens ; C2F6 pour les grands trous, les trous chroniques et les contextes myopes.
+- **Chirurgie combinée phaco-vitrectomie** discutée au cas par cas chez le patient phaque de plus de 50 ans, pour éviter une seconde opération de la cataracte, fréquente dans les 1 à 2 ans.
+- **Surveillance de l’œil controlatéral** avec OCT à chaque contrôle.
 
 Les trois temps chirurgicaux sont :
 
@@ -2542,45 +2570,6 @@ Pour un trou maculaire idiopathique opéré dans l’année, on peut attendre :
 
 Plus la chirurgie est **précoce** (moins de 6 à 12 mois d’évolution) et plus le trou est de petite taille, meilleur est le résultat fonctionnel final.
 
-#### Approche du Dr Majoulet
-
-##### Principes techniques appliqués
-
-- **Vitrectomie 25G** en routine, 27G réservée à des indications sélectionnées.
-- **Coloration systématique de la MLI au bleu brillant** — agent de coloration peu toxique pour la rétine, préféré au vert d’indocyanine (ICG).
-- **Pelage MLI étendu** sur environ 2 diamètres papillaires autour du trou.
-- **Technique du lambeau inversé de MLI** (Michalewska 2010) pour les **grands trous > 400 µm** et les trous chroniques : amélioration documentée du taux de fermeture (méta-analyses 2019-2021) au prix d’une récupération fonctionnelle parfois plus lente.
-- **Choix du gaz** adapté : SF6 18-20 % pour les trous petits/moyens ; C2F6 pour les grands trous, les trous chroniques et les contextes myopes.
-- **Chirurgie combinée phaco-vitrectomie** discutée au cas par cas chez le patient phaque de plus de 50 ans, pour éviter une seconde opération de la cataracte, fréquente dans les 1 à 2 ans.
-- **Surveillance de l’œil controlatéral** avec OCT à chaque contrôle.
-
-#### Pour aller plus loin — données scientifiques
-
-- **~0,4 %** — Prévalence après 63 ans (étude de population en OCT)
-- **3 pour 1** — Prédominance féminine (environ 3 femmes pour 1 homme)
-- **~90 %** — Fermeture anatomique par chirurgie
-- **Kelly & Wendel** (*Arch Ophthalmol*, 1991) ont décrit la première série chirurgicale de trous maculaires par vitrectomie avec tamponnement gazeux, avec un taux de fermeture de l’ordre de 58 %. L’addition du pelage de la MLI a progressivement fait monter ce taux au-delà de 90 % (méta-analyse Spiteri Cornish et al., *Cochrane*, 2013 ; Lois et al., *Invest Ophthalmol Vis Sci*, 2011 — étude FILMS).
-- **Michalewska et al.** (*Ophthalmology*, 2010) ont introduit la **technique du lambeau inversé de MLI**, qui permet d’améliorer sensiblement les résultats anatomiques dans les grands trous (> 400 µm).
-- La **classification IVTS** (*International Vitreomacular Traction Study*, Duker et al., *Ophthalmology*, 2013) a standardisé la terminologie (syndrome de traction vitréomaculaire, trou maculaire de pleine épaisseur classé par diamètre minimal en OCT).
-- Dans la cohorte prospective britannique de 1 253 opérations (Steel et al., *Eye*, 2021), la fermeture est obtenue dans 96 % des cas ; le taux commence à baisser au-delà d’environ 500 µm de diamètre. Dans la série de Manchester (Ch’ng et al., *Am J Ophthalmol*, 2018), les trous de 400 à 650 µm ferment dans 91 à 98 % des cas avec un pelage simple de la MLI, contre 76 % au-delà de 650 µm. Le lambeau inversé améliore la fermeture des grands trous (méta-analyse de 16 études, Marques et al., *Ophthalmic Surg Lasers Imaging Retina*, 2020).
-- Le **positionnement face-vers-le-bas** n’influence pas la fermeture des trous < 400 µm dans l’essai randomisé de Guillaubey et al. (*Am J Ophthalmol*, 2008) ; pour les grands trous (≥ 400 µm), l’essai PIMS (Pasu et al., *JAMA Ophthalmol*, 2020) retrouve une fermeture comparable mais une meilleure acuité à 3 mois avec le face-vers-le-bas. Les méta-analyses d’essais randomisés (Hu et al., *Acta Ophthalmol*, 2016 ; Ye et al., *BMC Ophthalmol*, 2019) concluent de même : posture peu utile sous 400 µm, recommandée au-delà.
-
-##### Références (vérifiées dans PubMed)
-
-- Kelly NE, Wendel RT. *Vitreous surgery for idiopathic macular holes. Results of a pilot study*. Arch Ophthalmol. 1991;109(5):654-659. [doi:10.1001/archopht.1991.01080050068031](https://doi.org/10.1001/archopht.1991.01080050068031)
-- Spiteri Cornish K, Lois N, Scott N, et al. *Vitrectomy with internal limiting membrane (ILM) peeling versus vitrectomy with no peeling for idiopathic full-thickness macular hole (FTMH)*. Cochrane Database Syst Rev. 2013;(6):CD009306. [doi:10.1002/14651858.CD009306.pub2](https://doi.org/10.1002/14651858.CD009306.pub2)
-- Steel DH, Donachie PHJ, Aylward GW, et al. *Factors affecting anatomical and visual outcome after macular hole surgery: findings from a large prospective UK cohort*. Eye (Lond). 2021;35(1):316-325. [doi:10.1038/s41433-020-0844-x](https://doi.org/10.1038/s41433-020-0844-x)
-- Ch’ng SW, Patton N, Ahmed M, et al. *The Manchester Large Macular Hole Study: Is it Time to Reclassify Large Macular Holes?* Am J Ophthalmol. 2018;195:36-42. [doi:10.1016/j.ajo.2018.07.027](https://doi.org/10.1016/j.ajo.2018.07.027)
-- Kumagai K, Furukawa M, Ogino N, Larson E. *Incidence and factors related to macular hole reopening*. Am J Ophthalmol. 2010;149(1):127-132. [doi:10.1016/j.ajo.2009.08.002](https://doi.org/10.1016/j.ajo.2009.08.002)
-- Christmas NJ, Smiddy WE, Flynn HW. *Reopening of macular holes after initially successful repair*. Ophthalmology. 1998;105(10):1835-1838. [doi:10.1016/S0161-6420(98)91025-9](https://doi.org/10.1016/S0161-6420(98)91025-9)
-- Jackson TL, Donachie PHJ, Sparrow JM, Johnston RL. *United Kingdom National Ophthalmology Database study of vitreoretinal surgery: report 2, macular hole*. Ophthalmology. 2013;120(3):629-634. [doi:10.1016/j.ophtha.2012.09.003](https://doi.org/10.1016/j.ophtha.2012.09.003)
-- Ezra E, Wells JA, Gray RH, et al. *Incidence of idiopathic full-thickness macular holes in fellow eyes. A 5-year prospective natural history study*. Ophthalmology. 1998;105(2):353-359. [doi:10.1016/s0161-6420(98)93562-x](https://doi.org/10.1016/s0161-6420(98)93562-x)
-- Lindtjørn B, Krohn J, Forsaa VA. *Optical coherence tomography features and risk of macular hole formation in the fellow eye*. BMC Ophthalmol. 2021;21(1):351. [doi:10.1186/s12886-021-02111-1](https://doi.org/10.1186/s12886-021-02111-1)
-- Meuer SM, Myers CE, Klein BEK, et al. *The epidemiology of vitreoretinal interface abnormalities as detected by spectral-domain optical coherence tomography: the beaver dam eye study*. Ophthalmology. 2015;122(4):787-795. [doi:10.1016/j.ophtha.2014.10.014](https://doi.org/10.1016/j.ophtha.2014.10.014)
-- McCannel CA, Ensminger JL, Diehl NN, Hodge DN. *Population-based incidence of macular holes*. Ophthalmology. 2009;116(7):1366-1369. [doi:10.1016/j.ophtha.2009.01.052](https://doi.org/10.1016/j.ophtha.2009.01.052)
-
-Références indicatives pour le lecteur averti ; elles ne se substituent pas à l’information remise en consultation.
-
 #### Questions fréquentes des patients
 
 ##### Combien de temps dure l’opération du trou maculaire, et comment se passe-t-elle ?
@@ -2615,11 +2604,62 @@ La fermeture spontanée est **possible mais rare**, essentiellement dans les tr�
 
 L’opération est remboursée par l’Assurance Maladie sur la base du tarif conventionnel. Le Dr Majoulet exerce en secteur 2, à honoraires libres : son dépassement d’honoraires est de **600 €** pour une opération de la rétine seule et de **1 000 €** pour une chirurgie combinée, où la cataracte est opérée dans le même temps. Les honoraires de l’anesthésiste et les frais de la clinique sont facturés à part. Montants au 28 octobre 2026. Aucun dépassement n’est appliqué aux bénéficiaires de la complémentaire santé solidaire (C2S). Selon votre contrat, votre complémentaire santé peut en rembourser tout ou partie. Un devis détaillé vous est remis avant l’intervention.
 
+#### Pour aller plus loin — données scientifiques
+
+##### Classification du trou maculaire à l’OCT
+
+La classification moderne repose sur la mesure en **tomographie par cohérence optique (OCT)** du diamètre minimal du trou :
+
+###### Trou maculaire de petite taille (< 250 µm)
+
+Acuité visuelle souvent peu altérée. Taux de fermeture chirurgicale élevé (> 95 %). La chirurgie est recommandée dès le diagnostic pour obtenir le meilleur gain visuel.
+
+###### Trou maculaire de taille moyenne (250 à 400 µm)
+
+Acuité visuelle habituellement comprise entre 1/10 et 3/10. Taux de fermeture chirurgicale de l’ordre de 90 à 95 %. La récupération visuelle post-opératoire est progressive sur plusieurs mois.
+
+###### Trou maculaire de grande taille (> 400 µm)
+
+Le taux de fermeture reste élevé (≈ 90 %) jusqu’à 650 µm environ, puis diminue (≈ 75-80 % avec un pelage simple). Des techniques avancées de pelage de la **membrane limitante interne (MLI)** — notamment la technique du **lambeau inversé de MLI** — sont utilisées pour améliorer les résultats dans les grands trous et les trous chroniques.
+
+##### Données scientifiques
+
+- **~0,4 %** — Prévalence après 63 ans (étude de population en OCT)
+- **3 pour 1** — Prédominance féminine (environ 3 femmes pour 1 homme)
+- **~90 %** — Fermeture anatomique par chirurgie
+- **Kelly & Wendel** (*Arch Ophthalmol*, 1991) ont décrit la première série chirurgicale de trous maculaires par vitrectomie avec tamponnement gazeux, avec un taux de fermeture de l’ordre de 58 %. L’addition du pelage de la MLI a progressivement fait monter ce taux au-delà de 90 % (méta-analyse Spiteri Cornish et al., *Cochrane*, 2013 ; Lois et al., *Invest Ophthalmol Vis Sci*, 2011 — étude FILMS).
+- **Michalewska et al.** (*Ophthalmology*, 2010) ont introduit la **technique du lambeau inversé de MLI**, qui permet d’améliorer sensiblement les résultats anatomiques dans les grands trous (> 400 µm).
+- La **classification IVTS** (*International Vitreomacular Traction Study*, Duker et al., *Ophthalmology*, 2013) a standardisé la terminologie (syndrome de traction vitréomaculaire, trou maculaire de pleine épaisseur classé par diamètre minimal en OCT).
+- Dans la cohorte prospective britannique de 1 253 opérations (Steel et al., *Eye*, 2021), la fermeture est obtenue dans 96 % des cas ; le taux commence à baisser au-delà d’environ 500 µm de diamètre. Dans la série de Manchester (Ch’ng et al., *Am J Ophthalmol*, 2018), les trous de 400 à 650 µm ferment dans 91 à 98 % des cas avec un pelage simple de la MLI, contre 76 % au-delà de 650 µm. Le lambeau inversé améliore la fermeture des grands trous (méta-analyse de 16 études, Marques et al., *Ophthalmic Surg Lasers Imaging Retina*, 2020).
+- Le **positionnement face-vers-le-bas** n’influence pas la fermeture des trous < 400 µm dans l’essai randomisé de Guillaubey et al. (*Am J Ophthalmol*, 2008) ; pour les grands trous (≥ 400 µm), l’essai PIMS (Pasu et al., *JAMA Ophthalmol*, 2020) retrouve une fermeture comparable mais une meilleure acuité à 3 mois avec le face-vers-le-bas. Les méta-analyses d’essais randomisés (Hu et al., *Acta Ophthalmol*, 2016 ; Ye et al., *BMC Ophthalmol*, 2019) concluent de même : posture peu utile sous 400 µm, recommandée au-delà.
+
+##### Références (vérifiées dans PubMed)
+
+- Kelly NE, Wendel RT. *Vitreous surgery for idiopathic macular holes. Results of a pilot study*. Arch Ophthalmol. 1991;109(5):654-659. [doi:10.1001/archopht.1991.01080050068031](https://doi.org/10.1001/archopht.1991.01080050068031)
+- Spiteri Cornish K, Lois N, Scott N, et al. *Vitrectomy with internal limiting membrane (ILM) peeling versus vitrectomy with no peeling for idiopathic full-thickness macular hole (FTMH)*. Cochrane Database Syst Rev. 2013;(6):CD009306. [doi:10.1002/14651858.CD009306.pub2](https://doi.org/10.1002/14651858.CD009306.pub2)
+- Steel DH, Donachie PHJ, Aylward GW, et al. *Factors affecting anatomical and visual outcome after macular hole surgery: findings from a large prospective UK cohort*. Eye (Lond). 2021;35(1):316-325. [doi:10.1038/s41433-020-0844-x](https://doi.org/10.1038/s41433-020-0844-x)
+- Ch’ng SW, Patton N, Ahmed M, et al. *The Manchester Large Macular Hole Study: Is it Time to Reclassify Large Macular Holes?* Am J Ophthalmol. 2018;195:36-42. [doi:10.1016/j.ajo.2018.07.027](https://doi.org/10.1016/j.ajo.2018.07.027)
+- Kumagai K, Furukawa M, Ogino N, Larson E. *Incidence and factors related to macular hole reopening*. Am J Ophthalmol. 2010;149(1):127-132. [doi:10.1016/j.ajo.2009.08.002](https://doi.org/10.1016/j.ajo.2009.08.002)
+- Christmas NJ, Smiddy WE, Flynn HW. *Reopening of macular holes after initially successful repair*. Ophthalmology. 1998;105(10):1835-1838. [doi:10.1016/S0161-6420(98)91025-9](https://doi.org/10.1016/S0161-6420(98)91025-9)
+- Jackson TL, Donachie PHJ, Sparrow JM, Johnston RL. *United Kingdom National Ophthalmology Database study of vitreoretinal surgery: report 2, macular hole*. Ophthalmology. 2013;120(3):629-634. [doi:10.1016/j.ophtha.2012.09.003](https://doi.org/10.1016/j.ophtha.2012.09.003)
+- Ezra E, Wells JA, Gray RH, et al. *Incidence of idiopathic full-thickness macular holes in fellow eyes. A 5-year prospective natural history study*. Ophthalmology. 1998;105(2):353-359. [doi:10.1016/s0161-6420(98)93562-x](https://doi.org/10.1016/s0161-6420(98)93562-x)
+- Lindtjørn B, Krohn J, Forsaa VA. *Optical coherence tomography features and risk of macular hole formation in the fellow eye*. BMC Ophthalmol. 2021;21(1):351. [doi:10.1186/s12886-021-02111-1](https://doi.org/10.1186/s12886-021-02111-1)
+- Meuer SM, Myers CE, Klein BEK, et al. *The epidemiology of vitreoretinal interface abnormalities as detected by spectral-domain optical coherence tomography: the beaver dam eye study*. Ophthalmology. 2015;122(4):787-795. [doi:10.1016/j.ophtha.2014.10.014](https://doi.org/10.1016/j.ophtha.2014.10.014)
+- McCannel CA, Ensminger JL, Diehl NN, Hodge DN. *Population-based incidence of macular holes*. Ophthalmology. 2009;116(7):1366-1369. [doi:10.1016/j.ophtha.2009.01.052](https://doi.org/10.1016/j.ophtha.2009.01.052)
+
+Références indicatives pour le lecteur averti ; elles ne se substituent pas à l’information remise en consultation.
+
 ##### Auteur et révision médicale
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
 Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 28 octobre 2026.
+
+**Un avis sur une intervention de la rétine**
+
+Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife, à Boulogne-Billancourt. Les interventions libérales ont lieu à la Clinique Jouvenet, Paris 16.
+
+[Préparer votre consultation rétine](https://docteurmajoulet.com/contact#avis-retine)
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 

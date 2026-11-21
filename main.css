@@ -9001,3 +9001,96 @@ article.pathology-content .eeat-block h3 { margin-top: 0; }
 article.pathology-content .eeat-block .meta { font-size: 0.9rem; font-style: normal; }
 body.page-glaucome .expert-highlight { background: var(--blanc-naturel); }
 body.page-pathologies .hub-sub { font-size: 1.1rem; }
+
+/* GABARIT-FICHES-2026-11-22 (TECH69AS) — maquette du gabarit des fiches sur /dmla et /trou-maculaire (relecture design du 16/11,
+   propositions A, B et C), à valider par le Dr Majoulet. Aucun texte retiré : on déplace, on regroupe, on replie.
+   A. « En bref » à quatre réponses (dl) : Est-ce grave ? Que faire maintenant ? Comment ça se soigne ? Ce que je fais.
+   B. « Ma pratique » : un seul objet, reconnaissable sans le logo. Fond sable voilé (#ece6d8) bord à bord sur téléphone,
+      en débord de la colonne (812 px) sur ordinateur, texte en ardoise (10,4:1) ; ni cuivre (rendez-vous), ni ambre (urgence).
+   C. Second étage replié (« Pour aller plus loin ») : chaque partie en volet, même mécanisme que la FAQ (nav.js TECH69AS) ;
+      sans JavaScript et à l'impression, tout reste ouvert. */
+article.pathology-content .enbref--reponses { padding: 20px 24px 6px; }
+article.pathology-content .enbref--reponses h2.h-sub { margin: 0 0 4px; font-size: 1.05rem; }
+article.pathology-content .enbref--reponses dl { margin: 0; }
+article.pathology-content .enbref--reponses dl > div { padding: 12px 0 14px; border-top: 1px solid var(--border); }
+article.pathology-content .enbref--reponses dl > div:first-child { border-top: 0; }
+article.pathology-content .enbref--reponses dt { margin: 0; font-size: 1rem; font-weight: 700; line-height: 1.5; color: var(--prusse); }
+article.pathology-content .enbref--reponses dd { margin: 4px 0 0; font-size: 1rem; line-height: 1.6; color: var(--text); }
+@media (min-width: 48em) {
+    article.pathology-content .enbref--reponses dl > div { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); column-gap: 20px; }
+    article.pathology-content .enbref--reponses dd { margin: 0; }
+}
+
+article.pathology-content .ma-pratique {
+    margin: 32px -16px;
+    padding: 26px 16px 22px;
+    background: #ece6d8;
+    color: var(--prusse);
+}
+article.pathology-content .ma-pratique-titre {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.6rem);
+    line-height: 1.25;
+    color: var(--prusse);
+}
+article.pathology-content .ma-pratique-trait { flex: none; width: 44px; height: 14px; color: var(--prusse); }
+article.pathology-content .ma-pratique-auteur { margin: 6px 0 16px; font-size: 0.9rem; color: var(--prusse); }
+article.pathology-content .ma-pratique :is(p, li, strong, a) { color: var(--prusse); }
+article.pathology-content .ma-pratique ul { margin: 0; }
+article.pathology-content .ma-pratique li { font-size: 1.05rem; line-height: 1.65; }
+article.pathology-content .ma-pratique .volet { margin-top: 18px; border-color: rgba(40, 51, 57, 0.28); }
+@media (min-width: 37.5em) {
+    article.pathology-content .ma-pratique { margin-inline: 0; padding: 28px 30px 24px; border-radius: var(--radius); }
+}
+@media (min-width: 60em) {
+    :where(body.v1) article.pathology-content .ma-pratique { margin-inline: calc((100% - 812px) / 2); padding: 32px 40px 26px; }
+}
+
+article.pathology-content .volet { border-bottom: 1px solid var(--border); }
+article.pathology-content .volet:not(.volet + .volet) { border-top: 1px solid var(--border); }
+article.pathology-content .volet > .volet-titre { margin: 0; padding: 12px 0; font-size: 1.15rem; line-height: 1.4; color: var(--prusse); }
+article.pathology-content .volet > .volet-titre:has(.volet-bascule) { padding: 0; }
+article.pathology-content .volet-titre .volet-bascule {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    width: 100%;
+    min-height: 44px;
+    padding: 12px 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    line-height: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+article.pathology-content .volet-titre .volet-bascule::after {
+    content: "+";
+    content: "+" / "";
+    flex: none;
+    width: 30px;
+    height: 30px;
+    border: 1px solid var(--bleu-gris);
+    border-radius: 50%;
+    font-size: 1.15rem;
+    font-weight: 500;
+    line-height: 28px;
+    text-align: center;
+    color: var(--prusse);
+}
+article.pathology-content .volet-titre .volet-bascule[aria-expanded="true"]::after { content: "−"; content: "−" / ""; }
+article.pathology-content .volet-titre .volet-bascule:focus-visible { outline: 3px solid var(--prusse); outline-offset: 3px; border-radius: 4px; }
+article.pathology-content .volet-contenu { padding-bottom: 18px; }
+@media (hover: hover) {
+    article.pathology-content .volet-titre .volet-bascule:hover::after { background: var(--prusse); color: var(--blanc); border-color: var(--prusse); }
+}
+@media print {
+    .volet-contenu[hidden] { display: block !important; }
+    article.pathology-content .volet-titre .volet-bascule::after { display: none; }
+    article.pathology-content .ma-pratique { margin-inline: 0; background: none; border: 1px solid #999; }
+}
