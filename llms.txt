@@ -2,7 +2,7 @@
 
 > Dr Alexandre Majoulet : Chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, DMLA et cataracte. Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt. Ce fichier (format llmstxt.org) est généré depuis les pages publiées de docteurmajoulet.com et leurs données structurées — rien n'y est rédigé à part ; la version longue, le texte intégral des pages, est disponible dans [llms-full.txt](https://docteurmajoulet.com/llms-full.txt).
 
-Dernière mise à jour : 2026-10-29
+Dernière mise à jour : 2026-11-22
 
 ## Identité et coordonnées
 
@@ -125,9 +125,9 @@ Pour toute question médicale personnelle, ces pages ne remplacent pas une consu
 ## Signes d’alerte — le jour même ou sous 24-48 h
 
 - [Déchirure de rétine et corps flottants](https://docteurmajoulet.com/dechirure-retine-corps-flottants): Corps flottants, éclairs, voile noir : signes d’une déchirure de rétine. Examen en urgence, laser préventif. Dr Majoulet, rétinologue à Boulogne. Prenez RDV.
-- [Flashs, phosphènes et corps flottants](https://docteurmajoulet.com/flashs-phosphenes-myodesopsies): Phosphènes (éclairs lumineux), mouches volantes, voile : quand consulter en urgence ? Fond d’œil dilaté au cabinet. Dr Majoulet, rétinologue à Boulogne.
+- [Flashs, phosphènes et corps flottants](https://docteurmajoulet.com/flashs-phosphenes-myodesopsies): Éclairs (phosphènes) et mouches volantes : bénins dans 85 % des cas (décollement du vitré), mais un fond d’œil dilaté est indispensable. Dr Majoulet, Boulogne.
 - [Décollement postérieur du vitré](https://docteurmajoulet.com/decollement-posterieur-vitre): Décollement postérieur du vitré (DPV) : mouches volantes, éclairs, anneau de Weiss ; quand consulter en urgence. Dr Majoulet, rétinologue à Boulogne.
-- [Baisse brutale de la vision](https://docteurmajoulet.com/baisse-brutale-vision): Baisse brutale de la vision (BAV brutale) : causes (OACR, OVCR, décollement de rétine, névrite) et niveaux d’urgence. Dr Majoulet, ophtalmologue à Boulogne.
+- [Baisse brutale de la vision](https://docteurmajoulet.com/baisse-brutale-vision): BAV (baisse d’acuité visuelle) brutale : causes (OACR, OVCR, décollement de rétine, névrite) et niveaux d’urgence. Dr Majoulet, ophtalmologue à Boulogne.
 
 ## Cataracte et implants
 
@@ -136,18 +136,18 @@ Pour toute question médicale personnelle, ces pages ne remplacent pas une consu
 - [Implants monofocaux](https://docteurmajoulet.com/implants-monofocaux): Implants monofocaux pour la cataracte : principe, bilan, récupération et limites. Consultation avec le Dr Majoulet à Boulogne-Billancourt. Rendez-vous.
 - [Implants toriques](https://docteurmajoulet.com/implants-toriques): Implants toriques et cataracte : indications, bilan, résultats et limites. Consultation avec le Dr Majoulet à Boulogne-Billancourt. Rendez-vous.
 - [Implants multifocaux & EDOF](https://docteurmajoulet.com/implants-multifocaux): Implants multifocaux et à profondeur de champ étendue (EDOF) pour la cataracte : indications, bilan et limites. Consultation à Boulogne-Billancourt.
-- [Cataracte secondaire](https://docteurmajoulet.com/cataracte-secondaire-laser-yag): Cataracte secondaire : baisse de vision après chirurgie, traitée en quelques minutes par laser YAG. Dr Majoulet, ophtalmologue à Boulogne. Prenez RDV.
+- [Cataracte secondaire et laser YAG](https://docteurmajoulet.com/cataracte-secondaire-laser-yag): Cataracte secondaire : baisse de vision après chirurgie, traitée en quelques minutes par laser YAG. Dr Majoulet, ophtalmologue à Boulogne. Prenez RDV.
 
 ## Lasers
 
-- [Photocoagulation laser rétinienne](https://docteurmajoulet.com/photocoagulation-laser): Photocoagulation laser de la rétine : barrage d’une déchirure, panphotocoagulation rétinienne (PPR) du diabète. Dr Majoulet, rétinologue à Boulogne.
+- [Photocoagulation laser rétinienne (PPR)](https://docteurmajoulet.com/photocoagulation-laser): Photocoagulation laser de la rétine : barrage d’une déchirure, panphotocoagulation rétinienne (PPR) du diabète. Dr Majoulet, rétinologue à Boulogne.
 
 ## Rétine médicale
 
 - [Rétinopathie diabétique](https://docteurmajoulet.com/retinopathie-diabetique): Rétinopathie diabétique : dépistage et suivi, injections anti-VEGF, laser et vitrectomie. Dr Majoulet, rétinologue à Boulogne. Prenez rendez-vous au cabinet.
 - [Occlusions veineuses rétiniennes](https://docteurmajoulet.com/occlusions-veineuses): Occlusion veineuse rétinienne (OVCR, OBVR) : œdème maculaire, injections anti-VEGF, laser. Dr Majoulet, rétinologue à Boulogne-Billancourt. Prenez RDV.
 - [Occlusion de l’artère centrale de la rétine (OACR)](https://docteurmajoulet.com/occlusion-artere-centrale-retine): Occlusion de l’artère centrale de la rétine : un AVC de l’œil, urgence absolue. Signes, bilan, prise en charge. Dr Majoulet, rétinologue à Boulogne.
-- [Œdème maculaire cystoïde (syndrome d’Irvine-Gass)](https://docteurmajoulet.com/oedeme-maculaire-cystoide): Œdème maculaire cystoïde (OMC) : causes (après une opération de la cataracte, diabète, uvéite), diagnostic par OCT, traitements. Dr Majoulet, Boulogne.
+- [Œdème maculaire cystoïde (OMC)](https://docteurmajoulet.com/oedeme-maculaire-cystoide): Œdème maculaire cystoïde (OMC) : causes (après une opération de la cataracte, diabète, uvéite), diagnostic par OCT, traitements. Dr Majoulet, Boulogne.
 - [Choriorétinopathie séreuse centrale](https://docteurmajoulet.com/chorioretinopathie-sereuse-centrale): Choriorétinopathie séreuse centrale (CRSC) : rôle du stress et des corticoïdes, diagnostic OCT, traitements. Dr Majoulet, rétinologue à Boulogne. Prenez RDV.
 - [Myopie forte et complications rétiniennes](https://docteurmajoulet.com/myopie-forte): Myopie forte : conus myopique, staphylome, complications de la rétine (néovaisseaux, décollement), surveillance du fond d’œil. Dr Majoulet, Boulogne.
 - [Néovaisseaux choroïdiens du myope fort](https://docteurmajoulet.com/neovaisseaux-choroidiens-myope-fort): Néovaisseaux du myope fort : vision déformée, diagnostic OCT-angiographie, injections anti-VEGF. Dr Majoulet, rétinologue à Boulogne. Prenez RDV en ligne.
