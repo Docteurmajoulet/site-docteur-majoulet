@@ -1195,6 +1195,21 @@ def check(root):
     if exists('nav.js'):
         _nav2 = open(os.path.join(root, 'nav.js'), encoding='utf-8').read()
         if ".alert-urgence[data-ferme]" not in _nav2 or "mode === 'rothschild'" not in _nav2: E('nav.js : le bloc « cabinet fermé » ne suit plus data-ferme (urgences ou rothschild) — TECH69AP')
+    # TECH69AR-2026-11-22 : sur téléphone, les tableaux des fiches s'empilent (table.empile) ; chaque cellule après la première porte
+    # le nom de sa colonne (data-label), sans quoi la valeur s'afficherait sans son intitulé. Les paliers de /secheresse-oculaire gardent leur règle.
+    for _n, _pg in pages.items():
+        if _n in ('confidentialite.html', 'mentions-legales.html'): continue
+        for _tab in re.finditer(r'<table([^>]*)>(.*?)</table>', _pg.txt, re.S):
+            _cls = re.search(r'class="([^"]*)"', _tab.group(1))
+            _cls = _cls.group(1).split() if _cls else []
+            if 'paliers' in _cls: continue
+            if 'empile' not in _cls: E(f'{_n} : tableau sans la classe empile (illisible sur téléphone) — TECH69AR'); continue
+            _th = re.search(r'<thead>(.*?)</thead>', _tab.group(2), re.S)
+            _cols = [re.sub(r'<[^>]+>', '', h).strip() for h in re.findall(r'<th[^>]*>(.*?)</th>', _th.group(1), re.S)] if _th else []
+            for _tr in re.findall(r'<tr>(.*?)</tr>', _tab.group(2).split('</thead>')[-1], re.S):
+                if re.findall(r'<td(?: data-label="([^"]*)")?>', _tr) != [''] + _cols[1:]:
+                    E(f'{_n} : ligne de tableau dont les data-label ne suivent pas les colonnes {_cols} — TECH69AR'); break
+    if 'FINITIONS-FICHES-2026-11-22 (TECH69AR)' not in css_txt or 'table.empile td[data-label]::before' not in css_txt: E('main.css : bloc TECH69AR (tableaux empilés sur téléphone) absent — TECH69AR')
     # ---- cohérence des versions
     if len(css_versions) != 1: E(f'main.css référencé avec {len(css_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in css_versions.items()))
     if len(js_versions) != 1: E(f'nav.js référencé avec {len(js_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in js_versions.items()))

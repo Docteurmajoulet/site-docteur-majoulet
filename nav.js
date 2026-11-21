@@ -577,7 +577,10 @@
         bascule.className = 'qr-bascule';
         bascule.setAttribute('aria-expanded', 'false');
         bascule.setAttribute('aria-controls', reponse.id);
-        while (question.firstChild) { bascule.appendChild(question.firstChild); }
+        // Le texte de la question dans un seul span : un exposant (1<sup>re</sup>) ne devient pas une colonne du bouton flex.
+        var libelle = document.createElement('span');
+        while (question.firstChild) { libelle.appendChild(question.firstChild); }
+        bascule.appendChild(libelle);
         question.appendChild(bascule);
         reponse.hidden = true;
         bloc.classList.add('qr-volet');

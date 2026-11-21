@@ -8953,3 +8953,51 @@ body.cabinet-ferme .sticky-rdv .sticky-tel {
     margin: 0;
     padding: 14px 0 0;
 }
+
+/* FINITIONS-FICHES-2026-11-22 (TECH69AR) — relecture design du 16/11 (constats 6, 8, 11, 15), sans changer un mot.
+   1. Tableaux des fiches empilés sur téléphone (table.empile, comme les paliers de /secheresse-oculaire) : une fiche par ligne,
+      la première cellule en intitulé, les suivantes précédées du nom de leur colonne (data-label) ; plus de défilement de côté.
+   2. Chiffres clés : sur téléphone, une ligne par chiffre (le nombre à gauche, la légende à droite, un filet entre deux) ;
+      légende à 1 rem (12,8 px auparavant, le texte le moins lisible de la page).
+   3. Encadrés : le dernier paragraphe ne garde pas sa marge (23 px en haut, 37 px en bas auparavant).
+   4. Bloc auteur : plus de bande vide au-dessus du titre ; la ligne des sources et des dates en romain, à 0,9 rem.
+   5. /glaucome : l’encadré « Expertise » sans dégradé (la charte les exclut).
+   6. /pathologies : intitulés de groupe (« Chirurgie de la rétine »…) plus grands que les fiches qu’ils annoncent. */
+@media (max-width: 43.75em) {
+    article.pathology-content table.empile { min-width: 0; }
+    article.pathology-content table.empile thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+    article.pathology-content table.empile,
+    article.pathology-content table.empile tbody,
+    article.pathology-content table.empile tr,
+    article.pathology-content table.empile td { display: block; }
+    article.pathology-content table.empile tr { padding: 6px 0 12px; border-bottom: 1px solid var(--border); }
+    article.pathology-content table.empile tr:first-child { border-top: 1px solid var(--border); }
+    article.pathology-content table.empile td { border-bottom: 0; padding: 4px 0; font-size: 1rem; line-height: 1.6; }
+    article.pathology-content table.empile td:first-child { padding-top: 10px; font-weight: 700; color: var(--prusse); }
+    article.pathology-content table.empile td[data-label]::before {
+        content: attr(data-label) "\00a0: ";
+        font-weight: 600;
+        color: var(--prusse);
+    }
+}
+@media (max-width: 37.5em) {
+    article.pathology-content .key-facts { display: block; margin: 24px 0; border-top: 1px solid var(--border); }
+    article.pathology-content .key-fact {
+        display: flex;
+        align-items: baseline;
+        gap: 16px;
+        padding: 12px 0;
+        background: none;
+        border: 0;
+        border-bottom: 1px solid var(--border);
+        border-radius: 0;
+        box-shadow: none;
+    }
+    article.pathology-content .key-fact-number { flex: none; width: 6.5rem; margin: 0; font-size: 1.2rem; }
+}
+article.pathology-content .key-fact-label { font-size: 1rem; line-height: 1.5; }
+article.pathology-content .forme-box > :last-child { margin-bottom: 0; }
+article.pathology-content .eeat-block h3 { margin-top: 0; }
+article.pathology-content .eeat-block .meta { font-size: 0.9rem; font-style: normal; }
+body.page-glaucome .expert-highlight { background: var(--blanc-naturel); }
+body.page-pathologies .hub-sub { font-size: 1.1rem; }
