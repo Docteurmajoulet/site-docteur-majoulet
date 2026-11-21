@@ -1072,7 +1072,7 @@ def check(root):
     else:
         _a = _acc.group(1)
         if len(re.findall(r'<a class="accueil-entree" href="/[a-z-]+">', _a)) != 2: E('index.html : deux entrées-liens .accueil-entree attendues dans l’accès rapide — TECH69AQ')
-        if not re.search(r'<div class="alert-urgence accueil-urgence">.*?<p class="alert-actions">\s*<a class="btn-alert-tel" href="tel:\+33184191166">.*?</a>\s*<a class="btn-alert-rdv" href="/urgences-ophtalmologiques">', _a, re.S):
+        if not re.search(r'<div class="alert-urgence accueil-urgence" data-ferme="urgences">.*?<p class="alert-actions">\s*<a class="btn-alert-tel" href="tel:\+33184191166">.*?</a>\s*<a class="btn-alert-rdv" href="/urgences-ophtalmologiques">', _a, re.S):
             E('index.html : encadré d’alerte de l’accueil sans ses deux boutons (appel du cabinet, « Urgences : conduite à tenir ») — TECH69AQ')
         if 'btn-rdv"' in _a or 'btn-doctolib' in _a or 'doctolib.fr' in _a: E('index.html : rendez-vous en ligne dans l’accès rapide (ambre et cuivre ne se côtoient pas) — TECH69AQ')
     _sp = re.search(r'<section id="specialites"[^>]*>(.*?)</section>', _ix, re.S)

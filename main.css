@@ -7569,17 +7569,6 @@ a.accueil-entree:focus-visible {
 .accueil-urgence .alert-actions {
     max-width: none;
 }
-/* Cabinet fermé (nav.js TECH69AP) : les numéros des urgences 24h/24 se lisent comme des liens, hors des fiches aussi */
-.accueil-urgence .urgences-ferme {
-    margin-top: 14px;
-}
-.accueil-urgence .urgences-ferme a {
-    color: inherit;
-    font-weight: 600;
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 3px;
-}
 
 /* ---------- 5. Spécialités : un sommaire, une ligne par famille (pictogramme, intitulé, description, suite) ---------- */
 .accueil-sommaire {
