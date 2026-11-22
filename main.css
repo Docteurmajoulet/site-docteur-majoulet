@@ -8962,7 +8962,8 @@ body.cabinet-ferme .sticky-rdv .sticky-tel {
    3. Encadrés : le dernier paragraphe ne garde pas sa marge (23 px en haut, 37 px en bas auparavant).
    4. Bloc auteur : plus de bande vide au-dessus du titre ; la ligne des sources et des dates en romain, à 0,9 rem.
    5. /glaucome : l’encadré « Expertise » sans dégradé (la charte les exclut).
-   6. /pathologies : intitulés de groupe (« Chirurgie de la rétine »…) plus grands que les fiches qu’ils annoncent. */
+   6. /pathologies : intitulés de groupe (« Chirurgie de la rétine »…) plus grands que les fiches qu’ils annoncent.
+   7. FAQ en volets alignée sur le texte. */
 @media (max-width: 43.75em) {
     article.pathology-content table.empile { min-width: 0; }
     article.pathology-content table.empile thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
@@ -9001,3 +9002,6 @@ article.pathology-content .eeat-block h3 { margin-top: 0; }
 article.pathology-content .eeat-block .meta { font-size: 0.9rem; font-style: normal; }
 body.page-glaucome .expert-highlight { background: var(--blanc-naturel); }
 body.page-pathologies .hub-sub { font-size: 1.1rem; }
+/* 7. FAQ en volets : plus de retrait hérité de l’ancien cadre ; questions et réponses au bord de la colonne de texte
+   (18 px de retrait sur téléphone, 22 px sur ordinateur auparavant). Sans JavaScript, la FAQ garde son cadre et sa marge. */
+article.pathology-content .qr-block.qr-volet { padding-inline: 0; }
