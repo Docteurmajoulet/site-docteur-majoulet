@@ -2004,8 +2004,6 @@ Oui. La vitrectomie (codes CCAM BGFA009 / BGFA003 / BGFA008 selon l’indication
 
 #### Pour aller plus loin — données scientifiques
 
-##### Données scientifiques
-
 La vitrectomie a connu deux évolutions majeures depuis les années 2000 : le passage aux **micro-incisions transconjonctivales auto-obturantes** (25G en 2002, 27G en 2010) et la systématisation du **pelage de la membrane limitante interne** (MLI) dans la chirurgie maculaire.
 
 - **Pelage MLI dans le trou maculaire** : le pelage de la MLI colorée (au bleu brillant) améliore significativement le taux de fermeture anatomique, qui dépasse aujourd’hui **90 %** en un seul temps opératoire (méta-analyse Spiteri Cornish et al., *Cochrane Database Syst Rev*, 2013).
@@ -2197,23 +2195,7 @@ Diagnostic OCT et chirurgie par vitrectomie avec pelage
 
 Une **membrane épirétinienne (MER)** est une fine pellicule qui se forme à la surface de la rétine, le plus souvent dans sa partie centrale, la **macula**. En se contractant, elle plisse la rétine : les lignes droites paraissent déformées et la vision peut baisser progressivement.
 
-#### En bref
-
-**Est-ce grave ? :**
-
-Il existe deux types de membranes épirétiniennes : certaines restent stables pendant des années, d’autres progressent.
-
-**Que faire maintenant ? :**
-
-Une membrane qui ne gêne pas est simplement surveillée, par un OCT tous les 6 mois. On opère lorsque la membrane gêne : baisse de l’acuité visuelle, métamorphopsies (les lignes droites paraissent déformées) ou macropsie (les objets paraissent plus grands).
-
-**Comment ça se soigne ? :**
-
-Le Dr Majoulet propose alors une vitrectomie avec pelage de la membrane. L’opération se fait en ambulatoire, à la Clinique Jouvenet (Paris 16e), et dure 30 à 45 minutes.
-
-**Ce que je fais :**
-
-En règle, aucun gaz n’est laissé dans l’œil, donc pas de posture après l’opération ni de restriction pour l’avion ; chaque dossier est jugé au cas par cas. Si le cristallin est encore en place, la cataracte est souvent opérée dans le même temps. La vision récupère progressivement, sur 3 à 6 mois : le but de l’opération est d’abord de stopper sa dégradation.
+Il existe deux types de membranes épirétiniennes : certaines restent stables pendant des années, d’autres progressent. Une membrane qui ne gêne pas est simplement surveillée, par un OCT tous les 6 mois. On opère lorsque la membrane gêne : baisse de l’acuité visuelle, métamorphopsies (les lignes droites paraissent déformées) ou macropsie (les objets paraissent plus grands). Le Dr Majoulet propose alors une **vitrectomie avec pelage de la membrane**. L’opération se fait en ambulatoire, à la Clinique Jouvenet (Paris 16e), et dure 30 à 45 minutes. En règle, aucun gaz n’est laissé dans l’œil, donc pas de posture après l’opération ni de restriction pour l’avion ; chaque dossier est jugé au cas par cas. Si le cristallin est encore en place, la cataracte est souvent opérée dans le même temps. La vision récupère progressivement, sur 3 à 6 mois : le but de l’opération est d’abord de stopper sa dégradation.
 
 #### Qu’est-ce qu’une membrane épirétinienne ?
 
@@ -2290,15 +2272,6 @@ Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
 - **Gaz** : pas de gaz en règle ; chaque dossier est jugé au cas par cas.
 - **Anticoagulants** : en règle, il n’est pas nécessaire de les arrêter ; la conduite est fixée par le protocole d’anesthésie.
 - **Arrêt de travail** : sa durée dépend de votre métier et de la technique utilisée.
-
-###### Principes techniques appliqués
-
-- **Indication posée sur le retentissement fonctionnel** (acuité, métamorphopsies, gêne quotidienne) confronté à l’OCT (classification de Govetto), jamais sur la seule image morphologique.
-- **Vitrectomie 25G** en routine, avec induction d’un décollement postérieur du vitré si nécessaire.
-- **Pelage systématique MER + MLI** sous coloration par bleu brillant — la double étape limite le risque de récidive, validée par les méta-analyses récentes.
-- **Pas de tamponnement gazeux** en règle pour une MER isolée, chaque dossier étant jugé au cas par cas — donc **pas de posture** post-opératoire et aucune restriction de vol.
-- **Chirurgie combinée phaco-vitrectomie** proposée au cas par cas chez le patient phaque de plus de 50 ans, pour éviter une seconde opération de la cataracte, fréquente dans les 1 à 2 ans.
-- **Information du patient sur la dynamique de récupération** : l’amélioration visuelle se poursuit jusqu’à 6 à 12 mois ; une stabilisation à 3 mois n’est pas la valeur finale.
 
 #### Le parcours d’une opération de la membrane épirétinienne, étape par étape
 
@@ -2388,9 +2361,18 @@ L’évolution d’une MER peut être lente et rester stable pendant des années
 
 Oui. La vitrectomie avec pelage de membrane est un acte inscrit à la CCAM, **pris en charge par l’Assurance Maladie** sur la base du tarif conventionnel. Le Dr Majoulet exerce en secteur 2, à honoraires libres : son dépassement d’honoraires est de **600 €** pour une opération de la rétine seule et de **1 000 €** pour une chirurgie combinée, où la cataracte est opérée dans le même temps. Les honoraires de l’anesthésiste et les frais de la clinique sont facturés à part. Montants au 28 octobre 2026. Aucun dépassement n’est appliqué aux bénéficiaires de la complémentaire santé solidaire (C2S). Un devis détaillé (base de remboursement et dépassement d’honoraires) est remis avant toute intervention.
 
-#### Pour aller plus loin — données scientifiques
+#### Approche du Dr Majoulet
 
-##### Données scientifiques
+##### Principes techniques appliqués
+
+- **Indication posée sur le retentissement fonctionnel** (acuité, métamorphopsies, gêne quotidienne) confronté à l’OCT (classification de Govetto), jamais sur la seule image morphologique.
+- **Vitrectomie 25G** en routine, avec induction d’un décollement postérieur du vitré si nécessaire.
+- **Pelage systématique MER + MLI** sous coloration par bleu brillant — la double étape limite le risque de récidive, validée par les méta-analyses récentes.
+- **Pas de tamponnement gazeux** en règle pour une MER isolée, chaque dossier étant jugé au cas par cas — donc **pas de posture** post-opératoire et aucune restriction de vol.
+- **Chirurgie combinée phaco-vitrectomie** proposée au cas par cas chez le patient phaque de plus de 50 ans, pour éviter une seconde opération de la cataracte, fréquente dans les 1 à 2 ans.
+- **Information du patient sur la dynamique de récupération** : l’amélioration visuelle se poursuit jusqu’à 6 à 12 mois ; une stabilisation à 3 mois n’est pas la valeur finale.
+
+#### Pour aller plus loin — données scientifiques
 
 - **7 à 11 %** — Prévalence après 60 ans
 - **10 à 30 %** — Atteinte bilatérale
