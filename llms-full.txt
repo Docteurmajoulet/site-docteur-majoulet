@@ -2990,7 +2990,7 @@ Rédigé à partir des [recommandations de l’American Academy of Ophthalmology
 ### Flashs, phosphènes et corps flottants
 
 - URL : https://docteurmajoulet.com/flashs-phosphenes-myodesopsies
-- Description : Éclairs (phosphènes) et mouches volantes : bénins dans 85 % des cas (décollement du vitré), mais un fond d’œil dilaté est indispensable. Dr Majoulet, Boulogne.
+- Description : Éclairs (phosphènes), mouches volantes : souvent un décollement du vitré sans gravité, mais seul un fond d’œil dilaté écarte une déchirure. Dr Majoulet, Boulogne.
 - Relu le : 2026-08-19
 
 Bénin (DPV) dans 85 % des cas, mais un fond d’œil dilaté est indispensable
@@ -3214,7 +3214,7 @@ Rédigé à partir des [recommandations de l’American Academy of Ophthalmology
 ### Baisse brutale de la vision
 
 - URL : https://docteurmajoulet.com/baisse-brutale-vision
-- Description : BAV (baisse d’acuité visuelle) brutale : causes (OACR, OVCR, décollement de rétine, névrite) et niveaux d’urgence. Dr Majoulet, ophtalmologue à Boulogne.
+- Description : Baisse brutale de la vision (BAV, baisse d’acuité visuelle) : causes (OACR, OVCR, décollement de rétine, névrite) et niveaux d’urgence. Dr Majoulet, Boulogne.
 - Relu le : 2026-08-19
 
 Ce qu’il faut faire tout de suite — et comment le médecin trouve la cause
