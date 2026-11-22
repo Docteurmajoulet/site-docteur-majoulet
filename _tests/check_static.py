@@ -1210,27 +1210,29 @@ def check(root):
                 if re.findall(r'<td(?: data-label="([^"]*)")?>', _tr) != [''] + _cols[1:]:
                     E(f'{_n} : ligne de tableau dont les data-label ne suivent pas les colonnes {_cols} — TECH69AR'); break
     if 'FINITIONS-FICHES-2026-11-22 (TECH69AR)' not in css_txt or 'table.empile td[data-label]::before' not in css_txt: E('main.css : bloc TECH69AR (tableaux empilés sur téléphone) absent — TECH69AR')
-    # TECH69AS-2026-11-22 (maquette du gabarit des fiches) : « En bref » à quatre réponses, toujours dans le même ordre ;
-    # un seul « Ma pratique » par fiche, reconnaissable (section.ma-pratique#ma-pratique) ; volets du second étage bien formés ;
-    # sur les fiches au gabarit, le second étage « Pour aller plus loin » vient après la FAQ.
-    _LIB69AS = ['Est-ce grave\u00a0?', 'Que faire maintenant\u00a0?', 'Comment ça se soigne\u00a0?', 'Ce que je fais']
+    # TECH69AS-2026-11-22 (maquette du gabarit des fiches, révisée après la relecture indépendante) : « En bref » à quatre réponses,
+    # trois questions puis « Ce que je fais » ; un seul « Ma pratique » par fiche (section.ma-pratique#ma-pratique), qui ne contient
+    # que la liste validée (pas de volet, pas de « Principes techniques ») ; volets bien formés (titre en premier) ; sur les fiches
+    # au gabarit, les sections repliées du second étage viennent après la FAQ et gardent leur h2 et leur ancre.
     for _n, _pg in pages.items():
         _t = _pg.txt
         for _eb in re.findall(r'<aside class="enbref enbref--reponses"[^>]*>(.*?)</aside>', _t, re.S):
             _dts = [html.unescape(d) for d in re.findall(r'<dt>(.*?)</dt>', _eb, re.S)]
-            if _dts != _LIB69AS: E(f'{_n} : « En bref » aux libellés {_dts}, attendu les quatre réponses dans l’ordre — TECH69AS')
+            if len(_dts) != 4 or not all(d.endswith('\u00a0?') for d in _dts[:3]) or not _dts[3].startswith('Ce que je fais'):
+                E(f'{_n} : « En bref » aux libellés {_dts} (trois questions puis « Ce que je fais ») — TECH69AS')
             if len(re.findall(r'<dd>', _eb)) != 4: E(f'{_n} : « En bref » sans une réponse par question — TECH69AS')
-        _mp = len(re.findall(r'<section class="ma-pratique"', _t))
-        if _mp > 1: E(f'{_n} : {_mp} blocs « Ma pratique » (un seul par fiche) — TECH69AS')
-        if _mp == 1:
+        _mp = re.findall(r'<section class="ma-pratique".*?</section>', _t, re.S)
+        if len(_mp) > 1: E(f'{_n} : {len(_mp)} blocs « Ma pratique » (un seul par fiche) — TECH69AS')
+        if _mp:
             if not re.search(r'<section class="ma-pratique" id="ma-pratique" aria-labelledby="ma-pratique-titre">\s*<h3 class="ma-pratique-titre" id="ma-pratique-titre"><svg[^>]*aria-hidden="true"[^>]*>.*?</svg>Ma pratique</h3>', _t, re.S):
                 E(f'{_n} : bloc « Ma pratique » mal formé (section#ma-pratique, titre h3 précédé du trait décoratif masqué) — TECH69AS')
+            if 'class="volet"' in _mp[0] or 'Principes techniques' in _mp[0]: E(f'{_n} : « Ma pratique » contient autre chose que la liste validée — TECH69AS')
             if re.search(r'forme-box--chir">\s*<h3[^>]*>Ma pratique</h3>', _t): E(f'{_n} : ancien encadré « Ma pratique » resté à côté du nouveau — TECH69AS')
-        if _t.count('<div class="volet">') != len(re.findall(r'<div class="volet">\s*<h[34] class="volet-titre"[^>]*>[^<]', _t)):
+        if _t.count('<div class="volet">') != len(re.findall(r'<div class="volet">\s*<h[234] class="volet-titre"[^>]*>[^<]', _t)):
             E(f'{_n} : volet dont le premier élément n’est pas son titre (.volet-titre) — TECH69AS')
-        if 'enbref--reponses' in _t and 'id="pour-aller-plus-loin-donnees-scientifiques"' in _t:
-            if _t.index('id="pour-aller-plus-loin-donnees-scientifiques"') < _t.index('id="questions-frequentes-des-patients"'):
-                E(f'{_n} : « Pour aller plus loin » avant la FAQ (au gabarit, le second étage vient après) — TECH69AS')
+        _faq = re.search(r'<h2 id="(questions-frequentes[a-z-]*)"', _t)
+        for _v in re.finditer(r'<div class="volet">\s*<h2 class="volet-titre" id="([^"]+)"', _t):
+            if not _faq or _v.start() < _faq.start(): E(f'{_n} : section repliée #{_v.group(1)} avant la FAQ (le second étage vient après) — TECH69AS')
     if 'GABARIT-FICHES-2026-11-22 (TECH69AS)' not in css_txt: E('main.css : bloc TECH69AS (gabarit des fiches) absent — TECH69AS')
     if exists('nav.js') and "querySelectorAll('.volet')" not in open(os.path.join(root, 'nav.js'), encoding='utf-8').read(): E('nav.js : volets TECH69AS absents — TECH69AS')
     # ---- cohérence des versions
