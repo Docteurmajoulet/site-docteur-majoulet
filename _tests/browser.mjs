@@ -1467,7 +1467,7 @@ try {
     } catch (e) { failures.push(`depistage-visuel-enfant @${w} — tableau empilé : ${String(e).slice(0, 160)} (TECH69AR)`); }
     await page.close(); await ctx.close();
   }
-  // TECH69AS-2026-11-22 — gabarit des fiches (maquette sur /trou-maculaire) : les volets du second étage sont fermés au chargement,
+  // TECH69AS-2026-11-22 — gabarit des fiches (maquette sur /trou-maculaire) : les sections repliées du second étage sont fermées au chargement,
   // s'ouvrent au clic, et l'ancre du sommaire qui vise l'un d'eux l'ouvre ; « Ma pratique » garde son fond sable voilé.
   {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, locale: 'fr-FR' });
@@ -1482,16 +1482,16 @@ try {
         fond: getComputedStyle(document.querySelector('.ma-pratique')).backgroundColor,
         dt: Array.from(document.querySelectorAll('.enbref--reponses dt')).length,
       }));
-      if (r.volets < 4 || r.fermes !== r.volets) failures.push(`trou-maculaire @390 — volets : ${r.fermes} fermés sur ${r.volets} (TECH69AS)`);
+      if (r.volets < 2 || r.fermes !== r.volets) failures.push(`trou-maculaire @390 — volets : ${r.fermes} fermés sur ${r.volets} (TECH69AS)`);
       if (r.fond !== 'rgb(236, 230, 216)') failures.push(`trou-maculaire @390 — fond de « Ma pratique » ${r.fond} (TECH69AS)`);
       if (r.dt !== 4) failures.push(`trou-maculaire @390 — « En bref » à ${r.dt} réponses (TECH69AS)`);
       const b = page.locator('.volet-bascule').first(); await b.click();
       const ouvert = await page.evaluate(() => { const b = document.querySelector('.volet-bascule'); const c = document.getElementById(b.getAttribute('aria-controls')); return b.getAttribute('aria-expanded') === 'true' && !c.hidden; });
       if (!ouvert) failures.push('trou-maculaire @390 — le premier volet ne s’ouvre pas au clic (TECH69AS)');
-      await page.goto(urlFor('trou-maculaire', PORT) + '#classification-oct-international-vitreomacular-traction-stud', { waitUntil: 'domcontentloaded' }); loads++;
+      await page.goto(urlFor('trou-maculaire', PORT) + '#pour-aller-plus-loin-donnees-scientifiques', { waitUntil: 'domcontentloaded' }); loads++;
       await page.waitForFunction(() => document.querySelector('.volet-bascule'));
-      const ancre = await page.evaluate(() => { const v = document.getElementById('classification-oct-international-vitreomacular-traction-stud').closest('.volet'); return !v.querySelector('.volet-contenu').hidden; });
-      if (!ancre) failures.push('trou-maculaire @390 — l’ancre de la classification n’ouvre pas son volet (TECH69AS)');
+      const ancre = await page.evaluate(() => { const v = document.getElementById('pour-aller-plus-loin-donnees-scientifiques').closest('.volet'); return !!v && !v.querySelector('.volet-contenu').hidden; });
+      if (!ancre) failures.push('trou-maculaire @390 — l’ancre de « Pour aller plus loin » n’ouvre pas son volet (TECH69AS)');
     } catch (e) { failures.push(`trou-maculaire @390 — gabarit : ${String(e).slice(0, 160)} (TECH69AS)`); }
     await page.close(); await ctx.close();
   }

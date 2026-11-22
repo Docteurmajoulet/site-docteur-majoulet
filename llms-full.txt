@@ -1022,21 +1022,21 @@ La **Dégénérescence Maculaire Liée à l’Âge (DMLA)** est une maladie dég
 
 #### En bref
 
-**Est-ce grave ? :**
+**Vais-je perdre la vue ?**
 
 La DMLA n’entraîne jamais de cécité complète : la vision périphérique est toujours préservée. Elle altère la vision centrale (lecture, visages, conduite).
 
-**Que faire maintenant ? :**
+**Les lignes se déforment : que faire ?**
 
-Une déformation nouvelle des lignes droites ou une tache centrale récente : une consultation est nécessaire dans les 24 à 48 heures, avec OCT sur place.
+Une déformation nouvelle des lignes droites ou une tache centrale récente : une consultation est nécessaire dans les 24 à 48 heures, avec un OCT (imagerie de la rétine) sur place. Voir les signes d’alerte et comment consulter.
 
-**Comment ça se soigne ? :**
+**Comment la soigne-t-on ?**
 
-Forme humide : injections intravitréennes d’anti-VEGF, le traitement de référence. Forme sèche : aucun traitement médicamenteux n’est autorisé en France à ce jour, mais des essais cliniques sont en cours.
+Forme humide : injections intravitréennes d’anti-VEGF (médicaments qui assèchent les vaisseaux anormaux), le traitement de référence. Forme sèche : aucun traitement médicamenteux n’est autorisé en France à ce jour, mais des essais cliniques sont en cours, y compris en France.
 
-**Ce que je fais :**
+**Ce que je fais au cabinet :**
 
-Les injections dans la salle dédiée du cabinet, aux normes ISO 7 ; l’OCT réalisé sur place, le jour même de l’injection, lorsqu’il est prévu.
+Les injections, dans la salle dédiée du cabinet, aux normes ISO 7 ; l’OCT, réalisé sur place, le jour même de l’injection, lorsqu’il est prévu.
 
 #### Symptômes et signes d’alerte
 
@@ -2405,21 +2405,21 @@ Un **trou maculaire** est une ouverture dans toute l’épaisseur de la rétine,
 
 #### En bref
 
-**Est-ce grave ? :**
+**Peut-il se refermer seul ?**
 
-Il entraîne une baisse de la vision centrale et des déformations de l’image. Plus la chirurgie est précoce (moins de 6 à 12 mois d’évolution) et plus le trou est de petite taille, meilleur est le résultat fonctionnel final.
+La fermeture spontanée est possible mais rare. Plus la chirurgie est précoce (moins de 6 à 12 mois d’évolution), meilleur est le résultat visuel final.
 
-**Que faire maintenant ? :**
+**Que faire maintenant ?**
 
-Si vous constatez une baisse de vision centrale ou des déformations visuelles, un examen OCT rapide permet de confirmer le diagnostic et de planifier la chirurgie.
+Si vous constatez une baisse de vision centrale ou des déformations visuelles, un examen OCT (imagerie de la rétine) rapide permet de confirmer le diagnostic et de planifier la chirurgie.
 
-**Comment ça se soigne ? :**
+**Comment l’opère-t-on ?**
 
-Le seul traitement ayant fait la preuve de son efficacité est la chirurgie : en ambulatoire, sous anesthésie locorégionale (exceptionnellement générale), environ 40 minutes.
+Par vitrectomie, le seul traitement ayant fait la preuve de son efficacité : en ambulatoire, sous anesthésie locorégionale (exceptionnellement générale), en environ 40 minutes.
 
 **Ce que je fais :**
 
-Vitrectomie, pelage de la membrane limitante interne et bulle de gaz, le plus souvent du SF6 ; posture pendant 48 heures ; contrôles à J7, à 1 mois et à 3 mois.
+Je retire une fine membrane à la surface de la rétine et je laisse une bulle de gaz dans l’œil, le plus souvent du SF6. La posture dure 48 heures ; les contrôles ont lieu à une semaine, un mois et trois mois.
 
 #### Qu’est-ce qu’un trou maculaire ?
 
@@ -2428,6 +2428,22 @@ Avec l’âge, le gel vitréen qui remplit la cavité postérieure de l’œil s
 **Trou maculaire.** Une ouverture dans toute l’épaisseur de la rétine, au centre de la macula.
 
 D’autres causes plus rares existent : **myopie forte** (trou maculaire myopique, parfois associé à un décollement de rétine), **traumatisme oculaire contusif**, **post-vitrectomie** ou secondaire à une membrane épirétinienne.
+
+#### Classification du trou maculaire à l’OCT
+
+La classification moderne repose sur la mesure en **tomographie par cohérence optique (OCT)** du diamètre minimal du trou :
+
+##### Trou maculaire de petite taille (< 250 µm)
+
+Acuité visuelle souvent peu altérée. Taux de fermeture chirurgicale élevé (> 95 %). La chirurgie est recommandée dès le diagnostic pour obtenir le meilleur gain visuel.
+
+##### Trou maculaire de taille moyenne (250 à 400 µm)
+
+Acuité visuelle habituellement comprise entre 1/10 et 3/10. Taux de fermeture chirurgicale de l’ordre de 90 à 95 %. La récupération visuelle post-opératoire est progressive sur plusieurs mois.
+
+##### Trou maculaire de grande taille (> 400 µm)
+
+Le taux de fermeture reste élevé (≈ 90 %) jusqu’à 650 µm environ, puis diminue (≈ 75-80 % avec un pelage simple). Des techniques avancées de pelage de la **membrane limitante interne (MLI)** — notamment la technique du **lambeau inversé de MLI** — sont utilisées pour améliorer les résultats dans les grands trous et les trous chroniques.
 
 #### Symptômes d’un trou maculaire
 
@@ -2465,16 +2481,6 @@ Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
 - **Contrôles** : à J7, à 1 mois et à 3 mois.
 - **Anticoagulants** : en règle, il n’est pas nécessaire de les arrêter ; la conduite est fixée par le protocole d’anesthésie.
 - **Arrêt de travail** : sa durée dépend de votre métier et de la technique utilisée.
-
-###### Principes techniques appliqués
-
-- **Vitrectomie 25G** en routine, 27G réservée à des indications sélectionnées.
-- **Coloration systématique de la MLI au bleu brillant** — agent de coloration peu toxique pour la rétine, préféré au vert d’indocyanine (ICG).
-- **Pelage MLI étendu** sur environ 2 diamètres papillaires autour du trou.
-- **Technique du lambeau inversé de MLI** (Michalewska 2010) pour les **grands trous > 400 µm** et les trous chroniques : amélioration documentée du taux de fermeture (méta-analyses 2019-2021) au prix d’une récupération fonctionnelle parfois plus lente.
-- **Choix du gaz** adapté : SF6 18-20 % pour les trous petits/moyens ; C2F6 pour les grands trous, les trous chroniques et les contextes myopes.
-- **Chirurgie combinée phaco-vitrectomie** discutée au cas par cas chez le patient phaque de plus de 50 ans, pour éviter une seconde opération de la cataracte, fréquente dans les 1 à 2 ans.
-- **Surveillance de l’œil controlatéral** avec OCT à chaque contrôle.
 
 Les trois temps chirurgicaux sont :
 
@@ -2604,25 +2610,19 @@ La fermeture spontanée est **possible mais rare**, essentiellement dans les tr�
 
 L’opération est remboursée par l’Assurance Maladie sur la base du tarif conventionnel. Le Dr Majoulet exerce en secteur 2, à honoraires libres : son dépassement d’honoraires est de **600 €** pour une opération de la rétine seule et de **1 000 €** pour une chirurgie combinée, où la cataracte est opérée dans le même temps. Les honoraires de l’anesthésiste et les frais de la clinique sont facturés à part. Montants au 28 octobre 2026. Aucun dépassement n’est appliqué aux bénéficiaires de la complémentaire santé solidaire (C2S). Selon votre contrat, votre complémentaire santé peut en rembourser tout ou partie. Un devis détaillé vous est remis avant l’intervention.
 
+#### Approche du Dr Majoulet
+
+##### Principes techniques appliqués
+
+- **Vitrectomie 25G** en routine, 27G réservée à des indications sélectionnées.
+- **Coloration systématique de la MLI au bleu brillant** — agent de coloration peu toxique pour la rétine, préféré au vert d’indocyanine (ICG).
+- **Pelage MLI étendu** sur environ 2 diamètres papillaires autour du trou.
+- **Technique du lambeau inversé de MLI** (Michalewska 2010) pour les **grands trous > 400 µm** et les trous chroniques : amélioration documentée du taux de fermeture (méta-analyses 2019-2021) au prix d’une récupération fonctionnelle parfois plus lente.
+- **Choix du gaz** adapté : SF6 18-20 % pour les trous petits/moyens ; C2F6 pour les grands trous, les trous chroniques et les contextes myopes.
+- **Chirurgie combinée phaco-vitrectomie** discutée au cas par cas chez le patient phaque de plus de 50 ans, pour éviter une seconde opération de la cataracte, fréquente dans les 1 à 2 ans.
+- **Surveillance de l’œil controlatéral** avec OCT à chaque contrôle.
+
 #### Pour aller plus loin — données scientifiques
-
-##### Classification du trou maculaire à l’OCT
-
-La classification moderne repose sur la mesure en **tomographie par cohérence optique (OCT)** du diamètre minimal du trou :
-
-###### Trou maculaire de petite taille (< 250 µm)
-
-Acuité visuelle souvent peu altérée. Taux de fermeture chirurgicale élevé (> 95 %). La chirurgie est recommandée dès le diagnostic pour obtenir le meilleur gain visuel.
-
-###### Trou maculaire de taille moyenne (250 à 400 µm)
-
-Acuité visuelle habituellement comprise entre 1/10 et 3/10. Taux de fermeture chirurgicale de l’ordre de 90 à 95 %. La récupération visuelle post-opératoire est progressive sur plusieurs mois.
-
-###### Trou maculaire de grande taille (> 400 µm)
-
-Le taux de fermeture reste élevé (≈ 90 %) jusqu’à 650 µm environ, puis diminue (≈ 75-80 % avec un pelage simple). Des techniques avancées de pelage de la **membrane limitante interne (MLI)** — notamment la technique du **lambeau inversé de MLI** — sont utilisées pour améliorer les résultats dans les grands trous et les trous chroniques.
-
-##### Données scientifiques
 
 - **~0,4 %** — Prévalence après 63 ans (étude de population en OCT)
 - **3 pour 1** — Prédominance féminine (environ 3 femmes pour 1 homme)
