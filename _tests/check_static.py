@@ -388,6 +388,11 @@ def check(root):
         # « baisse de vision brutale », « baisse visuelle centrale brutale » : 4 fiches le 27/10). Formulation imposée.
         for m in re.finditer(r'\bbaisses? (?:de (?:la )?vision|visuelles?)(?: centrales?)? brutales?\b', body, re.I):
             E(f'{name} : « {m.group(0)} » → « baisse brutale de la vision » (formulation imposée, TECH69V)')
+        # TECH69V (suite, 22/11) : même règle dans le titre et les descriptions, que Google et les réseaux affichent
+        # (« BAV (baisse d'acuité visuelle) brutale » avait échappé à la garde, qui ne lisait que le corps de la page).
+        _meta69v = ' '.join(html.unescape(x) for x in re.findall(r'<title>(.*?)</title>|<meta (?:name|property)="(?:description|og:title|og:description|twitter:title|twitter:description)" content="([^"]*)"', t) for x in x if x)
+        for m in re.finditer(r'\bbaisses? (?:de (?:la )?vision|visuelles?|d.acuité visuelle)(?: centrales?)? brutales?\b|\bbaisse brutale(?! de la vision)', _meta69v, re.I):
+            E(f'{name} : « {m.group(0)} » dans le titre ou une description → « baisse brutale de la vision » (TECH69V)')
         if re.search(r'\bOPTAM\b', body): E(f'{name} : mention de l’OPTAM (interdite sur le site)')
         # TECH69AJ-2026-10-29 : horaires du cabinet, du lundi au jeudi 9 h-20 h, vendredi et samedi 9 h-18 h (rappel du Dr Majoulet,
         # 29/10). L’ancienne forme abrégée était restée dans le menu mobile, les encadrés d’urgence et /urgences après la correction de midi.
