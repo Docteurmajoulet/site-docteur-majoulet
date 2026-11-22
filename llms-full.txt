@@ -1963,7 +1963,7 @@ Les références ci-dessus sont citées à titre indicatif pour le lecteur avert
 
 ##### Qu’est-ce que la vitrectomie par micro-incisions ?
 
-C’est la technique actuelle de la vitrectomie. Le chirurgien place dans le blanc de l’œil, à travers la conjonctive, trois petits tubes appelés trocarts. Les instruments passent par ces tubes. Leur calibre s’exprime en gauge (G) : plus le chiffre est élevé, plus l’instrument est fin. Le 25 G (0,5 mm) a été décrit en 2002, le 23 G en 2005 et le 27 G (0,4 mm) en 2010. Le Dr Majoulet opère le plus souvent en 25 G, parfois en 27 G. En fin d’intervention, les trocarts sont retirés : les orifices se referment en général d’eux-mêmes, sans point de suture.
+C’est la technique actuelle de la vitrectomie. Le chirurgien place dans le blanc de l’œil, à travers la conjonctive, trois petits tubes appelés trocarts. Les instruments passent par ces tubes. Leur calibre s’exprime en gauge (G) : plus le chiffre est élevé, plus l’instrument est fin. Le 25G (0,5 mm) a été décrit en 2002 (Fujii, *Ophthalmology*), le 23G en 2005 (Eckardt, *Retina*) et le 27G (0,4 mm) en 2010 (Oshima, *Ophthalmology*). En fin d’intervention, les trocarts sont retirés : les orifices se referment en général d’eux-mêmes, sans point de suture.
 
 ##### La vitrectomie est-elle douloureuse ?
 
@@ -2621,7 +2621,7 @@ La fermeture spontanée est **possible mais rare**, essentiellement dans les tr�
 
 ##### Trou maculaire, pseudo-trou maculaire et trou lamellaire : quelle différence ?
 
-C’est l’OCT, une image en coupe de la rétine, qui distingue ces trois aspects proches. Le trou maculaire est une ouverture de toute l’épaisseur de la rétine, au centre de la macula ; il se traite par une opération. Le pseudo-trou n’est pas un trou : une [membrane épirétinienne](https://docteurmajoulet.com/membrane-epiretinienne) épaissit la rétine autour du centre, qui paraît creusé sans être ouvert. Il se prend en charge comme une membrane : surveillance à l’OCT, opération si elle gêne. Le trou lamellaire est une perte partielle de tissu au centre, avec une cavité aux bords creusés par en dessous. Sa conduite se discute au cas par cas, selon la gêne et l’évolution à l’OCT.
+C’est l’OCT, une image en coupe de la rétine, qui distingue ces trois aspects proches. Le trou maculaire est une ouverture de toute l’épaisseur de la rétine, au centre de la macula ; il se traite par une opération. Le pseudo-trou n’est pas un trou : une [membrane épirétinienne](https://docteurmajoulet.com/membrane-epiretinienne) épaissit la rétine autour du centre, qui paraît creusé sans être ouvert. Il se prend en charge comme une membrane : surveillance à l’OCT, opération s’il gêne. Le trou lamellaire est une perte partielle de tissu au centre, avec une cavité aux bords creusés par en dessous. Sa conduite se discute au cas par cas, selon la gêne et l’évolution à l’OCT. Ces définitions viennent de la classification internationale de 2013 (Duker, *Ophthalmology*) et d’un consensus d’experts de 2020 (Hubschman, *Br J Ophthalmol*).
 
 ##### Combien coûte l’opération du trou maculaire ?
 
@@ -4588,7 +4588,7 @@ L’**OACR est assimilée à un AVC** (AHA/ASA 2021). Le patient doit être adre
 
 #### Pronostic visuel
 
-Le pronostic est **sombre** dans la grande majorité des cas : sans traitement, une récupération notable de la vision n’est observée que chez environ 1 patient sur 5 (18 % dans une méta-analyse de 396 patients : Schrag et al., *JAMA Neurol*, 2015). La présence d’une artère cilio-rétinienne perméable (variante anatomique présente, selon les études, chez environ une personne sur trois) peut préserver la vision centrale. Le risque principal à long terme est **l’AVC cérébral**, d’où l’importance du bilan étiologique et de la prévention secondaire.
+Le pronostic est **sombre** dans la grande majorité des cas : sans traitement, une récupération notable de la vision n’est observée que chez environ 1 patient sur 5 (18 % dans une méta-analyse de 396 patients : Schrag et al., *JAMA Neurol*, 2015). La présence d’une artère cilio-rétinienne perméable (variante anatomique présente, selon les études, chez environ une personne sur trois : Schneider et al., *Acta Ophthalmol*, 2021) peut préserver la vision centrale. Le risque principal à long terme est **l’AVC cérébral**, d’où l’importance du bilan étiologique et de la prévention secondaire.
 
 #### Prévention secondaire
 
@@ -4602,11 +4602,11 @@ Le pronostic est **sombre** dans la grande majorité des cas : sans traitement, 
 
 ##### Que veut dire « tache rouge cerise » ?
 
-C’est l’aspect typique du fond d’œil lors d’une occlusion de l’artère centrale de la rétine. Privées de sang, les couches internes de la rétine gonflent et blanchissent. Au centre de la macula, la fovéola n’a pas ces couches : elle garde sa couleur normale, qui paraît rouge vif au milieu de la rétine blanchie. Ce signe est passager : la rétine redevient transparente en un mois environ. On le voit aussi, plus rarement, après un choc sur l’œil ou dans certaines maladies héréditaires de l’enfant. Perte de vision brutale et indolore d’un œil : rendez-vous en urgence au cabinet aux heures d’ouverture, sinon directement à la Fondation Rothschild.
+C’est l’aspect typique du fond d’œil lors d’une occlusion de l’artère centrale de la rétine. Privées de sang, les couches internes de la rétine gonflent et blanchissent. Au centre de la macula, la fovéola n’a pas ces couches : elle garde sa couleur normale, qui paraît rouge vif au milieu de la rétine blanchie. Ce signe est passager : la rétine redevient transparente en un mois environ (Hayreh, *Indian J Ophthalmol*, 2018). On le voit aussi, plus rarement, après un choc sur l’œil ou dans certaines maladies héréditaires de l’enfant. Perte brutale de la vision d’un œil, sans douleur : rendez-vous en urgence au cabinet aux heures d’ouverture, sinon directement à la Fondation Rothschild.
 
 ##### Qu’est-ce que l’artère cilio-rétinienne ?
 
-C’est une petite artère que possède, selon les études, environ une personne sur trois. Elle sort du bord du nerf optique, le plus souvent du côté de la tempe, mais ne dépend pas de l’artère centrale de la rétine. Elle irrigue une partie de la rétine, parfois une partie de la macula. Lors d’une occlusion de l’artère centrale, elle continue d’apporter du sang à sa zone : si cette zone touche le centre de la macula, une partie de la vision centrale peut être préservée, et la vision s’améliore plus souvent dans les jours qui suivent. Cela ne change rien à l’urgence.
+C’est une petite artère que possède, selon les études, environ une personne sur trois (Schneider, *Acta Ophthalmol*, 2021). Elle sort du bord du nerf optique, le plus souvent du côté de la tempe, mais ne dépend pas de l’artère centrale de la rétine. Elle irrigue une partie de la rétine, parfois une partie de la macula. Lors d’une occlusion de l’artère centrale, elle continue d’apporter du sang à sa zone : si cette zone touche le centre de la macula, une partie de la vision centrale peut être préservée, et la vision s’améliore plus souvent dans les jours qui suivent (Hayreh, *Am J Ophthalmol*, 2005). Cela ne change rien à l’urgence.
 
 ##### Auteur et révision médicale
 
@@ -4963,7 +4963,7 @@ C’est un **croissant clair au bord de la papille** (la tête du nerf optique),
 
 ##### Qu’est-ce qu’un staphylome myopique (staphylome postérieur) ?
 
-Dans la myopie forte, l’œil s’allonge. Parfois, une zone du fond de l’œil se creuse davantage que le reste de la paroi et forme une poche vers l’arrière : c’est le staphylome postérieur, aussi appelé staphylome myopique. Il se situe le plus souvent autour de la macula, la zone de la vision des détails. On le voit au fond d’œil, à l’OCT grand champ ou à l’échographie. Sa présence suffit à parler de myopie pathologique. Les yeux qui en ont un présentent plus souvent des lésions de la rétine et de la choroïde, et une vision moins bonne : c’est une raison de plus pour le bilan annuel de la rétine.
+Dans la myopie forte, l’œil s’allonge. Parfois, une zone du fond de l’œil se creuse davantage que le reste de la paroi et forme une poche vers l’arrière : c’est le staphylome postérieur, aussi appelé staphylome myopique. Il se situe le plus souvent autour de la macula, la zone de la vision des détails. On le voit au fond d’œil, à l’OCT grand champ ou à l’échographie. Sa présence suffit à parler de myopie pathologique. Les yeux qui en ont un présentent plus souvent des lésions de la rétine et de la choroïde, et une vision moins bonne (Ohno-Matsui, *Ophthalmology*, 2014) : c’est une raison de plus pour le bilan annuel de la rétine.
 
 ##### La chirurgie réfractive guérit-elle la myopie forte ?
 
