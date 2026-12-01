@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-11-22
+Dernière mise à jour : 2026-12-01
 
 ## Identité et coordonnées
 
@@ -506,6 +506,89 @@ Les urgences ophtalmologiques d’Île-de-France sont assurées 24 h/24 par le C
 Page rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife.
 
 Dernière mise à jour : 29 octobre 2026.
+
+### Chirurgien de la rétine à Paris
+
+- URL : https://docteurmajoulet.com/chirurgien-retine-paris
+- Description : Le Dr Majoulet opère la rétine à la Clinique Jouvenet (Paris 16e) et consulte à Boulogne-Billancourt, métro lignes 9 et 10. Maladies prises en charge, rendez-vous.
+- Relu le : 2026-12-01
+
+Dr Alexandre Majoulet · Chirurgien ophtalmologue – rétinologue · Clinique Jouvenet (Paris 16e)
+
+Le **Dr Alexandre Majoulet** est **chirurgien de la rétine**. Il opère à la **Clinique Jouvenet**, à Paris 16e, et consulte au **Cabinet Ophtalife**, à Boulogne-Billancourt, commune voisine du 16e arrondissement. Il consulte aussi au **CHNO des Quinze-Vingts**, à Paris 12e.
+
+#### Où consulter, où être opéré
+
+##### Consultation à Boulogne-Billancourt
+
+**Cabinet Ophtalife** / 37 rue d’Aguesseau, 92100 Boulogne-Billancourt / L’OCT est fait sur place, les injections dans une salle dédiée.
+
+##### Consultation à Paris 12e
+
+**CHNO des Quinze-Vingts**, service du Pr Baudouin / 28 rue de Charenton, 75012 Paris / Le rendez-vous se prend auprès de [l’hôpital](https://www.15-20.fr).
+
+##### Opération à Paris 16e
+
+**Clinique Jouvenet** / 6 square Jouvenet, 75016 Paris / L’opération se fait en ambulatoire : vous rentrez chez vous le jour même, accompagné. Il n’y a pas de consultation à la clinique.
+
+#### Venir au cabinet depuis Paris
+
+- **Métro ligne 9 :** station Marcel Sembat, une station après la Porte de Saint-Cloud.
+- **Métro ligne 10 :** station Boulogne-Jean Jaurès, la station qui suit la Porte d’Auteuil.
+- **Itinéraire :** [transports en commun sur Google Maps](https://www.google.com/maps/dir/?api=1&destination=37+rue+d%27Aguesseau%2C+92100+Boulogne-Billancourt&travelmode=transit).
+- **En voiture :** parkings Rhin-et-Danube et Marcel Sembat.
+
+L’adresse, les horaires et l’accès complet sont sur la page [Ophtalmologue à Boulogne-Billancourt](https://docteurmajoulet.com/ophtalmologue-boulogne-billancourt).
+
+#### Maladies de la rétine prises en charge
+
+- [Décollement de rétine](https://docteurmajoulet.com/decollement-retine)
+- [Déchirure de la rétine](https://docteurmajoulet.com/dechirure-retine-corps-flottants)
+- [Trou maculaire](https://docteurmajoulet.com/trou-maculaire)
+- [Membrane épirétinienne](https://docteurmajoulet.com/membrane-epiretinienne)
+- [Hémorragie dans le vitré](https://docteurmajoulet.com/hemorragie-intravitreenne)
+- [DMLA](https://docteurmajoulet.com/dmla)
+- [Rétinopathie diabétique](https://docteurmajoulet.com/retinopathie-diabetique)
+- [Occlusions veineuses de la rétine](https://docteurmajoulet.com/occlusions-veineuses)
+
+Les opérations sont décrites sur la page [Chirurgie de la rétine](https://docteurmajoulet.com/chirurgie-retine). Les [injections intravitréennes](https://docteurmajoulet.com/injection-intravitreenne) se font au cabinet.
+
+#### Le parcours
+
+1. **Consultation au cabinet**, avec OCT et fond d’œil dilaté. La vision de près reste floue 3 à 4 heures : venez accompagné ou en transport.
+2. Si une opération est utile, elle est expliquée et préparée lors d’une **consultation au cabinet**.
+3. **Opération à la Clinique Jouvenet**, en ambulatoire.
+4. **Contrôles au cabinet.**
+
+#### Délais et urgences
+
+- **Rendez-vous** habituellement dans la semaine, sur Doctolib ou par téléphone.
+- **Éclairs ou corps flottants récents :** créneau d’urgence rétinienne sous 24-48 h.
+- **Voile noir ou [baisse brutale de la vision](https://docteurmajoulet.com/baisse-brutale-vision) :** examen le jour même, au cabinet aux heures d’ouverture, sinon aux [urgences 24h/24](https://docteurmajoulet.com/urgences-ophtalmologiques) des Quinze-Vingts, de la Fondation Rothschild ou de l’Hôpital Cochin.
+
+#### Honoraires
+
+Le Dr Majoulet exerce en **secteur 2 conventionné** (honoraires libres). Les honoraires de la chirurgie de la rétine sont détaillés sur la page [Chirurgie de la rétine](https://docteurmajoulet.com/chirurgie-retine).
+
+#### Questions fréquentes
+
+##### Où le Dr Majoulet opère-t-il à Paris ?
+
+À la Clinique Jouvenet, 6 square Jouvenet, Paris 16e, en ambulatoire.
+
+##### Peut-on consulter le Dr Majoulet dans Paris ?
+
+Oui, au CHNO des Quinze-Vingts, à Paris 12e. Il consulte aussi à Boulogne-Billancourt, sur les lignes 9 et 10 du métro. Il ne consulte pas à la Clinique Jouvenet.
+
+##### Quel délai pour un avis sur la rétine ?
+
+Habituellement dans la semaine. Pour des éclairs ou des corps flottants récents, sous 24-48 h.
+
+##### À propos de cette page
+
+Page rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife.
+
+Dernière mise à jour : 1er décembre 2026.
 
 ### Urgences ophtalmologiques
 
@@ -1698,7 +1781,7 @@ L’**hémorragie intravitréenne** est un saignement dans la cavité vitréenne
 - **Identification urgente de la cause** : examen au biomicroscope, échographie B-mode si le fond d’œil est inaccessible, OCT maculaire dès que possible, angiographie à la fluorescéine selon le contexte.
 - **Traitement de la cause sous-jacente** : injection d’anti-VEGF, laser panrétinien, traitement d’une déchirure.
 - **Surveillance avec repos en position semi-assise** pour favoriser la sédimentation de l’hémorragie en cas de forme modérée et sans déchirure décelée.
-- **Vitrectomie postérieure 25G** indiquée en cas d’hémorragie abondante empêchant la visualisation du fond d’œil et le traitement étiologique, d’hémorragie persistante (typiquement au-delà de 4 à 8 semaines), d’association à une déchirure rétinienne ou à un décollement de rétine. La vitrectomie permet d’évacuer le sang, d’identifier et de traiter la cause (laser, photocoagulation), et de prévenir les complications (prolifération vitréo-rétinienne, hémorragies à répétition).
+- **Vitrectomie postérieure 25G** indiquée en cas d’hémorragie abondante empêchant la visualisation du fond d’œil et le traitement étiologique, d’hémorragie qui ne se résorbe pas, d’association à une déchirure rétinienne ou à un décollement de rétine. La vitrectomie permet d’évacuer le sang, d’identifier et de traiter la cause (laser, photocoagulation), et de prévenir les complications (prolifération vitréo-rétinienne, hémorragies à répétition).
 
 **Urgence relative.** Une baisse brutale de la vision avec corps flottants nombreux ou voile doit faire consulter rapidement pour écarter une déchirure rétinienne ou un décollement de rétine sous-jacent.
 
@@ -1762,6 +1845,10 @@ Dr Alexandre Majoulet — RPPS 10101500121 — ORCID 0000-0003-1116-1937 — Cab
 
 #### Questions fréquentes
 
+##### Que veut dire V3V ?
+
+V3V veut dire « vitrectomie trois voies ». C’est le nom courant de la [vitrectomie](https://docteurmajoulet.com/vitrectomie). Les trois voies sont trois petits orifices dans le blanc de l’œil : le premier apporte le liquide qui maintient la pression de l’œil, le deuxième la lumière, le troisième laisse passer les instruments.
+
 ##### La vitrectomie est-elle douloureuse ?
 
 Non. L’anesthésie loco-régionale (péribulbaire) rend l’intervention indolore. Les suites sont plus inconfortables que douloureuses : sensation de corps étranger, larmoiement, rougeur conjonctivale, qui s’estompent en quelques jours. Un traitement antalgique simple (paracétamol) est généralement suffisant.
@@ -1810,7 +1897,7 @@ Sa durée dépend du métier exercé et de la technique chirurgicale (tamponneme
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 1er septembre 2026 · Dernière mise à jour : 28 octobre 2026.
+Dernière révision : 1er septembre 2026 · Dernière mise à jour : 22 novembre 2026.
 
 ### Vitrectomie
 
@@ -1964,9 +2051,13 @@ La vitrectomie mini-invasive moderne est une chirurgie sûre, mais comme toute c
 
 **De 30 à 45 minutes en général.** Elle se fait en ambulatoire : vous rentrez chez vous le jour même, accompagné.
 
+##### Qu’est-ce que la vitrectomie par micro-incisions ?
+
+C’est la technique actuelle de la vitrectomie. Les instruments passent par trois orifices d’environ un demi-millimètre, faits dans le blanc de l’œil. Leur calibre se note en gauge : 23G, 25G ou 27G. Plus le chiffre est élevé, plus l’instrument est fin. En fin d’intervention, les orifices se referment le plus souvent seuls, sans point de suture.
+
 ##### La vitrectomie est-elle douloureuse ?
 
-**Non.** Elle est réalisée sous anesthésie locorégionale péribulbaire ou sous-ténonienne, qui rend l’œil complètement insensible pendant l’intervention. Un **confort anesthésique léger** (midazolam) peut être associé. L’anesthésie générale est réservée aux cas complexes ou aux enfants.
+**Non.** Elle est réalisée sous anesthésie locorégionale péribulbaire ou sous-ténonienne, qui rend l’œil complètement insensible pendant l’intervention. Un **confort anesthésique léger** (midazolam) peut être associé. L’anesthésie générale reste exceptionnelle.
 
 ##### Combien de temps dois-je rester face vers le bas ?
 
@@ -2019,7 +2110,7 @@ Les références ci-dessus sont citées à titre indicatif pour le lecteur avert
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Indications maculaires : [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021) ; [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 29 octobre 2026.
+Indications maculaires : [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021) ; [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 22 novembre 2026.
 
 **Un avis sur une intervention de la rétine**
 
@@ -2614,6 +2705,10 @@ Après 50 ans, si le cristallin est conservé, la cataracte progresse après la 
 
 La fermeture spontanée est **possible mais rare**, essentiellement dans les très petits trous ou après un décollement postérieur du vitré qui libère la traction. Elle ne doit pas être attendue dans les trous constitués de pleine épaisseur : **plus la chirurgie est précoce** (moins de 6 à 12 mois d’évolution), meilleur est le résultat visuel final.
 
+##### Trou maculaire, pseudo-trou maculaire et trou lamellaire : quelle différence ?
+
+C’est l’OCT qui les distingue. Le trou maculaire est une ouverture de toute l’épaisseur de la rétine, au centre de la macula : il se traite par une opération. Dans le pseudo-trou, la rétine n’est pas ouverte : une [membrane épirétinienne](https://docteurmajoulet.com/membrane-epiretinienne) la plisse et donne l’image d’un trou. Il se surveille à l’OCT et s’opère s’il gêne. Dans le trou lamellaire, la rétine a perdu une partie de son épaisseur sans être percée. La conduite se décide au cas par cas.
+
 ##### Combien coûte l’opération du trou maculaire ?
 
 L’opération est remboursée par l’Assurance Maladie sur la base du tarif conventionnel. Le Dr Majoulet exerce en secteur 2, à honoraires libres : son dépassement d’honoraires est de **600 €** pour une opération de la rétine seule et de **1 000 €** pour une chirurgie combinée, où la cataracte est opérée dans le même temps. Les honoraires de l’anesthésiste et les frais de la clinique sont facturés à part. Montants au 28 octobre 2026. Aucun dépassement n’est appliqué aux bénéficiaires de la complémentaire santé solidaire (C2S). Selon votre contrat, votre complémentaire santé peut en rembourser tout ou partie. Un devis détaillé vous est remis avant l’intervention.
@@ -2661,7 +2756,7 @@ Références indicatives pour le lecteur averti ; elles ne se substituent pas à
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 28 octobre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021). Trou lamellaire et pseudo-trou : [définition de consensus à l’OCT (2020)](https://doi.org/10.1136/bjophthalmol-2019-315432). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 22 novembre 2026.
 
 **Un avis sur une intervention de la rétine**
 
@@ -3273,7 +3368,7 @@ Ce qu’il faut faire tout de suite — et comment le médecin trouve la cause
 
 **Une baisse brutale de la vision est une urgence : consultez le jour même.** Aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, rendez-vous sans attendre aux urgences ophtalmologiques (Quinze-Vingts, Rothschild, Cochin — hors Île-de-France, le CHU de votre région). Perte de vision totale, brutale et indolore d’un œil : c’est peut-être une occlusion de l’artère de la rétine, **chaque heure compte** : appelez le cabinet pour un rendez-vous en urgence ou rendez-vous à la Fondation Rothschild (Paris 19e). Signes neurologiques associés (faiblesse, trouble de la parole, visage asymétrique) : appelez le 15. / La suite de cette page décrit la démarche du médecin — vous n’avez pas besoin de la lire pour agir.
 
-La **baisse brutale de la vision (BAV)** est un motif fréquent de consultation urgente. Le diagnostic repose sur l’analyse précise du symptôme (unilatéral ou bilatéral, complet ou partiel, douloureux ou non, durable ou transitoire) et sur un examen ophtalmologique complet.
+La **baisse brutale de la vision** (BAV, pour baisse d’acuité visuelle) est un motif fréquent de consultation urgente. Le diagnostic repose sur l’analyse précise du symptôme (unilatéral ou bilatéral, complet ou partiel, douloureux ou non, durable ou transitoire) et sur un examen ophtalmologique complet.
 
 - **< 24 h** — Délai maximal pour la plupart des causes
 - **15** — En cas de signes neurologiques associés
@@ -3351,11 +3446,17 @@ La **baisse brutale de la vision (BAV)** est un motif fréquent de consultation 
 | BAV + douleur aux mouvements + sujet jeune | Névrite optique rétrobulbaire | < 24 h |
 | BAV transitoire (minutes) | Amaurose fugace, migraine | Bilan < 48 h |
 
+#### Questions fréquentes des patients
+
+##### Que veut dire BAV ?
+
+BAV signifie « baisse d’acuité visuelle ». L’acuité visuelle est la capacité à reconnaître les détails. Elle se mesure œil par œil, en dixièmes. Une baisse peut être progressive, sur des mois ou des années, comme dans la cataracte, ou brutale, quand elle s’installe en quelques secondes à quelques jours. Une baisse brutale de la vision est une urgence : faites-vous examiner le jour même, au cabinet aux heures d’ouverture, sinon aux [urgences ophtalmologiques](https://docteurmajoulet.com/urgences-ophtalmologiques). S’il s’y ajoute une faiblesse d’un membre, un trouble de la parole ou un visage asymétrique, appelez le 15.
+
 ##### Auteur et révision médicale
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 19 août 2026 · Dernière mise à jour : 1er septembre 2026.
+Dernière révision : 19 août 2026 · Dernière mise à jour : 22 novembre 2026.
 
 ## Cataracte et implants
 
@@ -4576,13 +4677,13 @@ Le patient décrit une baisse brutale, indolore et souvent complète de la visio
 ##### Fond d’œil typique
 
 - **Rétine blanchâtre et œdémateuse** (ischémie des couches internes).
-- **Tache rouge cerise maculaire** (« cherry-red spot ») : la choroïde sous-jacente est visible à travers la rétine amincie de la fovéola.
+- **Tache rouge cerise maculaire** (« cherry-red spot ») : la fovéola, dépourvue de couches internes, ne blanchit pas et garde sa couleur, qui tranche sur la rétine blanchie.
 - **Artères filiformes** avec parfois embol visible (plaque de Hollenhorst, embol calcaire).
 - Veines de calibre normal ou légèrement dilatées.
 
 **Fond d’œil normal.** Pour comparaison : la papille, les artères (fines), les veines (plus larges) et la macula.
 
-**Occlusion de l’artère centrale.** Rétine blanchâtre et œdémateuse ; tache rouge cerise maculaire : la choroïde sous-jacente est visible à travers la rétine amincie de la fovéola. Artères filiformes, avec parfois un embol visible.
+**Occlusion de l’artère centrale.** Rétine blanchâtre et œdémateuse ; tache rouge cerise maculaire : la fovéola, dépourvue de couches internes, ne blanchit pas et garde sa couleur, qui tranche sur la rétine blanchie. Artères filiformes, avec parfois un embol visible.
 
 #### Diagnostic différentiel
 
@@ -4626,7 +4727,7 @@ L’**OACR est assimilée à un AVC** (AHA/ASA 2021). Le patient doit être adre
 
 #### Pronostic visuel
 
-Le pronostic est **sombre** dans la grande majorité des cas : sans traitement, une récupération notable de la vision n’est observée que chez environ 1 patient sur 5 (18 % dans une méta-analyse de 396 patients : Schrag et al., *JAMA Neurol*, 2015). La présence d’une artère cilio-rétinienne perméable (variante anatomique présente chez ~30 % de la population) peut préserver la vision centrale. Le risque principal à long terme est **l’AVC cérébral**, d’où l’importance du bilan étiologique et de la prévention secondaire.
+Le pronostic est **sombre** dans la grande majorité des cas : sans traitement, une récupération notable de la vision n’est observée que chez environ 1 patient sur 5 (18 % dans une méta-analyse de 396 patients : Schrag et al., *JAMA Neurol*, 2015). La présence d’une artère cilio-rétinienne perméable (variante anatomique présente, selon les études, chez environ une personne sur trois : Schneider et al., *Acta Ophthalmol*, 2021) peut préserver la vision centrale. Le risque principal à long terme est **l’AVC cérébral**, d’où l’importance du bilan étiologique et de la prévention secondaire.
 
 #### Prévention secondaire
 
@@ -4636,11 +4737,21 @@ Le pronostic est **sombre** dans la grande majorité des cas : sans traitement, 
 - Corticothérapie au long cours si Horton confirmé.
 - Suivi ophtalmologique de l’œil adelphe (risque de bilatéralisation).
 
+#### Questions fréquentes des patients
+
+##### Que veut dire « tache rouge cerise » ?
+
+C’est l’aspect du fond d’œil dans l’occlusion de l’artère centrale de la rétine. Privée de sang, la rétine gonfle et blanchit. Au centre de la macula, elle est plus fine : elle ne blanchit pas et paraît rouge par contraste. Ce signe disparaît en un mois environ. Devant une perte brutale de la vision d’un œil, sans douleur : rendez-vous en urgence au cabinet aux heures d’ouverture, sinon directement à la Fondation Rothschild.
+
+##### Qu’est-ce que l’artère cilio-rétinienne ?
+
+C’est une petite artère qu’environ une personne sur trois possède. Elle irrigue une partie de la rétine, parfois le centre de la macula, et ne dépend pas de l’artère centrale. Si l’artère centrale se bouche, elle continue d’irriguer sa zone : une partie de la vision centrale peut être préservée. L’urgence reste la même.
+
 ##### Auteur et révision médicale
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé en tenant compte des [recommandations de l’American Academy of Ophthalmology sur les occlusions artérielles de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.024) et de la [déclaration scientifique de l’American Heart Association sur l’OACR (2021)](https://doi.org/10.1161/STR.0000000000000366). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 octobre 2026.
+Rédigé en tenant compte des [recommandations de l’American Academy of Ophthalmology sur les occlusions artérielles de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.024) et de la [déclaration scientifique de l’American Heart Association sur l’OACR (2021)](https://doi.org/10.1161/STR.0000000000000366). Tache rouge cerise et artère cilio-rétinienne : [revue de l’occlusion de l’artère centrale de la rétine (2018)](https://doi.org/10.4103/ijo.IJO_1446_18) ; [revue de la tache rouge cerise (2025)](https://doi.org/10.4103/ojo.ojo_373_24) ; [fréquence de l’artère cilio-rétinienne (2021)](https://doi.org/10.1111/aos.14592) ; [devenir visuel après une occlusion de l’artère centrale (2005)](https://doi.org/10.1016/j.ajo.2005.03.038). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 22 novembre 2026.
 
 ### Œdème maculaire cystoïde (OMC)
 
@@ -4989,6 +5100,10 @@ Elle se stabilise le plus souvent à l’âge adulte. Une **aggravation rapide**
 
 C’est un **croissant clair au bord de la papille** (la tête du nerf optique), le plus souvent du côté de la tempe, que l’on voit au fond d’œil. En s’allongeant, l’œil myope étire les tissus qui entourent le nerf optique : à cet endroit, la choroïde et les couches profondes de la rétine manquent, et l’on voit par transparence la sclère, la paroi blanche de l’œil. Le conus ne donne aucun symptôme et ne se traite pas. Il témoigne de l’allongement de l’œil et rend plus difficile le repérage d’un glaucome, plus fréquent chez le myope fort : c’est pourquoi un [dépistage annuel du glaucome](https://docteurmajoulet.com/glaucome) est recommandé dès 40 ans.
 
+##### Qu’est-ce qu’un staphylome myopique (staphylome postérieur) ?
+
+Dans la myopie forte, l’œil s’allonge. Parfois, sa paroi se déforme à l’arrière et forme une poche : c’est le staphylome, situé le plus souvent autour de la macula. On le voit au fond d’œil, à l’OCT grand champ ou à l’échographie. Sa présence suffit à parler de myopie pathologique. Ces yeux ont plus souvent des lésions de la rétine, d’où l’intérêt d’un contrôle annuel.
+
 ##### La chirurgie réfractive guérit-elle la myopie forte ?
 
 **Non.** La chirurgie réfractive (LASIK, PKR, SMILE, implants phakes, PRELEX) supprime le besoin de correction optique mais ne modifie pas la **longueur axiale** ni le terrain rétinien. Le patient opéré reste à risque de toutes les complications rétiniennes de la myopie forte. **Le suivi annuel de la rétine demeure indispensable après chirurgie réfractive.**
@@ -5009,7 +5124,7 @@ C’est la **classification internationale** de la maculopathie myopique (*META-
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Néovaisseaux choroïdiens myopiques : [consensus international sur les néovaisseaux choroïdiens du myope fort (2017)](https://doi.org/10.1016/j.ophtha.2017.04.028). Glaucome du myope fort : [recommandations de la Société française du glaucome et du Club francophone des spécialistes de la rétine (2026)](https://doi.org/10.1016/j.jfo.2026.104958). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 21 novembre 2026.
+Néovaisseaux choroïdiens myopiques : [consensus international sur les néovaisseaux choroïdiens du myope fort (2017)](https://doi.org/10.1016/j.ophtha.2017.04.028). Glaucome du myope fort : [recommandations de la Société française du glaucome et du Club francophone des spécialistes de la rétine (2026)](https://doi.org/10.1016/j.jfo.2026.104958). Staphylome postérieur : [classification des staphylomes postérieurs (2014)](https://doi.org/10.1016/j.ophtha.2014.03.035). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 22 novembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
