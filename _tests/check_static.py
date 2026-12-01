@@ -1206,6 +1206,18 @@ def check(root):
             if '</span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue' not in pg.txt: E(f'{name} : bandeau sans la mention « Cabinet actuellement fermé » à la place du numéro — TECH69AT')
             if '<p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi' not in pg.txt: E(f'{name} : menu mobile sans la mention « Cabinet actuellement fermé » devant les horaires — TECH69AT')
             if re.search(r'Cabinet fermé\s*\.', re.sub(r'<script\b.*?</script>', '', pg.txt, flags=re.S)): E(f'{name} : « Cabinet fermé. » sans « actuellement » — TECH69AT')
+    # ---- TECH69AU-2026-12-01 : page « Chirurgien de la rétine à Paris » (priorité donnée à Paris par le Dr Majoulet, 01/12).
+    # Ses réponses du 01/12 : à la Clinique Jouvenet il opère et ne consulte pas ; aux Quinze-Vingts, un patient peut prendre
+    # rendez-vous avec lui ; le cabinet est à Boulogne (métro Marcel Sembat et Boulogne-Jean Jaurès). La page ne doit jamais
+    # laisser croire que le cabinet est dans Paris, ni qu'il consulte à la clinique.
+    _paris = pages.get('chirurgien-retine-paris.html')
+    if _paris:
+        for _phrase in ('Il n’y a pas de consultation à la clinique.', 'Il ne consulte pas à la Clinique Jouvenet.',
+                        'à Boulogne-Billancourt, commune voisine du 16<sup>e</sup> arrondissement'):
+            if _phrase not in _paris.txt: E(f'chirurgien-retine-paris.html : phrase validée absente (« {_phrase} ») — TECH69AU')
+    for name, pg in pages.items():
+        if re.search(r'consult\w*\s+(?:aussi\s+)?à la (?:<strong>)?Clinique Jouvenet', re.sub(r'ne consulte pas à la Clinique Jouvenet', '', pg.txt)):
+            E(f'{name} : la page dit qu’il consulte à la Clinique Jouvenet (il y opère, il n’y consulte pas) — TECH69AU')
     # ---- cohérence des versions
     if len(css_versions) != 1: E(f'main.css référencé avec {len(css_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in css_versions.items()))
     if len(js_versions) != 1: E(f'nav.js référencé avec {len(js_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in js_versions.items()))

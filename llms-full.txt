@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-11-21
+Dernière mise à jour : 2026-12-01
 
 ## Identité et coordonnées
 
@@ -506,6 +506,89 @@ Les urgences ophtalmologiques d’Île-de-France sont assurées 24 h/24 par le C
 Page rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife.
 
 Dernière mise à jour : 29 octobre 2026.
+
+### Chirurgien de la rétine à Paris
+
+- URL : https://docteurmajoulet.com/chirurgien-retine-paris
+- Description : Le Dr Majoulet opère la rétine à la Clinique Jouvenet (Paris 16e) et consulte à Boulogne-Billancourt, métro lignes 9 et 10. Maladies prises en charge, rendez-vous.
+- Relu le : 2026-12-01
+
+Dr Alexandre Majoulet · Chirurgien ophtalmologue – rétinologue · Clinique Jouvenet (Paris 16e)
+
+Le **Dr Alexandre Majoulet** est **chirurgien de la rétine**. Il opère à la **Clinique Jouvenet**, à Paris 16e, et consulte au **Cabinet Ophtalife**, à Boulogne-Billancourt, commune voisine du 16e arrondissement. Il consulte aussi au **CHNO des Quinze-Vingts**, à Paris 12e.
+
+#### Où consulter, où être opéré
+
+##### Consultation à Boulogne-Billancourt
+
+**Cabinet Ophtalife** / 37 rue d’Aguesseau, 92100 Boulogne-Billancourt / L’OCT est fait sur place, les injections dans une salle dédiée.
+
+##### Consultation à Paris 12e
+
+**CHNO des Quinze-Vingts**, service du Pr Baudouin / 28 rue de Charenton, 75012 Paris / Le rendez-vous se prend auprès de [l’hôpital](https://www.15-20.fr).
+
+##### Opération à Paris 16e
+
+**Clinique Jouvenet** / 6 square Jouvenet, 75016 Paris / L’opération se fait en ambulatoire : vous rentrez chez vous le jour même, accompagné. Il n’y a pas de consultation à la clinique.
+
+#### Venir au cabinet depuis Paris
+
+- **Métro ligne 9 :** station Marcel Sembat, une station après la Porte de Saint-Cloud.
+- **Métro ligne 10 :** station Boulogne-Jean Jaurès, la station qui suit la Porte d’Auteuil.
+- **Itinéraire :** [transports en commun sur Google Maps](https://www.google.com/maps/dir/?api=1&destination=37+rue+d%27Aguesseau%2C+92100+Boulogne-Billancourt&travelmode=transit).
+- **En voiture :** parkings Rhin-et-Danube et Marcel Sembat.
+
+L’adresse, les horaires et l’accès complet sont sur la page [Ophtalmologue à Boulogne-Billancourt](https://docteurmajoulet.com/ophtalmologue-boulogne-billancourt).
+
+#### Maladies de la rétine prises en charge
+
+- [Décollement de rétine](https://docteurmajoulet.com/decollement-retine)
+- [Déchirure de la rétine](https://docteurmajoulet.com/dechirure-retine-corps-flottants)
+- [Trou maculaire](https://docteurmajoulet.com/trou-maculaire)
+- [Membrane épirétinienne](https://docteurmajoulet.com/membrane-epiretinienne)
+- [Hémorragie dans le vitré](https://docteurmajoulet.com/hemorragie-intravitreenne)
+- [DMLA](https://docteurmajoulet.com/dmla)
+- [Rétinopathie diabétique](https://docteurmajoulet.com/retinopathie-diabetique)
+- [Occlusions veineuses de la rétine](https://docteurmajoulet.com/occlusions-veineuses)
+
+Les opérations sont décrites sur la page [Chirurgie de la rétine](https://docteurmajoulet.com/chirurgie-retine). Les [injections intravitréennes](https://docteurmajoulet.com/injection-intravitreenne) se font au cabinet.
+
+#### Le parcours
+
+1. **Consultation au cabinet**, avec OCT et fond d’œil dilaté. La vision de près reste floue 3 à 4 heures : venez accompagné ou en transport.
+2. Si une opération est utile, elle est expliquée et préparée lors d’une **consultation au cabinet**.
+3. **Opération à la Clinique Jouvenet**, en ambulatoire.
+4. **Contrôles au cabinet.**
+
+#### Délais et urgences
+
+- **Rendez-vous** habituellement dans la semaine, sur Doctolib ou par téléphone.
+- **Éclairs ou corps flottants récents :** créneau d’urgence rétinienne sous 24-48 h.
+- **Voile noir ou [baisse brutale de la vision](https://docteurmajoulet.com/baisse-brutale-vision) :** examen le jour même, au cabinet aux heures d’ouverture, sinon aux [urgences 24h/24](https://docteurmajoulet.com/urgences-ophtalmologiques) des Quinze-Vingts, de la Fondation Rothschild ou de l’Hôpital Cochin.
+
+#### Honoraires
+
+Le Dr Majoulet exerce en **secteur 2 conventionné** (honoraires libres). Les honoraires de la chirurgie de la rétine sont détaillés sur la page [Chirurgie de la rétine](https://docteurmajoulet.com/chirurgie-retine).
+
+#### Questions fréquentes
+
+##### Où le Dr Majoulet opère-t-il à Paris ?
+
+À la Clinique Jouvenet, 6 square Jouvenet, Paris 16e, en ambulatoire.
+
+##### Peut-on consulter le Dr Majoulet dans Paris ?
+
+Oui, au CHNO des Quinze-Vingts, à Paris 12e. Il consulte aussi à Boulogne-Billancourt, sur les lignes 9 et 10 du métro. Il ne consulte pas à la Clinique Jouvenet.
+
+##### Quel délai pour un avis sur la rétine ?
+
+Habituellement dans la semaine. Pour des éclairs ou des corps flottants récents, sous 24-48 h.
+
+##### À propos de cette page
+
+Page rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife.
+
+Dernière mise à jour : 1er décembre 2026.
 
 ### Urgences ophtalmologiques
 
