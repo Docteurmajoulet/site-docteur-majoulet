@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-11-22
+Dernière mise à jour : 2026-12-01
 
 ## Identité et coordonnées
 
@@ -1742,7 +1742,7 @@ Dr Alexandre Majoulet — RPPS 10101500121 — ORCID 0000-0003-1116-1937 — Cab
 
 ##### Que veut dire V3V ?
 
-V3V veut dire « vitrectomie trois voies ». C’est le nom courant de la vitrectomie postérieure, que l’on écrit aussi PPV, de l’anglais pars plana vitrectomy. Les trois voies sont trois petits orifices placés dans le blanc de l’œil, à 3,5 à 4 mm du bord de la cornée. Par la première, une perfusion de liquide maintient la pression de l’œil. Par la deuxième passe une fibre lumineuse qui éclaire l’intérieur de l’œil. Par la troisième passent les instruments : d’abord le vitréotome, qui coupe et aspire le vitré, puis, selon les cas, une pince, une sonde de laser ou d’autres instruments. Aujourd’hui, la V3V se fait par [micro-incisions](https://docteurmajoulet.com/vitrectomie).
+V3V veut dire « vitrectomie trois voies ». C’est le nom courant de la [vitrectomie](https://docteurmajoulet.com/vitrectomie). Les trois voies sont trois petits orifices dans le blanc de l’œil : le premier apporte le liquide qui maintient la pression de l’œil, le deuxième la lumière, le troisième laisse passer les instruments.
 
 ##### La vitrectomie est-elle douloureuse ?
 
@@ -1963,7 +1963,7 @@ Les références ci-dessus sont citées à titre indicatif pour le lecteur avert
 
 ##### Qu’est-ce que la vitrectomie par micro-incisions ?
 
-C’est la technique actuelle de la vitrectomie. Le chirurgien place dans le blanc de l’œil, à travers la conjonctive, trois petits tubes appelés trocarts. Les instruments passent par ces tubes. Leur calibre s’exprime en gauge (G) : plus le chiffre est élevé, plus l’instrument est fin. Le 25G (0,5 mm) a été décrit en 2002 (Fujii, *Ophthalmology*), le 23G en 2005 (Eckardt, *Retina*) et le 27G (0,4 mm) en 2010 (Oshima, *Ophthalmology*). En fin d’intervention, les trocarts sont retirés : les orifices se referment en général d’eux-mêmes, sans point de suture.
+C’est la technique actuelle de la vitrectomie. Les instruments passent par trois orifices d’environ un demi-millimètre, faits dans le blanc de l’œil. Leur calibre se note en gauge : 23G, 25G ou 27G. Plus le chiffre est élevé, plus l’instrument est fin. En fin d’intervention, les orifices se referment le plus souvent seuls, sans point de suture.
 
 ##### La vitrectomie est-elle douloureuse ?
 
@@ -2621,7 +2621,7 @@ La fermeture spontanée est **possible mais rare**, essentiellement dans les tr�
 
 ##### Trou maculaire, pseudo-trou maculaire et trou lamellaire : quelle différence ?
 
-C’est l’OCT, une image en coupe de la rétine, qui distingue ces trois aspects proches. Le trou maculaire est une ouverture de toute l’épaisseur de la rétine, au centre de la macula ; il se traite par une opération. Le pseudo-trou n’est pas un trou : une [membrane épirétinienne](https://docteurmajoulet.com/membrane-epiretinienne) épaissit la rétine autour du centre, qui paraît creusé sans être ouvert. Il se prend en charge comme une membrane : surveillance à l’OCT, opération s’il gêne. Le trou lamellaire est une perte partielle de tissu au centre, avec une cavité aux bords creusés par en dessous. Sa conduite se discute au cas par cas, selon la gêne et l’évolution à l’OCT. Ces définitions viennent de la classification internationale de 2013 (Duker, *Ophthalmology*) et d’un consensus d’experts de 2020 (Hubschman, *Br J Ophthalmol*).
+C’est l’OCT qui les distingue. Le trou maculaire est une ouverture de toute l’épaisseur de la rétine, au centre de la macula : il se traite par une opération. Dans le pseudo-trou, la rétine n’est pas ouverte : une [membrane épirétinienne](https://docteurmajoulet.com/membrane-epiretinienne) la plisse et donne l’image d’un trou. Il se surveille à l’OCT et s’opère s’il gêne. Dans le trou lamellaire, la rétine a perdu une partie de son épaisseur sans être percée. La conduite se décide au cas par cas.
 
 ##### Combien coûte l’opération du trou maculaire ?
 
@@ -2631,7 +2631,7 @@ L’opération est remboursée par l’Assurance Maladie sur la base du tarif co
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 22 novembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021). Trou lamellaire et pseudo-trou : [définition de consensus à l’OCT (2020)](https://doi.org/10.1136/bjophthalmol-2019-315432). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 22 novembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -3315,7 +3315,7 @@ La **baisse brutale de la vision** (BAV, pour baisse d’acuité visuelle) est u
 
 ##### Que veut dire BAV ?
 
-BAV signifie « baisse d’acuité visuelle ». L’acuité visuelle, c’est la finesse de la vue. On la mesure œil par œil, en lisant des lettres de plus en plus petites, et on la note en dixièmes : 10/10 correspond à une bonne vue de loin. Une baisse peut être progressive, sur des mois ou des années, comme dans la cataracte. Quand elle s’installe en quelques secondes à quelques jours, on parle de baisse brutale de la vision. C’est une urgence : faites-vous examiner le jour même, au cabinet aux heures d’ouverture, sinon aux [urgences ophtalmologiques](https://docteurmajoulet.com/urgences-ophtalmologiques). Si s’y ajoutent une faiblesse d’un membre, un trouble de la parole ou un visage asymétrique, appelez le 15.
+BAV signifie « baisse d’acuité visuelle ». L’acuité visuelle est la capacité à reconnaître les détails. Elle se mesure œil par œil, en dixièmes. Une baisse peut être progressive, sur des mois ou des années, comme dans la cataracte, ou brutale, quand elle s’installe en quelques secondes à quelques jours. Une baisse brutale de la vision est une urgence : faites-vous examiner le jour même, au cabinet aux heures d’ouverture, sinon aux [urgences ophtalmologiques](https://docteurmajoulet.com/urgences-ophtalmologiques). S’il s’y ajoute une faiblesse d’un membre, un trouble de la parole ou un visage asymétrique, appelez le 15.
 
 ##### Auteur et révision médicale
 
@@ -4602,17 +4602,17 @@ Le pronostic est **sombre** dans la grande majorité des cas : sans traitement, 
 
 ##### Que veut dire « tache rouge cerise » ?
 
-C’est l’aspect typique du fond d’œil lors d’une occlusion de l’artère centrale de la rétine. Privées de sang, les couches internes de la rétine gonflent et blanchissent. Au centre de la macula, la fovéola n’a pas ces couches : elle garde sa couleur normale, qui paraît rouge vif au milieu de la rétine blanchie. Ce signe est passager : la rétine redevient transparente en un mois environ (Hayreh, *Indian J Ophthalmol*, 2018). On le voit aussi, plus rarement, après un choc sur l’œil ou dans certaines maladies héréditaires de l’enfant. Perte brutale de la vision d’un œil, sans douleur : rendez-vous en urgence au cabinet aux heures d’ouverture, sinon directement à la Fondation Rothschild.
+C’est l’aspect du fond d’œil dans l’occlusion de l’artère centrale de la rétine. Privée de sang, la rétine gonfle et blanchit. Au centre de la macula, elle est plus fine : elle ne blanchit pas et paraît rouge par contraste. Ce signe disparaît en un mois environ. Devant une perte brutale de la vision d’un œil, sans douleur : rendez-vous en urgence au cabinet aux heures d’ouverture, sinon directement à la Fondation Rothschild.
 
 ##### Qu’est-ce que l’artère cilio-rétinienne ?
 
-C’est une petite artère que possède, selon les études, environ une personne sur trois (Schneider, *Acta Ophthalmol*, 2021). Elle sort du bord du nerf optique, le plus souvent du côté de la tempe, mais ne dépend pas de l’artère centrale de la rétine. Elle irrigue une partie de la rétine, parfois une partie de la macula. Lors d’une occlusion de l’artère centrale, elle continue d’apporter du sang à sa zone : si cette zone touche le centre de la macula, une partie de la vision centrale peut être préservée, et la vision s’améliore plus souvent dans les jours qui suivent (Hayreh, *Am J Ophthalmol*, 2005). Cela ne change rien à l’urgence.
+C’est une petite artère qu’environ une personne sur trois possède. Elle irrigue une partie de la rétine, parfois le centre de la macula, et ne dépend pas de l’artère centrale. Si l’artère centrale se bouche, elle continue d’irriguer sa zone : une partie de la vision centrale peut être préservée. L’urgence reste la même.
 
 ##### Auteur et révision médicale
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé en tenant compte des [recommandations de l’American Academy of Ophthalmology sur les occlusions artérielles de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.024) et de la [déclaration scientifique de l’American Heart Association sur l’OACR (2021)](https://doi.org/10.1161/STR.0000000000000366). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 22 novembre 2026.
+Rédigé en tenant compte des [recommandations de l’American Academy of Ophthalmology sur les occlusions artérielles de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.024) et de la [déclaration scientifique de l’American Heart Association sur l’OACR (2021)](https://doi.org/10.1161/STR.0000000000000366). Tache rouge cerise et artère cilio-rétinienne : [revue de l’occlusion de l’artère centrale de la rétine (2018)](https://doi.org/10.4103/ijo.IJO_1446_18) ; [revue de la tache rouge cerise (2025)](https://doi.org/10.4103/ojo.ojo_373_24) ; [fréquence de l’artère cilio-rétinienne (2021)](https://doi.org/10.1111/aos.14592) ; [devenir visuel après une occlusion de l’artère centrale (2005)](https://doi.org/10.1016/j.ajo.2005.03.038). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 22 novembre 2026.
 
 ### Œdème maculaire cystoïde (syndrome d’Irvine-Gass)
 
@@ -4963,7 +4963,7 @@ C’est un **croissant clair au bord de la papille** (la tête du nerf optique),
 
 ##### Qu’est-ce qu’un staphylome myopique (staphylome postérieur) ?
 
-Dans la myopie forte, l’œil s’allonge. Parfois, une zone du fond de l’œil se creuse davantage que le reste de la paroi et forme une poche vers l’arrière : c’est le staphylome postérieur, aussi appelé staphylome myopique. Il se situe le plus souvent autour de la macula, la zone de la vision des détails. On le voit au fond d’œil, à l’OCT grand champ ou à l’échographie. Sa présence suffit à parler de myopie pathologique. Les yeux qui en ont un présentent plus souvent des lésions de la rétine et de la choroïde, et une vision moins bonne (Ohno-Matsui, *Ophthalmology*, 2014) : c’est une raison de plus pour le bilan annuel de la rétine.
+Dans la myopie forte, l’œil s’allonge. Parfois, sa paroi se déforme à l’arrière et forme une poche : c’est le staphylome, situé le plus souvent autour de la macula. On le voit au fond d’œil, à l’OCT grand champ ou à l’échographie. Sa présence suffit à parler de myopie pathologique. Ces yeux ont plus souvent des lésions de la rétine, d’où l’intérêt d’un contrôle annuel.
 
 ##### La chirurgie réfractive guérit-elle la myopie forte ?
 
@@ -4985,7 +4985,7 @@ C’est la **classification internationale** de la maculopathie myopique (*META-
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Néovaisseaux choroïdiens myopiques : [consensus international sur les néovaisseaux choroïdiens du myope fort (2017)](https://doi.org/10.1016/j.ophtha.2017.04.028). Glaucome du myope fort : [recommandations de la Société française du glaucome et du Club francophone des spécialistes de la rétine (2026)](https://doi.org/10.1016/j.jfo.2026.104958). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 22 novembre 2026.
+Néovaisseaux choroïdiens myopiques : [consensus international sur les néovaisseaux choroïdiens du myope fort (2017)](https://doi.org/10.1016/j.ophtha.2017.04.028). Glaucome du myope fort : [recommandations de la Société française du glaucome et du Club francophone des spécialistes de la rétine (2026)](https://doi.org/10.1016/j.jfo.2026.104958). Staphylome postérieur : [classification des staphylomes postérieurs (2014)](https://doi.org/10.1016/j.ophtha.2014.03.035). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 22 novembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
