@@ -1195,6 +1195,17 @@ def check(root):
     if exists('nav.js'):
         _nav2 = open(os.path.join(root, 'nav.js'), encoding='utf-8').read()
         if ".alert-urgence[data-ferme]" not in _nav2 or "mode === 'rothschild'" not in _nav2: E('nav.js : le bloc « cabinet fermé » ne suit plus data-ferme (urgences ou rothschild) — TECH69AP')
+        # ---- TECH69AT-2026-12-01 : cabinet fermé, le site le dit — « Cabinet actuellement fermé » (demande du Dr Majoulet, 01/12 :
+        # « préciser cabinet actuellement fermé »). Le numéro ne disparaît plus sans explication : la mention le remplace dans le bandeau
+        # et dans le menu mobile de chaque page, et ouvre le bloc des urgences 24h/24 (nav.js, /urgences). Masquée par l'attribut hidden
+        # tant que nav.js n'a pas constaté la fermeture : sans JavaScript, le numéro et les horaires restent seuls.
+        if "fort.textContent = 'Cabinet actuellement fermé.';" not in _nav2: E('nav.js : le bloc des urgences 24h/24 ne commence plus par « Cabinet actuellement fermé. » — TECH69AT')
+        # de 1000 à 1059 px, la mention du bandeau est masquée : plus longue que le numéro, elle renverrait le message d'urgence sur deux lignes
+        if not re.search(r'@media \(min-width: 62\.5em\) and \(max-width: 66\.1875em\)\s*\{\s*\.topbar-info \[data-si-ferme\]\s*\{\s*display:\s*none !important;', css_txt): E('main.css : mention « Cabinet actuellement fermé » du bandeau non masquée de 1000 à 1059 px (message d’urgence sur deux lignes) — TECH69AT')
+        for name, pg in pages.items():
+            if '</span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue' not in pg.txt: E(f'{name} : bandeau sans la mention « Cabinet actuellement fermé » à la place du numéro — TECH69AT')
+            if '<p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi' not in pg.txt: E(f'{name} : menu mobile sans la mention « Cabinet actuellement fermé » devant les horaires — TECH69AT')
+            if re.search(r'Cabinet fermé\s*\.', re.sub(r'<script\b.*?</script>', '', pg.txt, flags=re.S)): E(f'{name} : « Cabinet fermé. » sans « actuellement » — TECH69AT')
     # ---- cohérence des versions
     if len(css_versions) != 1: E(f'main.css référencé avec {len(css_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in css_versions.items()))
     if len(js_versions) != 1: E(f'nav.js référencé avec {len(js_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in js_versions.items()))

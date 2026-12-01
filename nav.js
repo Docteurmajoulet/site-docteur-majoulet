@@ -409,7 +409,7 @@
         bloc.className = 'urgences-ferme';
         var titre = document.createElement('p');
         var fort = document.createElement('strong');
-        fort.textContent = 'Cabinet fermé.';
+        fort.textContent = 'Cabinet actuellement fermé.';
         titre.appendChild(fort);
         titre.appendChild(document.createTextNode(rothschild ? ' Urgences ophtalmologiques 24h/24 :' : ' Urgences ophtalmologiques 24h/24 à Paris :'));
         bloc.appendChild(titre);

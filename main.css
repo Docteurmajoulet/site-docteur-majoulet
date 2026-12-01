@@ -8916,6 +8916,15 @@ body.cabinet-ferme .sticky-rdv .sticky-tel {
 .sticky-rdv .sticky-urgences[hidden] {
     display: none !important;
 }
+/* TECH69AT-2026-12-01 — « Cabinet actuellement fermé » (demande du Dr Majoulet, 01/12) : la mention remplace le numéro dans le
+   bandeau. Elle est plus longue que lui : de 1000 à 1059 px, elle renverrait « Urgence rétinienne : le jour même ou sous 24-48 h »
+   sur deux lignes et décalerait la page de 23 px au moment de la bascule. Sur cette plage, le bandeau garde donc la seule adresse ;
+   la mention reste dans le menu, les encadrés d’alerte et la page des urgences. */
+@media (min-width: 62.5em) and (max-width: 66.1875em) {
+    .topbar-info [data-si-ferme] {
+        display: none !important;
+    }
+}
 /* Impression : la feuille porte toujours le texte des heures d’ouverture (numéro compris), jamais les variantes « cabinet fermé »,
    même imprimée un dimanche — sinon les deux variantes d’une même phrase se suivraient. */
 @media print {
