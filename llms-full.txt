@@ -3036,7 +3036,7 @@ Rédigé à partir des [recommandations de l’American Academy of Ophthalmology
 ### Flashs, phosphènes et corps flottants
 
 - URL : https://docteurmajoulet.com/flashs-phosphenes-myodesopsies
-- Description : Phosphènes (éclairs lumineux), mouches volantes, voile : quand consulter en urgence ? Fond d’œil dilaté au cabinet. Dr Majoulet, rétinologue à Boulogne.
+- Description : Éclairs (phosphènes), mouches volantes : souvent un décollement du vitré sans gravité, mais seul un fond d’œil dilaté écarte une déchirure. Dr Majoulet, Boulogne.
 - Relu le : 2026-08-19
 
 Bénin (DPV) dans 85 % des cas, mais un fond d’œil dilaté est indispensable
@@ -3260,7 +3260,7 @@ Rédigé à partir des [recommandations de l’American Academy of Ophthalmology
 ### Baisse brutale de la vision
 
 - URL : https://docteurmajoulet.com/baisse-brutale-vision
-- Description : Baisse brutale de la vision (BAV brutale) : causes (OACR, OVCR, décollement de rétine, névrite) et niveaux d’urgence. Dr Majoulet, ophtalmologue à Boulogne.
+- Description : Baisse brutale de la vision (BAV, baisse d’acuité visuelle) : causes (OACR, OVCR, décollement de rétine, névrite) et niveaux d’urgence. Dr Majoulet, Boulogne.
 - Relu le : 2026-08-19
 
 Ce qu’il faut faire tout de suite — et comment le médecin trouve la cause
@@ -4046,7 +4046,7 @@ Identique à la chirurgie de la cataracte par phacoémulsification — voir la p
 
 Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 21 novembre 2026.
 
-### Cataracte secondaire
+### Cataracte secondaire et laser YAG
 
 - URL : https://docteurmajoulet.com/cataracte-secondaire-laser-yag
 - Description : Cataracte secondaire : baisse de vision après chirurgie, traitée en quelques minutes par laser YAG. Dr Majoulet, ophtalmologue à Boulogne. Prenez RDV.
@@ -4150,7 +4150,7 @@ Non, pas immédiatement. La dilatation pupillaire et la vision floue transitoire
 
 Non, le geste est **totalement indolore** grâce à l’anesthésie topique. Vous entendez un petit claquement et voyez de brefs éclairs lumineux, sans gêne physique.
 
-##### Faut-il l’arrêter les anticoagulants ?
+##### Faut-il arrêter les anticoagulants ?
 
 Non, **aucun arrêt** des anticoagulants ou antiagrégants n’est nécessaire pour un laser YAG, car le geste n’est pas chirurgical et ne provoque pas de saignement.
 
@@ -4166,7 +4166,7 @@ Dernière révision : 20 avril 2026 · Dernière mise à jour : 28 octobre 2026.
 
 ## Lasers
 
-### Photocoagulation laser rétinienne
+### Photocoagulation laser rétinienne (PPR)
 
 - URL : https://docteurmajoulet.com/photocoagulation-laser
 - Description : Photocoagulation laser de la rétine : barrage d’une déchirure, panphotocoagulation rétinienne (PPR) du diabète. Dr Majoulet, rétinologue à Boulogne.
@@ -4632,7 +4632,7 @@ Le pronostic est **sombre** dans la grande majorité des cas : sans traitement, 
 
 Rédigé en tenant compte des [recommandations de l’American Academy of Ophthalmology sur les occlusions artérielles de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.024) et de la [déclaration scientifique de l’American Heart Association sur l’OACR (2021)](https://doi.org/10.1161/STR.0000000000000366). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 octobre 2026.
 
-### Œdème maculaire cystoïde (syndrome d’Irvine-Gass)
+### Œdème maculaire cystoïde (OMC)
 
 - URL : https://docteurmajoulet.com/oedeme-maculaire-cystoide
 - Description : Œdème maculaire cystoïde (OMC) : causes (après une opération de la cataracte, diabète, uvéite), diagnostic par OCT, traitements. Dr Majoulet, Boulogne.
