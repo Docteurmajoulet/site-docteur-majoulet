@@ -894,6 +894,19 @@ try {
               const reste = texte.match(/.{0,40}appelez le cabinet pour un rendez-vous en urgence/i);
               if (reste) out.push(`consigne d’appeler le cabinet alors qu’il est fermé : « ${reste[0]} »`);
               if (innerWidth < 700) {
+                // TECH69AV-2026-12-01 : la barre fixe se contrôle AVANT de faire défiler la page. Elle se replie pendant la lecture (TECH69D :
+                // visibility: hidden 0,25 s après un défilement vers le bas) ; contrôlée après la boucle des zones tactiles, qui fait défiler
+                // jusqu'aux numéros, elle paraissait absente sur une machine lente (CI du 01/12 : 1 échec sur 1 160, /baisse-brutale-vision à 390 px,
+                // reproduit en local avec 400 ms d'attente). En haut de page, elle est toujours dépliée.
+                const barre = document.querySelector('.sticky-rdv');
+                const attendue = slug === 'urgences-ophtalmologiques' || (slug !== 'index' && !!document.querySelector('.alert-urgence[data-ferme]'));   // l'accueil garde le seul rendez-vous en ligne
+                if (slug === 'index' && barre && barre.querySelector('.sticky-urgences')) out.push('barre fixe de l’accueil avec « Urgences 24h/24 » (elle garde le seul rendez-vous en ligne, décision du 29/10)');
+                if (barre && !attendue && slug !== 'index' && barre.querySelector('.sticky-urgences')) out.push('barre fixe avec « Urgences 24h/24 » sur une page sans encadré « le jour même »');
+                if (barre && getComputedStyle(barre).display !== 'none' && attendue) {
+                  const u = barre.querySelector('.sticky-urgences');
+                  if (!u || !rendu(u)) out.push('barre fixe sans « Urgences 24h/24 »');
+                  else if (!/urgences-ophtalmologiques#ou-consulter-en-urgence-en-ile-de-france$|^#ou-consulter-en-urgence-en-ile-de-france$/.test(u.getAttribute('href'))) out.push(`« Urgences 24h/24 » mène à ${u.getAttribute('href')}`);
+                }
                 for (const a of document.querySelectorAll('.urgences-ferme a[href^="tel:"], [data-urgences-ferme] a[href^="tel:"]')) {
                   if (!rendu(a)) continue;
                   a.scrollIntoView({ block: 'center' }); await new Promise(r => setTimeout(r, 20));
@@ -903,15 +916,6 @@ try {
                   while (top > cy - 40 && hit(cx, top - 1)) top--;
                   while (bot < cy + 40 && hit(cx, bot + 1)) bot++;
                   if (bot - top + 1 < 44) out.push(`${a.getAttribute('href')} : ${Math.round(bot - top + 1)} px de zone tactile (< 44)`);
-                }
-                const barre = document.querySelector('.sticky-rdv');
-                const attendue = slug === 'urgences-ophtalmologiques' || (slug !== 'index' && !!document.querySelector('.alert-urgence[data-ferme]'));   // l'accueil garde le seul rendez-vous en ligne
-                if (slug === 'index' && barre && barre.querySelector('.sticky-urgences')) out.push('barre fixe de l’accueil avec « Urgences 24h/24 » (elle garde le seul rendez-vous en ligne, décision du 29/10)');
-                if (barre && !attendue && slug !== 'index' && barre.querySelector('.sticky-urgences')) out.push('barre fixe avec « Urgences 24h/24 » sur une page sans encadré « le jour même »');
-                if (barre && getComputedStyle(barre).display !== 'none' && attendue) {
-                  const u = barre.querySelector('.sticky-urgences');
-                  if (!u || !rendu(u)) out.push('barre fixe sans « Urgences 24h/24 »');
-                  else if (!/urgences-ophtalmologiques#ou-consulter-en-urgence-en-ile-de-france$|^#ou-consulter-en-urgence-en-ile-de-france$/.test(u.getAttribute('href'))) out.push(`« Urgences 24h/24 » mène à ${u.getAttribute('href')}`);
                 }
               }
               return out;
