@@ -358,54 +358,184 @@
         if (!window.Intl || !Intl.DateTimeFormat) { return null; }
         try {
             var heureParis = {};
-            new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Paris', weekday: 'short', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', hour12: false })
+            new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Paris', weekday: 'short', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric', hour12: false })
                 .formatToParts(new Date()).forEach(function (p) { heureParis[p.type] = p.value; });
             var fin = { Mon: 20, Tue: 20, Wed: 20, Thu: 20, Fri: 18, Sat: 18 }[heureParis.weekday];
             if (jourFerie(parseInt(heureParis.year, 10), parseInt(heureParis.month, 10), parseInt(heureParis.day, 10))) { fin = 0; }
             var h = parseInt(heureParis.hour, 10) % 24;
-            return { ouvert: Boolean(fin && h >= 9 && h < fin), fin: fin || 0 };
+            return { ouvert: Boolean(fin && h >= 9 && h < fin), fin: fin || 0, minute: parseInt(heureParis.minute, 10) || 0, seconde: parseInt(heureParis.second, 10) || 0 };
         } catch (e) { return null; /* fuseau inconnu */ }
     };
-    var etatCabinet = document.querySelector('[data-etat-cabinet]');
-    var etatUrgences = etatCabinet ? etatCabinetParis() : null;
-    if (etatCabinet && etatUrgences) {
-        var boutonCabinet = etatCabinet.closest('.btn-etat-cabinet');
-        etatCabinet.textContent = etatUrgences.ouvert ? 'Ouvert' : 'Fermé';
-        if (boutonCabinet) { boutonCabinet.classList.add(etatUrgences.ouvert ? 'est-ouvert' : 'est-ferme'); }
-        etatCabinet.hidden = false;
-        /* TECH69AM-2026-11-01 : cabinet fermé, les numéros des urgences 24h/24 passent sous le bouton d’appel (piste 5,
-           « où aller maintenant ») ; sans JavaScript ou cabinet ouvert, le bloc reste masqué et la liste du bas fait foi. */
-        var urgencesFerme = document.querySelector('[data-urgences-ferme]');
-        if (urgencesFerme && !etatUrgences.ouvert) {
-            urgencesFerme.hidden = false;
-            var consigne = document.querySelector('.etat-consigne');
-            if (consigne) { consigne.hidden = true; }   /* « En l’absence de réponse… » : sans objet cabinet fermé */
-        }
-    }
-
     /* ---------- TECH69AH-2026-10-29 : barre fixe selon l’heure de Paris (demande du Dr Majoulet, 29/10) ----------
        Cabinet ouvert : « Appeler le cabinet » passe en bouton principal, le rendez-vous en ligne en second.
        Cabinet fermé : le bouton d’appel disparaît, seul reste le rendez-vous en ligne (décision du Dr Majoulet, 29/10).
        Sans JavaScript ou sans Intl : la barre d’origine (rendez-vous en ligne en principal, appel à côté).
-       Recalculé au retour sur l’onglet et toutes les 5 minutes ; jours fériés fermés (TECH69AI). La barre de /urgences
-       (appel et « Urgences 24h/24 », sans rendez-vous en ligne) n’est pas concernée. */
-    if (stickyRdv && stickyRdv.querySelector('.sticky-doctolib')) {
-        var lblTel = stickyRdv.querySelector('.sticky-tel .lbl');
-        var lienRdv = stickyRdv.querySelector('.sticky-doctolib');
-        var texteRdv = lienRdv && lienRdv.firstChild && lienRdv.firstChild.nodeType === 3 ? lienRdv.firstChild : null;
-        var libellesOrigine = { tel: lblTel ? lblTel.textContent : '', rdv: texteRdv ? texteRdv.nodeValue : '' };
-        var appliquerHoraires = function () {
-            var etat = etatCabinetParis();
-            var ouvert = Boolean(etat && etat.ouvert);
-            body.classList.toggle('cabinet-ouvert', ouvert);
-            body.classList.toggle('cabinet-ferme', Boolean(etat) && !ouvert);
+       Recalculé au retour sur l’onglet et toutes les 5 minutes ; jours fériés fermés (TECH69AI).
+       TECH69AP-2026-11-21 : le numéro du cabinet ne s’affiche qu’aux heures d’ouverture, sur toutes les pages (demande du
+       Dr Majoulet, 21/11). body.cabinet-ouvert ou body.cabinet-ferme est posée partout. Cabinet fermé : main.css masque à
+       l’écran les liens tel: du cabinet et les éléments [data-tel-cabinet] (le numéro avec la ponctuation qui l’entoure) ;
+       les éléments [data-si-ferme], masqués par l’attribut hidden dans le HTML, apparaissent. Dans les encadrés d’alerte que la
+       page désigne — data-ferme="urgences" : un signe à examiner le jour même —, les urgences ophtalmologiques 24h/24 de Paris
+       puis le 15 s’ajoutent en fin d’encadré ; data-ferme="rothschild" (OACR) : la seule Fondation Rothschild, sans le 15 ;
+       les encadrés « sous 24-48 h » ne reçoivent rien. La barre fixe de ces fiches reçoit « Urgences 24h/24 » (pas celle de
+       l’accueil). Sur /urgences, le bloc écrit dans la page
+       ([data-urgences-ferme], TECH69AM) joue ce rôle. Sans JavaScript ou sans Intl : le numéro reste affiché, à côté des
+       horaires. Les numéros des hôpitaux sont ceux de /urgences-ophtalmologiques (check_static compare les deux). */
+    var URGENCES_PARIS = [
+        ['Quinze-Vingts (Paris 12', '+33140021680', '01 40 02 16 80', 'des Quinze-Vingts'],
+        ['Fondation Rothschild (Paris 19', '+33148036884', '01 48 03 68 84', 'de la Fondation Rothschild'],
+        ['Hôpital Cochin (Paris 14', '+33158412300', '01 58 41 23 00', 'de l’Hôpital Cochin']
+    ];
+    var ADRESSE_URGENCES = '/urgences-ophtalmologiques#ou-consulter-en-urgence-en-ile-de-france';
+    var lienTel = function (numero, texte, nom) {
+        var a = document.createElement('a');
+        a.href = 'tel:' + numero;
+        a.textContent = texte;
+        /* un lien fait de seuls chiffres ne dit pas qui l’on appelle (WCAG 2.4.9) ; le libellé lu contient le texte affiché */
+        if (nom) { a.setAttribute('aria-label', 'Appeler ' + nom + ', ' + texte.replace(/\u00a0/g, ' ')); }
+        return a;
+    };
+    var consigneQuinze = function () {
+        var p = document.createElement('p');
+        p.className = 'urgences-ferme-15';
+        p.appendChild(document.createTextNode('Si vous ne pouvez pas vous déplacer : appelez le '));
+        p.appendChild(lienTel('15', '15', 'le 15 (SAMU)'));
+        p.appendChild(document.createTextNode('.'));
+        return p;
+    };
+    var blocUrgencesFerme = function (mode) {
+        var rothschild = mode === 'rothschild';
+        var bloc = document.createElement('div');
+        bloc.className = 'urgences-ferme';
+        var titre = document.createElement('p');
+        var fort = document.createElement('strong');
+        fort.textContent = 'Cabinet actuellement fermé.';
+        titre.appendChild(fort);
+        titre.appendChild(document.createTextNode(rothschild ? ' Urgences ophtalmologiques 24h/24 :' : ' Urgences ophtalmologiques 24h/24 à Paris :'));
+        bloc.appendChild(titre);
+        var liste = document.createElement('ul');
+        liste.className = 'maintenant-tels';
+        URGENCES_PARIS.forEach(function (u) {
+            if (rothschild && u[1] !== '+33148036884') { return; }
+            var li = document.createElement('li');
+            var nom = document.createElement('span');
+            var exposant = document.createElement('sup');
+            exposant.textContent = 'e';
+            nom.appendChild(document.createTextNode(u[0]));
+            nom.appendChild(exposant);
+            nom.appendChild(document.createTextNode(')'));
+            li.appendChild(nom);
+            li.appendChild(document.createTextNode(' '));
+            li.appendChild(lienTel(u[1], u[2], 'les urgences ' + u[3]));
+            liste.appendChild(li);
+        });
+        bloc.appendChild(liste);
+        if (!rothschild) { bloc.appendChild(consigneQuinze()); }
+        return bloc;
+    };
+    var etatCabinet = document.querySelector('[data-etat-cabinet]');
+    var urgencesFerme = document.querySelector('[data-urgences-ferme]');
+    var lblTel = stickyRdv ? stickyRdv.querySelector('.sticky-tel .lbl') : null;
+    var lienRdv = stickyRdv ? stickyRdv.querySelector('.sticky-doctolib') : null;
+    var texteRdv = lienRdv && lienRdv.firstChild && lienRdv.firstChild.nodeType === 3 ? lienRdv.firstChild : null;
+    var libellesOrigine = { tel: lblTel ? lblTel.textContent : '', rdv: texteRdv ? texteRdv.nodeValue : '' };
+    var encadresAppel = Array.prototype.slice.call(document.querySelectorAll('.alert-urgence[data-ferme]'));
+    var blocsFerme = [];
+    var stickyUrgences = null;
+    var fermeInstalle = false;
+    var prochaineHeure = null;
+    var appliquerHoraires = function () {
+        var etat = etatCabinetParis();
+        var ouvert = Boolean(etat && etat.ouvert);
+        var ferme = Boolean(etat) && !ouvert;
+        body.classList.toggle('cabinet-ouvert', ouvert);
+        body.classList.toggle('cabinet-ferme', ferme);
+        if (lienRdv) {
             if (lblTel) { lblTel.textContent = ouvert ? 'Appeler le cabinet' : libellesOrigine.tel; }
             if (texteRdv) { texteRdv.nodeValue = ouvert ? 'Rendez-vous' : libellesOrigine.rdv; }
-        };
-        appliquerHoraires();
-        window.setInterval(appliquerHoraires, 300000);
-        document.addEventListener('visibilitychange', function () { if (!document.hidden) { appliquerHoraires(); } });
-    }
+        }
+        Array.prototype.forEach.call(document.querySelectorAll('[data-si-ferme]'), function (el) { el.hidden = !ferme; });
+        /* /urgences (TECH69M, TECH69AM) : badge « Ouvert » sur le bouton d’appel ; cabinet fermé, les urgences 24h/24 à sa place */
+        if (etatCabinet && etat) {
+            var boutonCabinet = etatCabinet.closest('.btn-etat-cabinet');
+            etatCabinet.textContent = ouvert ? 'Ouvert' : 'Fermé';
+            if (boutonCabinet) {
+                boutonCabinet.classList.toggle('est-ouvert', ouvert);
+                boutonCabinet.classList.toggle('est-ferme', !ouvert);
+            }
+            etatCabinet.hidden = false;
+        }
+        if (urgencesFerme && etat) {
+            urgencesFerme.hidden = ouvert;
+            var consigne = document.querySelector('.etat-consigne');
+            if (consigne) { consigne.hidden = !ouvert; }   /* « En l’absence de réponse… » : sans objet cabinet fermé */
+        }
+        /* Encadrés d’alerte des autres pages : le bloc n’est créé qu’à la première fermeture constatée */
+        if (ferme && !fermeInstalle) {
+            fermeInstalle = true;
+            /* La page liste déjà les trois urgences sous l’encadré, avec leurs adresses (404, /decollement-retine) : on ne les répète pas,
+               seule la consigne du 15 s’ajoute à cette liste, et « Urgences 24h/24 » y mène. */
+            var listeEcrite = document.querySelector('.hors-horaires');
+            encadresAppel.forEach(function (encadre, i) {
+                if (encadre.querySelector('[data-urgences-ferme]')) { return; }
+                var actions = encadre.querySelector('.alert-actions');
+                var bloc;
+                if (listeEcrite) {
+                    if (!listeEcrite.id) { listeEcrite.id = 'urgences-ferme-liste'; }
+                    if (!listeEcrite.querySelector('.urgences-ferme')) {
+                        bloc = consigneQuinze();
+                        bloc.classList.add('urgences-ferme');
+                        listeEcrite.appendChild(bloc);
+                        blocsFerme.push(bloc);
+                    }
+                    bloc = listeEcrite;
+                } else {
+                bloc = blocUrgencesFerme(encadre.getAttribute('data-ferme'));
+                bloc.id = 'urgences-ferme-' + (i + 1);
+                /* En fin d’encadré, avant la ligne des horaires : sur téléphone, sous le premier écran, donc sans décaler ce qui est déjà lu */
+                var horaires = encadre.querySelector('.alert-horaires');
+                var avant = null;
+                if (horaires && horaires.parentNode === encadre) {
+                    avant = horaires.previousElementSibling && horaires.previousElementSibling.tagName === 'BR' ? horaires.previousElementSibling : horaires;
+                } else if (actions && actions.parentNode === encadre && !encadre.classList.contains('alert-urgence--niveaux')) {
+                    avant = actions;
+                }
+                encadre.insertBefore(bloc, avant);
+                blocsFerme.push(bloc);
+                }
+                /* Encadré à deux niveaux : « Appeler le cabinet » est seul en tête (TECH69AO) ; « Urgences 24h/24 » prend sa place, au même
+                   endroit et à la même taille, et mène à la liste. Rien ne bouge à l’écran au moment de la bascule. */
+                if (actions && actions.children.length === 1 && actions.querySelector('a[href="tel:+33184191166"]')) {
+                    var versListe = document.createElement('a');
+                    versListe.className = 'btn-alert-tel';
+                    versListe.href = '#' + bloc.id;
+                    versListe.textContent = 'Urgences 24h/24';
+                    versListe.setAttribute('data-si-ferme', '');
+                    actions.appendChild(versListe);
+                }
+            });
+            /* La barre de l’accueil garde le seul rendez-vous en ligne (décision du 29/10) : « Urgences 24h/24 » ne s’ajoute que sur les fiches */
+            if (lienRdv && encadresAppel.length && !body.classList.contains('page-index')) {
+                stickyUrgences = document.createElement('a');
+                stickyUrgences.className = 'sticky-urgences';
+                stickyUrgences.href = ADRESSE_URGENCES;
+                stickyUrgences.textContent = 'Urgences 24h/24';
+                stickyRdv.insertBefore(stickyUrgences, lienRdv);
+            }
+        }
+        blocsFerme.forEach(function (bloc) { bloc.hidden = !ferme; });
+        if (stickyUrgences) { stickyUrgences.hidden = !ferme; }
+        Array.prototype.forEach.call(document.querySelectorAll('[data-si-ferme]'), function (el) { el.hidden = !ferme; });
+        /* Le focus ne reste pas sur un lien que la bascule vient de masquer */
+        var actif = document.activeElement;
+        if (actif && actif !== body && actif.getClientRects && !actif.getClientRects().length && typeof actif.blur === 'function') { actif.blur(); }
+        /* L’état ne change qu’à l’heure juste (9 h, 18 h, 20 h, minuit) : on y revient à la seconde près, sans attendre les 5 minutes */
+        window.clearTimeout(prochaineHeure);
+        if (etat) { prochaineHeure = window.setTimeout(appliquerHoraires, ((59 - etat.minute) * 60 + (60 - etat.seconde)) * 1000 + 500); }
+    };
+    appliquerHoraires();
+    window.setInterval(appliquerHoraires, 300000);
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) { appliquerHoraires(); } });
 
     /* ---------- TECH69W-2026-10-27 : frise du parcours opératoire, « Imprimer ce parcours » (CLAUDE.md §6, piste 4) ----------
        Le bouton reste masqué sans JavaScript. Au clic, html.imprimer-frise limite l’impression à la frise (main.css),
