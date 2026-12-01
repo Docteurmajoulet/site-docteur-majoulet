@@ -1251,6 +1251,18 @@ def check(root):
             if not _faq or _v.start() < _faq.start(): E(f'{_n} : section repliée #{_v.group(1)} avant la FAQ (le second étage vient après) — TECH69AS')
     if 'GABARIT-FICHES-2026-11-22 (TECH69AS)' not in css_txt: E('main.css : bloc TECH69AS (gabarit des fiches) absent — TECH69AS')
     if exists('nav.js') and "querySelectorAll('.volet')" not in open(os.path.join(root, 'nav.js'), encoding='utf-8').read(): E('nav.js : volets TECH69AS absents — TECH69AS')
+    # ---- TECH69AU-2026-12-01 : page « Chirurgien de la rétine à Paris » (priorité donnée à Paris par le Dr Majoulet, 01/12).
+    # Ses réponses du 01/12 : à la Clinique Jouvenet il opère et ne consulte pas ; aux Quinze-Vingts, un patient peut prendre
+    # rendez-vous avec lui ; le cabinet est à Boulogne (métro Marcel Sembat et Boulogne-Jean Jaurès). La page ne doit jamais
+    # laisser croire que le cabinet est dans Paris, ni qu'il consulte à la clinique.
+    _paris = pages.get('chirurgien-retine-paris.html')
+    if _paris:
+        for _phrase in ('Il n’y a pas de consultation à la clinique.', 'Il ne consulte pas à la Clinique Jouvenet.',
+                        'à Boulogne-Billancourt, commune voisine du 16<sup>e</sup> arrondissement'):
+            if _phrase not in _paris.txt: E(f'chirurgien-retine-paris.html : phrase validée absente (« {_phrase} ») — TECH69AU')
+    for name, pg in pages.items():
+        if re.search(r'consult\w*\s+(?:aussi\s+)?à la (?:<strong>)?Clinique Jouvenet', re.sub(r'ne consulte pas à la Clinique Jouvenet', '', pg.txt)):
+            E(f'{name} : la page dit qu’il consulte à la Clinique Jouvenet (il y opère, il n’y consulte pas) — TECH69AU')
     # ---- cohérence des versions
     if len(css_versions) != 1: E(f'main.css référencé avec {len(css_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in css_versions.items()))
     if len(js_versions) != 1: E(f'nav.js référencé avec {len(js_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in js_versions.items()))
