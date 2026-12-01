@@ -1443,6 +1443,58 @@ try {
     } catch (e) { failures.push(`secheresse-oculaire @390 — tableau des paliers : ${String(e).slice(0, 160)} (TECH67BW)`); }
     await page.close(); await ctx.close();
   }
+  // TECH69AR-2026-11-22 — tableaux des fiches empilés à 390 px : plus de défilement de côté, la 2e cellule de chaque ligne
+  // affiche le nom de sa colonne (« Qui : »), la première non ; à 1 366 px, le tableau reste un tableau.
+  for (const w of [390, 1366]) {
+    const ctx = await browser.newContext({ viewport: { width: w, height: 844 }, deviceScaleFactor: 1, locale: 'fr-FR' });
+    await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
+    const page = await ctx.newPage();
+    try {
+      await page.goto(urlFor('depistage-visuel-enfant', PORT), { waitUntil: 'domcontentloaded', timeout: 30000 }); loads++;
+      const r = await page.evaluate(() => {
+        const t = document.querySelector('table.empile'); if (!t) return null;
+        const tr = t.querySelector('tbody tr'); const [c1, c2] = tr.querySelectorAll('td');
+        const cadre = t.parentElement;
+        return { aff: getComputedStyle(t).display, avant1: getComputedStyle(c1, '::before').content, avant2: getComputedStyle(c2, '::before').content, deborde: cadre.scrollWidth - cadre.clientWidth };
+      });
+      if (!r) failures.push(`depistage-visuel-enfant @${w} — table.empile introuvable (TECH69AR)`);
+      else if (w === 390) {
+        if (r.aff !== 'block') failures.push(`depistage-visuel-enfant @390 — tableau non empilé (display ${r.aff}) (TECH69AR)`);
+        if (r.avant1 !== 'none') failures.push(`depistage-visuel-enfant @390 — libellé devant la première cellule (${r.avant1}) (TECH69AR)`);
+        if (!/Qui/.test(r.avant2)) failures.push(`depistage-visuel-enfant @390 — libellé « Qui » absent devant la 2e cellule (${r.avant2}) (TECH69AR)`);
+        if (r.deborde > 1) failures.push(`depistage-visuel-enfant @390 — le tableau défile encore de côté (${r.deborde} px) (TECH69AR)`);
+      } else if (r.aff !== 'table') failures.push(`depistage-visuel-enfant @1366 — le tableau n’est plus un tableau (display ${r.aff}) (TECH69AR)`);
+    } catch (e) { failures.push(`depistage-visuel-enfant @${w} — tableau empilé : ${String(e).slice(0, 160)} (TECH69AR)`); }
+    await page.close(); await ctx.close();
+  }
+  // TECH69AS-2026-11-22 — gabarit des fiches (maquette sur /trou-maculaire) : les sections repliées du second étage sont fermées au chargement,
+  // s'ouvrent au clic, et l'ancre du sommaire qui vise l'un d'eux l'ouvre ; « Ma pratique » garde son fond sable voilé.
+  {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, locale: 'fr-FR' });
+    await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
+    const page = await ctx.newPage();
+    try {
+      await page.goto(urlFor('trou-maculaire', PORT), { waitUntil: 'domcontentloaded', timeout: 30000 }); loads++;
+      await page.waitForFunction(() => document.querySelector('.volet-bascule'));
+      const r = await page.evaluate(() => ({
+        volets: document.querySelectorAll('.volet').length,
+        fermes: Array.from(document.querySelectorAll('.volet-contenu')).filter(c => c.hidden && getComputedStyle(c).display === 'none').length,
+        fond: getComputedStyle(document.querySelector('.ma-pratique')).backgroundColor,
+        dt: Array.from(document.querySelectorAll('.enbref--reponses dt')).length,
+      }));
+      if (r.volets < 2 || r.fermes !== r.volets) failures.push(`trou-maculaire @390 — volets : ${r.fermes} fermés sur ${r.volets} (TECH69AS)`);
+      if (r.fond !== 'rgb(236, 230, 216)') failures.push(`trou-maculaire @390 — fond de « Ma pratique » ${r.fond} (TECH69AS)`);
+      if (r.dt !== 4) failures.push(`trou-maculaire @390 — « En bref » à ${r.dt} réponses (TECH69AS)`);
+      const b = page.locator('.volet-bascule').first(); await b.click();
+      const ouvert = await page.evaluate(() => { const b = document.querySelector('.volet-bascule'); const c = document.getElementById(b.getAttribute('aria-controls')); return b.getAttribute('aria-expanded') === 'true' && !c.hidden; });
+      if (!ouvert) failures.push('trou-maculaire @390 — le premier volet ne s’ouvre pas au clic (TECH69AS)');
+      await page.goto(urlFor('trou-maculaire', PORT) + '#pour-aller-plus-loin-donnees-scientifiques', { waitUntil: 'domcontentloaded' }); loads++;
+      await page.waitForFunction(() => document.querySelector('.volet-bascule'));
+      const ancre = await page.evaluate(() => { const v = document.getElementById('pour-aller-plus-loin-donnees-scientifiques').closest('.volet'); return !!v && !v.querySelector('.volet-contenu').hidden; });
+      if (!ancre) failures.push('trou-maculaire @390 — l’ancre de « Pour aller plus loin » n’ouvre pas son volet (TECH69AS)');
+    } catch (e) { failures.push(`trou-maculaire @390 — gabarit : ${String(e).slice(0, 160)} (TECH69AS)`); }
+    await page.close(); await ctx.close();
+  }
   // TECH67BZ-2026-09-21 — bloc « rendez-vous » des fiches : à 390 et 320 px (tactile), chaque lien du bloc (bouton, liens pratiques, numéro)
   // offre au moins 44 px de hauteur réellement cliquable (elementFromPoint : un voisin qui recouvre la zone la réduit) et les liens
   // pratiques sont suivis du numéro ; aucun séparateur orphelin en début de ligne.

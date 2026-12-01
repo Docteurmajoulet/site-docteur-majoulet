@@ -152,7 +152,7 @@ class ToMarkdown(HTMLParser):
         lines = []
         for l in self.out:
             l = l.replace('\x00LI', '').replace('\x00BQ', '> ')
-            if l.startswith('\x00DT'): l = '**' + l[3:] + ' :**'
+            if l.startswith('\x00DT'): l = '**' + l[3:] + ('**' if l[3:].rstrip().endswith(('?', '!', ':')) else ' :**')  # pas de « ? : »
             l = re.sub(r'\*\*\s*\*\*', '', l)          # gras vide
             l = fix_strong(l)                            # TECH16AK-2026-09-14 : « ** texte**  » → « **texte** »
             l = re.sub(r' +([,.)])', r'\1', l) if not l.startswith('|') else l

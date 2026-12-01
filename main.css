@@ -8962,3 +8962,152 @@ body.cabinet-ferme .sticky-rdv .sticky-tel {
     margin: 0;
     padding: 14px 0 0;
 }
+
+/* FINITIONS-FICHES-2026-11-22 (TECH69AR) — relecture design du 16/11 (constats 6, 8, 11, 15), sans changer un mot.
+   1. Tableaux des fiches empilés sur téléphone (table.empile, comme les paliers de /secheresse-oculaire) : une fiche par ligne,
+      la première cellule en intitulé, les suivantes précédées du nom de leur colonne (data-label) ; plus de défilement de côté.
+   2. Chiffres clés : sur téléphone, une ligne par chiffre (le nombre à gauche, la légende à droite, un filet entre deux) ;
+      légende à 1 rem (12,8 px auparavant, le texte le moins lisible de la page).
+   3. Encadrés : le dernier paragraphe ne garde pas sa marge (23 px en haut, 37 px en bas auparavant).
+   4. Bloc auteur : plus de bande vide au-dessus du titre ; la ligne des sources et des dates en romain, à 0,9 rem.
+   5. /glaucome : l’encadré « Expertise » sans dégradé (la charte les exclut).
+   6. /pathologies : intitulés de groupe (« Chirurgie de la rétine »…) plus grands que les fiches qu’ils annoncent.
+   7. FAQ en volets alignée sur le texte. */
+@media (max-width: 43.75em) {
+    article.pathology-content table.empile { min-width: 0; }
+    article.pathology-content table.empile thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+    article.pathology-content table.empile,
+    article.pathology-content table.empile tbody,
+    article.pathology-content table.empile tr,
+    article.pathology-content table.empile td { display: block; }
+    article.pathology-content table.empile tr { padding: 6px 0 12px; border-bottom: 1px solid var(--border); }
+    article.pathology-content table.empile tr:first-child { border-top: 1px solid var(--border); }
+    article.pathology-content table.empile td { border-bottom: 0; padding: 4px 0; font-size: 1rem; line-height: 1.6; }
+    article.pathology-content table.empile td:first-child { padding-top: 10px; font-weight: 700; color: var(--prusse); }
+    article.pathology-content table.empile td[data-label]::before {
+        content: attr(data-label) "\00a0: ";
+        font-weight: 600;
+        color: var(--prusse);
+    }
+}
+@media (max-width: 37.5em) {
+    article.pathology-content .key-facts { display: block; margin: 24px 0; border-top: 1px solid var(--border); }
+    article.pathology-content .key-fact {
+        display: flex;
+        align-items: baseline;
+        gap: 16px;
+        padding: 12px 0;
+        background: none;
+        border: 0;
+        border-bottom: 1px solid var(--border);
+        border-radius: 0;
+        box-shadow: none;
+    }
+    article.pathology-content .key-fact-number { flex: none; width: 6.5rem; margin: 0; font-size: 1.2rem; }
+}
+article.pathology-content .key-fact-label { font-size: 1rem; line-height: 1.5; }
+article.pathology-content .forme-box > :last-child { margin-bottom: 0; }
+article.pathology-content .eeat-block h3 { margin-top: 0; }
+article.pathology-content .eeat-block .meta { font-size: 0.9rem; font-style: normal; }
+body.page-glaucome .expert-highlight { background: var(--blanc-naturel); }
+body.page-pathologies .hub-sub { font-size: 1.1rem; }
+/* 7. FAQ en volets : plus de retrait hérité de l’ancien cadre ; questions et réponses au bord de la colonne de texte
+   (18 px de retrait sur téléphone, 22 px sur ordinateur auparavant). Sans JavaScript, la FAQ garde son cadre et sa marge. */
+article.pathology-content .qr-block.qr-volet { padding-inline: 0; }
+
+/* GABARIT-FICHES-2026-11-22 (TECH69AS) — maquette du gabarit des fiches sur /dmla et /trou-maculaire (relecture design du 16/11,
+   propositions A, B et C), à valider par le Dr Majoulet. Aucun texte retiré : on déplace, on regroupe, on replie.
+   A. « En bref » à quatre réponses (dl), sans cadre : trois questions propres à la maladie, puis « Ce que je fais ».
+   B. « Ma pratique » : un seul objet, reconnaissable sans le logo, limité aux règles validées (§3). Fond sable voilé
+      (--sable-voile) bord à bord sur téléphone, en débord de la colonne (812 px) sur ordinateur, texte en ardoise (10,4:1) ;
+      ni cuivre (rendez-vous), ni ambre (urgence). En contraste élevé, un filet remplace le fond.
+   C. Second étage après la FAQ : les sections « Approche du Dr Majoulet » et « Pour aller plus loin » repliées telles quelles,
+      leur h2 devenu le bouton du volet (nav.js TECH69AS) ; sans JavaScript et à l'impression, tout reste ouvert. */
+:root { --sable-voile: #ece6d8; }
+article.pathology-content .enbref--reponses { margin: 28px 0 32px; padding: 16px 0 4px; background: none; border: 0; border-top: 2px solid var(--prusse); border-bottom: 1px solid var(--border); border-radius: 0; }
+article.pathology-content .enbref--reponses h2.h-sub { margin: 0 0 4px; font-size: 1.25rem; }
+article.pathology-content .enbref--reponses dl { margin: 0; }
+article.pathology-content .enbref--reponses dl > div { padding: 12px 0 14px; border-top: 1px solid var(--border); }
+article.pathology-content .enbref--reponses dl > div:first-child { border-top: 0; }
+article.pathology-content .enbref--reponses dt { margin: 0; font-size: 1rem; font-weight: 700; line-height: 1.5; color: var(--prusse); }
+article.pathology-content .enbref--reponses dd { margin: 4px 0 0; font-size: 1rem; line-height: 1.6; color: var(--text); }
+@media (min-width: 48em) {
+    article.pathology-content .enbref--reponses dl > div { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); column-gap: 20px; }
+    article.pathology-content .enbref--reponses dd { margin: 0; }
+}
+
+article.pathology-content .ma-pratique {
+    margin: 32px -16px;
+    padding: 26px 16px 22px;
+    background: var(--sable-voile);
+    color: var(--prusse);
+}
+article.pathology-content .ma-pratique-titre {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    font-size: clamp(1.25rem, 1.15rem + 0.4vw, 1.4rem);
+    line-height: 1.25;
+    color: var(--prusse);
+}
+article.pathology-content .ma-pratique-trait { flex: none; width: 44px; height: 14px; color: var(--prusse); }
+article.pathology-content .ma-pratique-auteur { margin: 6px 0 16px; font-size: 0.9rem; color: var(--prusse); }
+article.pathology-content .ma-pratique :is(p, li, strong, a) { color: var(--prusse); }
+article.pathology-content .ma-pratique ul { margin: 0; }
+article.pathology-content .ma-pratique li { font-size: 1.05rem; line-height: 1.65; }
+@media (forced-colors: active) { article.pathology-content .ma-pratique { border: 1px solid CanvasText; } }
+@media (min-width: 37.5em) {
+    article.pathology-content .ma-pratique { margin-inline: 0; padding: 28px 30px 24px; border-radius: var(--radius); }
+}
+@media (min-width: 60em) {
+    :where(body.v1) article.pathology-content .ma-pratique { margin-inline: calc((100% - 812px) / 2); padding: 32px 40px 26px; }
+}
+
+article.pathology-content .volet { border-bottom: 1px solid var(--border); }
+article.pathology-content .volet:not(.volet + .volet) { margin-top: 48px; border-top: 1px solid var(--border); }
+article.pathology-content .volet > h2.volet-titre { margin: 0; padding: 12px 0; font-size: 1.25rem; }
+article.pathology-content .volet > h2.volet-titre::after { content: none; }
+article.pathology-content .volet > .volet-titre { margin: 0; padding: 12px 0; font-size: 1.15rem; line-height: 1.4; color: var(--prusse); }
+article.pathology-content .volet > .volet-titre:has(.volet-bascule) { padding: 0; }
+article.pathology-content .volet-titre .volet-bascule {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    width: 100%;
+    min-height: 44px;
+    padding: 12px 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    line-height: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+article.pathology-content .volet-titre .volet-bascule::after {
+    content: "+";
+    content: "+" / "";
+    flex: none;
+    width: 30px;
+    height: 30px;
+    border: 1px solid var(--bleu-gris);
+    border-radius: 50%;
+    font-size: 1.15rem;
+    font-weight: 500;
+    line-height: 28px;
+    text-align: center;
+    color: var(--prusse);
+}
+article.pathology-content .volet-titre .volet-bascule[aria-expanded="true"]::after { content: "−"; content: "−" / ""; }
+article.pathology-content .volet-titre .volet-bascule:focus-visible { outline: 3px solid var(--prusse); outline-offset: 3px; border-radius: 4px; }
+article.pathology-content .volet-contenu { padding-bottom: 18px; }
+@media (hover: hover) {
+    article.pathology-content .volet-titre .volet-bascule:hover::after { background: var(--prusse); color: var(--blanc); border-color: var(--prusse); }
+}
+@media print {
+    .volet-contenu[hidden] { display: block !important; }
+    article.pathology-content .volet-titre .volet-bascule::after { display: none; }
+    article.pathology-content .ma-pratique { margin-inline: 0; background: none; border: 1px solid #999; }
+}
