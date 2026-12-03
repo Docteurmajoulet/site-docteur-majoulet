@@ -2302,6 +2302,8 @@ La membrane, également appelée *pucker maculaire* ou *cellophane maculaire*, e
 
 **Membrane épirétinienne.** Une fine pellicule s’est formée à la surface de la rétine ; en se contractant, elle la plisse.
 
+**Coupe OCT d’une membrane épirétinienne.** Le creux normal du centre de la macula a disparu : la membrane, fine ligne claire à la surface, plisse et épaissit la rétine. Au-dessus, le vitré se décolle.
+
 #### Les causes d’une membrane épirétinienne
 
 ##### Forme idiopathique — la plus fréquente
@@ -2488,7 +2490,7 @@ Références indicatives pour le lecteur averti ; elles ne se substituent pas à
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne et la traction vitréomaculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 1er décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne et la traction vitréomaculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 3 décembre 2026.
 
 **Un avis sur une intervention de la rétine**
 
@@ -2570,6 +2572,8 @@ Le diagnostic repose essentiellement sur deux examens :
 - **OCT maculaire** : examen de référence. En quelques secondes, il confirme la perte de substance rétinienne fovéolaire, mesure précisément le diamètre du trou, analyse l’état du vitré et recherche une éventuelle membrane épirétinienne associée.
 
 L’OCT permet également de différencier un **trou maculaire de pleine épaisseur** (qui nécessite une chirurgie) d’un **pseudo-trou** ou d’un **trou lamellaire** (dont la prise en charge est différente).
+
+**Coupe OCT d’un trou maculaire.** Au centre, la rétine est ouverte sur toute son épaisseur ; ses bords sont épaissis par de petites poches de liquide. Au-dessus, la fine ligne est le vitré, qui tire encore sur la macula.
 
 #### Traitement chirurgical : vitrectomie + pelage MLI + gaz
 
@@ -2762,7 +2766,7 @@ Références indicatives pour le lecteur averti ; elles ne se substituent pas à
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021). Trou lamellaire et pseudo-trou : [définition de consensus à l’OCT (2020)](https://doi.org/10.1136/bjophthalmol-2019-315432). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 1er décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021). Trou lamellaire et pseudo-trou : [définition de consensus à l’OCT (2020)](https://doi.org/10.1136/bjophthalmol-2019-315432). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 3 décembre 2026.
 
 **Un avis sur une intervention de la rétine**
 
@@ -3279,6 +3283,10 @@ Le vitré adhère normalement à la rétine à plusieurs endroits : autour du ne
 
 **Décollement postérieur du vitré.** Avec l’âge, le gel vitréen se décolle de la surface de la rétine. Là où une adhérence est anormalement forte, il tire sur la rétine.
 
+**Fond d’œil au cours d’un décollement postérieur du vitré.** À gauche du nerf optique, l’ombre floue est celle d’un corps flottant, l’anneau de Weiss, en suspension dans le vitré.
+
+**Coupe OCT après un décollement postérieur du vitré.** La rétine est normale ; au-dessus, la fine ligne est la face arrière du vitré, qui s’en est détachée.
+
 **Signes d’alerte — consultez en urgence :**
 
 - **Multiplication brutale** des corps flottants.
@@ -3362,7 +3370,7 @@ Oui, la myopie (surtout à partir de 6 dioptries) est un facteur de risque de d�
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 21 novembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 3 décembre 2026.
 
 ### Baisse brutale de la vision
 
@@ -4699,6 +4707,8 @@ Le patient décrit une baisse brutale, indolore et souvent complète de la visio
 - **AVC occipital** : hémianopsie bilatérale homonyme (atteinte du cortex visuel).
 - **Décollement de rétine étendu**.
 
+**Fond d’œil d’une occlusion d’une artère de la rétine, associée à une occlusion veineuse.** La plage blanchâtre, entre le nerf optique et le centre de la macula, est la rétine privée de sang. Au bord du nerf optique, l’hémorragie en flammèche et, autour, les petits points hémorragiques viennent de l’occlusion veineuse.
+
 #### Prise en charge en urgence
 
 ##### Gestes de première intention (< 6 h)
@@ -4757,7 +4767,7 @@ C’est une petite artère qu’environ une personne sur trois possède. Elle ir
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé en tenant compte des [recommandations de l’American Academy of Ophthalmology sur les occlusions artérielles de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.024) et de la [déclaration scientifique de l’American Heart Association sur l’OACR (2021)](https://doi.org/10.1161/STR.0000000000000366). Tache rouge cerise et artère cilio-rétinienne : [revue de l’occlusion de l’artère centrale de la rétine (2018)](https://doi.org/10.4103/ijo.IJO_1446_18) ; [revue de la tache rouge cerise (2025)](https://doi.org/10.4103/ojo.ojo_373_24) ; [fréquence de l’artère cilio-rétinienne (2021)](https://doi.org/10.1111/aos.14592) ; [devenir visuel après une occlusion de l’artère centrale (2005)](https://doi.org/10.1016/j.ajo.2005.03.038). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 1er décembre 2026.
+Rédigé en tenant compte des [recommandations de l’American Academy of Ophthalmology sur les occlusions artérielles de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.024) et de la [déclaration scientifique de l’American Heart Association sur l’OACR (2021)](https://doi.org/10.1161/STR.0000000000000366). Tache rouge cerise et artère cilio-rétinienne : [revue de l’occlusion de l’artère centrale de la rétine (2018)](https://doi.org/10.4103/ijo.IJO_1446_18) ; [revue de la tache rouge cerise (2025)](https://doi.org/10.4103/ojo.ojo_373_24) ; [fréquence de l’artère cilio-rétinienne (2021)](https://doi.org/10.1111/aos.14592) ; [devenir visuel après une occlusion de l’artère centrale (2005)](https://doi.org/10.1016/j.ajo.2005.03.038). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 3 décembre 2026.
 
 ### Œdème maculaire cystoïde (OMC)
 
