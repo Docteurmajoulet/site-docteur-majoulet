@@ -4914,19 +4914,15 @@ Plusieurs mesures permettent de réduire le risque d’Irvine-Gass :
 
 Le pronostic du syndrome d’Irvine-Gass est **globalement favorable** : la majorité des patients récupèrent une acuité visuelle proche de la normale sous traitement bien conduit. Les formes **chroniques (au-delà de 4 mois) non traitées** peuvent laisser des altérations structurelles des photorécepteurs (atrophie maculaire) avec déficit visuel résiduel. D’où l’importance d’un **diagnostic précoce** par OCT devant toute baisse visuelle post-chirurgicale.
 
-##### Un cas, en images : un syndrome d’Irvine-Gass qui récidive
+##### Un cas, en images : un syndrome d’Irvine-Gass
 
-Une patiente d’une soixantaine d’années est opérée de la cataracte des deux yeux. À droite, des restes du cristallin doivent être retirés par vitrectomie une semaine plus tard, puis une poussée d’uvéite (inflammation de l’intérieur de l’œil) survient. Un mois après la cataracte, la vision de cet œil tombe à 3/10 : l’OCT montre un œdème maculaire cystoïde. Sous collyres anti-inflammatoires (un corticoïde et un anti-inflammatoire non stéroïdien) et acétazolamide par la bouche, l’œdème a presque disparu trois semaines plus tard (7/10), puis l’acuité remonte à 10/10. Deux semaines après, l’œdème récidive (3/10). Il régresse de nouveau sous traitement : début décembre, l’acuité est remontée à 7/10.
+Un mois après une opération de la cataracte, une patiente d’une soixantaine d’années voit la vision de son œil droit baisser : 3/10. L’OCT montre un œdème maculaire cystoïde. Sous collyres anti-inflammatoires (un corticoïde et un anti-inflammatoire non stéroïdien) et acétazolamide par la bouche, l’œdème régresse : deux mois plus tard, il a disparu et l’acuité est remontée à 10/10.
 
 **Un mois après la cataracte.** De grosses poches de liquide soulèvent le centre de la macula : 3/10.
 
-**Après trois semaines de traitement.** Le creux central est revenu ; il reste quelques petites poches : 7/10.
+**Deux mois plus tard.** Le liquide a disparu ; la macula a retrouvé son creux central : 10/10.
 
-**La récidive.** Deux semaines après le retour à 10/10, l’œdème réapparaît, plus marqué : 3/10.
-
-**Début décembre.** L’œdème a de nouveau régressé : 7/10.
-
-*Chaque œil est différent : un œdème d’Irvine-Gass peut récidiver, surtout après une chirurgie compliquée ou une inflammation de l’œil. Le contrôle par OCT reste indispensable.*
+*Chaque œil est différent : certains œdèmes régressent en quelques semaines, d’autres récidivent ou demandent un traitement plus long. Le contrôle par OCT reste indispensable.*
 
 #### Questions fréquentes des patients
 
