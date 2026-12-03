@@ -1017,6 +1017,7 @@ Inflammations de la choroïde et de la rétine, infectieuses (toxoplasmose, herp
 - [Occlusion de l’artère centrale (OACR)](https://docteurmajoulet.com/occlusion-artere-centrale-retine)
 - [Œdème maculaire cystoïde](https://docteurmajoulet.com/oedeme-maculaire-cystoide)
 - [Néovaisseaux du myope fort](https://docteurmajoulet.com/neovaisseaux-choroidiens-myope-fort)
+- [Rupture de la membrane de Bruch](https://docteurmajoulet.com/rupture-membrane-bruch)
 - [Rétinite pigmentaire](https://docteurmajoulet.com/retinite-pigmentaire)
 - [Suivi diabète et hypertension](https://docteurmajoulet.com/suivi-diabete-hta)
 
@@ -1046,7 +1047,7 @@ Inflammations de la choroïde et de la rétine, infectieuses (toxoplasmose, herp
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 24 août 2026 · Dernière mise à jour : 29 octobre 2026.
+Dernière révision : 24 août 2026 · Dernière mise à jour : 3 décembre 2026.
 
 #### Une question sur votre vision ?
 
@@ -2051,6 +2052,14 @@ La vitrectomie mini-invasive moderne est une chirurgie sûre, mais comme toute c
 - **Anomalies réfractives** après huile de silicone (rare).
 - **Œdème maculaire** post-opératoire.
 
+##### Un cas particulier : la cataracte de dessiccation
+
+Dans un œil qui a gardé son cristallin, une opacité particulière peut apparaître dès les premiers jours après une vitrectomie avec échange liquide-air ou injection de gaz : au contact de l’air ou du gaz, la face arrière du cristallin se **déshydrate**. On voit alors, à la lampe à fente, de fines opacités **en plumes ou en feuilles de fougère** sous la capsule postérieure. La vision, déjà brouillée par la bulle, peut l’être un peu plus.
+
+Le plus souvent, ces opacités **régressent** à mesure que le gaz se résorbe et que le cristallin se réhydrate : aucun traitement n’est nécessaire. Avec les gaz de longue durée, elles peuvent persister. Les données reposent sur de petites séries. Il ne faut pas la confondre avec la **cataracte nucléaire**, qui progresse dans les mois qui suivent une vitrectomie et finit souvent par être opérée (voir ci-dessus).
+
+**Cataracte de dessiccation.** En rétro-illumination, la face arrière du cristallin est parcourue de fines opacités en plumes et en gouttelettes, après une vitrectomie avec gaz pour un [décollement de rétine](https://docteurmajoulet.com/decollement-retine#un-cas-en-images).
+
 #### Questions fréquentes
 
 ##### Combien de temps dure une vitrectomie ?
@@ -2107,6 +2116,7 @@ La vitrectomie a connu deux évolutions majeures depuis les années 2000 : le pa
 
 - **Pelage MLI dans le trou maculaire** : le pelage de la MLI colorée (au bleu brillant) améliore significativement le taux de fermeture anatomique, qui dépasse aujourd’hui **90 %** en un seul temps opératoire (méta-analyse Spiteri Cornish et al., *Cochrane Database Syst Rev*, 2013).
 - **Cataracte post-vitrectomie** : chez le patient phaque de plus de 50 ans, la cataracte nucléaire progresse dans 98 % des yeux à 1 an et 100 % à 2 ans dans l’essai Vitrectomy for Macular Hole Study (Cheng et al., *Am J Ophthalmol*, 2001 ; Thompson, *Am J Ophthalmol*, 2004), ce qui motive la proposition fréquente d’une chirurgie combinée phaco-vitrectomie.
+- **Cataracte de dessiccation** : opacités en plumes de la face postérieure du cristallin, apparues dans les 24 heures après une vitrectomie avec gaz et le plus souvent régressives, mais parfois durables avec les gaz de longue durée ([Bouayad et Oubaaz, *Pan Afr Med J*, 2018](https://doi.org/10.11604/pamj.2018.31.68.16235) ; [Petermeier et al., *Klin Monbl Augenheilkd*, 2010](https://doi.org/10.1055/s-0029-1245271)). Données limitées : petites séries.
 - **Endophtalmie** : une revue systématique de 21 études (148 643 vitrectomies) retrouve une fréquence de l’ordre de **3 pour 10 000** en 20G et pas de sur-risque avec les micro-incisions 23-25G lorsque les incisions sont obliques, donc auto-étanches (Govetto et al., *Ophthalmology*, 2013).
 - **Positionnement post-opératoire** dans le trou maculaire : la posture face vers le bas n’influence pas la fermeture des trous < 400 µm (essai randomisé de Guillaubey et al., *Am J Ophthalmol*, 2008) ; pour les grands trous (≥ 400 µm), l’essai PIMS (Pasu et al., *JAMA Ophthalmol*, 2020) retrouve une fermeture comparable mais une meilleure acuité à 3 mois avec le face-vers-le-bas, et les méta-analyses d’essais randomisés (Hu et al., *Acta Ophthalmol*, 2016 ; Ye et al., *BMC Ophthalmol*, 2019) concluent de même. La durée prescrite reste adaptée à la taille du trou et au tamponnement retenu.
 
@@ -2116,7 +2126,7 @@ Les références ci-dessus sont citées à titre indicatif pour le lecteur avert
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Indications maculaires : [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021) ; [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 1er décembre 2026.
+Indications maculaires : [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021) ; [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 3 décembre 2026.
 
 **Un avis sur une intervention de la rétine**
 
@@ -2243,6 +2253,16 @@ Le **pronostic anatomique** (remise à plat de la rétine) est d’environ 95 % 
 
 Si un gaz est utilisé, la vision reste floue tant que la bulle n’est pas résorbée (1 à 8 semaines selon le type). Tant qu’une bulle de gaz est présente dans l’œil, les voyages en avion et en altitude sont contre-indiqués. Signalez sa présence à tout soignant avant une anesthésie ou un traitement de la douleur : le protoxyde d’azote (N₂O) est contre-indiqué. Les délais de résorption sont indicatifs ; les consignes de votre chirurgien priment pour organiser votre retour.
 
+##### Un cas, en images : un décollement opéré avec du gaz
+
+Un décollement de rétine est découvert alors que le liquide commence à gagner la macula. L’opération, une vitrectomie avec injection de gaz, est faite rapidement. Après l’opération, la bulle occupe le haut de l’œil ; en dessous, la rétine est recollée. Dans cet œil qui a gardé son cristallin, le gaz a aussi laissé une opacité passagère du cristallin, une [cataracte de dessiccation](https://docteurmajoulet.com/vitrectomie#cataracte-de-dessiccation).
+
+**Avant l’opération.** Une fine lame de liquide (bande noire sous la rétine) commence à décoller la macula.
+
+**Après l’opération.** La bulle de gaz (zone sombre en haut, limitée par son niveau) appuie sur la rétine ; en dessous, la rétine est à plat.
+
+*Chaque œil est différent : la récupération dépend surtout de l’atteinte de la macula et de la durée du décollement. La bulle se résorbe en quelques semaines ; le suivi reste indispensable.*
+
 #### Questions fréquentes
 
 ##### Dois-je consulter en urgence si je vois des mouches volantes et des éclairs ?
@@ -2280,7 +2300,7 @@ La reprise de la conduite est rediscutée lors de la **consultation de contrôle
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Signes d’alerte et prévention des déchirures : [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 24 août 2026 · Dernière mise à jour : 1er décembre 2026.
+Signes d’alerte et prévention des déchirures : [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 24 août 2026 · Dernière mise à jour : 3 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -4894,6 +4914,16 @@ Plusieurs mesures permettent de réduire le risque d’Irvine-Gass :
 
 Le pronostic du syndrome d’Irvine-Gass est **globalement favorable** : la majorité des patients récupèrent une acuité visuelle proche de la normale sous traitement bien conduit. Les formes **chroniques (au-delà de 4 mois) non traitées** peuvent laisser des altérations structurelles des photorécepteurs (atrophie maculaire) avec déficit visuel résiduel. D’où l’importance d’un **diagnostic précoce** par OCT devant toute baisse visuelle post-chirurgicale.
 
+##### Un cas, en images : un syndrome d’Irvine-Gass
+
+Une patiente d’une soixantaine d’années est opérée de la cataracte de l’œil gauche, sans complication. Environ deux mois plus tard, sa vision de cet œil devient floue : l’acuité est à 5/10 et l’OCT montre un œdème maculaire cystoïde. Elle reçoit des collyres anti-inflammatoires (un corticoïde et un anti-inflammatoire non stéroïdien), avec une semaine d’acétazolamide par la bouche. Un mois plus tard, l’œdème a disparu et l’acuité est remontée à 10/10.
+
+**Avant le traitement.** Le centre de la macula est bombé, creusé de poches de liquide ; dessous, une petite poche soulève la rétine.
+
+**Un mois après.** Le liquide a disparu ; la macula a retrouvé son creux central.
+
+*Chaque œil est différent : certains œdèmes régressent en quelques semaines, d’autres demandent un traitement plus long ou une seconde ligne. Le contrôle par OCT reste indispensable.*
+
 #### Questions fréquentes des patients
 
 ##### Quelles sont les causes d’un œdème maculaire cystoïde ?
@@ -5081,7 +5111,7 @@ La **myopie forte** est définie par une myopie **d’au moins 6 dioptries** ou 
 
 #### Comprendre la myopie forte
 
-Dans la myopie, le globe oculaire est **trop long** : l’image nette se forme en avant de la rétine. Plus la myopie est forte, plus le globe est allongé et plus la rétine, la choroïde et la sclère sont étirées et amincies. Dans la myopie forte, des altérations structurelles se développent progressivement : **staphylome postérieur**, atrophie choriorétinienne, craquelures (« lacquer cracks »), qui fragilisent la rétine et ouvrent la voie à des complications.
+Dans la myopie, le globe oculaire est **trop long** : l’image nette se forme en avant de la rétine. Plus la myopie est forte, plus le globe est allongé et plus la rétine, la choroïde et la sclère sont étirées et amincies. Dans la myopie forte, des altérations structurelles se développent progressivement : **staphylome postérieur**, atrophie choriorétinienne, craquelures (« lacquer cracks », des [ruptures de la membrane de Bruch](https://docteurmajoulet.com/rupture-membrane-bruch)), qui fragilisent la rétine et ouvrent la voie à des complications.
 
 Dans la myopie, le globe oculaire est trop long : l’image nette se forme en avant de la rétine. Plus la myopie est forte, plus le globe est allongé et plus la rétine, la choroïde et la sclère sont étirées et amincies.
 
@@ -5202,7 +5232,7 @@ Les **néovaisseaux choroïdiens du myope fort** (*myopic choroidal neovasculari
 
 #### Qu’est-ce que la myopie forte ?
 
-La myopie est dite **forte** lorsqu’elle atteint **au moins 6 dioptries**, ou que la **longueur axiale** de l’œil atteint **26 mm**. On parle de **myopie pathologique** quand des lésions apparaissent au fond d’œil. L’allongement du globe étire mécaniquement la choroïde et la rétine, provoque un **staphylome postérieur** (déformation en cuvette du pôle postérieur), et fragilise la **membrane de Bruch**, fine couche qui sépare normalement la choroïde de l’épithélium pigmentaire. Des **ruptures linéaires** (« *lacquer cracks* ») apparaissent, par où des vaisseaux choroïdiens anormaux peuvent proliférer sous la rétine. Voir [Myopie forte](https://docteurmajoulet.com/myopie-forte) pour l’ensemble des complications rétiniennes associées.
+La myopie est dite **forte** lorsqu’elle atteint **au moins 6 dioptries**, ou que la **longueur axiale** de l’œil atteint **26 mm**. On parle de **myopie pathologique** quand des lésions apparaissent au fond d’œil. L’allongement du globe étire mécaniquement la choroïde et la rétine, provoque un **staphylome postérieur** (déformation en cuvette du pôle postérieur), et fragilise la **membrane de Bruch**, fine couche qui sépare normalement la choroïde de l’épithélium pigmentaire. Des **ruptures linéaires** (« *lacquer cracks* ») apparaissent, par où des vaisseaux choroïdiens anormaux peuvent proliférer sous la rétine. Voir [Myopie forte](https://docteurmajoulet.com/myopie-forte) pour l’ensemble des complications rétiniennes associées, et [Rupture de la membrane de Bruch](https://docteurmajoulet.com/rupture-membrane-bruch) pour ces ruptures et leurs autres causes.
 
 **Néovaisseau du myope fort.** L’allongement du globe étire la choroïde et la rétine et fragilise la membrane de Bruch ; par ses ruptures, un vaisseau choroïdien anormal prolifère sous la rétine.
 
@@ -5321,6 +5351,137 @@ Oui. Le risque de **bilatéralisation** existe (environ 30 % à 5-10 ans), surto
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
 Rédigé à partir du [consensus international sur les néovaisseaux choroïdiens du myope fort (2017)](https://doi.org/10.1016/j.ophtha.2017.04.028) et des [recommandations de la Fédération France Macula (2014)](https://doi.org/10.1016/j.jfo.2013.12.003). / RPPS : 10101500121 — Dernière révision : 22 avril 2026 · Dernière mise à jour : 3 décembre 2026.
+
+*Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
+
+### Rupture de la membrane de Bruch
+
+- URL : https://docteurmajoulet.com/rupture-membrane-bruch
+- Description : Rupture de la membrane de Bruch : causes (choc, myopie forte, stries angioïdes), OCT, risque de néovaisseaux et surveillance. Dr Majoulet, rétinologue à Boulogne.
+- Relu le : 2026-12-03
+
+Une fissure sous la rétine, souvent sans gravité en elle-même — le risque, ce sont les néovaisseaux
+
+La **membrane de Bruch** est une lame très fine située sous la rétine. Une **rupture** de cette membrane est une fissure, le plus souvent découverte au fond d’œil ou à l’**OCT**. Elle survient après un **choc sur l’œil**, dans la **myopie forte**, en cas de **stries angioïdes** ou, plus rarement, avec l’âge sans cause retrouvée. La fissure ne se referme pas, mais elle n’abîme pas forcément la vision. Son vrai risque est de laisser passer des **néovaisseaux choroïdiens**, qui se traitent par injections. D’où une surveillance simple, mais régulière.
+
+- **≈ 11 %** — Néovaisseaux après une rupture due à un choc
+- **≈ 30 %** — Néovaisseaux au cours du suivi, chez le myope fort qui a des ruptures
+- **24-48 h** — Pour consulter si les lignes se déforment
+
+#### Qu’est-ce que la membrane de Bruch ?
+
+C’est une lame de quelques millièmes de millimètre, tendue entre l’**épithélium pigmentaire** (la couche de cellules qui nourrit les photorécepteurs) et la **choroïde** (la couche de vaisseaux qui irrigue la rétine). Elle sert à la fois de support et de filtre : l’oxygène et les nutriments la traversent vers la rétine, les déchets de la rétine en sens inverse. Elle fait aussi **barrière** : les vaisseaux de la choroïde restent dessous.
+
+Avec l’âge, la membrane s’épaissit, se charge de dépôts et de calcium, et devient moins souple, plus cassante. Une **rupture** est une fissure de cette membrane, souvent accompagnée d’une atrophie de l’épithélium pigmentaire qui la recouvre.
+
+#### Pourquoi se rompt-elle ?
+
+##### Après un choc sur l’œil
+
+Un choc direct (ballon, balle, poing, bouchon de champagne…) peut fissurer la choroïde et la membrane de Bruch : c’est la **rupture choroïdienne**. Elle dessine typiquement un **croissant** autour du nerf optique et reste souvent cachée, au début, par une hémorragie. Dans une série de 111 yeux, des néovaisseaux sont apparus dans environ **11 %** des cas, plus souvent chez les patients âgés et quand la rupture passait par la macula.
+
+##### Dans la myopie forte
+
+L’allongement de l’œil étire la membrane de Bruch jusqu’à la rompre : ce sont les ***lacquer cracks***, fines lignes jaunâtres au fond d’œil. Une rupture récente peut saigner sous la rétine sans néovaisseau ; ce saignement se résorbe en quelques semaines, mais l’OCT doit vérifier qu’aucun néovaisseau n’en est la cause. Dans une série japonaise, environ **30 %** des yeux myopes forts qui avaient ces ruptures ont développé des néovaisseaux au cours du suivi. Voir [Myopie forte](https://docteurmajoulet.com/myopie-forte) et [Néovaisseaux du myope fort](https://docteurmajoulet.com/neovaisseaux-choroidiens-myope-fort).
+
+##### Les stries angioïdes
+
+Ce sont des ruptures en lignes brun-rouge qui rayonnent autour du nerf optique, sur une membrane de Bruch **calcifiée et cassante**. Elles touchent en général les deux yeux et révèlent souvent une maladie générale : le **pseudoxanthome élastique** (maladie génétique qui calcifie les fibres élastiques de la peau, des artères et de l’œil), la maladie de Paget osseuse, certaines anémies héréditaires (drépanocytose, thalassémie), plus rarement un syndrome d’Ehlers-Danlos. Leur complication majeure est l’apparition de néovaisseaux.
+
+##### Avec l’âge, sans cause retrouvée
+
+Chez la personne âgée, une petite rupture isolée peut être découverte à l’OCT, sans choc, sans myopie forte ni stries angioïdes. On l’explique par la fragilité de la membrane avec l’âge ; c’est une situation rencontrée en consultation, mais les **données publiées restent limitées**. La surveillance suit les mêmes règles.
+
+#### Symptômes
+
+Une rupture de la membrane de Bruch ne fait pas mal et, bien souvent, ne se sent pas. Quand elle passe par le centre de la macula, ou quand elle saigne, elle peut donner :
+
+- une **vision moins nette** d’un œil ;
+- des **lignes droites qui ondulent** (métamorphopsies) ;
+- une **petite tache sombre** au centre de la vision.
+
+Après un choc, la vision baisse d’abord à cause des autres lésions (hémorragie, œdème de la rétine) ; la rupture apparaît souvent quand elles se résorbent.
+
+**Consultation rapide.** Si vous avez une rupture de la membrane de Bruch, des lignes qui se déforment, une tache sombre ou un flou récent justifient une consultation ophtalmologique sous **24-48 h**, et une baisse brutale de la vision, le jour même. Un néovaisseau traité tôt a un meilleur pronostic.
+
+[Appeler le cabinet — 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
+
+#### Diagnostic
+
+Le diagnostic repose sur l’examen du fond d’œil et sur des clichés indolores, réalisés en quelques minutes :
+
+##### Fond d’œil après dilatation
+
+La rupture apparaît comme une **ligne** ou une **petite tache blanc-jaunâtre** : à travers la fissure, on devine les couches profondes de l’œil. Les stries angioïdes forment des lignes plus sombres, rayonnant autour du nerf optique.
+
+##### OCT maculaire
+
+Examen clé. Sur la coupe, la ligne profonde formée par l’épithélium pigmentaire et la membrane de Bruch est **interrompue**, et la lumière de l’appareil passe plus loin dans la choroïde. L’OCT vérifie surtout l’**absence de liquide** sous ou dans la rétine, signe d’un néovaisseau actif.
+
+##### Autofluorescence et infrarouge
+
+Ces clichés, pris sans injection, montrent l’étendue de la lésion. En autofluorescence, les zones où l’épithélium pigmentaire manque apparaissent **sombres**.
+
+##### OCT-angiographie ou angiographie
+
+Demandées au moindre doute sur un néovaisseau. L’**OCT-angiographie** montre les vaisseaux sans injection ; l’angiographie (à la fluorescéine ou au vert d’indocyanine) garde sa place dans certains cas, notamment pour voir les ruptures du myope fort.
+
+#### Le vrai risque : les néovaisseaux
+
+La fissure ouvre un passage. Des vaisseaux anormaux, nés de la choroïde, peuvent s’y glisser et pousser sous la rétine : ce sont des **néovaisseaux choroïdiens**. Ils laissent fuir du liquide et du sang et peuvent abîmer rapidement la vision centrale.
+
+Le risque dépend de la **cause** (environ 11 % après un choc, environ 30 % chez le myope fort qui a des ruptures, complication majeure des stries angioïdes) et de la **position** de la rupture : plus elle est proche du centre de la macula, plus l’enjeu visuel est grand. Les néovaisseaux peuvent apparaître à distance, parfois des années après la découverte de la rupture.
+
+#### Traitement et surveillance
+
+**Aucun traitement ne referme la membrane de Bruch.** Tant qu’il n’y a pas de néovaisseau, on ne traite pas : on surveille.
+
+- **À la maison** : une auto-surveillance régulière, un œil après l’autre, avec la [grille d’Amsler](https://docteurmajoulet.com/grille-amsler).
+- **Au cabinet** : un contrôle avec OCT, à un rythme fixé par l’ophtalmologiste : plus rapproché au début ou après un choc, puis espacé si tout reste stable.
+- **En cas de néovaisseau** : des [injections intravitréennes d’anti-VEGF](https://docteurmajoulet.com/injection-intravitreenne), le traitement de référence, à commencer sans tarder. Dans les stries angioïdes, c’est le traitement le plus efficace.
+- **Stries angioïdes** : un bilan général (peau, cœur et artères) avec le médecin traitant, et une protection des yeux pour les sports à risque de choc (avis d’expert : la membrane fragile peut se rompre sur un choc minime).
+
+##### Un cas, en images : une rupture de la membrane de Bruch chez une patiente âgée
+
+Une patiente de plus de 90 ans, suivie pour un glaucome, trouve la vision de son œil droit moins nette. Au fond d’œil, une petite lésion blanc-jaunâtre se détache au centre de la macula. L’OCT montre une rupture de la membrane de Bruch, avec un peu d’atrophie autour, mais ni liquide ni néovaisseau. Aucun traitement n’est nécessaire : une surveillance simple est décidée. Six mois plus tard, toujours aucun signe de néovaisseau ; l’acuité visuelle est stable.
+
+**Fond d’œil.** Au centre de la macula, une petite lésion blanc-jaunâtre, bien limitée ; le nerf optique est à droite.
+
+**OCT.** Sous le centre de la macula, la ligne profonde (épithélium pigmentaire et membrane de Bruch) se soulève puis s’interrompt ; la lumière passe dans la choroïde. Aucun liquide.
+
+**Infrarouge.** La lésion, irrégulière, se détache au centre de la macula.
+
+**Autofluorescence.** Zones sombres là où l’épithélium pigmentaire manque, points clairs autour : la lésion reste bien limitée.
+
+*Chaque œil est différent : une rupture de la membrane de Bruch peut rester stable des années ou se compliquer de néovaisseaux. La surveillance reste indispensable.*
+
+#### Questions fréquentes des patients
+
+##### Une rupture de la membrane de Bruch peut-elle se réparer ?
+
+**Non.** La membrane ne se referme pas et la fissure reste visible à l’examen. Ce n’est pas grave en soi : tant qu’aucun néovaisseau n’apparaît, la vision reste le plus souvent stable et aucun traitement n’est nécessaire.
+
+##### Faut-il un traitement ?
+
+Seulement si un **néovaisseau** apparaît : il est alors traité par injections intravitréennes d’anti-VEGF. Sans néovaisseau, la surveillance suffit.
+
+##### Quels signes doivent me faire consulter rapidement ?
+
+Des lignes droites qui se déforment, une tache sombre ou un flou récent de l’œil atteint : consultez sous **24-48 h**. Une baisse brutale de la vision justifie une consultation le jour même.
+
+##### J’ai des stries angioïdes : dois-je faire d’autres examens ?
+
+**Oui.** Les stries angioïdes révèlent souvent une maladie générale, le plus souvent un pseudoxanthome élastique. Un bilan (examen de la peau, du cœur et des artères, parfois analyse génétique) est organisé avec votre médecin traitant. Une protection des yeux est conseillée pour les sports à risque de choc.
+
+##### Mon autre œil est-il concerné ?
+
+Cela dépend de la cause. Après un choc, seul l’œil touché l’est. Dans la myopie forte et surtout dans les stries angioïdes, les deux yeux sont souvent atteints : la surveillance porte alors sur les deux.
+
+##### Auteur et révision médicale
+
+**Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
+
+Rédigé à partir de la [série de ruptures choroïdiennes traumatiques d’Ament et coll. (2006)](https://doi.org/10.1001/archopht.124.7.957), de l’[étude des *lacquer cracks* d’Ohno-Matsui et coll. (2003)](https://doi.org/10.1136/bjo.87.5.570), de la [classification internationale de la maculopathie myopique (META-PM, 2015)](https://pubmed.ncbi.nlm.nih.gov/25634530/), des revues sur les [stries angioïdes (2019)](https://doi.org/10.1097/IAE.0000000000002327) et leurs [néovaisseaux (2013)](https://doi.org/10.1097/IAE.0b013e3182914d2b), sur le [pseudoxanthome élastique (2017)](https://doi.org/10.1186/s13023-017-0639-8) et sur le [vieillissement de la membrane de Bruch (2010)](https://doi.org/10.1016/j.preteyeres.2009.08.003). / RPPS : 10101500121 — Dernière révision : 3 décembre 2026 · Dernière mise à jour : 3 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
