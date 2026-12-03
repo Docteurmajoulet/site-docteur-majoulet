@@ -2424,6 +2424,16 @@ Ces repères ne remplacent pas les consignes personnalisées remises à la sorti
 - **Récidive rare** (< 5 %) lorsque le pelage associe MER + MLI.
 - Complications rares : **déchirure rétinienne** peropératoire (environ 2 %, jusqu’à 3 % lorsque le vitré doit être décollé pendant l’intervention), **décollement de rétine** post-opératoire (< 1 %), **endophtalmie** (< 0,1 %).
 
+##### Un cas, en images : une membrane épirétinienne opérée
+
+Un patient d’environ 70 ans voit les lignes se déformer et sa vision baisser de l’œil droit : 5/10, et il ne lit plus que les caractères P5. L’OCT montre une membrane épaisse, qui plisse la rétine et y creuse de petites logettes. La membrane est retirée par vitrectomie, et la cataracte est opérée dans le même temps. Après l’opération, l’acuité est de 10/10 et il lit les petits caractères (P2) ; à l’OCT, le creux normal du centre de la macula est revenu. Un an plus tard, il n’a pas de plainte.
+
+**Avant l’opération.** La membrane épaissit et plisse la rétine.
+
+**Après l’opération.** La membrane est retirée : le creux du centre de la macula est revenu.
+
+*Chaque œil est différent : la récupération dépend notamment de l’ancienneté de la membrane et de l’état de la rétine avant l’opération. Ce cas ne garantit pas le même résultat.*
+
 #### Questions fréquentes des patients
 
 ##### Faut-il toujours opérer une membrane épirétinienne ?
@@ -5008,6 +5018,16 @@ Réservés aux formes compliquées d’une **néovascularisation choroïdienne**
 
 **Attention :** devant toute « CRSC » bilatérale, récurrente, atypique ou chez un patient âgé, il est essentiel de ne pas confondre avec une **DMLA exsudative débutante**, une **pachychoroïdopathie néovasculaire** (CNV de type 1) ou d’autres maculopathies : OCT, angiographie et OCT-A sont indispensables.
 
+##### Un cas, en images : une CRSC traitée par laser
+
+Un patient de 33 ans, déjà atteint un an plus tôt, voit de nouveau trouble et déformé de son œil droit depuis quelques semaines. L’OCT montre une poche de liquide sous la rétine, qui soulève la macula. Le liquide persiste malgré trois mois de collyres. L’angiographie localise le point de fuite, à distance du centre de la macula : un laser focal est fait sur ce point, en une séance. Un mois après, les déformations ont diminué et, à l’OCT, la rétine s’est remise à plat.
+
+**Avant le laser.** Une poche de liquide soulève la rétine sous la macula.
+
+**Après le laser.** Le liquide a disparu : la rétine s’est remise à plat.
+
+*Chaque œil est différent : le laser n’est possible que si le point de fuite est assez loin du centre de la macula ; d’autres traitements existent. Ce cas ne garantit pas le même résultat.*
+
 #### Pronostic
 
 - La grande majorité des **formes aiguës** se résorbent spontanément en quelques mois, avec récupération visuelle complète ou quasi-complète.
@@ -5041,7 +5061,7 @@ Oui, les récidives sont fréquentes (**30 à 50 % sur 10 ans**), particulièrem
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations d’un groupe international d’experts (2024)](https://doi.org/10.1016/j.preteyeres.2024.101236) et du [consensus international de l’Asia Pacific Vitreo-retina Society (2025)](https://doi.org/10.1016/j.apjo.2025.100252) sur la choriorétinopathie séreuse centrale. / Dernière révision : 20 avril 2026 · Dernière mise à jour : 27 octobre 2026.
+Rédigé à partir des [recommandations d’un groupe international d’experts (2024)](https://doi.org/10.1016/j.preteyeres.2024.101236) et du [consensus international de l’Asia Pacific Vitreo-retina Society (2025)](https://doi.org/10.1016/j.apjo.2025.100252) sur la choriorétinopathie séreuse centrale. / Dernière révision : 20 avril 2026 · Dernière mise à jour : 3 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -5064,6 +5084,8 @@ La **myopie forte** est définie par une myopie **d’au moins 6 dioptries** ou 
 Dans la myopie, le globe oculaire est **trop long** : l’image nette se forme en avant de la rétine. Plus la myopie est forte, plus le globe est allongé et plus la rétine, la choroïde et la sclère sont étirées et amincies. Dans la myopie forte, des altérations structurelles se développent progressivement : **staphylome postérieur**, atrophie choriorétinienne, craquelures (« lacquer cracks »), qui fragilisent la rétine et ouvrent la voie à des complications.
 
 Dans la myopie, le globe oculaire est trop long : l’image nette se forme en avant de la rétine. Plus la myopie est forte, plus le globe est allongé et plus la rétine, la choroïde et la sclère sont étirées et amincies.
+
+**Fond d’œil d’un myope fort.** Autour du nerf optique, le croissant blanc est le conus myopique : la rétine et la choroïde y sont amincies. Ailleurs, le fond d’œil prend un aspect « tigré » : on voit, à travers la rétine amincie, les gros vaisseaux de la choroïde.
 
 #### Principales complications de la myopie forte
 
@@ -5160,7 +5182,7 @@ C’est la **classification internationale** de la maculopathie myopique (*META-
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Néovaisseaux choroïdiens myopiques : [consensus international sur les néovaisseaux choroïdiens du myope fort (2017)](https://doi.org/10.1016/j.ophtha.2017.04.028). Glaucome du myope fort : [recommandations de la Société française du glaucome et du Club francophone des spécialistes de la rétine (2026)](https://doi.org/10.1016/j.jfo.2026.104958). Staphylome postérieur : [classification des staphylomes postérieurs (2014)](https://doi.org/10.1016/j.ophtha.2014.03.035). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 1er décembre 2026.
+Néovaisseaux choroïdiens myopiques : [consensus international sur les néovaisseaux choroïdiens du myope fort (2017)](https://doi.org/10.1016/j.ophtha.2017.04.028). Glaucome du myope fort : [recommandations de la Société française du glaucome et du Club francophone des spécialistes de la rétine (2026)](https://doi.org/10.1016/j.jfo.2026.104958). Staphylome postérieur : [classification des staphylomes postérieurs (2014)](https://doi.org/10.1016/j.ophtha.2014.03.035). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 3 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -5258,6 +5280,16 @@ Avec un traitement précoce, l’acuité s’améliore en moyenne de **près de 
 
 La surveillance de l’**œil adelphe** (sain) est également essentielle : le risque de bilatéralisation est estimé à environ 30 % à 5-10 ans, particulièrement en présence de *lacquer cracks* ou d’un staphylome préexistant.
 
+##### Un cas, en images : un néovaisseau du myope fort
+
+Un patient d’environ 74 ans, myope fort, voit depuis deux ou trois jours les lignes se déformer devant son œil gauche. L’OCT montre un néovaisseau sous le centre de la macula, avec un peu de liquide. Une injection intravitréenne est faite le jour même. En quelques semaines, les déformations s’atténuent et le liquide disparaît. Le néovaisseau s’est réactivé deux fois dans l’année, vers quatre mois puis vers dix mois ; une nouvelle injection a été faite à chaque fois.
+
+**Avant le traitement.** Le néovaisseau soulève le centre de la macula, avec un peu de liquide.
+
+**Après le traitement.** Le liquide a disparu ; le néovaisseau a laissé une petite cicatrice.
+
+*Chaque œil est différent : certains néovaisseaux ne demandent qu’une ou deux injections, d’autres davantage. La surveillance reste indispensable.*
+
 #### Questions fréquentes des patients
 
 ##### Les néovaisseaux du myope fort sont-ils les mêmes que ceux de la DMLA ?
@@ -5288,7 +5320,7 @@ Oui. Le risque de **bilatéralisation** existe (environ 30 % à 5-10 ans), surto
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir du [consensus international sur les néovaisseaux choroïdiens du myope fort (2017)](https://doi.org/10.1016/j.ophtha.2017.04.028) et des [recommandations de la Fédération France Macula (2014)](https://doi.org/10.1016/j.jfo.2013.12.003). / RPPS : 10101500121 — Dernière révision : 22 avril 2026 · Dernière mise à jour : 21 novembre 2026.
+Rédigé à partir du [consensus international sur les néovaisseaux choroïdiens du myope fort (2017)](https://doi.org/10.1016/j.ophtha.2017.04.028) et des [recommandations de la Fédération France Macula (2014)](https://doi.org/10.1016/j.jfo.2013.12.003). / RPPS : 10101500121 — Dernière révision : 22 avril 2026 · Dernière mise à jour : 3 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
