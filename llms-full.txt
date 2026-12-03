@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-12-01
+Dernière mise à jour : 2026-12-03
 
 ## Identité et coordonnées
 
@@ -1297,6 +1297,10 @@ Avec l’âge, des dépôts appelés **drusen** s’accumulent sous la rétine c
 
 **Forme sèche (atrophique).** Les cellules visuelles de la macula disparaissent progressivement : la rétine s’amincit.
 
+**Fond d’œil d’une DMLA atrophique.** Au centre de la macula, la plage claire aux bords nets est l’atrophie : les cellules visuelles y ont disparu. Les petits points clairs sont des drusen. À gauche, le nerf optique.
+
+**Coupe OCT d’une DMLA atrophique.** Au centre, la rétine est amincie. Sous la zone d’atrophie, la lumière de l’examen pénètre plus profondément, d’où les bandes claires verticales.
+
 #### Évolution et stades
 
 - **Maculopathie débutante** : drusen isolés, vision conservée, souvent découverte lors d’un fond d’œil systématique.
@@ -1373,7 +1377,7 @@ Au cabinet : **OCT maculaire tous les 6 mois**, rythme adapté au stade. Chez vo
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de la Fédération France Macula sur la DMLA atrophique (2025)](https://doi.org/10.1016/j.jfo.2025.104473). / Dernière révision : 6 juillet 2026 · Dernière mise à jour : 28 octobre 2026.
+Rédigé à partir des [recommandations de la Fédération France Macula sur la DMLA atrophique (2025)](https://doi.org/10.1016/j.jfo.2025.104473). / Dernière révision : 6 juillet 2026 · Dernière mise à jour : 3 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -4809,6 +4813,8 @@ Le diagnostic repose sur l’**OCT maculaire** (Tomographie en Cohérence Optiqu
 - Des **logettes hyporéflectives** (liquide) dans la couche nucléaire interne et plexiforme externe.
 - Parfois un **décollement séreux rétinien** associé.
 
+**Coupe OCT d’un œdème maculaire cystoïde.** Au centre, la rétine est épaissie. Les zones noires arrondies sont des poches de liquide dans la rétine ; dessous, une poche plus plate soulève la rétine (décollement séreux).
+
 L’**OCT-angiographie** peut compléter l’étude des petits vaisseaux de la rétine. Elle ne montre pas directement les fuites vasculaires, recherchées si nécessaire par angiographie à la fluorescéine.
 
 L’**angiographie à la fluorescéine** reste utile pour documenter une diffusion péricapillaire en « pétales de fleur » très caractéristique, surtout dans les formes chroniques ou lorsqu’on suspecte une vasculopathie sous-jacente.
@@ -4878,7 +4884,7 @@ Dans la majorité des syndromes d’Irvine-Gass pris en charge précocement, la 
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Syndrome d’Irvine-Gass (œdème après chirurgie de la cataracte) : [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / RPPS : 10101500121 — Dernière révision : 22 avril 2026 · Dernière mise à jour : 1er décembre 2026.
+Syndrome d’Irvine-Gass (œdème après chirurgie de la cataracte) : [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / RPPS : 10101500121 — Dernière révision : 22 avril 2026 · Dernière mise à jour : 3 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 

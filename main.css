@@ -8887,6 +8887,15 @@ body.cabinet-ferme .sticky-rdv .sticky-tel {
     border-radius: var(--radius-sm);
     background: var(--blanc-naturel);
 }
+/* TECH69AW-2026-12-03 — images cliniques (OCT, fond d’œil) fournies et légendées par le Dr Majoulet, avec l’accord des patients :
+   dans le même cadre que les schémas (figure.schema.schema-planche), en pleine largeur. Anonymes : recadrées sans texte ni marque
+   d’appareil, sans métadonnées (garde de check_static). Proportions tenues par width et height, chargement différé. */
+.schema-cliche img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-sm);
+}
 .video-texte {
     margin: 0 0 28px;
 }

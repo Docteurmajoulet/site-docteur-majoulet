@@ -1263,6 +1263,41 @@ def check(root):
     for name, pg in pages.items():
         if re.search(r'consult\w*\s+(?:aussi\s+)?à la (?:<strong>)?Clinique Jouvenet', re.sub(r'ne consulte pas à la Clinique Jouvenet', '', pg.txt)):
             E(f'{name} : la page dit qu’il consulte à la Clinique Jouvenet (il y opère, il n’y consulte pas) — TECH69AU')
+    # ---- TECH69AW-2026-12-03 : images cliniques (OCT, fonds d'œil). Le 03/12, un compte rendu PDF déposé par le Dr Majoulet portait
+    # dans son titre caché le nom et un identifiant du patient : rien de ce qui est publié ne doit garder de métadonnées.
+    # (a) aucune image du dossier img/ (JPEG, WebP), où vont les images cliniques, ne porte de bloc EXIF, XMP, IPTC, ICC ni de
+    #     commentaire (les affiches de video/ gardent des blocs d'encodeur sans donnée de personne : hors du champ) ;
+    # (b) aucun PDF publié hors de la liste : grille-amsler.pdf (fabriqué pour le site, titre et auteur au nom du Dr Majoulet) ;
+    # (c) chaque image clinique est dans une figure .schema-cliche, avec un texte de remplacement, une légende et un chargement différé.
+    import struct as _st69aw
+    def _meta69aw(_b, _jpeg):
+        _t, _i = [], (2 if _jpeg else 12)
+        while _i + 4 <= len(_b):
+            if _jpeg:
+                if _b[_i] != 0xFF or _b[_i + 1] == 0xDA: break
+                _m, _l = _b[_i + 1], _st69aw.unpack('>H', _b[_i + 2:_i + 4])[0]
+                if 0xE1 <= _m <= 0xEF or _m == 0xFE: _t.append(f'0x{_m:02X}')
+                _i += 2 + _l
+            else:
+                if _i + 8 > len(_b): break
+                _c, _l = _b[_i:_i + 4], _st69aw.unpack('<I', _b[_i + 4:_i + 8])[0]
+                if _c in (b'EXIF', b'XMP ', b'ICCP'): _t.append(_c.decode().strip())
+                _i += 8 + _l + (_l & 1)
+        return _t
+    for _f in sorted(glob.glob(os.path.join(root, '**', '*.*'), recursive=True)):
+        _rel = os.path.relpath(_f, root)
+        if _rel.split(os.sep)[0] in ('_tests', '.git', '.github', 'node_modules'): continue
+        _ext = _f.rsplit('.', 1)[-1].lower()
+        if _ext == 'pdf' and _rel != 'grille-amsler.pdf': E(f'{_rel} : fichier PDF publié hors de la liste (un compte rendu peut contenir l’identité d’un patient) — TECH69AW')
+        if _ext in ('jpg', 'jpeg', 'webp') and _rel.split(os.sep)[0] == 'img':
+            _t = _meta69aw(open(_f, 'rb').read(), _ext != 'webp')
+            if _t: E(f'{_rel} : métadonnées dans l’image ({", ".join(_t)}) — à retirer avant publication — TECH69AW')
+    for name, pg in pages.items():
+        for _fig in re.findall(r'<figure class="schema schema-planche schema-cliche">(.*?)</figure>', pg.txt, re.S):
+            if not re.search(r'<img [^>]*alt="[^"]{20,}"', _fig) or 'loading="lazy"' not in _fig or not re.search(r'<figcaption>\s*<strong>', _fig):
+                E(f'{name} : image clinique sans texte de remplacement, légende ou chargement différé — TECH69AW')
+        if re.search(r'<img [^>]*src="/img/(?:oct|fond-oeil)-', pg.txt) and pg.txt.count('schema-cliche') != len(re.findall(r'<img [^>]*src="/img/(?:oct|fond-oeil)-', pg.txt)):
+            E(f'{name} : image clinique hors d’une figure .schema-cliche — TECH69AW')
     # ---- cohérence des versions
     if len(css_versions) != 1: E(f'main.css référencé avec {len(css_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in css_versions.items()))
     if len(js_versions) != 1: E(f'nav.js référencé avec {len(js_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in js_versions.items()))
