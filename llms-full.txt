@@ -2211,6 +2211,16 @@ Le diagnostic est clinique, posé à l’**examen du fond d’œil après dilata
 - **OCT maculaire** pour évaluer si la macula est décollée (élément pronostique majeur).
 - **Examen de la rétine périphérique** avec indentation sclérale pour identifier toutes les déchirures.
 
+##### Un cas, en images : un décollement qui menace la macula
+
+Chez un patient d’une cinquantaine d’années, le fond d’œil droit montre un décollement de rétine bulleux, dans la moitié haute, parti d’une déchirure située en haut, sur une zone de palissade. À l’OCT, le liquide commence à décoller la macula. L’opération, une vitrectomie avec injection de gaz, est faite le lendemain. Dans cet œil qui a gardé son cristallin, le gaz a ensuite laissé une opacité passagère du cristallin, une [cataracte de dessiccation](https://docteurmajoulet.com/vitrectomie#cataracte-de-dessiccation).
+
+**Fond d’œil avant l’opération.** En haut, la rétine décollée, soulevée en bulle, sort du plan de netteté et apparaît comme une large zone sombre ; en bas, la rétine encore à plat, avec le nerf optique et la macula.
+
+**OCT avant l’opération.** Une fine lame de liquide (bande noire sous la rétine) commence à décoller la macula : l’opération ne doit pas attendre.
+
+*Chaque œil est différent : la récupération dépend surtout de l’atteinte de la macula et de la durée du décollement. Le suivi reste indispensable.*
+
 #### Traitement chirurgical
 
 Le décollement de rétine par déchirure (rhegmatogène), le plus fréquent, est opéré dans la quasi-totalité des cas, dans les jours qui suivent le diagnostic. L’opération a pour but de recoller la rétine et de refermer la déchirure. Deux techniques peuvent être utilisées, seules ou combinées : la **vitrectomie**, qui retire le vitré par trois micro-incisions, traite la déchirure, puis laisse dans l’œil du gaz ou de l’huile de silicone qui maintient la rétine en place ; et l’**indentation sclérale**, qui place un matériau de silicone contre la paroi de l’œil pour refermer la déchirure. Le choix dépend notamment de l’âge, de la présence du cristallin naturel et de la déchirure elle-même.
@@ -2252,16 +2262,6 @@ Le **pronostic anatomique** (remise à plat de la rétine) est d’environ 95 % 
 - La présence éventuelle d’une **prolifération vitréo-rétinienne (PVR)**, cicatrisation anormale qui contracte la rétine
 
 Si un gaz est utilisé, la vision reste floue tant que la bulle n’est pas résorbée (1 à 8 semaines selon le type). Tant qu’une bulle de gaz est présente dans l’œil, les voyages en avion et en altitude sont contre-indiqués. Signalez sa présence à tout soignant avant une anesthésie ou un traitement de la douleur : le protoxyde d’azote (N₂O) est contre-indiqué. Les délais de résorption sont indicatifs ; les consignes de votre chirurgien priment pour organiser votre retour.
-
-##### Un cas, en images : un décollement opéré avec du gaz
-
-Un décollement de rétine est découvert alors que le liquide commence à gagner la macula. L’opération, une vitrectomie avec injection de gaz, est faite rapidement. Après l’opération, la bulle occupe le haut de l’œil ; en dessous, la rétine est recollée. Dans cet œil qui a gardé son cristallin, le gaz a aussi laissé une opacité passagère du cristallin, une [cataracte de dessiccation](https://docteurmajoulet.com/vitrectomie#cataracte-de-dessiccation).
-
-**Avant l’opération.** Une fine lame de liquide (bande noire sous la rétine) commence à décoller la macula.
-
-**Après l’opération.** La bulle de gaz (zone sombre en haut, limitée par son niveau) appuie sur la rétine ; en dessous, la rétine est à plat.
-
-*Chaque œil est différent : la récupération dépend surtout de l’atteinte de la macula et de la durée du décollement. La bulle se résorbe en quelques semaines ; le suivi reste indispensable.*
 
 #### Questions fréquentes
 
@@ -4914,15 +4914,19 @@ Plusieurs mesures permettent de réduire le risque d’Irvine-Gass :
 
 Le pronostic du syndrome d’Irvine-Gass est **globalement favorable** : la majorité des patients récupèrent une acuité visuelle proche de la normale sous traitement bien conduit. Les formes **chroniques (au-delà de 4 mois) non traitées** peuvent laisser des altérations structurelles des photorécepteurs (atrophie maculaire) avec déficit visuel résiduel. D’où l’importance d’un **diagnostic précoce** par OCT devant toute baisse visuelle post-chirurgicale.
 
-##### Un cas, en images : un syndrome d’Irvine-Gass
+##### Un cas, en images : un syndrome d’Irvine-Gass qui récidive
 
-Une patiente d’une soixantaine d’années est opérée de la cataracte de l’œil gauche, sans complication. Environ deux mois plus tard, sa vision de cet œil devient floue : l’acuité est à 5/10 et l’OCT montre un œdème maculaire cystoïde. Elle reçoit des collyres anti-inflammatoires (un corticoïde et un anti-inflammatoire non stéroïdien), avec une semaine d’acétazolamide par la bouche. Un mois plus tard, l’œdème a disparu et l’acuité est remontée à 10/10.
+Une patiente d’une soixantaine d’années est opérée de la cataracte des deux yeux. À droite, des restes du cristallin doivent être retirés par vitrectomie une semaine plus tard, puis une poussée d’uvéite (inflammation de l’intérieur de l’œil) survient. Un mois après la cataracte, la vision de cet œil tombe à 3/10 : l’OCT montre un œdème maculaire cystoïde. Sous collyres anti-inflammatoires (un corticoïde et un anti-inflammatoire non stéroïdien) et acétazolamide par la bouche, l’œdème a presque disparu trois semaines plus tard (7/10), puis l’acuité remonte à 10/10. Deux semaines après, l’œdème récidive (3/10). Il régresse de nouveau sous traitement : début décembre, l’acuité est remontée à 7/10.
 
-**Avant le traitement.** Le centre de la macula est bombé, creusé de poches de liquide ; dessous, une petite poche soulève la rétine.
+**Un mois après la cataracte.** De grosses poches de liquide soulèvent le centre de la macula : 3/10.
 
-**Un mois après.** Le liquide a disparu ; la macula a retrouvé son creux central.
+**Après trois semaines de traitement.** Le creux central est revenu ; il reste quelques petites poches : 7/10.
 
-*Chaque œil est différent : certains œdèmes régressent en quelques semaines, d’autres demandent un traitement plus long ou une seconde ligne. Le contrôle par OCT reste indispensable.*
+**La récidive.** Deux semaines après le retour à 10/10, l’œdème réapparaît, plus marqué : 3/10.
+
+**Début décembre.** L’œdème a de nouveau régressé : 7/10.
+
+*Chaque œil est différent : un œdème d’Irvine-Gass peut récidiver, surtout après une chirurgie compliquée ou une inflammation de l’œil. Le contrôle par OCT reste indispensable.*
 
 #### Questions fréquentes des patients
 
