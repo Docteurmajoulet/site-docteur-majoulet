@@ -2685,6 +2685,16 @@ Pour un trou maculaire idiopathique opéré dans l’année, on peut attendre :
 
 Plus la chirurgie est **précoce** (moins de 6 à 12 mois d’évolution) et plus le trou est de petite taille, meilleur est le résultat fonctionnel final.
 
+##### Un cas, en images : un trou maculaire opéré
+
+Une patiente d’environ 65 ans voit baisser la vision de son œil droit, à 3/10. L’OCT montre un trou maculaire de pleine épaisseur. Elle est opérée par vitrectomie, avec une bulle de gaz ; la cataracte est opérée dans le même temps. Un mois après, le trou est refermé et l’acuité est de 10/10 avec ses lunettes. Onze mois après l’opération, elle n’a ni baisse de vision ni déformation des lignes.
+
+**Avant l’opération.** Le trou traverse toute l’épaisseur de la rétine.
+
+**Après l’opération.** Le trou est refermé : le creux normal du centre de la macula est revenu.
+
+*Chaque œil est différent : la récupération dépend notamment de la taille du trou et de son ancienneté. Ce cas ne garantit pas le même résultat.*
+
 #### Questions fréquentes des patients
 
 ##### Combien de temps dure l’opération du trou maculaire, et comment se passe-t-elle ?
@@ -4320,6 +4330,8 @@ La **photocoagulation laser rétinienne** consiste à appliquer de fins impacts 
 
 **Laser de barrage.** Le laser crée une cicatrice adhérente autour de la déchirure, qui empêche le liquide de passer sous la rétine.
 
+**Fond d’œil après une panphotocoagulation au laser.** Les petites taches rondes et pigmentées, en périphérie, sont les cicatrices des impacts de laser ; le centre de la macula, qui sert à la vision fine, n’est pas traité.
+
 #### Bilan préopératoire
 
 - **Fond d’œil dilaté** avec verre à trois miroirs pour cartographier les lésions.
@@ -4393,7 +4405,7 @@ Pour un bilan de rétinopathie diabétique, une suspicion de déchirure rétinie
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Principales indications : [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) ; [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré et les déchirures de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 1er décembre 2026.
+Principales indications : [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) ; [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré et les déchirures de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 3 décembre 2026.
 
 ## Rétine médicale
 
@@ -4433,6 +4445,8 @@ Apparition de **néovaisseaux** à la surface de la rétine ou de la papille. St
 Épaississement de la macula par accumulation de liquide et d’exsudats. Il peut survenir **à tous les stades** de la rétinopathie et constitue la **première cause de baisse visuelle** chez le patient diabétique. L’OCT maculaire en est l’examen clé.
 
 **Œdème maculaire diabétique.** Épaississement de la macula par accumulation de liquide et d’exsudats, à partir de capillaires qui fuient.
+
+**Coupe OCT d’un œdème maculaire diabétique.** Au centre, la rétine est gonflée par du liquide : une grande poche noire et plusieurs plus petites.
 
 #### Facteurs de risque et d’aggravation
 
@@ -4531,7 +4545,7 @@ Oui, partiellement. Un contrôle strict de la glycémie (HbA1c cible généralem
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) et des [recommandations EURETINA sur l’œdème maculaire diabétique (2017)](https://doi.org/10.1159/000458539). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 21 novembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) et des [recommandations EURETINA sur l’œdème maculaire diabétique (2017)](https://doi.org/10.1159/000458539). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 3 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -4577,6 +4591,10 @@ Forme intermédiaire atteignant environ la moitié de la rétine. Son pronostic 
 **Occlusion de branche veineuse (OBVR).** Obstruction d’une branche veineuse périphérique, atteignant un secteur rétinien (le plus souvent temporal supérieur). La vision peut être peu altérée si la macula est respectée.
 
 **Occlusion de la veine centrale (OVCR).** Obstruction du tronc veineux principal à son émergence de la papille, atteignant la totalité de la rétine : hémorragies rétiniennes disséminées, nodules cotonneux, veines tortueuses et dilatées, œdème papillaire.
+
+**Fond d’œil d’une occlusion de branche veineuse.** Dans toute la moitié supérieure, la veine bouchée laisse filtrer du sang : les hémorragies en flammèche partent du nerf optique et dessinent le territoire de cette branche. La moitié inférieure est épargnée.
+
+**Coupe OCT d’un œdème maculaire après une occlusion veineuse.** Au centre, la rétine est épaissie, gonflée de liquide.
 
 #### Facteurs de risque
 
@@ -4664,7 +4682,7 @@ Le risque d’occlusion de l’autre œil est d’environ 8 % à 2 ans et 12 % �
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations EURETINA sur les occlusions veineuses rétiniennes (2019)](https://doi.org/10.1159/000502041). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 21 novembre 2026.
+Rédigé à partir des [recommandations EURETINA sur les occlusions veineuses rétiniennes (2019)](https://doi.org/10.1159/000502041). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 3 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 

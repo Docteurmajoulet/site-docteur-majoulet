@@ -1293,7 +1293,7 @@ def check(root):
             _t = _meta69aw(open(_f, 'rb').read(), _ext != 'webp')
             if _t: E(f'{_rel} : métadonnées dans l’image ({", ".join(_t)}) — à retirer avant publication — TECH69AW')
     for name, pg in pages.items():
-        for _fig in re.findall(r'<figure class="schema schema-planche schema-cliche">(.*?)</figure>', pg.txt, re.S):
+        for _fig in re.findall(r'<figure class="schema (?:schema-planche|schema-vignette) schema-cliche">(.*?)</figure>', pg.txt, re.S):
             if not re.search(r'<img [^>]*alt="[^"]{20,}"', _fig) or 'loading="lazy"' not in _fig or not re.search(r'<figcaption>\s*<strong>', _fig):
                 E(f'{name} : image clinique sans texte de remplacement, légende ou chargement différé — TECH69AW')
         if re.search(r'<img [^>]*src="/img/(?:oct|fond-oeil)-', pg.txt) and pg.txt.count('schema-cliche') != len(re.findall(r'<img [^>]*src="/img/(?:oct|fond-oeil)-', pg.txt)):
