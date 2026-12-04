@@ -179,3 +179,5 @@ http://www.docteurmajoulet.com/*   https://docteurmajoulet.com/:splat     301!
 # « ! » obligatoire : sans lui Netlify sert le fichier existant et ignore la règle (constaté le 30/08/2026).
 /_tests/*          /404.html   404!
 /.github/*         /404.html   404!
+# Mémoire du projet pour Claude Code (règles de travail, 04/12/2026) : versionnée, jamais servie.
+/CLAUDE.md         /404.html   404!
