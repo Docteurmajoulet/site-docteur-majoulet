@@ -3461,6 +3461,8 @@ Le vitré est un gel transparent qui remplit la cavité oculaire. Avec l’âge 
 
 **Corps flottants et éclairs.** Mouches, filaments ou anneau qui bougent avec le regard ; éclairs lumineux brefs, souvent latéraux.
 
+**Anneau de Weiss chez une personne venue consulter pour des éclairs.** À la lampe à fente, la flèche montre un petit filament sombre en virgule, au-dessus du nerf optique (la tache claire en bas) : c’est l’anneau de Weiss, signe que le vitré s’est décollé du nerf optique. Seul l’examen de la périphérie de la rétine, pupille dilatée, permet d’écarter une déchirure.
+
 #### Signes qui évoquent une complication (déchirure ou décollement)
 
 ##### Drapeaux rouges
@@ -3529,7 +3531,7 @@ Oui. La **migraine avec aura**, que l’on appelle aussi migraine ophtalmique, d
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023) ; aura migraineuse : [classification internationale des céphalées de l’International Headache Society (ICHD-3, 2018)](https://doi.org/10.1177/0333102417738202). / Dernière révision : 19 août 2026 · Dernière mise à jour : 1er décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023) ; aura migraineuse : [classification internationale des céphalées de l’International Headache Society (ICHD-3, 2018)](https://doi.org/10.1177/0333102417738202). / Dernière révision : 19 août 2026 · Dernière mise à jour : 4 décembre 2026.
 
 ### Décollement postérieur du vitré
 
@@ -3579,6 +3581,8 @@ Le vitré adhère normalement à la rétine à plusieurs endroits : autour du ne
 **Décollement postérieur du vitré.** Avec l’âge, le gel vitréen se décolle de la surface de la rétine. Là où une adhérence est anormalement forte, il tire sur la rétine.
 
 **Fond d’œil au cours d’un décollement postérieur du vitré.** À gauche du nerf optique, l’ombre floue est celle d’un corps flottant, l’anneau de Weiss, en suspension dans le vitré.
+
+**Le même anneau, vu à la lampe à fente.** Le fond d’œil est examiné à travers une lentille, dans le pinceau lumineux de la lampe. La flèche montre l’anneau de Weiss : un petit filament sombre en virgule, flottant dans le vitré devant la rétine éclairée. La tache claire en bas est le nerf optique, dont l’anneau s’est détaché.
 
 **Coupe OCT après un décollement postérieur du vitré.** La rétine est normale ; au-dessus, la fine ligne est la face arrière du vitré, qui s’en est détachée.
 
@@ -3665,7 +3669,7 @@ Oui, la myopie (surtout à partir de 6 dioptries) est un facteur de risque de d�
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 3 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 4 décembre 2026.
 
 ### Baisse brutale de la vision
 
