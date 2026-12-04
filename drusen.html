@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <script>document.documentElement.classList.add('js');document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tronc CSS commun (charte + reset + a11y) -->
+    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
+    <title>Drusen : faut-il s’inquiéter ? Types et suivi — Dr Majoulet</title>
+    <meta name="description" content="Des drusen au fond d’œil ? Durs, mous ou réticulés : ce qu’ils disent du risque de DMLA, le score simple pour l’évaluer et la surveillance au cabinet.">
+    <meta name="author" content="Dr Alexandre Majoulet">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://docteurmajoulet.com/drusen">
+
+    <!-- Favicons + PWA manifest (Phase 4.1) -->
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-portrait-96.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-portrait-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-portrait-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-portrait.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <meta property="og:title" content="Drusen : faut-il s’inquiéter ? Types et suivi — Dr Majoulet">
+    <meta property="og:description" content="Des drusen au fond d’œil ? Durs, mous ou réticulés : ce qu’ils disent du risque de DMLA, le score simple pour l’évaluer et la surveillance au cabinet.">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:url" content="https://docteurmajoulet.com/drusen">
+    <meta property="og:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Dr Alexandre Majoulet — Chirurgien Ophtalmologue, Rétinologue, Boulogne-Billancourt">
+    <meta property="og:site_name" content="Dr Alexandre Majoulet — Rétinologue">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Drusen : faut-il s’inquiéter ? Types et suivi — Dr Majoulet">
+    <meta name="twitter:description" content="Des drusen au fond d’œil ? Durs, mous ou réticulés : ce qu’ils disent du risque de DMLA, le score simple pour l’évaluer et la surveillance au cabinet.">
+    <meta name="twitter:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <!-- Schema.org — MedicalCondition + MedicalWebPage -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "name": "Drusen : drusen durs, drusen mous, pseudodrusen réticulés — risque et surveillance",
+        "url": "https://docteurmajoulet.com/drusen",
+        "inLanguage": "fr-FR",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "lastReviewed": "2026-12-04",
+        "reviewedBy": {
+            "@type": [
+                "Physician",
+                "Person"
+            ],
+            "@id": "https://docteurmajoulet.com/#physician",
+            "name": "Dr Alexandre Majoulet",
+            "honorificPrefix": "Dr",
+            "jobTitle": "Chirurgien ophtalmologue – rétinologue",
+            "image": "https://docteurmajoulet.com/photo.jpg",
+            "url": "https://docteurmajoulet.com",
+            "telephone": "+33184191166",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "37 Rue d’Aguesseau",
+                "addressLocality": "Boulogne-Billancourt",
+                "postalCode": "92100",
+                "addressRegion": "Île-de-France",
+                "addressCountry": "FR"
+            },
+            "priceRange": "Secteur 2",
+            "medicalSpecialty": {
+                "@type": "MedicalSpecialty",
+                "name": "Ophtalmologie",
+                "sameAs": [
+                    "https://fr.wikipedia.org/wiki/Ophtalmologie",
+                    "https://www.wikidata.org/wiki/Q161437"
+                ]
+            },
+            "identifier": [
+                {
+                    "@type": "PropertyValue",
+                    "propertyID": "RPPS",
+                    "value": "10101500121"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "propertyID": "GooglePlaceID",
+                    "value": "ChIJJ2pdc01gamsRjxCY0-gYVWg"
+                }
+            ],
+            "worksFor": {
+                "@type": "MedicalClinic",
+                "@id": "https://docteurmajoulet.com/#cabinet",
+                "name": "Cabinet Ophtalife — Dr Alexandre Majoulet",
+                "image": "https://docteurmajoulet.com/Ophtalife-logo-fond-bleu.jpg",
+                "url": "https://docteurmajoulet.com",
+                "telephone": "+33184191166",
+                "priceRange": "Secteur 2",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "37 Rue d’Aguesseau",
+                    "addressLocality": "Boulogne-Billancourt",
+                    "postalCode": "92100",
+                    "addressRegion": "Île-de-France",
+                    "addressCountry": "FR"
+                }
+            },
+            "openingHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": [
+                        "Tuesday",
+                        "Thursday",
+                        "Friday",
+                        "Saturday"
+                    ],
+                    "opens": "09:00",
+                    "closes": "18:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": [
+                        "Wednesday"
+                    ],
+                    "opens": "09:00",
+                    "closes": "20:00"
+                }
+            ],
+            "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJJ2pdc01gamsRjxCY0-gYVWg"
+        },
+        "about": {
+            "@type": "MedicalCondition",
+            "name": "Drusen de la macula",
+            "alternateName": ["Drusen maculaires", "Macular drusen", "Maculopathie liée à l’âge débutante"],
+            "code": {"@type": "MedicalCode", "codeValue": "H35.36", "codingSystem": "ICD-10-CM"},
+            "riskFactor": [
+                {"@type": "MedicalRiskFactor", "name": "Âge supérieur à 50 ans"},
+                {"@type": "MedicalRiskFactor", "name": "Antécédents familiaux de DMLA"},
+                {"@type": "MedicalRiskFactor", "name": "Tabagisme"}
+            ],
+            "possibleTreatment": [
+                {"@type": "MedicalTherapy", "name": "Surveillance OCT adaptée au stade"},
+                {"@type": "MedicalTherapy", "name": "Complémentation AREDS2 (formes intermédiaires)"},
+                {"@type": "MedicalTherapy", "name": "Autosurveillance quotidienne par grille d’Amsler"}
+            ]
+        },
+        "mainContentOfPage": {"@type": "WebPageElement", "cssSelector": "#main-content"},
+        "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://docteurmajoulet.com/"},
+                {"@type": "ListItem", "position": 2, "name": "Pathologies", "item": "https://docteurmajoulet.com/pathologies"},
+                {"@type": "ListItem", "position": 3, "name": "DMLA", "item": "https://docteurmajoulet.com/dmla"},
+                {"@type": "ListItem", "position": 4, "name": "Drusen", "item": "https://docteurmajoulet.com/drusen"}
+            ]
+        }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "On m’a découvert des drusen : ai-je la DMLA ?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Pas nécessairement. Quelques petits drusen après 50 ans font partie du vieillissement normal de l’œil. On ne parle de DMLA qu’aux stades évolués, quand s’installent une atrophie ou des néovaisseaux. Entre les deux, le terme exact est « maculopathie liée à l’âge » : un terrain à surveiller, pas une maladie déclarée."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Les drusen font-ils baisser la vue ?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "En général, non : la plupart des porteurs de drusen ont une acuité normale. Certains remarquent un besoin accru de lumière pour lire, des contrastes moins francs ou une vision nocturne moins bonne (surtout avec des pseudodrusen réticulés). Une baisse franche ou une déformation des lignes n’est pas, elle, attribuable à de simples drusen : elle impose une consultation sous 24-48 h."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Les drusen peuvent-ils disparaître ?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Oui, certains régressent spontanément, et ce n’est pas toujours une bonne nouvelle : la disparition d’un gros drusen précède parfois l’installation d’une atrophie à son emplacement. C’est l’OCT, en comparant les visites, qui fait la part des choses."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Dois-je prendre des compléments alimentaires ?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Seulement selon le stade, et sur prescription. La formule AREDS2 (vitamines C et E, lutéine, zéaxanthine, zinc et cuivre) a un bénéfice démontré au stade intermédiaire : elle réduit le risque de progression vers une forme évoluée. Pour des drusen durs isolés, ou en prévention chez une personne sans drusen, aucun complément n’a fait cette preuve."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Mes enfants doivent-ils se faire dépister ?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "L’hérédité compte : un antécédent de DMLA chez un parent au premier degré multiplie le risque par 3 à 4. Le bon réflexe pour vos proches n’est pas un dépistage précoce, mais un fond d’œil régulier à partir de 50-55 ans, et sans attendre en cas de symptôme. Dire à son ophtalmologiste « mon père ou ma mère a une DMLA » suffit à adapter le suivi."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Quelle différence entre drusen et DMLA sèche ?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Les drusen sont les dépôts ; la DMLA sèche est le stade où les cellules visuelles commencent à disparaître par plaques (l’atrophie), le plus souvent après des années d’évolution des drusen. Beaucoup de porteurs de drusen n’atteindront jamais ce stade : c’est tout l’objet de la surveillance."
+                }
+            }
+        ]
+    }
+    </script>
+
+    <meta name="theme-color" content="#283339">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="color-scheme" content="only light">
+    <link rel="dns-prefetch" href="https://www.doctolib.fr">
+
+</head>
+<body class="page-drusen v1 v2 v3 v4 v6 v7 v8 v10 v12 v14 v15 v16 v17 v18 v19 v20 v22 m1 has-sticky-rdv">
+
+<a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+<!-- ===== MENU MOBILE OVERLAY ===== -->
+<div class="menu-overlay" aria-hidden="true"></div>
+
+<!-- Topbar urgence -->
+<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
+<header class="site-header">
+    <div class="header-inner">
+        <a href="/" class="site-logo" aria-label="Dr Majoulet — Rétinologue Boulogne-Billancourt — Accueil">
+            Dr&nbsp;Majoulet — Rétinologue <span class="logo-city">Boulogne-Billancourt</span>
+        </a>
+        <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+            <div class="drawer-actions">
+                <a class="drawer-tel" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a>
+                <a class="drawer-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
+                <p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
+            </div>
+            <ul class="nav-list" role="list">
+                <li class="nav-item nav-item--compact" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-current="true" aria-controls="mega-dmla">
+                        DMLA
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel mega-panel--compact" id="mega-dmla">
+                        <div class="mega-grid-dmla">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/dmla">DMLA</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/dmla">Comprendre la DMLA&nbsp;: formes, symptômes, traitements</a></li>
+                                    <li><a href="/dmla-seche">DMLA sèche (atrophique)</a></li>
+                                    <li><a href="/dmla-humide">DMLA humide (exsudative)</a></li>
+                                    <li><a href="/drusen" aria-current="page">Drusen&nbsp;: faut-il s’inquiéter&nbsp;?</a></li>
+                                    <li><a href="/injection-intravitreenne">Injections intravitréennes (anti-VEGF)</a></li>
+                                    <li><a href="/grille-amsler">Grille d’Amsler&nbsp;: autosurveillance</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-controls="mega-chirurgies">
+                        Chirurgies
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel" id="mega-chirurgies">
+                        <div class="mega-grid-chir3">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/chirurgie-retine">Chirurgie de la rétine</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/vitrectomie">Vitrectomie 25G / 27G</a></li>
+                                    <li><a href="/decollement-retine">Décollement de rétine</a></li>
+                                    <li><a href="/membrane-epiretinienne">Membrane épirétinienne</a></li>
+                                    <li><a href="/trou-maculaire">Trou maculaire</a></li>
+                                    <li><a href="/hemorragie-intravitreenne">Hémorragie intravitréenne</a></li>
+                                    <li><a href="/luxation-cristallin-implant">Luxation du cristallin ou de l’implant</a></li>
+                                </ul>
+                                <div class="mega-subhead">Signes d’alerte — le jour même ou sous <span class="sans-coupure">24-48&nbsp;h</span></div>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/dechirure-retine-corps-flottants">Déchirure de rétine, corps flottants</a></li>
+                                    <li><a href="/flashs-phosphenes-myodesopsies">Flashs et phosphènes</a></li>
+                                    <li><a href="/decollement-posterieur-vitre">Décollement postérieur du vitré</a></li>
+                                    <li><a href="/baisse-brutale-vision">Baisse brutale de la vision</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/chirurgie-cataracte">Chirurgie de la cataracte</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/cataracte">La cataracte&nbsp;: quand opérer&nbsp;?</a></li>
+                                    <li><a href="/chirurgie-cataracte">L’opération (phacoémulsification)</a></li>
+                                    <li><a href="/implants-monofocaux">Implants monofocaux</a></li>
+                                    <li><a href="/implants-toriques">Implants toriques (astigmatisme)</a></li>
+                                    <li><a href="/implants-multifocaux">Implants multifocaux &amp; EDOF</a></li>
+                                    <li><a href="/cataracte-secondaire-laser-yag">Cataracte secondaire (laser YAG)</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col">
+                                <p class="mega-title">Lasers médicaux &amp; injections</p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/injection-intravitreenne">Injection intravitréenne (IVT)</a></li>
+                                    <li><a href="/photocoagulation-laser">Photocoagulation laser (PPR, laser focal)</a></li>
+                                    <li><a href="/cataracte-secondaire-laser-yag">Capsulotomie au laser YAG</a></li>
+                                    <li><a href="/glaucome#slt">Trabéculoplastie SLT</a></li>
+                                    <li><a href="/glaucome#iridotomie">Iridotomie périphérique (YAG)</a></li>
+                                </ul>
+                                <div class="mega-subhead">Glaucome</div>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/glaucome#chirurgie">Chirurgie du glaucome (MIGS, filtrante)</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col col-associes mega-col-associes">
+                                <p class="associes-line"><strong>Chez mes associés du Cabinet Ophtalife&nbsp;:</strong> chirurgie des paupières (ptose, ectropion, blépharoplastie, voies lacrymales) — <a href="https://drleoprudhomme.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Léo Prud’homme<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; chirurgie réfractive (LASIK, PKR, SMILE, ICL) — <a href="https://www.ophtahage.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Alexandre Hage<span class="sr-only"> (nouvelle fenêtre)</span></a></p>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-controls="mega-pathologies">
+                        Autres pathologies
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel" id="mega-pathologies">
+                        <div class="mega-grid-autres">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/pathologies#retine-medicale">Rétine médicale</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/retinopathie-diabetique">Rétinopathie diabétique</a></li>
+                                    <li><a href="/occlusions-veineuses">Occlusions veineuses rétiniennes</a></li>
+                                    <li><a href="/occlusion-artere-centrale-retine">Occlusion de l’artère centrale</a></li>
+                                    <li><a href="/oedeme-maculaire-cystoide">Œdème maculaire cystoïde</a></li>
+                                    <li><a href="/chorioretinopathie-sereuse-centrale">Choriorétinopathie séreuse centrale</a></li>
+                                    <li><a href="/myopie-forte">Myopie forte</a></li>
+                                    <li><a href="/neovaisseaux-choroidiens-myope-fort">Néovaisseaux du myope fort</a></li>
+                                    <li><a href="/retinite-pigmentaire">Rétinite pigmentaire</a></li>
+                                    <li><a href="/suivi-diabete-hta">Suivi diabète &amp; hypertension</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/glaucome">Glaucome</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/glaucome">Glaucome chronique</a></li>
+                                    <li><a href="/glaucome#hto">Hypertension oculaire</a></li>
+                                    <li><a href="/glaucome#laser">Traitements&nbsp;: laser et chirurgie</a></li>
+                                </ul>
+                                <p class="mega-title"><a href="/secheresse-oculaire">Surface oculaire</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/secheresse-oculaire">Sécheresse oculaire</a></li>
+                                    <li><a href="/secheresse-oculaire#blepharite">Blépharite</a></li>
+                                    <li><a href="/secheresse-oculaire#ipl">IPL (lumière pulsée)</a></li>
+                                    <li><a href="/secheresse-oculaire#chalazion">Chalazion</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/suivi-corrections-optiques">Vue &amp; corrections optiques</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/suivi-corrections-optiques#bilan">Bilan ophtalmologique</a></li>
+                                    <li><a href="/myopie">Myopie</a></li>
+                                    <li><a href="/hypermetropie">Hypermétropie</a></li>
+                                    <li><a href="/suivi-corrections-optiques#astigmatisme">Astigmatisme</a></li>
+                                    <li><a href="/suivi-corrections-optiques#presbytie">Presbytie</a></li>
+                                    <li><a href="/suivi-corrections-optiques#lentilles">Lentilles de contact</a></li>
+                                </ul>
+                                <div class="mega-subhead">Enfant</div>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/depistage-visuel-enfant">Dépistage visuel</a></li>
+                                    <li><a href="/amblyopie">Amblyopie</a></li>
+                                    <li><a href="/depistage-visuel-enfant#strabisme">Strabisme</a></li>
+                                    <li><a href="/depistage-visuel-enfant#freination-myopie">Freination de la myopie</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="mega-footer"><a href="/urgences-ophtalmologiques" class="mega-footer-link">Urgences ophtalmologiques</a><a href="/pathologies" class="mega-footer-link">Toutes les pathologies<svg class="ico ico-arrow" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="/le-dr-majoulet" class="nav-link">À propos</a></li>
+                <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+                <a href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener" class="nav-cta desktop">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
+        <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+    </div>
+</header>
+
+<nav class="sticky-rdv" aria-label="Appeler ou prendre rendez-vous">
+    <a class="sticky-tel" href="tel:+33184191166" aria-label="Appeler le cabinet — 01 84 19 11 66"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span class="lbl">Appeler</span></a>
+    <a class="sticky-doctolib" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false&amp;visit_motive_category_ids%5B%5D=400139" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
+</nav>
+
+<main id="main-content" tabindex="-1" class="main-with-header">
+<header class="page-header">
+    <div class="container">
+        <nav class="breadcrumb-mini" aria-label="Fil d’Ariane">
+            <a href="/">Accueil</a> &nbsp;›&nbsp;
+            <a href="/pathologies">Pathologies</a> &nbsp;›&nbsp;
+            <a href="/dmla">DMLA</a> &nbsp;›&nbsp;
+            Drusen
+        </nav>
+        <h1>Drusen&nbsp;: des dépôts sous la rétine</h1>
+        <p class="tagline">On vous a trouvé des drusen au fond d’œil&nbsp;: ce que c’est, lesquels se surveillent, et comment</p>
+    </div>
+</header>
+
+    <div class="container">
+        <article class="pathology-content">
+
+            <p>
+                Les <strong>drusen</strong> sont de petits dépôts jaunâtres qui s’accumulent avec l’âge sous la rétine.
+                Ils sont très fréquents après 50&nbsp;ans et souvent découverts par hasard, lors d’un fond d’œil de
+                routine. La plupart ne donneront jamais la moindre gêne. Certains, par leur taille, leur nombre ou leur
+                aspect, signalent une maculopathie liée à l’âge débutante, le terrain sur lequel peut se développer une
+                <a href="/dmla"><strong>DMLA</strong></a>&nbsp;: ceux-là se surveillent.
+            </p>
+
+            <aside class="enbref enbref--reponses" aria-labelledby="enbref-title">
+                <h2 class="h-sub" id="enbref-title">En bref</h2>
+                <dl>
+                    <div><dt>Avoir des drusen, est-ce avoir la DMLA&nbsp;?</dt><dd>Non. Quelques petits drusen après 50&nbsp;ans sont pratiquement la norme. On parle de maculopathie débutante, pas de DMLA&nbsp;; beaucoup n’évolueront jamais.</dd></div>
+                    <div><dt>Quels drusen surveille-t-on&nbsp;?</dt><dd>Les gros (drusen mous), les nombreux, et les pseudodrusen réticulés. Leur taille, leur nombre et l’atteinte d’un ou des deux yeux se résument en un <a href="#le-score-de-risque">score de risque simple</a>.</dd></div>
+                    <div><dt>Que puis-je faire&nbsp;?</dt><dd>Arrêter le tabac, manger légumes verts et poissons gras, tester sa vue avec la <a href="/grille-amsler">grille d’Amsler</a>, suivre le rythme d’OCT fixé&nbsp;; compléments AREDS2 selon le stade, sur prescription.</dd></div>
+                    <div><dt>Ce que je fais au cabinet</dt><dd>OCT maculaire sur place, le jour même&nbsp;: les drusen sont mesurés et comparés d’une visite à l’autre&nbsp;; créneaux d’urgence en cas de signe nouveau.</dd></div>
+                </dl>
+            </aside>
+
+            <div class="key-facts">
+                <div class="key-fact">
+                    <div class="key-fact-number">1 sur 4</div>
+                    <div class="key-fact-label">Des plus de 60&nbsp;ans ont des signes débutants (drusen, le plus souvent)</div>
+                </div>
+                <div class="key-fact">
+                    <div class="key-fact-number">125&nbsp;µm</div>
+                    <div class="key-fact-label">Le seuil du «&nbsp;gros&nbsp;» drusen&nbsp;: un huitième de millimètre</div>
+                </div>
+                <div class="key-fact">
+                    <div class="key-fact-number">1×/jour</div>
+                    <div class="key-fact-label">Autosurveillance (grille d’Amsler)</div>
+                </div>
+            </div>
+
+            <nav class="toc" aria-labelledby="toc-title">
+                <p class="toc-title" id="toc-title">Sommaire</p>
+                <ol class="toc-list">
+                    <li><a href="#que-sont-les-drusen">Que sont les drusen&nbsp;?</a></li>
+                    <li><a href="#drusen-durs-drusen-mous">Durs ou mous&nbsp;: une affaire de taille</a></li>
+                    <li><a href="#les-pseudodrusen-reticules">Les pseudodrusen réticulés</a></li>
+                    <li><a href="#le-score-de-risque">Compter pour prévoir&nbsp;: le score de risque</a></li>
+                    <li><a href="#surveillance-et-prevention">La surveillance, et ce qui dépend de vous</a></li>
+                    <li><a href="#questions-frequentes">Questions fréquentes</a></li>
+                </ol>
+            </nav>
+
+            <h2 id="que-sont-les-drusen">Que sont les drusen&nbsp;?</h2>
+            <p>
+                Les cellules visuelles comptent parmi les plus actives du corps&nbsp;: elles se renouvellent en
+                permanence et produisent beaucoup de déchets. Sous elles, une couche de cellules nourricières,
+                l’<strong>épithélium pigmentaire</strong>, joue les éboueurs&nbsp;: elle digère ces déchets et les
+                évacue vers la <strong>choroïde</strong>, le réseau de vaisseaux qui tapisse le fond de l’œil.
+            </p>
+            <p>
+                Avec les années, le service d’évacuation se fatigue. Une partie des déchets (des graisses et des
+                protéines) reste sur place et s’entasse en petits monticules entre l’épithélium pigmentaire et sa
+                membrane d’appui, la membrane de Bruch. Ce sont les drusen&nbsp;: au fond d’œil, de petites taches
+                jaune pâle. Le mot vient de l’allemand&nbsp;: en minéralogie, une «&nbsp;druse&nbsp;» est une cavité
+                tapissée de cristaux, l’aspect que leur trouvaient les premiers anatomistes au microscope.
+            </p>
+
+            <div class="schema-grille">
+                <figure class="schema schema-vignette">
+                    <svg class="schema-svg" viewBox="0 0 320 214" role="img" aria-labelledby="sch-normale-t sch-normale-d" xmlns="http://www.w3.org/2000/svg"><title id="sch-normale-t">Macula normale</title><desc id="sch-normale-d">Au centre de la macula, la rétine forme un léger creux : la fovéa.</desc><rect x="0" y="159" width="320" height="55" fill="#dbd3bf"/><ellipse cx="128" cy="183" rx="12" ry="5.4" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="186" cy="190" rx="15" ry="7.5" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="240" cy="184" rx="13" ry="6.1" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="292" cy="192" rx="16" ry="8.2" fill="#ffffff" stroke="#283339" stroke-width="1"/><path d="M0 159 H320" stroke="#283339" stroke-width="1.25"/><path d="M0 150.0 L0 150.0 L4 150.0 L8 150.0 L12 150.0 L16 150.0 L20 150.0 L24 150.0 L28 150.0 L32 150.0 L36 150.0 L40 150.0 L44 150.0 L48 150.0 L52 150.0 L56 150.0 L60 150.0 L64 150.0 L68 150.0 L72 150.0 L76 150.0 L80 150.0 L84 150.0 L88 150.0 L92 150.0 L96 150.0 L100 150.0 L104 150.0 L108 150.0 L112 150.0 L116 150.0 L120 150.0 L124 150.0 L128 150.0 L132 150.0 L136 150.0 L140 150.0 L144 150.0 L148 150.0 L152 150.0 L156 150.0 L160 150.0 L164 150.0 L168 150.0 L172 150.0 L176 150.0 L180 150.0 L184 150.0 L188 150.0 L192 150.0 L196 150.0 L200 150.0 L204 150.0 L208 150.0 L212 150.0 L216 150.0 L220 150.0 L224 150.0 L228 150.0 L232 150.0 L236 150.0 L240 150.0 L244 150.0 L248 150.0 L252 150.0 L256 150.0 L260 150.0 L264 150.0 L268 150.0 L272 150.0 L276 150.0 L280 150.0 L284 150.0 L288 150.0 L292 150.0 L296 150.0 L300 150.0 L304 150.0 L308 150.0 L312 150.0 L316 150.0 L320 150.0" fill="none" stroke="#283339" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M0 64.0 L0 64.0 L4 64.0 L8 64.0 L12 64.0 L16 64.0 L20 64.0 L24 64.0 L28 64.0 L32 64.0 L36 64.0 L40 64.0 L44 64.0 L48 64.0 L52 64.0 L56 64.0 L60 64.0 L64 64.0 L68 64.0 L72 64.0 L76 64.0 L80 64.0 L84 64.0 L88 64.0 L92 64.0 L96 64.1 L100 64.1 L104 64.3 L108 64.6 L112 65.2 L116 66.1 L120 67.6 L124 69.8 L128 72.9 L132 77.1 L136 82.3 L140 88.3 L144 94.5 L148 100.5 L152 105.5 L156 108.8 L160 110.0 L164 108.8 L168 105.5 L172 100.5 L176 94.5 L180 88.3 L184 82.3 L188 77.1 L192 72.9 L196 69.8 L200 67.6 L204 66.1 L208 65.2 L212 64.6 L216 64.3 L220 64.1 L224 64.1 L228 64.0 L232 64.0 L236 64.0 L240 64.0 L244 64.0 L248 64.0 L252 64.0 L256 64.0 L260 64.0 L264 64.0 L268 64.0 L272 64.0 L276 64.0 L280 64.0 L284 64.0 L288 64.0 L292 64.0 L296 64.0 L300 64.0 L304 64.0 L308 64.0 L312 64.0 L316 64.0 L320 64.0 L320 145.0 L316 145.0 L312 145.0 L308 145.0 L304 145.0 L300 145.0 L296 145.0 L292 145.0 L288 145.0 L284 145.0 L280 145.0 L276 145.0 L272 145.0 L268 145.0 L264 145.0 L260 145.0 L256 145.0 L252 145.0 L248 145.0 L244 145.0 L240 145.0 L236 145.0 L232 145.0 L228 145.0 L224 145.0 L220 145.0 L216 145.0 L212 145.0 L208 145.0 L204 145.0 L200 145.0 L196 145.0 L192 145.0 L188 145.0 L184 145.0 L180 145.0 L176 145.0 L172 145.0 L168 145.0 L164 145.0 L160 145.0 L156 145.0 L152 145.0 L148 145.0 L144 145.0 L140 145.0 L136 145.0 L132 145.0 L128 145.0 L124 145.0 L120 145.0 L116 145.0 L112 145.0 L108 145.0 L104 145.0 L100 145.0 L96 145.0 L92 145.0 L88 145.0 L84 145.0 L80 145.0 L76 145.0 L72 145.0 L68 145.0 L64 145.0 L60 145.0 L56 145.0 L52 145.0 L48 145.0 L44 145.0 L40 145.0 L36 145.0 L32 145.0 L28 145.0 L24 145.0 L20 145.0 L16 145.0 L12 145.0 L8 145.0 L4 145.0 L0 145.0 Z" fill="#BFB297"/><path d="M0 64.0 L0 64.0 L4 64.0 L8 64.0 L12 64.0 L16 64.0 L20 64.0 L24 64.0 L28 64.0 L32 64.0 L36 64.0 L40 64.0 L44 64.0 L48 64.0 L52 64.0 L56 64.0 L60 64.0 L64 64.0 L68 64.0 L72 64.0 L76 64.0 L80 64.0 L84 64.0 L88 64.0 L92 64.0 L96 64.1 L100 64.1 L104 64.3 L108 64.6 L112 65.2 L116 66.1 L120 67.6 L124 69.8 L128 72.9 L132 77.1 L136 82.3 L140 88.3 L144 94.5 L148 100.5 L152 105.5 L156 108.8 L160 110.0 L164 108.8 L168 105.5 L172 100.5 L176 94.5 L180 88.3 L184 82.3 L188 77.1 L192 72.9 L196 69.8 L200 67.6 L204 66.1 L208 65.2 L212 64.6 L216 64.3 L220 64.1 L224 64.1 L228 64.0 L232 64.0 L236 64.0 L240 64.0 L244 64.0 L248 64.0 L252 64.0 L256 64.0 L260 64.0 L264 64.0 L268 64.0 L272 64.0 L276 64.0 L280 64.0 L284 64.0 L288 64.0 L292 64.0 L296 64.0 L300 64.0 L304 64.0 L308 64.0 L312 64.0 L316 64.0 L320 64.0" fill="none" stroke="#283339" stroke-width="2"/><path d="M238.0 27.0 L161.0 111.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="161.0" cy="111.0" r="3.2" fill="#283339"/><text x="244.0" y="34.0" text-anchor="start" font-size="20" font-weight="500" fill="#283339">Fovéa</text><path d="M52.0 42.0 L52.0 104.5" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="52.0" cy="104.5" r="3.2" fill="#283339"/><text x="14.0" y="34.0" text-anchor="start" font-size="20" font-weight="500" fill="#283339">Rétine</text><text x="10" y="196" font-size="17" font-weight="500" fill="#283339">Choroïde</text></svg>
+                    <figcaption><strong>Macula normale.</strong> Au centre de la macula, la rétine forme un léger creux&nbsp;: la fovéa.</figcaption>
+                </figure>
+                <figure class="schema schema-vignette">
+                    <svg class="schema-svg" viewBox="0 0 320 214" role="img" aria-labelledby="sch-debutante-t sch-debutante-d" xmlns="http://www.w3.org/2000/svg"><title id="sch-debutante-t">Stade débutant</title><desc id="sch-debutante-d">Des déchets cellulaires, les drusen, s’accumulent sous la rétine centrale.</desc><rect x="0" y="159" width="320" height="55" fill="#dbd3bf"/><ellipse cx="26" cy="186" rx="14" ry="6.8" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="76" cy="192" rx="16" ry="8.2" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="128" cy="183" rx="12" ry="5.4" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="186" cy="190" rx="15" ry="7.5" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="240" cy="184" rx="13" ry="6.1" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="292" cy="192" rx="16" ry="8.2" fill="#ffffff" stroke="#283339" stroke-width="1"/><path d="M0 153 L0 153.0 L4 153.0 L8 153.0 L12 153.0 L16 153.0 L20 153.0 L24 153.0 L28 153.0 L32 153.0 L36 153.0 L40 153.0 L44 153.0 L48 153.0 L52 153.0 L56 153.0 L60 153.0 L64 153.0 L68 153.0 L72 152.9 L76 152.5 L80 151.5 L84 149.4 L88 146.0 L92 142.1 L96 139.4 L100 139.4 L104 142.1 L108 146.0 L112 149.4 L116 151.5 L120 152.5 L124 152.9 L128 153.0 L132 153.0 L136 152.8 L140 152.4 L144 151.4 L148 149.3 L152 145.7 L156 141.4 L160 137.5 L164 136.0 L168 137.5 L172 141.4 L176 145.7 L180 149.3 L184 151.4 L188 152.4 L192 152.8 L196 152.9 L200 152.9 L204 152.6 L208 151.6 L212 149.3 L216 145.9 L220 142.5 L224 141.0 L228 142.5 L232 145.9 L236 149.3 L240 151.6 L244 152.6 L248 152.9 L252 153.0 L256 153.0 L260 153.0 L264 153.0 L268 153.0 L272 153.0 L276 153.0 L280 153.0 L284 153.0 L288 153.0 L292 153.0 L296 153.0 L300 153.0 L304 153.0 L308 153.0 L312 153.0 L316 153.0 L320 153.0 L320 159 L0 159 Z" fill="#5c5039"/><path d="M0 159 H320" stroke="#283339" stroke-width="1.25"/><path d="M0 150.0 L0 150.0 L4 150.0 L8 150.0 L12 150.0 L16 150.0 L20 150.0 L24 150.0 L28 150.0 L32 150.0 L36 150.0 L40 150.0 L44 150.0 L48 150.0 L52 150.0 L56 150.0 L60 150.0 L64 150.0 L68 150.0 L72 149.9 L76 149.5 L80 148.5 L84 146.4 L88 143.0 L92 139.1 L96 136.4 L100 136.4 L104 139.1 L108 143.0 L112 146.4 L116 148.5 L120 149.5 L124 149.9 L128 150.0 L132 150.0 L136 149.8 L140 149.4 L144 148.4 L148 146.3 L152 142.7 L156 138.4 L160 134.5 L164 133.0 L168 134.5 L172 138.4 L176 142.7 L180 146.3 L184 148.4 L188 149.4 L192 149.8 L196 149.9 L200 149.9 L204 149.6 L208 148.6 L212 146.3 L216 142.9 L220 139.5 L224 138.0 L228 139.5 L232 142.9 L236 146.3 L240 148.6 L244 149.6 L248 149.9 L252 150.0 L256 150.0 L260 150.0 L264 150.0 L268 150.0 L272 150.0 L276 150.0 L280 150.0 L284 150.0 L288 150.0 L292 150.0 L296 150.0 L300 150.0 L304 150.0 L308 150.0 L312 150.0 L316 150.0 L320 150.0" fill="none" stroke="#283339" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M0 64.0 L0 64.0 L4 64.0 L8 64.0 L12 64.0 L16 64.0 L20 64.0 L24 64.0 L28 64.0 L32 64.0 L36 64.0 L40 64.0 L44 64.0 L48 64.0 L52 64.0 L56 64.0 L60 64.0 L64 64.0 L68 64.0 L72 64.0 L76 64.0 L80 64.0 L84 64.0 L88 64.0 L92 64.0 L96 64.1 L100 64.1 L104 64.3 L108 64.6 L112 65.2 L116 66.1 L120 67.6 L124 69.8 L128 72.9 L132 77.1 L136 82.3 L140 88.3 L144 94.5 L148 100.5 L152 105.5 L156 108.8 L160 110.0 L164 108.8 L168 105.5 L172 100.5 L176 94.5 L180 88.3 L184 82.3 L188 77.1 L192 72.9 L196 69.8 L200 67.6 L204 66.1 L208 65.2 L212 64.6 L216 64.3 L220 64.1 L224 64.1 L228 64.0 L232 64.0 L236 64.0 L240 64.0 L244 64.0 L248 64.0 L252 64.0 L256 64.0 L260 64.0 L264 64.0 L268 64.0 L272 64.0 L276 64.0 L280 64.0 L284 64.0 L288 64.0 L292 64.0 L296 64.0 L300 64.0 L304 64.0 L308 64.0 L312 64.0 L316 64.0 L320 64.0 L320 145.0 L316 145.0 L312 145.0 L308 145.0 L304 145.0 L300 145.0 L296 145.0 L292 145.0 L288 145.0 L284 145.0 L280 145.0 L276 145.0 L272 145.0 L268 145.0 L264 145.0 L260 145.0 L256 145.0 L252 145.0 L248 144.9 L244 144.6 L240 143.6 L236 141.3 L232 137.9 L228 134.5 L224 133.0 L220 134.5 L216 137.9 L212 141.3 L208 143.6 L204 144.6 L200 144.9 L196 144.9 L192 144.8 L188 144.4 L184 143.4 L180 141.3 L176 137.7 L172 133.4 L168 129.5 L164 128.0 L160 129.5 L156 133.4 L152 137.7 L148 141.3 L144 143.4 L140 144.4 L136 144.8 L132 145.0 L128 145.0 L124 144.9 L120 144.5 L116 143.5 L112 141.4 L108 138.0 L104 134.1 L100 131.4 L96 131.4 L92 134.1 L88 138.0 L84 141.4 L80 143.5 L76 144.5 L72 144.9 L68 145.0 L64 145.0 L60 145.0 L56 145.0 L52 145.0 L48 145.0 L44 145.0 L40 145.0 L36 145.0 L32 145.0 L28 145.0 L24 145.0 L20 145.0 L16 145.0 L12 145.0 L8 145.0 L4 145.0 L0 145.0 Z" fill="#BFB297"/><path d="M0 64.0 L0 64.0 L4 64.0 L8 64.0 L12 64.0 L16 64.0 L20 64.0 L24 64.0 L28 64.0 L32 64.0 L36 64.0 L40 64.0 L44 64.0 L48 64.0 L52 64.0 L56 64.0 L60 64.0 L64 64.0 L68 64.0 L72 64.0 L76 64.0 L80 64.0 L84 64.0 L88 64.0 L92 64.0 L96 64.1 L100 64.1 L104 64.3 L108 64.6 L112 65.2 L116 66.1 L120 67.6 L124 69.8 L128 72.9 L132 77.1 L136 82.3 L140 88.3 L144 94.5 L148 100.5 L152 105.5 L156 108.8 L160 110.0 L164 108.8 L168 105.5 L172 100.5 L176 94.5 L180 88.3 L184 82.3 L188 77.1 L192 72.9 L196 69.8 L200 67.6 L204 66.1 L208 65.2 L212 64.6 L216 64.3 L220 64.1 L224 64.1 L228 64.0 L232 64.0 L236 64.0 L240 64.0 L244 64.0 L248 64.0 L252 64.0 L256 64.0 L260 64.0 L264 64.0 L268 64.0 L272 64.0 L276 64.0 L280 64.0 L284 64.0 L288 64.0 L292 64.0 L296 64.0 L300 64.0 L304 64.0 L308 64.0 L312 64.0 L316 64.0 L320 64.0" fill="none" stroke="#283339" stroke-width="2"/><path d="M92.0 27.0 L98.0 143.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="98.0" cy="143.0" r="3.2" fill="#283339"/><text x="14.0" y="34.0" text-anchor="start" font-size="20" font-weight="500" fill="#283339">Drusen</text></svg>
+                    <figcaption><strong>Stade débutant.</strong> Des déchets cellulaires, les drusen, s’accumulent sous la rétine centrale.</figcaption>
+                </figure>
+            </div>
+
+            <figure class="schema schema-planche schema-cliche">
+                <picture>
+                    <source type="image/webp" srcset="/img/fond-oeil-dmla-drusen-800.webp 800w, /img/fond-oeil-dmla-drusen-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 700px">
+                    <img src="/img/fond-oeil-dmla-drusen-800.jpg" width="800" height="434" alt="Photographie du fond d’œil : nombreux petits points jaune pâle (drusen) autour du centre de la macula, à droite du nerf optique." loading="lazy" decoding="async">
+                </picture>
+                <figcaption><strong>Drusen au fond d’œil.</strong> Les petits points clairs disséminés autour du centre de la macula sont des drusen. À gauche, le nerf optique&nbsp;; ici, le centre de la macula est déjà le siège d’une atrophie.</figcaption>
+            </figure>
+
+            <h2 id="drusen-durs-drusen-mous">Drusen durs, drusen mous&nbsp;: une affaire de taille et de contours</h2>
+            <p>
+                Pour se repérer, les ophtalmologistes comparent chaque drusen à un mètre étalon toujours disponible
+                sur la photo du fond d’œil&nbsp;: le diamètre d’une grosse veine au bord du nerf optique, environ
+                <strong>125&nbsp;µm</strong>, soit un huitième de millimètre.
+            </p>
+
+            <div class="forme-box">
+                <h3>Les drusen durs&nbsp;: petits et nets (moins de 63&nbsp;µm)</h3>
+                <p>
+                    Des points jaunes de petite taille (moins de la moitié de la veine repère), aux bords nets.
+                    On en trouve chez la grande majorité des personnes de plus de 50&nbsp;ans&nbsp;: isolés et peu
+                    nombreux, ils relèvent du vieillissement normal de l’œil et le risque d’évolution est très faible.
+                    Un contrôle du fond d’œil au rythme habituel suffit.
+                </p>
+            </div>
+
+            <div class="forme-box">
+                <h3>Les drusen intermédiaires, puis les drusen mous (63&nbsp;µm et au-delà)</h3>
+                <p>
+                    Plus larges que la moitié de la veine repère, ils changent aussi d’aspect&nbsp;: bords flous,
+                    teinte plus pâle, tendance à se toucher. Au-delà de 125&nbsp;µm, on parle de
+                    <strong>drusen mous</strong>&nbsp;: ce sont eux qui définissent la maculopathie liée à l’âge, et
+                    leur taille et leur nombre fixent le stade. La vision reste le plus souvent normale&nbsp;; c’est
+                    l’OCT qui suit leur évolution, à un rythme adapté.
+                </p>
+            </div>
+
+            <div class="forme-box">
+                <h3>Quand les drusen fusionnent&nbsp;: le décollement drusénoïde</h3>
+                <p>
+                    Des drusen mous voisins peuvent confluer en une nappe qui soulève l’épithélium pigmentaire&nbsp;:
+                    c’est le <strong>décollement de l’épithélium pigmentaire drusénoïde</strong>. Il justifie une
+                    surveillance rapprochée, car il peut évoluer vers l’<a href="/dmla-seche">atrophie</a> et, plus
+                    rarement, se compliquer de <a href="/dmla-humide">néovaisseaux</a>.
+                </p>
+            </div>
+
+            <h2 id="les-pseudodrusen-reticules">Les pseudodrusen réticulés&nbsp;: des dépôts au-dessus, pas en dessous</h2>
+            <p>
+                Les <strong>pseudodrusen réticulés</strong> sont les jumeaux inversés des drusen&nbsp;: des dépôts de
+                même nature, mais situés <strong>au-dessus</strong> de l’épithélium pigmentaire, au contact direct des
+                cellules visuelles (leur autre nom&nbsp;: dépôts drusénoïdes sous-rétiniens). Ils se disposent en
+                réseau («&nbsp;réticulé&nbsp;» veut dire en filet), volontiers dans la partie haute de la macula.
+                Discrets au fond d’œil, ils se voient bien mieux sur les clichés en lumière infrarouge et en OCT.
+            </p>
+            <p>
+                Leur présence compte&nbsp;: ils s’associent à un risque d’évolution plus élevé, vers l’atrophie comme
+                vers les <a href="/dmla-humide#les-sous-types-de-neovaisseaux">néovaisseaux de type 3</a>, et peuvent
+                gêner la vision nocturne (l’adaptation à l’obscurité) alors même que l’acuité reste bonne. Autre
+                variante, plus rare et plus précoce&nbsp;: les <strong>drusen cuticulaires</strong>, une myriade de
+                petits drusen serrés, parfois dès avant 50&nbsp;ans, d’évolution généralement lente mais suivis eux aussi.
+            </p>
+
+            <h2 id="le-score-de-risque">Compter pour prévoir&nbsp;: le score de risque</h2>
+            <p>
+                L’étude américaine AREDS, qui a suivi plusieurs milliers de patients pendant plus de dix ans, en a tiré
+                une échelle qui se calcule sur les doigts d’une main
+                (<a href="https://doi.org/10.1001/archopht.123.11.1570" target="_blank" rel="noopener">échelle simplifiée AREDS (Archives of Ophthalmology, 2005)<span class="sr-only"> (nouvelle fenêtre)</span></a>).
+                On additionne, sur les deux yeux&nbsp;:
+            </p>
+            <ul>
+                <li><strong>1 point par œil</strong> porteur d’au moins un gros drusen (plus de 125&nbsp;µm, notre veine repère)&nbsp;;</li>
+                <li><strong>1 point par œil</strong> porteur de remaniements pigmentaires (petites taches sombres ou claires de l’épithélium pigmentaire)&nbsp;;</li>
+                <li>aucun gros drusen, mais des drusen intermédiaires sur les deux yeux&nbsp;: <strong>1 point</strong>.</li>
+            </ul>
+            <p>
+                Le total, de 0 à 4, donne le risque de développer une forme évoluée de DMLA dans les cinq ans&nbsp;:
+                environ <strong>0,5&nbsp;%</strong> pour 0 point, <strong>3&nbsp;%</strong> pour 1 point,
+                <strong>12&nbsp;%</strong> pour 2 points, <strong>25&nbsp;%</strong> pour 3 points et
+                <strong>50&nbsp;%</strong> pour 4 points.
+            </p>
+            <p>
+                Deux lectures de ce score. D’abord, il ne prédit pas ce qui va arriver&nbsp;: même à 4 points, un
+                patient sur deux n’a pas développé de forme évoluée à cinq ans. Ensuite, il dit ce que l’on
+                surveille&nbsp;: plus le score monte, plus le suivi se resserre. Les pseudodrusen réticulés, absents de
+                ce calcul, majorent le risque et sont pris en compte à part.
+            </p>
+
+            <h2 id="surveillance-et-prevention">La surveillance, et ce qui dépend de vous</h2>
+            <ul>
+                <li><strong>Au cabinet</strong>&nbsp;: fond d’œil et <strong>OCT maculaire</strong>, qui mesure les drusen et les compare d’une visite à l’autre. Rythme indicatif&nbsp;: contrôle annuel pour des drusen durs isolés, <strong>tous les 6&nbsp;mois</strong> à partir du stade intermédiaire, resserré au moindre signe d’activité.</li>
+                <li><strong>Chez vous</strong>&nbsp;: la <a href="/grille-amsler"><strong>grille d’Amsler</strong></a> une fois par jour, chaque œil séparément. Une déformation nouvelle des lignes impose une consultation sous 24-48&nbsp;h.</li>
+                <li><strong>Hygiène de vie</strong>&nbsp;: l’arrêt du tabac est le geste le plus rentable (risque multiplié par 2 à 3 chez le fumeur)&nbsp;; légumes verts (lutéine, zéaxanthine), poissons gras et protection solaire complètent.</li>
+                <li><strong>Compléments AREDS2</strong>&nbsp;: au stade intermédiaire, sur prescription, ils réduisent le risque de progression (détail sur la page <a href="/dmla-seche#ce-que-l-on-peut-faire-aujourd-hui">DMLA sèche</a>). Ils n’ont pas d’intérêt démontré pour des drusen durs isolés.</li>
+            </ul>
+
+            <section class="ma-pratique" id="ma-pratique" aria-labelledby="ma-pratique-titre">
+                <h3 class="ma-pratique-titre" id="ma-pratique-titre"><svg class="ma-pratique-trait" viewBox="0 0 44 14" width="44" height="14" aria-hidden="true" focusable="false"><path d="M1 4h13c4 0 5 7 8 7s4-7 8-7h13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Ma pratique</h3>
+                <p class="ma-pratique-auteur">Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue</p>
+                <ul>
+                    <li><strong>L’OCT maculaire</strong>&nbsp;: réalisé sur place, le jour même de la consultation.</li>
+                    <li><strong>Le suivi</strong>&nbsp;: les drusen sont mesurés et comparés d’une visite à l’autre, sur les mêmes coupes.</li>
+                    <li><strong>Les compléments AREDS2</strong>&nbsp;: discutés en consultation, selon le stade, plutôt qu’achetés au hasard.</li>
+                    <li><strong>Signe nouveau entre deux contrôles</strong>&nbsp;: consultation sous 24-48&nbsp;h. Le cabinet réserve des créneaux d’urgence rétinienne<span data-tel-cabinet>&nbsp;: <a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a></span>.</li>
+                </ul>
+            </section>
+
+            <div class="alert-urgence">
+                <strong>Les signes qui ne doivent pas attendre le prochain contrôle&nbsp;:</strong>
+                déformation nouvelle des lignes droites (à tester avec la <a href="/grille-amsler" class="lien-herite">grille d’Amsler</a>),
+                tache sombre centrale, baisse rapide de la vision d’un œil.
+                Ils peuvent signaler le passage à une <a href="/dmla-humide" class="lien-herite">forme humide</a>&nbsp;:
+                consultation <strong>dans les 24 à 48 heures</strong>.
+            <p class="alert-actions">
+                <a class="btn-alert-tel" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Appeler le cabinet<span class="num"> — 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</span></a>
+                <a class="btn-alert-rdv" href="/urgences-ophtalmologiques">Urgences&nbsp;: conduite à tenir</a>
+            </p>
+            </div>
+
+            <h2 id="questions-frequentes">Questions fréquentes</h2>
+            <div class="qr-block">
+                <h3 class="q">On m’a découvert des drusen&nbsp;: ai-je la DMLA&nbsp;?</h3>
+                <p class="r">Pas nécessairement. Quelques petits drusen après 50&nbsp;ans font partie du vieillissement
+                normal de l’œil. On ne parle de DMLA qu’aux stades évolués, quand s’installent une
+                <a href="/dmla-seche">atrophie</a> ou des <a href="/dmla-humide">néovaisseaux</a>. Entre les deux, le
+                terme exact est «&nbsp;maculopathie liée à l’âge&nbsp;»&nbsp;: un terrain à surveiller, pas une maladie
+                déclarée.</p>
+            </div>
+            <div class="qr-block">
+                <h3 class="q">Les drusen font-ils baisser la vue&nbsp;?</h3>
+                <p class="r">En général, non&nbsp;: la plupart des porteurs de drusen ont une acuité normale. Certains
+                remarquent un besoin accru de lumière pour lire, des contrastes moins francs ou une vision nocturne
+                moins bonne (surtout avec des pseudodrusen réticulés). Une baisse franche ou une déformation des lignes
+                n’est pas, elle, attribuable à de simples drusen&nbsp;: elle impose une consultation sous 24-48&nbsp;h.</p>
+            </div>
+            <div class="qr-block">
+                <h3 class="q">Les drusen peuvent-ils disparaître&nbsp;?</h3>
+                <p class="r">Oui, certains régressent spontanément, et ce n’est pas toujours une bonne nouvelle&nbsp;:
+                la disparition d’un gros drusen précède parfois l’installation d’une atrophie à son emplacement.
+                C’est l’OCT, en comparant les visites, qui fait la part des choses.</p>
+            </div>
+            <div class="qr-block">
+                <h3 class="q">Dois-je prendre des compléments alimentaires&nbsp;?</h3>
+                <p class="r">Seulement selon le stade, et sur prescription. La formule AREDS2 (vitamines C et E,
+                lutéine, zéaxanthine, zinc et cuivre) a un bénéfice démontré au stade intermédiaire&nbsp;: elle réduit
+                le risque de progression vers une forme évoluée. Pour des drusen durs isolés, ou en prévention chez une
+                personne sans drusen, aucun complément n’a fait cette preuve.</p>
+            </div>
+            <div class="qr-block">
+                <h3 class="q">Mes enfants doivent-ils se faire dépister&nbsp;?</h3>
+                <p class="r">L’hérédité compte&nbsp;: un antécédent de DMLA chez un parent au premier degré multiplie
+                le risque par 3 à 4. Le bon réflexe pour vos proches n’est pas un dépistage précoce, mais un fond d’œil
+                régulier à partir de 50-55&nbsp;ans, et sans attendre en cas de symptôme. Dire à son ophtalmologiste
+                «&nbsp;mon père ou ma mère a une DMLA&nbsp;» suffit à adapter le suivi.</p>
+            </div>
+            <div class="qr-block">
+                <h3 class="q">Quelle différence entre drusen et DMLA sèche&nbsp;?</h3>
+                <p class="r">Les drusen sont les dépôts&nbsp;; la <a href="/dmla-seche">DMLA sèche</a> est le stade où
+                les cellules visuelles commencent à disparaître par plaques (l’atrophie), le plus souvent après des
+                années d’évolution des drusen. Beaucoup de porteurs de drusen n’atteindront jamais ce stade&nbsp;:
+                c’est tout l’objet de la surveillance.</p>
+            </div>
+
+            <!-- E-E-A-T block -->
+            <div class="eeat-block">
+    <h3>Auteur et révision médicale</h3>
+    <p>
+        <strong><a href="/le-dr-majoulet">Dr&nbsp;Alexandre Majoulet</a></strong>, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt).<br>
+        Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris.<br>
+        Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). <strong>FEBO</strong> (<span lang="en">Fellow of the European Board of Ophthalmology</span>) depuis 2022.
+    </p>
+    <p class="meta">
+        Rédigé à partir de la <a href="https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age" target="_blank" rel="noopener">fiche mémo de la HAS sur la DMLA (2022)<span class="sr-only"> (nouvelle fenêtre)</span></a> et de l’<a href="https://doi.org/10.1001/archopht.123.11.1570" target="_blank" rel="noopener">échelle de sévérité simplifiée de l’étude AREDS (2005)<span class="sr-only"> (nouvelle fenêtre)</span></a>.<br>
+        Dernière révision&nbsp;: <time datetime="2026-12-04">4 décembre 2026</time> · Dernière mise à jour&nbsp;: <time datetime="2026-12-04">4 décembre 2026</time>.
+    </p>
+</div>
+
+            <!-- CTA RDV -->
+            <div class="cta-block">
+                <h3>Des drusen à surveiller&nbsp;?</h3>
+                <p>Drusen découverts au fond d’œil, antécédents familiaux de DMLA&nbsp;: un bilan avec OCT sur place permet de fixer le stade, le score de risque et le bon rythme de suivi.</p>
+                <div class="cta-actions">
+                    <a class="btn-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false&amp;visit_motive_category_ids%5B%5D=400139" target="_blank" rel="noopener"><span class="btn-label">Prendre rendez-vous<span class="btn-more"> sur Doctolib</span></span><span class="sr-only"> (nouvelle fenêtre)</span></a>
+                </div>
+                <p class="cta-alt cta-links"><a href="/ophtalmologue-boulogne-billancourt#le-cabinet-adresse-acces-equipement">Consulter à Boulogne-Billancourt&nbsp;: adresse, accès, horaires</a></p>
+                <p class="cta-alt" data-tel-cabinet>Ou par téléphone, aux horaires du cabinet&nbsp;: <a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a></p>
+            </div>
+
+            <div class="related-pathologies">
+                <h3>Pages liées</h3>
+                <div class="related-grid">
+                    <a class="related-link" href="/dmla">DMLA (vue d’ensemble)</a>
+                    <a class="related-link" href="/dmla-seche">DMLA sèche (atrophique)</a>
+                    <a class="related-link" href="/dmla-humide">DMLA humide (exsudative)</a>
+                    <a class="related-link" href="/grille-amsler">Grille d’Amsler</a>
+                </div>
+            </div>
+
+            <p class="p-note-fin">
+                <em>Cette page a un but d’information et ne se substitue pas à une consultation médicale.</em>
+            </p>
+        </article>
+    </div>
+</main>
+
+<footer class="site-footer" role="contentinfo">
+    <div class="container">
+        <p>&copy; 2026 Dr&nbsp;Alexandre Majoulet, chirurgien ophtalmologue – rétinologue &middot; <a href="https://www.ophtalife.fr" target="_blank" rel="noopener">Cabinet Ophtalife<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; 37 rue d’Aguesseau, 92100 Boulogne-Billancourt</p>
+        <p class="footer-links"><a href="/ophtalmologue-boulogne-billancourt">Ophtalmologue à Boulogne-Billancourt</a> &middot; <a href="/chirurgien-retine-paris">Chirurgien de la rétine à Paris</a> &middot; <a href="/pathologies">Toutes les pathologies</a> &middot; <a href="/urgences-ophtalmologiques">Urgences ophtalmologiques</a> &middot; <a href="/publications">Publications</a> &middot; <a href="/mentions-legales">Mentions légales</a> &middot; <a href="/confidentialite">Confidentialité</a> &middot; <a href="/en" hreflang="en" lang="en">In English</a><span data-tel-cabinet> &middot; <a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a></span></p>
+    </div>
+</footer>
+
+<script src="/nav.js?v=20261201b" defer></script>
+
+</body>
+</html>

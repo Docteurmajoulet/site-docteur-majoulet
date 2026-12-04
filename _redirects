@@ -156,6 +156,8 @@ http://www.docteurmajoulet.com/*   https://docteurmajoulet.com/:splat     301!
 # Cluster DMLA (2026-07-06) : nouvelles pages satellites
 /grille-amsler.html              /grille-amsler              301!
 /dmla-seche.html                 /dmla-seche                 301!
+/dmla-humide.html                /dmla-humide                301!
+/drusen.html                     /drusen                     301!
 
 # ==============================================================
 # Simplification 2026-08-20 : 3 onglets (DMLA / Chirurgies / Autres pathologies)

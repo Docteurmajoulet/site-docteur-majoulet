@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-12-03
+Dernière mise à jour : 2026-12-04
 
 ## Identité et coordonnées
 
@@ -889,6 +889,18 @@ Première cause de malvoyance après 50 ans dans les pays industrialisés. Dépi
 
 [Lire la fiche](https://docteurmajoulet.com/dmla-seche)
 
+##### [DMLA humide (exsudative)](https://docteurmajoulet.com/dmla-humide)
+
+[Néovaisseaux de type 1, 2 ou 3, vasculopathie polypoïdale : comprendre son compte rendu, traiter sans délai.](https://docteurmajoulet.com/dmla-humide)
+
+[Lire la fiche](https://docteurmajoulet.com/dmla-humide)
+
+##### [Drusen](https://docteurmajoulet.com/drusen)
+
+[Petits dépôts sous la rétine, souvent anodins : lesquels surveiller, le score de risque, le bon rythme de suivi.](https://docteurmajoulet.com/drusen)
+
+[Lire la fiche](https://docteurmajoulet.com/drusen)
+
 ##### [Injections intravitréennes (IVT)](https://docteurmajoulet.com/injection-intravitreenne)
 
 [Injection d’anti-VEGF ou de corticoïdes, en salle dédiée au cabinet : déroulement, suites, précautions.](https://docteurmajoulet.com/injection-intravitreenne)
@@ -1046,7 +1058,7 @@ Inflammations de la choroïde et de la rétine, infectieuses (toxoplasmose, herp
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 24 août 2026 · Dernière mise à jour : 29 octobre 2026.
+Dernière révision : 24 août 2026 · Dernière mise à jour : 4 décembre 2026.
 
 #### Une question sur votre vision ?
 
@@ -1142,7 +1154,7 @@ Un **test simple d’autosurveillance** existe : la [**grille d’Amsler**](http
 
 #### Qu’est-ce que la DMLA exactement ?
 
-La DMLA correspond à un **vieillissement pathologique** de la macula. Des déchets cellulaires, appelés **drusen**, s’accumulent sous la rétine centrale. Avec le temps, ces dépôts peuvent évoluer soit vers une **atrophie** des cellules visuelles (forme sèche), soit déclencher la prolifération de vaisseaux anormaux (néovaisseaux) sous la rétine responsable de la **forme humide**, plus agressive.
+La DMLA correspond à un **vieillissement pathologique** de la macula. Des déchets cellulaires, appelés [**drusen**](https://docteurmajoulet.com/drusen), s’accumulent sous la rétine centrale. Avec le temps, ces dépôts peuvent évoluer soit vers une **atrophie** des cellules visuelles (forme sèche), soit déclencher la prolifération de vaisseaux anormaux (néovaisseaux) sous la rétine responsable de la **forme humide**, plus agressive.
 
 La macula se trouve au centre de la rétine, dans l’axe de la vision. C’est pourquoi la DMLA touche la vision centrale et épargne la vision périphérique.
 
@@ -1157,11 +1169,11 @@ C’est la forme la plus fréquente mais également la plus lentement évolutive
 
 ##### Forme humide (exsudative ou néovasculaire) — 15 à 20 % des cas
 
-Elle est caractérisée par le développement de **néovaisseaux choroïdiens anormaux** qui traversent la membrane séparant la rétine de la choroïde. Ces vaisseaux fragiles **fuient** (exsudation, œdème) et peuvent **saigner**, entraînant une baisse visuelle **rapide** (en quelques semaines). Cette forme est une **urgence thérapeutique relative** : plus le traitement est débuté tôt, meilleur est le pronostic visuel.
+Elle est caractérisée par le développement de **néovaisseaux choroïdiens anormaux** qui traversent la membrane séparant la rétine de la choroïde. Ces vaisseaux fragiles **fuient** (exsudation, œdème) et peuvent **saigner**, entraînant une baisse visuelle **rapide** (en quelques semaines). Cette forme est une **urgence thérapeutique relative** : plus le traitement est débuté tôt, meilleur est le pronostic visuel. Une page dédiée détaille les [sous-types de néovaisseaux (type 1, 2, 3, vasculopathie polypoïdale)](https://docteurmajoulet.com/dmla-humide).
 
 ##### Maculopathie liée à l’âge débutante
 
-Stade précoce, souvent asymptomatique : quelques **drusen** et de discrètes altérations pigmentaires au fond d’œil, avec une vision conservée. Ce n’est pas encore une DMLA constituée, mais ce stade justifie une **surveillance régulière** et la correction des facteurs de risque modifiables (tabac en premier lieu).
+Stade précoce, souvent asymptomatique : quelques [**drusen**](https://docteurmajoulet.com/drusen) et de discrètes altérations pigmentaires au fond d’œil, avec une vision conservée. Ce n’est pas encore une DMLA constituée, mais ce stade justifie une **surveillance régulière** et la correction des facteurs de risque modifiables (tabac en premier lieu).
 
 **Macula normale.** Au centre de la macula, la rétine forme un léger creux : la fovéa.
 
@@ -1193,6 +1205,8 @@ Le diagnostic repose sur trois examens clés, non douloureux et complémentaires
 Au Cabinet Ophtalife, l’**OCT maculaire est réalisé sur place, le jour même de la consultation** : le diagnostic est posé sans étape intermédiaire. En cas de suspicion de forme humide, un **circuit court** est en place : consultation en urgence et, si l’indication est confirmée, **injection intravitréenne réalisée sans délai** dans la salle dédiée du cabinet.
 
 #### Prise en charge de la DMLA exsudative
+
+Une page dédiée détaille la [**DMLA humide : les sous-types de néovaisseaux et leur traitement**](https://docteurmajoulet.com/dmla-humide)
 
 Le traitement de référence est l’**injection intravitréenne (IVT) d’anti-VEGF**. Les médicaments disponibles et remboursés en France sont l’**aflibercept** (Eylea, et sa forme haute dose Eylea 8 mg), le **ranibizumab** (Lucentis et ses biosimilaires) et le **faricimab** (Vabysmo) ; le brolucizumab (Beovu) reste d’utilisation rare. Le choix de la molécule est individualisé selon la lésion, la réponse au traitement et le rythme d’injections visé. L’injection est une piqûre très brève dans le vitré, réalisée sous anesthésie locale par collyre, en conditions d’asepsie chirurgicale rigoureuses, dans la **salle dédiée du cabinet**. [**En savoir plus sur le déroulement d’une IVT**](https://docteurmajoulet.com/injection-intravitreenne)
 
@@ -1265,7 +1279,7 @@ Oui. Une **déformation nouvelle des lignes droites** ou une tache centrale réc
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 3 décembre 2026.
+Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 4 décembre 2026.
 
 **Votre suivi rétinien à Boulogne-Billancourt**
 
@@ -1291,7 +1305,7 @@ La **DMLA sèche** (ou atrophique) est la forme la plus fréquente de la [**dég
 
 #### Le mécanisme : des drusen à l’atrophie
 
-Avec l’âge, des dépôts appelés **drusen** s’accumulent sous la rétine centrale et perturbent les échanges entre les photorécepteurs et leur couche nourricière (épithélium pigmentaire). Dans la forme sèche, ces cellules disparaissent progressivement par plaques : c’est l’**atrophie**. Contrairement à la [forme humide](https://docteurmajoulet.com/dmla), il n’y a ni néovaisseaux, ni œdème, ni saignement — et donc pas d’indication aux [injections d’anti-VEGF](https://docteurmajoulet.com/injection-intravitreenne) tant que la forme reste purement atrophique.
+Avec l’âge, des dépôts appelés [**drusen**](https://docteurmajoulet.com/drusen) s’accumulent sous la rétine centrale et perturbent les échanges entre les photorécepteurs et leur couche nourricière (épithélium pigmentaire). Dans la forme sèche, ces cellules disparaissent progressivement par plaques : c’est l’**atrophie**. Contrairement à la [forme humide](https://docteurmajoulet.com/dmla-humide), il n’y a ni néovaisseaux, ni œdème, ni saignement — et donc pas d’indication aux [injections d’anti-VEGF](https://docteurmajoulet.com/injection-intravitreenne) tant que la forme reste purement atrophique.
 
 **Macula normale.** Au centre de la macula, la rétine forme un léger creux : la fovéa.
 
@@ -1345,7 +1359,7 @@ Un **OCT maculaire semestriel**, réalisé sur place au cabinet, permet de suivr
 
 Le test de la [**grille d’Amsler**](https://docteurmajoulet.com/grille-amsler), une fois par jour, chaque œil séparément, est le meilleur moyen de détecter entre deux consultations une déformation nouvelle des lignes — premier signe d’une éventuelle complication néovasculaire.
 
-**Le risque à connaître : la conversion en forme humide.** Une DMLA sèche peut se compliquer de néovaisseaux (forme humide), en particulier quand l’autre œil en est déjà atteint. Déformation nouvelle des lignes, tache centrale, baisse rapide de la vision : consultation **sous 24-48 h** — créneaux d’urgence au cabinet, OCT sur place, [injection sans délai](https://docteurmajoulet.com/injection-intravitreenne) si l’indication est confirmée.
+**Le risque à connaître : la conversion en forme humide.** Une DMLA sèche peut se compliquer de néovaisseaux ([forme humide](https://docteurmajoulet.com/dmla-humide)), en particulier quand l’autre œil en est déjà atteint. Déformation nouvelle des lignes, tache centrale, baisse rapide de la vision : consultation **sous 24-48 h** — créneaux d’urgence au cabinet, OCT sur place, [injection sans délai](https://docteurmajoulet.com/injection-intravitreenne) si l’indication est confirmée.
 
 [Appeler le cabinet — 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
 
@@ -1379,7 +1393,268 @@ Au cabinet : **OCT maculaire tous les 6 mois**, rythme adapté au stade. Chez vo
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de la Fédération France Macula sur la DMLA atrophique (2025)](https://doi.org/10.1016/j.jfo.2025.104473). / Dernière révision : 6 juillet 2026 · Dernière mise à jour : 3 décembre 2026.
+Rédigé à partir des [recommandations de la Fédération France Macula sur la DMLA atrophique (2025)](https://doi.org/10.1016/j.jfo.2025.104473). / Dernière révision : 6 juillet 2026 · Dernière mise à jour : 4 décembre 2026.
+
+*Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
+
+### DMLA humide (exsudative)
+
+- URL : https://docteurmajoulet.com/dmla-humide
+- Description : DMLA humide : néovaisseaux de type 1, 2 ou 3, vasculopathie polypoïdale. Diagnostic OCT et injections anti-VEGF sans délai au cabinet, à Boulogne.
+- Relu le : 2026-12-04
+
+Néovaisseaux de type 1, 2 ou 3, vasculopathie polypoïdale : comprendre votre compte rendu
+
+La **DMLA humide** (ou exsudative, ou néovasculaire : trois noms pour la même forme) représente 15 à 20 % des cas de [**dégénérescence maculaire liée à l’âge**](https://docteurmajoulet.com/dmla). Des vaisseaux anormaux, les **néovaisseaux**, poussent sous la macula, y laissent fuir du liquide et peuvent saigner. C’est la forme la plus rapide de la maladie. C’est aussi celle qui se traite le mieux : débutées tôt, les [injections d’anti-VEGF](https://docteurmajoulet.com/injection-intravitreenne) stabilisent la vision de la grande majorité des patients.
+
+#### En bref
+
+**Pourquoi « humide » ?**
+
+Parce que les néovaisseaux laissent fuir du liquide sous et dans la rétine. C’est cette « eau » que l’OCT repère, et que le traitement assèche.
+
+**Type 1, type 2, type 3 : qu’est-ce que c’est ?**
+
+La profondeur à laquelle poussent les néovaisseaux. Le type ne change pas le traitement de fond (les injections), mais il explique les symptômes et guide la surveillance. Voir les sous-types.
+
+**Comment la traite-t-on ?**
+
+Par injections intravitréennes d’anti-VEGF : une phase de démarrage, puis des injections espacées selon la réponse observée sur l’OCT (« Treat & Extend »).
+
+**Ce que je fais au cabinet :**
+
+OCT sur place le jour même ; injections dans la salle dédiée, aux normes ISO 7 ; créneaux d’urgence pour les signes récents.
+
+#### « Humide », « exsudative », « néovasculaire » : trois noms pour une même forme
+
+Les trois mots décrivent la même maladie, chacun sous un angle. **Néovasculaire** dit la cause : des vaisseaux nouveaux (des néo-vaisseaux) qui n’ont rien à faire sous la macula. **Exsudative** dit leur effet : ils laissent échapper du liquide, un exsudat. **Humide** est le surnom le plus parlant : la macula est mouillée de l’intérieur. Par opposition, la [forme sèche](https://docteurmajoulet.com/dmla-seche) évolue sans fuite de liquide.
+
+Une image simple : la macula est le revêtement fin d’un mur, et la forme humide, une canalisation qui fuit derrière. La peinture cloque, se soulève, se déforme : les lignes droites ondulent. Tant que la fuite coule, le mur s’abîme ; asséché vite, il retrouve en grande partie son aspect. Les injections jouent ce rôle d’assèchement.
+
+**Macula normale.** Au centre de la macula, la rétine forme un léger creux : la fovéa.
+
+**Forme humide.** Des néovaisseaux venus de la choroïde traversent la membrane qui la sépare de la rétine ; ils fuient et la soulèvent.
+
+#### D’où viennent les néovaisseaux ?
+
+Sous la rétine se trouve la **choroïde**, une couche très riche en vaisseaux qui la nourrit. Les deux sont séparées par un film d’appui, la **membrane de Bruch**, doublé d’une couche de cellules nourricières, l’**épithélium pigmentaire**. Avec l’âge et l’accumulation de [**drusen**](https://docteurmajoulet.com/drusen), ce plancher s’abîme. La rétine en souffrance émet alors un signal chimique de détresse, le **VEGF**, qui commande la pousse de vaisseaux de secours.
+
+Le problème : ces vaisseaux de secours sont construits à la hâte. Leurs parois sont poreuses, elles suintent et saignent. Les médicaments injectés dans l’œil, les **anti-VEGF**, neutralisent précisément ce signal de pousse : les néovaisseaux se rétractent et la rétine s’assèche.
+
+#### Type 1, type 2, type 3, polypes : les sous-types
+
+Les rétinologues classent les néovaisseaux selon l’étage où ils poussent. Voyez la macula comme un petit immeuble : la choroïde au sous-sol, l’épithélium pigmentaire au rez-de-chaussée, les cellules visuelles aux étages. Trois types, plus une variante.
+
+##### Type 1 : sous le rez-de-chaussée (les « occultes »)
+
+Les plus fréquents. Venus du sous-sol, ils s’étalent **sous l’épithélium pigmentaire** sans le traverser. Longtemps discrets, d’où leur ancien nom de néovaisseaux « occultes » (cachés), ils fuient à bas bruit : déformations modérées, baisse lente. En soulevant l’épithélium pigmentaire, ils peuvent former une bosse visible en OCT, le **décollement de l’épithélium pigmentaire vascularisé**. « Occulte » ne veut pas dire plus grave : c’est souvent l’évolution la plus lente des trois.
+
+##### Type 2 : dans les étages (les « visibles »)
+
+Ils traversent l’épithélium pigmentaire et poussent **directement sous les cellules visuelles**. Les symptômes sont plus bruyants et plus précoces : lignes déformées, tache centrale d’installation rapide. On les appelait « classiques » ou « visibles », car ils se dessinent nettement à l’angiographie. Détectés tôt, ils répondent bien aux injections.
+
+##### Type 3 : né dans la rétine elle-même (anastomose chorio-rétinienne, « RAP »)
+
+Cas particulier : le vaisseau anormal naît **dans la rétine** et plonge vers la profondeur, à contre-sens des deux premiers. Il survient volontiers chez des patients plus âgés, touche souvent les deux yeux à terme et s’associe fréquemment aux [pseudodrusen réticulés](https://docteurmajoulet.com/drusen#les-pseudodrusen-reticules). Il répond en général très bien aux anti-VEGF ; la surveillance de l’autre œil y est particulièrement importante.
+
+##### La vasculopathie polypoïdale : des néovaisseaux en grappes
+
+Variante proche du type 1 : le réseau se termine par des dilatations arrondies, les **« polypes »** (rien à voir avec les polypes digestifs : ici, de petites poches vasculaires). Plus fréquente chez les personnes d’origine asiatique ou africaine, elle peut saigner davantage. On la recherche par une angiographie au **vert d’indocyanine**. Le traitement repose d’abord sur les anti-VEGF, complétés au besoin par une **photothérapie dynamique**, un laser « froid » qui active un produit perfusé, lorsque les polypes résistent (essai EVEREST II, JAMA Ophthalmology, 2017).
+
+Ce classement n’est pas un bulletin de gravité, et les formes mixtes sont fréquentes. Le traitement de fond reste le même pour tous : les anti-VEGF. Le sous-type éclaire le reste : les symptômes, le rythme des récidives, le choix des examens et la vigilance à porter à l’autre œil.
+
+#### Quels examens pour les identifier ?
+
+- **OCT maculaire** : en quelques secondes, une « coupe » de la rétine montre le liquide, les décollements et les bosses de l’épithélium pigmentaire. C’est l’examen du suivi, répété à chaque visite.
+- **OCT-angiographie** : sans piqûre ni colorant, elle dessine le réseau des néovaisseaux et aide à les classer.
+- **Angiographie à la fluorescéine ou au vert d’indocyanine** : un colorant injecté dans une veine du bras éclaire les vaisseaux du fond d’œil. Le vert d’indocyanine est l’examen de référence pour les néovaisseaux de type 1 et la recherche de polypes. Ces examens servent surtout au bilan initial et aux formes atypiques.
+
+Au Cabinet Ophtalife, l’**OCT est réalisé sur place, le jour même**. En cas de suspicion de forme humide, un circuit court est en place : consultation en urgence et, si l’indication est confirmée, **injection sans délai** dans la salle dédiée du cabinet.
+
+#### Le traitement : les injections anti-VEGF
+
+Le traitement de référence est l’**injection intravitréenne d’anti-VEGF**, quelle que soit la variété de néovaisseaux. Les médicaments disponibles et remboursés en France sont l’aflibercept (Eylea, et sa forme haute dose Eylea 8 mg), le ranibizumab (Lucentis et ses biosimilaires) et le faricimab (Vabysmo). Le schéma habituel : une phase de démarrage de 3 à 4 injections mensuelles, puis un espacement progressif, de 6 à 16 semaines, réglé sur l’OCT à chaque visite (« Treat & Extend »). Dans les grands essais, plus de 9 patients traités sur 10 ont évité une baisse de vision importante (essais [MARINA (NEJM, 2006)](https://doi.org/10.1056/NEJMoa054481) et [ANCHOR (NEJM, 2006)](https://doi.org/10.1056/NEJMoa062655)). Le déroulement d’une injection est détaillé sur la [**page dédiée aux injections intravitréennes**](https://docteurmajoulet.com/injection-intravitreenne)
+
+##### Ma pratique
+
+Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
+
+- **Les injections** : dans la salle dédiée du cabinet, aux normes ISO 7.
+- **L’OCT** : réalisé sur place, le jour même de l’injection, lorsqu’il est prévu ; l’autre œil est contrôlé à la même occasion.
+- **Après l’injection** : collyre antiseptique pendant 3 jours.
+- **Déformation récente des lignes droites** : consultation sous 24-48 h. Le cabinet réserve des créneaux d’urgence rétinienne : [01 84 19 11 66](tel:+33184191166).
+
+**Les signes qui imposent une consultation rapide :** déformation nouvelle des lignes droites (à tester avec la [grille d’Amsler](https://docteurmajoulet.com/grille-amsler)), tache sombre centrale, baisse rapide de la vision d’un œil. Le pronostic dépend de la rapidité du traitement : consultation **dans les 24 à 48 heures**.
+
+[Appeler le cabinet — 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
+
+#### Et l’autre œil ?
+
+Quand un œil développe des néovaisseaux, l’autre demande une attention particulière : le risque qu’il soit touché à son tour est de l’ordre de 10 % par an. D’où trois réflexes : la [**grille d’Amsler**](https://docteurmajoulet.com/grille-amsler) chaque jour sur les deux yeux, surtout le « bon » ; un OCT de l’autre œil à chaque visite d’injection ; une consultation sous 24-48 h au moindre changement. Les patients suivis pour des injections ont là un avantage concret : leur second œil est contrôlé à chaque venue.
+
+#### Questions fréquentes
+
+##### « Humide », « exsudative », « néovasculaire » : est-ce la même maladie ?
+
+Oui. Les trois mots désignent la même forme de DMLA, celle où des néovaisseaux fuient sous la macula. « Néovasculaire » décrit la cause, « exsudative » la fuite de liquide, « humide » en est le surnom courant.
+
+##### Mon compte rendu parle de néovaisseaux « occultes » : est-ce plus inquiétant ?
+
+Non. « Occulte » est l’ancien nom des néovaisseaux de type 1, qui poussent sous l’épithélium pigmentaire et se voient mal à l’angiographie classique : cachés, donc, mais pas plus graves. C’est souvent la variété d’évolution la plus lente. Ils se traitent par les mêmes injections.
+
+##### Le type de néovaisseaux change-t-il le traitement ?
+
+Pas le traitement de fond : les anti-VEGF sont indiqués dans tous les types. Le sous-type ajuste le reste : rythme des contrôles, examens complémentaires, vigilance sur l’autre œil. Seule la vasculopathie polypoïdale fait exception partielle, avec une photothérapie dynamique possible en complément lorsque les polypes résistent aux injections.
+
+##### Les injections seront-elles à vie ?
+
+Le traitement est prolongé, souvent sur plusieurs années, car la maladie reste chronique. Beaucoup de patients stabilisés sont espacés à 12-16 semaines ; chez certains, une pause sous surveillance rapprochée est possible. L’arrêt complet expose à la récidive : la décision se prend au cas par cas, sur l’OCT.
+
+##### Une forme humide peut-elle devenir sèche ?
+
+Les deux formes relèvent de la même maladie et coexistent souvent. Avec les années, une atrophie (la [forme sèche](https://docteurmajoulet.com/dmla-seche)) peut s’installer sur les zones traitées. Les injections contrôlent la composante humide ; la surveillance OCT suit les deux en même temps.
+
+##### La DMLA humide rend-elle aveugle ?
+
+Non, jamais complètement : la vision périphérique est toujours préservée, et avec elle l’autonomie de déplacement. Non traitée, la forme humide altère en revanche rapidement la vision centrale (lecture, visages). D’où l’enjeu de consulter vite et de traiter sans délai.
+
+##### Auteur et révision médicale
+
+**[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
+
+Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 4 décembre 2026 · Dernière mise à jour : 4 décembre 2026.
+
+*Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
+
+### Drusen : des dépôts sous la rétine
+
+- URL : https://docteurmajoulet.com/drusen
+- Description : Des drusen au fond d’œil ? Durs, mous ou réticulés : ce qu’ils disent du risque de DMLA, le score simple pour l’évaluer et la surveillance au cabinet.
+- Relu le : 2026-12-04
+
+On vous a trouvé des drusen au fond d’œil : ce que c’est, lesquels se surveillent, et comment
+
+Les **drusen** sont de petits dépôts jaunâtres qui s’accumulent avec l’âge sous la rétine. Ils sont très fréquents après 50 ans et souvent découverts par hasard, lors d’un fond d’œil de routine. La plupart ne donneront jamais la moindre gêne. Certains, par leur taille, leur nombre ou leur aspect, signalent une maculopathie liée à l’âge débutante, le terrain sur lequel peut se développer une [**DMLA**](https://docteurmajoulet.com/dmla) : ceux-là se surveillent.
+
+#### En bref
+
+**Avoir des drusen, est-ce avoir la DMLA ?**
+
+Non. Quelques petits drusen après 50 ans sont pratiquement la norme. On parle de maculopathie débutante, pas de DMLA ; beaucoup n’évolueront jamais.
+
+**Quels drusen surveille-t-on ?**
+
+Les gros (drusen mous), les nombreux, et les pseudodrusen réticulés. Leur taille, leur nombre et l’atteinte d’un ou des deux yeux se résument en un score de risque simple.
+
+**Que puis-je faire ?**
+
+Arrêter le tabac, manger légumes verts et poissons gras, tester sa vue avec la [grille d’Amsler](https://docteurmajoulet.com/grille-amsler), suivre le rythme d’OCT fixé ; compléments AREDS2 selon le stade, sur prescription.
+
+**Ce que je fais au cabinet :**
+
+OCT maculaire sur place, le jour même : les drusen sont mesurés et comparés d’une visite à l’autre ; créneaux d’urgence en cas de signe nouveau.
+
+- **1 sur 4** — Des plus de 60 ans ont des signes débutants (drusen, le plus souvent)
+- **125 µm** — Le seuil du « gros » drusen : un huitième de millimètre
+- **1×/jour** — Autosurveillance (grille d’Amsler)
+
+#### Que sont les drusen ?
+
+Les cellules visuelles comptent parmi les plus actives du corps : elles se renouvellent en permanence et produisent beaucoup de déchets. Sous elles, une couche de cellules nourricières, l’**épithélium pigmentaire**, joue les éboueurs : elle digère ces déchets et les évacue vers la **choroïde**, le réseau de vaisseaux qui tapisse le fond de l’œil.
+
+Avec les années, le service d’évacuation se fatigue. Une partie des déchets (des graisses et des protéines) reste sur place et s’entasse en petits monticules entre l’épithélium pigmentaire et sa membrane d’appui, la membrane de Bruch. Ce sont les drusen : au fond d’œil, de petites taches jaune pâle. Le mot vient de l’allemand : en minéralogie, une « druse » est une cavité tapissée de cristaux, l’aspect que leur trouvaient les premiers anatomistes au microscope.
+
+**Macula normale.** Au centre de la macula, la rétine forme un léger creux : la fovéa.
+
+**Stade débutant.** Des déchets cellulaires, les drusen, s’accumulent sous la rétine centrale.
+
+**Drusen au fond d’œil.** Les petits points clairs disséminés autour du centre de la macula sont des drusen. À gauche, le nerf optique ; ici, le centre de la macula est déjà le siège d’une atrophie.
+
+#### Drusen durs, drusen mous : une affaire de taille et de contours
+
+Pour se repérer, les ophtalmologistes comparent chaque drusen à un mètre étalon toujours disponible sur la photo du fond d’œil : le diamètre d’une grosse veine au bord du nerf optique, environ **125 µm**, soit un huitième de millimètre.
+
+##### Les drusen durs : petits et nets (moins de 63 µm)
+
+Des points jaunes de petite taille (moins de la moitié de la veine repère), aux bords nets. On en trouve chez la grande majorité des personnes de plus de 50 ans : isolés et peu nombreux, ils relèvent du vieillissement normal de l’œil et le risque d’évolution est très faible. Un contrôle du fond d’œil au rythme habituel suffit.
+
+##### Les drusen intermédiaires, puis les drusen mous (63 µm et au-delà)
+
+Plus larges que la moitié de la veine repère, ils changent aussi d’aspect : bords flous, teinte plus pâle, tendance à se toucher. Au-delà de 125 µm, on parle de **drusen mous** : ce sont eux qui définissent la maculopathie liée à l’âge, et leur taille et leur nombre fixent le stade. La vision reste le plus souvent normale ; c’est l’OCT qui suit leur évolution, à un rythme adapté.
+
+##### Quand les drusen fusionnent : le décollement drusénoïde
+
+Des drusen mous voisins peuvent confluer en une nappe qui soulève l’épithélium pigmentaire : c’est le **décollement de l’épithélium pigmentaire drusénoïde**. Il justifie une surveillance rapprochée, car il peut évoluer vers l’[atrophie](https://docteurmajoulet.com/dmla-seche) et, plus rarement, se compliquer de [néovaisseaux](https://docteurmajoulet.com/dmla-humide).
+
+#### Les pseudodrusen réticulés : des dépôts au-dessus, pas en dessous
+
+Les **pseudodrusen réticulés** sont les jumeaux inversés des drusen : des dépôts de même nature, mais situés **au-dessus** de l’épithélium pigmentaire, au contact direct des cellules visuelles (leur autre nom : dépôts drusénoïdes sous-rétiniens). Ils se disposent en réseau (« réticulé » veut dire en filet), volontiers dans la partie haute de la macula. Discrets au fond d’œil, ils se voient bien mieux sur les clichés en lumière infrarouge et en OCT.
+
+Leur présence compte : ils s’associent à un risque d’évolution plus élevé, vers l’atrophie comme vers les [néovaisseaux de type 3](https://docteurmajoulet.com/dmla-humide#les-sous-types-de-neovaisseaux), et peuvent gêner la vision nocturne (l’adaptation à l’obscurité) alors même que l’acuité reste bonne. Autre variante, plus rare et plus précoce : les **drusen cuticulaires**, une myriade de petits drusen serrés, parfois dès avant 50 ans, d’évolution généralement lente mais suivis eux aussi.
+
+#### Compter pour prévoir : le score de risque
+
+L’étude américaine AREDS, qui a suivi plusieurs milliers de patients pendant plus de dix ans, en a tiré une échelle qui se calcule sur les doigts d’une main ([échelle simplifiée AREDS (Archives of Ophthalmology, 2005)](https://doi.org/10.1001/archopht.123.11.1570)). On additionne, sur les deux yeux :
+
+- **1 point par œil** porteur d’au moins un gros drusen (plus de 125 µm, notre veine repère) ;
+- **1 point par œil** porteur de remaniements pigmentaires (petites taches sombres ou claires de l’épithélium pigmentaire) ;
+- aucun gros drusen, mais des drusen intermédiaires sur les deux yeux : **1 point**.
+
+Le total, de 0 à 4, donne le risque de développer une forme évoluée de DMLA dans les cinq ans : environ **0,5 %** pour 0 point, **3 %** pour 1 point, **12 %** pour 2 points, **25 %** pour 3 points et **50 %** pour 4 points.
+
+Deux lectures de ce score. D’abord, il ne prédit pas ce qui va arriver : même à 4 points, un patient sur deux n’a pas développé de forme évoluée à cinq ans. Ensuite, il dit ce que l’on surveille : plus le score monte, plus le suivi se resserre. Les pseudodrusen réticulés, absents de ce calcul, majorent le risque et sont pris en compte à part.
+
+#### La surveillance, et ce qui dépend de vous
+
+- **Au cabinet** : fond d’œil et **OCT maculaire**, qui mesure les drusen et les compare d’une visite à l’autre. Rythme indicatif : contrôle annuel pour des drusen durs isolés, **tous les 6 mois** à partir du stade intermédiaire, resserré au moindre signe d’activité.
+- **Chez vous** : la [**grille d’Amsler**](https://docteurmajoulet.com/grille-amsler) une fois par jour, chaque œil séparément. Une déformation nouvelle des lignes impose une consultation sous 24-48 h.
+- **Hygiène de vie** : l’arrêt du tabac est le geste le plus rentable (risque multiplié par 2 à 3 chez le fumeur) ; légumes verts (lutéine, zéaxanthine), poissons gras et protection solaire complètent.
+- **Compléments AREDS2** : au stade intermédiaire, sur prescription, ils réduisent le risque de progression (détail sur la page [DMLA sèche](https://docteurmajoulet.com/dmla-seche#ce-que-l-on-peut-faire-aujourd-hui)). Ils n’ont pas d’intérêt démontré pour des drusen durs isolés.
+
+##### Ma pratique
+
+Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
+
+- **L’OCT maculaire** : réalisé sur place, le jour même de la consultation.
+- **Le suivi** : les drusen sont mesurés et comparés d’une visite à l’autre, sur les mêmes coupes.
+- **Les compléments AREDS2** : discutés en consultation, selon le stade, plutôt qu’achetés au hasard.
+- **Signe nouveau entre deux contrôles** : consultation sous 24-48 h. Le cabinet réserve des créneaux d’urgence rétinienne : [01 84 19 11 66](tel:+33184191166).
+
+**Les signes qui ne doivent pas attendre le prochain contrôle :** déformation nouvelle des lignes droites (à tester avec la [grille d’Amsler](https://docteurmajoulet.com/grille-amsler)), tache sombre centrale, baisse rapide de la vision d’un œil. Ils peuvent signaler le passage à une [forme humide](https://docteurmajoulet.com/dmla-humide) : consultation **dans les 24 à 48 heures**.
+
+[Appeler le cabinet — 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
+
+#### Questions fréquentes
+
+##### On m’a découvert des drusen : ai-je la DMLA ?
+
+Pas nécessairement. Quelques petits drusen après 50 ans font partie du vieillissement normal de l’œil. On ne parle de DMLA qu’aux stades évolués, quand s’installent une [atrophie](https://docteurmajoulet.com/dmla-seche) ou des [néovaisseaux](https://docteurmajoulet.com/dmla-humide). Entre les deux, le terme exact est « maculopathie liée à l’âge » : un terrain à surveiller, pas une maladie déclarée.
+
+##### Les drusen font-ils baisser la vue ?
+
+En général, non : la plupart des porteurs de drusen ont une acuité normale. Certains remarquent un besoin accru de lumière pour lire, des contrastes moins francs ou une vision nocturne moins bonne (surtout avec des pseudodrusen réticulés). Une baisse franche ou une déformation des lignes n’est pas, elle, attribuable à de simples drusen : elle impose une consultation sous 24-48 h.
+
+##### Les drusen peuvent-ils disparaître ?
+
+Oui, certains régressent spontanément, et ce n’est pas toujours une bonne nouvelle : la disparition d’un gros drusen précède parfois l’installation d’une atrophie à son emplacement. C’est l’OCT, en comparant les visites, qui fait la part des choses.
+
+##### Dois-je prendre des compléments alimentaires ?
+
+Seulement selon le stade, et sur prescription. La formule AREDS2 (vitamines C et E, lutéine, zéaxanthine, zinc et cuivre) a un bénéfice démontré au stade intermédiaire : elle réduit le risque de progression vers une forme évoluée. Pour des drusen durs isolés, ou en prévention chez une personne sans drusen, aucun complément n’a fait cette preuve.
+
+##### Mes enfants doivent-ils se faire dépister ?
+
+L’hérédité compte : un antécédent de DMLA chez un parent au premier degré multiplie le risque par 3 à 4. Le bon réflexe pour vos proches n’est pas un dépistage précoce, mais un fond d’œil régulier à partir de 50-55 ans, et sans attendre en cas de symptôme. Dire à son ophtalmologiste « mon père ou ma mère a une DMLA » suffit à adapter le suivi.
+
+##### Quelle différence entre drusen et DMLA sèche ?
+
+Les drusen sont les dépôts ; la [DMLA sèche](https://docteurmajoulet.com/dmla-seche) est le stade où les cellules visuelles commencent à disparaître par plaques (l’atrophie), le plus souvent après des années d’évolution des drusen. Beaucoup de porteurs de drusen n’atteindront jamais ce stade : c’est tout l’objet de la surveillance.
+
+##### Auteur et révision médicale
+
+**[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
+
+Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et de l’[échelle de sévérité simplifiée de l’étude AREDS (2005)](https://doi.org/10.1001/archopht.123.11.1570). / Dernière révision : 4 décembre 2026 · Dernière mise à jour : 4 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 

@@ -2,7 +2,7 @@
 
 > Dr Alexandre Majoulet : Chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, DMLA et cataracte. Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt. Ce fichier (format llmstxt.org) est généré depuis les pages publiées de docteurmajoulet.com et leurs données structurées — rien n'y est rédigé à part ; la version longue, le texte intégral des pages, est disponible dans [llms-full.txt](https://docteurmajoulet.com/llms-full.txt).
 
-Dernière mise à jour : 2026-12-01
+Dernière mise à jour : 2026-12-04
 
 ## Identité et coordonnées
 
@@ -110,6 +110,8 @@ Pour toute question médicale personnelle, ces pages ne remplacent pas une consu
 
 - [DMLA : diagnostic et suivi](https://docteurmajoulet.com/dmla): DMLA sèche ou humide : symptômes, grille d’Amsler, OCT et injections au cabinet. Suivi rétinien par le Dr Majoulet, Cabinet Ophtalife à Boulogne.
 - [DMLA sèche (atrophique)](https://docteurmajoulet.com/dmla-seche): DMLA sèche : évolution, surveillance OCT tous les 6 mois, compléments AREDS2, état de la recherche. Suivi spécialisé à Boulogne-Billancourt. Prenez RDV.
+- [DMLA humide (exsudative)](https://docteurmajoulet.com/dmla-humide): DMLA humide : néovaisseaux de type 1, 2 ou 3, vasculopathie polypoïdale. Diagnostic OCT et injections anti-VEGF sans délai au cabinet, à Boulogne.
+- [Drusen : des dépôts sous la rétine](https://docteurmajoulet.com/drusen): Des drusen au fond d’œil ? Durs, mous ou réticulés : ce qu’ils disent du risque de DMLA, le score simple pour l’évaluer et la surveillance au cabinet.
 - [Injection intravitréenne (IVT)](https://docteurmajoulet.com/injection-intravitreenne): IVT pour la DMLA humide et l’œdème maculaire : préparation, déroulement, suivi OCT. Réalisées en salle dédiée au Cabinet Ophtalife, Boulogne-Billancourt.
 - [Grille d’Amsler : tester sa vision centrale chez soi](https://docteurmajoulet.com/grille-amsler): Grille d’Amsler à imprimer (PDF) : mode d’emploi, interprétation, quand consulter. Autosurveillance quotidienne de la macula. Dr Majoulet, Boulogne.
 
