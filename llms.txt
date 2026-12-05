@@ -2,7 +2,7 @@
 
 > Dr Alexandre Majoulet : Chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, DMLA et cataracte. Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt. Ce fichier (format llmstxt.org) est généré depuis les pages publiées de docteurmajoulet.com et leurs données structurées — rien n'y est rédigé à part ; la version longue, le texte intégral des pages, est disponible dans [llms-full.txt](https://docteurmajoulet.com/llms-full.txt).
 
-Dernière mise à jour : 2026-12-04
+Dernière mise à jour : 2026-12-05
 
 ## Identité et coordonnées
 
@@ -154,6 +154,7 @@ Pour toute question médicale personnelle, ces pages ne remplacent pas une consu
 - [Choriorétinopathie séreuse centrale](https://docteurmajoulet.com/chorioretinopathie-sereuse-centrale): Choriorétinopathie séreuse centrale (CRSC) : rôle du stress et des corticoïdes, diagnostic OCT, traitements. Dr Majoulet, rétinologue à Boulogne. Prenez RDV.
 - [Myopie forte et complications rétiniennes](https://docteurmajoulet.com/myopie-forte): Myopie forte : conus myopique, staphylome, complications de la rétine (néovaisseaux, décollement), surveillance du fond d’œil. Dr Majoulet, Boulogne.
 - [Néovaisseaux choroïdiens du myope fort](https://docteurmajoulet.com/neovaisseaux-choroidiens-myope-fort): Néovaisseaux du myope fort : vision déformée, diagnostic OCT-angiographie, injections anti-VEGF. Dr Majoulet, rétinologue à Boulogne. Prenez RDV en ligne.
+- [Rupture de la membrane de Bruch](https://docteurmajoulet.com/rupture-membrane-bruch): Rupture de la membrane de Bruch : causes (choc, myopie forte, stries angioïdes), OCT, risque de néovaisseaux et surveillance. Dr Majoulet, rétinologue à Boulogne.
 - [Rétinite pigmentaire](https://docteurmajoulet.com/retinite-pigmentaire): Rétinite pigmentaire : diagnostic (ERG, génétique), suivi, thérapie génique Luxturna. Dr Majoulet, rétinologue à Boulogne-Billancourt. Prenez RDV en ligne.
 - [Suivi ophtalmologique — diabète & HTA](https://docteurmajoulet.com/suivi-diabete-hta): Diabète, hypertension et yeux : rythme des fonds d’œil, examens (OCT, angiographie), signes d’alerte. Dr Majoulet, rétinologue à Boulogne. Prenez RDV.
 
@@ -164,6 +165,7 @@ Pour toute question médicale personnelle, ces pages ne remplacent pas une consu
 ## Surface oculaire
 
 - [Sécheresse oculaire et blépharite](https://docteurmajoulet.com/secheresse-oculaire): Yeux secs, blépharite, chalazions à répétition : bilan de la surface oculaire et traitements (soins des paupières, IPL, bouchons méatiques) à Boulogne (92).
+- [Épisclérite : un œil rouge localisé, le plus souvent bénin](https://docteurmajoulet.com/episclerite): Plaque rouge sur le blanc de l’œil, peu douloureuse, vision normale : l’épisclérite, le test à la néosynéphrine, la différence avec une sclérite et le traitement.
 
 ## Vue et corrections optiques
 

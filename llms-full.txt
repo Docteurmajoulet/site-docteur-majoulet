@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-12-04
+Dernière mise à jour : 2026-12-05
 
 ## Identité et coordonnées
 
@@ -646,7 +646,7 @@ Une **urgence ophtalmologique** se définit par un risque de **perte visuelle ir
 
 #### Signes qui peuvent attendre une consultation programmée
 
-- Œil rouge sans douleur intense ni baisse de vision (conjonctivite).
+- Œil rouge sans douleur intense ni baisse de vision (conjonctivite, [épisclérite](https://docteurmajoulet.com/episclerite)).
 - Sensation de corps étranger léger, larmoiement transitoire.
 - Chalazion, orgelet non compliqué.
 - Baisse de vision progressive sur plusieurs semaines.
@@ -736,7 +736,7 @@ L’apparition récente de flashs lumineux ou de nombreux corps flottants justif
 
 Rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris.
 
-Dernière révision : 19 avril 2026 · Dernière mise à jour : 1er décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
+Dernière révision : 19 avril 2026 · Dernière mise à jour : 5 décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
 
 ### Publications scientifiques
 
@@ -870,6 +870,7 @@ Cabinet ouvert du lundi au jeudi 9 h-20 h · vendredi et samedi 9 h-18 h. En deh
 - [Éclairs lumineux, mouches volantes récentes Déchirure de rétine, sous 24-48 h](https://docteurmajoulet.com/dechirure-retine-corps-flottants)
 - [La vision baisse lentement, éblouissement, halos la nuit Cataracte](https://docteurmajoulet.com/cataracte)
 - [Yeux qui brûlent, paupières collées le matin, chalazions Sécheresse oculaire](https://docteurmajoulet.com/secheresse-oculaire)
+- [Une plaque rouge sur le blanc de l’œil, peu douloureuse, vision normale Épisclérite](https://docteurmajoulet.com/episclerite)
 - [Diabète connu Rétinopathie diabétique, dépistage annuel](https://docteurmajoulet.com/retinopathie-diabetique)
 - [Pression oculaire élevée, antécédent familial Glaucome](https://docteurmajoulet.com/glaucome)
 
@@ -1029,6 +1030,7 @@ Inflammations de la choroïde et de la rétine, infectieuses (toxoplasmose, herp
 - [Occlusion de l’artère centrale (OACR)](https://docteurmajoulet.com/occlusion-artere-centrale-retine)
 - [Œdème maculaire cystoïde](https://docteurmajoulet.com/oedeme-maculaire-cystoide)
 - [Néovaisseaux du myope fort](https://docteurmajoulet.com/neovaisseaux-choroidiens-myope-fort)
+- [Rupture de la membrane de Bruch](https://docteurmajoulet.com/rupture-membrane-bruch)
 - [Rétinite pigmentaire](https://docteurmajoulet.com/retinite-pigmentaire)
 - [Suivi diabète et hypertension](https://docteurmajoulet.com/suivi-diabete-hta)
 
@@ -1045,6 +1047,7 @@ Inflammations de la choroïde et de la rétine, infectieuses (toxoplasmose, herp
 - [IPL (lumière pulsée)](https://docteurmajoulet.com/secheresse-oculaire#ipl)
 - [Bouchons méatiques](https://docteurmajoulet.com/secheresse-oculaire#bouchons-meatiques)
 - [Chalazion](https://docteurmajoulet.com/secheresse-oculaire#chalazion)
+- [Épisclérite (œil rouge localisé)](https://docteurmajoulet.com/episclerite)
 
 ##### Vue et enfant
 
@@ -1058,7 +1061,7 @@ Inflammations de la choroïde et de la rétine, infectieuses (toxoplasmose, herp
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 24 août 2026 · Dernière mise à jour : 4 décembre 2026.
+Dernière révision : 24 août 2026 · Dernière mise à jour : 5 décembre 2026.
 
 #### Une question sur votre vision ?
 
@@ -2326,6 +2329,14 @@ La vitrectomie mini-invasive moderne est une chirurgie sûre, mais comme toute c
 - **Anomalies réfractives** après huile de silicone (rare).
 - **Œdème maculaire** post-opératoire.
 
+##### Un cas particulier : la cataracte de dessiccation
+
+Dans un œil qui a gardé son cristallin, une opacité particulière peut apparaître dès les premiers jours après une vitrectomie avec échange liquide-air ou injection de gaz : au contact de l’air ou du gaz, la face arrière du cristallin se **déshydrate**. On voit alors, à la lampe à fente, de fines opacités **en plumes ou en feuilles de fougère** sous la capsule postérieure. La vision, déjà brouillée par la bulle, peut l’être un peu plus.
+
+Le plus souvent, ces opacités **régressent** à mesure que le gaz se résorbe et que le cristallin se réhydrate : aucun traitement n’est nécessaire. Avec les gaz de longue durée, elles peuvent persister. Les données reposent sur de petites séries. Il ne faut pas la confondre avec la **cataracte nucléaire**, qui progresse dans les mois qui suivent une vitrectomie et finit souvent par être opérée (voir ci-dessus).
+
+**Cataracte de dessiccation.** En rétro-illumination, la face arrière du cristallin est parcourue de fines opacités en plumes et en gouttelettes, après une vitrectomie avec gaz pour un [décollement de rétine](https://docteurmajoulet.com/decollement-retine#un-cas-en-images).
+
 #### Questions fréquentes
 
 ##### Combien de temps dure une vitrectomie ?
@@ -2382,6 +2393,7 @@ La vitrectomie a connu deux évolutions majeures depuis les années 2000 : le pa
 
 - **Pelage MLI dans le trou maculaire** : le pelage de la MLI colorée (au bleu brillant) améliore significativement le taux de fermeture anatomique, qui dépasse aujourd’hui **90 %** en un seul temps opératoire (méta-analyse Spiteri Cornish et al., *Cochrane Database Syst Rev*, 2013).
 - **Cataracte post-vitrectomie** : chez le patient phaque de plus de 50 ans, la cataracte nucléaire progresse dans 98 % des yeux à 1 an et 100 % à 2 ans dans l’essai Vitrectomy for Macular Hole Study (Cheng et al., *Am J Ophthalmol*, 2001 ; Thompson, *Am J Ophthalmol*, 2004), ce qui motive la proposition fréquente d’une chirurgie combinée phaco-vitrectomie.
+- **Cataracte de dessiccation** : opacités en plumes de la face postérieure du cristallin, apparues dans les 24 heures après une vitrectomie avec gaz et le plus souvent régressives, mais parfois durables avec les gaz de longue durée ([Bouayad et Oubaaz, *Pan Afr Med J*, 2018](https://doi.org/10.11604/pamj.2018.31.68.16235) ; [Petermeier et al., *Klin Monbl Augenheilkd*, 2010](https://doi.org/10.1055/s-0029-1245271)). Données limitées : petites séries.
 - **Endophtalmie** : une revue systématique de 21 études (148 643 vitrectomies) retrouve une fréquence de l’ordre de **3 pour 10 000** en 20G et pas de sur-risque avec les micro-incisions 23-25G lorsque les incisions sont obliques, donc auto-étanches (Govetto et al., *Ophthalmology*, 2013).
 - **Positionnement post-opératoire** dans le trou maculaire : la posture face vers le bas n’influence pas la fermeture des trous < 400 µm (essai randomisé de Guillaubey et al., *Am J Ophthalmol*, 2008) ; pour les grands trous (≥ 400 µm), l’essai PIMS (Pasu et al., *JAMA Ophthalmol*, 2020) retrouve une fermeture comparable mais une meilleure acuité à 3 mois avec le face-vers-le-bas, et les méta-analyses d’essais randomisés (Hu et al., *Acta Ophthalmol*, 2016 ; Ye et al., *BMC Ophthalmol*, 2019) concluent de même. La durée prescrite reste adaptée à la taille du trou et au tamponnement retenu.
 
@@ -2391,7 +2403,7 @@ Les références ci-dessus sont citées à titre indicatif pour le lecteur avert
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Indications maculaires : [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021) ; [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 1er décembre 2026.
+Indications maculaires : [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021) ; [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 3 décembre 2026.
 
 **Un avis sur une intervention de la rétine**
 
@@ -2476,6 +2488,16 @@ Le diagnostic est clinique, posé à l’**examen du fond d’œil après dilata
 - **OCT maculaire** pour évaluer si la macula est décollée (élément pronostique majeur).
 - **Examen de la rétine périphérique** avec indentation sclérale pour identifier toutes les déchirures.
 
+##### Un cas, en images : un décollement qui menace la macula
+
+Chez un patient d’une cinquantaine d’années, le fond d’œil droit montre un décollement de rétine bulleux, dans la moitié haute, parti d’une déchirure située en haut, sur une zone de palissade. À l’OCT, le liquide commence à décoller la macula. L’opération, une vitrectomie avec injection de gaz, est faite le lendemain. Dans cet œil qui a gardé son cristallin, le gaz a ensuite laissé une opacité passagère du cristallin, une [cataracte de dessiccation](https://docteurmajoulet.com/vitrectomie#cataracte-de-dessiccation).
+
+**Fond d’œil avant l’opération.** En haut, la rétine décollée, soulevée en bulle, sort du plan de netteté et apparaît comme une large zone sombre ; en bas, la rétine encore à plat, avec le nerf optique et la macula.
+
+**OCT avant l’opération.** Une fine lame de liquide (bande noire sous la rétine) commence à décoller la macula : l’opération ne doit pas attendre.
+
+*Chaque œil est différent : la récupération dépend surtout de l’atteinte de la macula et de la durée du décollement. Le suivi reste indispensable.*
+
 #### Traitement chirurgical
 
 Le décollement de rétine par déchirure (rhegmatogène), le plus fréquent, est opéré dans la quasi-totalité des cas, dans les jours qui suivent le diagnostic. L’opération a pour but de recoller la rétine et de refermer la déchirure. Deux techniques peuvent être utilisées, seules ou combinées : la **vitrectomie**, qui retire le vitré par trois micro-incisions, traite la déchirure, puis laisse dans l’œil du gaz ou de l’huile de silicone qui maintient la rétine en place ; et l’**indentation sclérale**, qui place un matériau de silicone contre la paroi de l’œil pour refermer la déchirure. Le choix dépend notamment de l’âge, de la présence du cristallin naturel et de la déchirure elle-même.
@@ -2555,7 +2577,7 @@ La reprise de la conduite est rediscutée lors de la **consultation de contrôle
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Signes d’alerte et prévention des déchirures : [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 24 août 2026 · Dernière mise à jour : 1er décembre 2026.
+Signes d’alerte et prévention des déchirures : [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 24 août 2026 · Dernière mise à jour : 3 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -3461,6 +3483,8 @@ Le vitré est un gel transparent qui remplit la cavité oculaire. Avec l’âge 
 
 **Corps flottants et éclairs.** Mouches, filaments ou anneau qui bougent avec le regard ; éclairs lumineux brefs, souvent latéraux.
 
+**Anneau de Weiss chez une personne venue consulter pour des éclairs.** À la lampe à fente, la flèche montre un petit filament sombre en virgule, au-dessus du nerf optique (la tache claire en bas) : c’est l’anneau de Weiss, signe que le vitré s’est décollé du nerf optique. Seul l’examen de la périphérie de la rétine, pupille dilatée, permet d’écarter une déchirure.
+
 #### Signes qui évoquent une complication (déchirure ou décollement)
 
 ##### Drapeaux rouges
@@ -3529,7 +3553,7 @@ Oui. La **migraine avec aura**, que l’on appelle aussi migraine ophtalmique, d
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023) ; aura migraineuse : [classification internationale des céphalées de l’International Headache Society (ICHD-3, 2018)](https://doi.org/10.1177/0333102417738202). / Dernière révision : 19 août 2026 · Dernière mise à jour : 1er décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023) ; aura migraineuse : [classification internationale des céphalées de l’International Headache Society (ICHD-3, 2018)](https://doi.org/10.1177/0333102417738202). / Dernière révision : 19 août 2026 · Dernière mise à jour : 4 décembre 2026.
 
 ### Décollement postérieur du vitré
 
@@ -3579,6 +3603,8 @@ Le vitré adhère normalement à la rétine à plusieurs endroits : autour du ne
 **Décollement postérieur du vitré.** Avec l’âge, le gel vitréen se décolle de la surface de la rétine. Là où une adhérence est anormalement forte, il tire sur la rétine.
 
 **Fond d’œil au cours d’un décollement postérieur du vitré.** À gauche du nerf optique, l’ombre floue est celle d’un corps flottant, l’anneau de Weiss, en suspension dans le vitré.
+
+**Le même anneau, vu à la lampe à fente.** Le fond d’œil est examiné à travers une lentille, dans le pinceau lumineux de la lampe. La flèche montre l’anneau de Weiss : un petit filament sombre en virgule, flottant dans le vitré devant la rétine éclairée. La tache claire en bas est le nerf optique, dont l’anneau s’est détaché.
 
 **Coupe OCT après un décollement postérieur du vitré.** La rétine est normale ; au-dessus, la fine ligne est la face arrière du vitré, qui s’en est détachée.
 
@@ -3665,7 +3691,7 @@ Oui, la myopie (surtout à partir de 6 dioptries) est un facteur de risque de d�
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 3 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 4 décembre 2026.
 
 ### Baisse brutale de la vision
 
@@ -5169,6 +5195,16 @@ Plusieurs mesures permettent de réduire le risque d’Irvine-Gass :
 
 Le pronostic du syndrome d’Irvine-Gass est **globalement favorable** : la majorité des patients récupèrent une acuité visuelle proche de la normale sous traitement bien conduit. Les formes **chroniques (au-delà de 4 mois) non traitées** peuvent laisser des altérations structurelles des photorécepteurs (atrophie maculaire) avec déficit visuel résiduel. D’où l’importance d’un **diagnostic précoce** par OCT devant toute baisse visuelle post-chirurgicale.
 
+##### Un cas, en images : un syndrome d’Irvine-Gass
+
+Un mois après une opération de la cataracte, une patiente d’une soixantaine d’années voit la vision de son œil droit baisser : 3/10. L’OCT montre un œdème maculaire cystoïde. Sous collyres anti-inflammatoires (un corticoïde et un anti-inflammatoire non stéroïdien) et acétazolamide par la bouche, l’œdème régresse : deux mois plus tard, il a disparu et l’acuité est remontée à 10/10.
+
+**Un mois après la cataracte.** De grosses poches de liquide soulèvent le centre de la macula : 3/10.
+
+**Deux mois plus tard.** Le liquide a disparu ; la macula a retrouvé son creux central : 10/10.
+
+*Chaque œil est différent : certains œdèmes régressent en quelques semaines, d’autres récidivent ou demandent un traitement plus long. Le contrôle par OCT reste indispensable.*
+
 #### Questions fréquentes des patients
 
 ##### Quelles sont les causes d’un œdème maculaire cystoïde ?
@@ -5356,7 +5392,7 @@ La **myopie forte** est définie par une myopie **d’au moins 6 dioptries** ou 
 
 #### Comprendre la myopie forte
 
-Dans la myopie, le globe oculaire est **trop long** : l’image nette se forme en avant de la rétine. Plus la myopie est forte, plus le globe est allongé et plus la rétine, la choroïde et la sclère sont étirées et amincies. Dans la myopie forte, des altérations structurelles se développent progressivement : **staphylome postérieur**, atrophie choriorétinienne, craquelures (« lacquer cracks »), qui fragilisent la rétine et ouvrent la voie à des complications.
+Dans la myopie, le globe oculaire est **trop long** : l’image nette se forme en avant de la rétine. Plus la myopie est forte, plus le globe est allongé et plus la rétine, la choroïde et la sclère sont étirées et amincies. Dans la myopie forte, des altérations structurelles se développent progressivement : **staphylome postérieur**, atrophie choriorétinienne, craquelures (« lacquer cracks », des [ruptures de la membrane de Bruch](https://docteurmajoulet.com/rupture-membrane-bruch)), qui fragilisent la rétine et ouvrent la voie à des complications.
 
 Dans la myopie, le globe oculaire est trop long : l’image nette se forme en avant de la rétine. Plus la myopie est forte, plus le globe est allongé et plus la rétine, la choroïde et la sclère sont étirées et amincies.
 
@@ -5477,7 +5513,7 @@ Les **néovaisseaux choroïdiens du myope fort** (*myopic choroidal neovasculari
 
 #### Qu’est-ce que la myopie forte ?
 
-La myopie est dite **forte** lorsqu’elle atteint **au moins 6 dioptries**, ou que la **longueur axiale** de l’œil atteint **26 mm**. On parle de **myopie pathologique** quand des lésions apparaissent au fond d’œil. L’allongement du globe étire mécaniquement la choroïde et la rétine, provoque un **staphylome postérieur** (déformation en cuvette du pôle postérieur), et fragilise la **membrane de Bruch**, fine couche qui sépare normalement la choroïde de l’épithélium pigmentaire. Des **ruptures linéaires** (« *lacquer cracks* ») apparaissent, par où des vaisseaux choroïdiens anormaux peuvent proliférer sous la rétine. Voir [Myopie forte](https://docteurmajoulet.com/myopie-forte) pour l’ensemble des complications rétiniennes associées.
+La myopie est dite **forte** lorsqu’elle atteint **au moins 6 dioptries**, ou que la **longueur axiale** de l’œil atteint **26 mm**. On parle de **myopie pathologique** quand des lésions apparaissent au fond d’œil. L’allongement du globe étire mécaniquement la choroïde et la rétine, provoque un **staphylome postérieur** (déformation en cuvette du pôle postérieur), et fragilise la **membrane de Bruch**, fine couche qui sépare normalement la choroïde de l’épithélium pigmentaire. Des **ruptures linéaires** (« *lacquer cracks* ») apparaissent, par où des vaisseaux choroïdiens anormaux peuvent proliférer sous la rétine. Voir [Myopie forte](https://docteurmajoulet.com/myopie-forte) pour l’ensemble des complications rétiniennes associées, et [Rupture de la membrane de Bruch](https://docteurmajoulet.com/rupture-membrane-bruch) pour ces ruptures et leurs autres causes.
 
 **Néovaisseau du myope fort.** L’allongement du globe étire la choroïde et la rétine et fragilise la membrane de Bruch ; par ses ruptures, un vaisseau choroïdien anormal prolifère sous la rétine.
 
@@ -5596,6 +5632,137 @@ Oui. Le risque de **bilatéralisation** existe (environ 30 % à 5-10 ans), surto
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
 Rédigé à partir du [consensus international sur les néovaisseaux choroïdiens du myope fort (2017)](https://doi.org/10.1016/j.ophtha.2017.04.028) et des [recommandations de la Fédération France Macula (2014)](https://doi.org/10.1016/j.jfo.2013.12.003). / RPPS : 10101500121 — Dernière révision : 22 avril 2026 · Dernière mise à jour : 3 décembre 2026.
+
+*Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
+
+### Rupture de la membrane de Bruch
+
+- URL : https://docteurmajoulet.com/rupture-membrane-bruch
+- Description : Rupture de la membrane de Bruch : causes (choc, myopie forte, stries angioïdes), OCT, risque de néovaisseaux et surveillance. Dr Majoulet, rétinologue à Boulogne.
+- Relu le : 2026-12-03
+
+Une fissure sous la rétine, souvent sans gravité en elle-même — le risque, ce sont les néovaisseaux
+
+La **membrane de Bruch** est une lame très fine située sous la rétine. Une **rupture** de cette membrane est une fissure, le plus souvent découverte au fond d’œil ou à l’**OCT**. Elle survient après un **choc sur l’œil**, dans la **myopie forte**, en cas de **stries angioïdes** ou, plus rarement, avec l’âge sans cause retrouvée. La fissure ne se referme pas, mais elle n’abîme pas forcément la vision. Son vrai risque est de laisser passer des **néovaisseaux choroïdiens**, qui se traitent par injections. D’où une surveillance simple, mais régulière.
+
+- **≈ 11 %** — Néovaisseaux après une rupture due à un choc
+- **≈ 30 %** — Néovaisseaux au cours du suivi, chez le myope fort qui a des ruptures
+- **24-48 h** — Pour consulter si les lignes se déforment
+
+#### Qu’est-ce que la membrane de Bruch ?
+
+C’est une lame de quelques millièmes de millimètre, tendue entre l’**épithélium pigmentaire** (la couche de cellules qui nourrit les photorécepteurs) et la **choroïde** (la couche de vaisseaux qui irrigue la rétine). Elle sert à la fois de support et de filtre : l’oxygène et les nutriments la traversent vers la rétine, les déchets de la rétine en sens inverse. Elle fait aussi **barrière** : les vaisseaux de la choroïde restent dessous.
+
+Avec l’âge, la membrane s’épaissit, se charge de dépôts et de calcium, et devient moins souple, plus cassante. Une **rupture** est une fissure de cette membrane, souvent accompagnée d’une atrophie de l’épithélium pigmentaire qui la recouvre.
+
+#### Pourquoi se rompt-elle ?
+
+##### Après un choc sur l’œil
+
+Un choc direct (ballon, balle, poing, bouchon de champagne…) peut fissurer la choroïde et la membrane de Bruch : c’est la **rupture choroïdienne**. Elle dessine typiquement un **croissant** autour du nerf optique et reste souvent cachée, au début, par une hémorragie. Dans une série de 111 yeux, des néovaisseaux sont apparus dans environ **11 %** des cas, plus souvent chez les patients âgés et quand la rupture passait par la macula.
+
+##### Dans la myopie forte
+
+L’allongement de l’œil étire la membrane de Bruch jusqu’à la rompre : ce sont les ***lacquer cracks***, fines lignes jaunâtres au fond d’œil. Une rupture récente peut saigner sous la rétine sans néovaisseau ; ce saignement se résorbe en quelques semaines, mais l’OCT doit vérifier qu’aucun néovaisseau n’en est la cause. Dans une série japonaise, environ **30 %** des yeux myopes forts qui avaient ces ruptures ont développé des néovaisseaux au cours du suivi. Voir [Myopie forte](https://docteurmajoulet.com/myopie-forte) et [Néovaisseaux du myope fort](https://docteurmajoulet.com/neovaisseaux-choroidiens-myope-fort).
+
+##### Les stries angioïdes
+
+Ce sont des ruptures en lignes brun-rouge qui rayonnent autour du nerf optique, sur une membrane de Bruch **calcifiée et cassante**. Elles touchent en général les deux yeux et révèlent souvent une maladie générale : le **pseudoxanthome élastique** (maladie génétique qui calcifie les fibres élastiques de la peau, des artères et de l’œil), la maladie de Paget osseuse, certaines anémies héréditaires (drépanocytose, thalassémie), plus rarement un syndrome d’Ehlers-Danlos. Leur complication majeure est l’apparition de néovaisseaux.
+
+##### Avec l’âge, sans cause retrouvée
+
+Chez la personne âgée, une petite rupture isolée peut être découverte à l’OCT, sans choc, sans myopie forte ni stries angioïdes. On l’explique par la fragilité de la membrane avec l’âge ; c’est une situation rencontrée en consultation, mais les **données publiées restent limitées**. La surveillance suit les mêmes règles.
+
+#### Symptômes
+
+Une rupture de la membrane de Bruch ne fait pas mal et, bien souvent, ne se sent pas. Quand elle passe par le centre de la macula, ou quand elle saigne, elle peut donner :
+
+- une **vision moins nette** d’un œil ;
+- des **lignes droites qui ondulent** (métamorphopsies) ;
+- une **petite tache sombre** au centre de la vision.
+
+Après un choc, la vision baisse d’abord à cause des autres lésions (hémorragie, œdème de la rétine) ; la rupture apparaît souvent quand elles se résorbent.
+
+**Consultation rapide.** Si vous avez une rupture de la membrane de Bruch, des lignes qui se déforment, une tache sombre ou un flou récent justifient une consultation ophtalmologique sous **24-48 h**, et une baisse brutale de la vision, le jour même. Un néovaisseau traité tôt a un meilleur pronostic.
+
+[Appeler le cabinet — 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
+
+#### Diagnostic
+
+Le diagnostic repose sur l’examen du fond d’œil et sur des clichés indolores, réalisés en quelques minutes :
+
+##### Fond d’œil après dilatation
+
+La rupture apparaît comme une **ligne** ou une **petite tache blanc-jaunâtre** : à travers la fissure, on devine les couches profondes de l’œil. Les stries angioïdes forment des lignes plus sombres, rayonnant autour du nerf optique.
+
+##### OCT maculaire
+
+Examen clé. Sur la coupe, la ligne profonde formée par l’épithélium pigmentaire et la membrane de Bruch est **interrompue**, et la lumière de l’appareil passe plus loin dans la choroïde. L’OCT vérifie surtout l’**absence de liquide** sous ou dans la rétine, signe d’un néovaisseau actif.
+
+##### Autofluorescence et infrarouge
+
+Ces clichés, pris sans injection, montrent l’étendue de la lésion. En autofluorescence, les zones où l’épithélium pigmentaire manque apparaissent **sombres**.
+
+##### OCT-angiographie ou angiographie
+
+Demandées au moindre doute sur un néovaisseau. L’**OCT-angiographie** montre les vaisseaux sans injection ; l’angiographie (à la fluorescéine ou au vert d’indocyanine) garde sa place dans certains cas, notamment pour voir les ruptures du myope fort.
+
+#### Le vrai risque : les néovaisseaux
+
+La fissure ouvre un passage. Des vaisseaux anormaux, nés de la choroïde, peuvent s’y glisser et pousser sous la rétine : ce sont des **néovaisseaux choroïdiens**. Ils laissent fuir du liquide et du sang et peuvent abîmer rapidement la vision centrale.
+
+Le risque dépend de la **cause** (environ 11 % après un choc, environ 30 % chez le myope fort qui a des ruptures, complication majeure des stries angioïdes) et de la **position** de la rupture : plus elle est proche du centre de la macula, plus l’enjeu visuel est grand. Les néovaisseaux peuvent apparaître à distance, parfois des années après la découverte de la rupture.
+
+#### Traitement et surveillance
+
+**Aucun traitement ne referme la membrane de Bruch.** Tant qu’il n’y a pas de néovaisseau, on ne traite pas : on surveille.
+
+- **À la maison** : une auto-surveillance régulière, un œil après l’autre, avec la [grille d’Amsler](https://docteurmajoulet.com/grille-amsler).
+- **Au cabinet** : un contrôle avec OCT, à un rythme fixé par l’ophtalmologiste : plus rapproché au début ou après un choc, puis espacé si tout reste stable.
+- **En cas de néovaisseau** : des [injections intravitréennes d’anti-VEGF](https://docteurmajoulet.com/injection-intravitreenne), le traitement de référence, à commencer sans tarder. Dans les stries angioïdes, c’est le traitement le plus efficace.
+- **Stries angioïdes** : un bilan général (peau, cœur et artères) avec le médecin traitant, et une protection des yeux pour les sports à risque de choc (avis d’expert : la membrane fragile peut se rompre sur un choc minime).
+
+##### Un cas, en images : une rupture de la membrane de Bruch chez une patiente âgée
+
+Une patiente de plus de 90 ans, suivie pour un glaucome, trouve la vision de son œil droit moins nette. Au fond d’œil, une petite lésion blanc-jaunâtre se détache au centre de la macula. L’OCT montre une rupture de la membrane de Bruch, avec un peu d’atrophie autour, mais ni liquide ni néovaisseau. Aucun traitement n’est nécessaire : une surveillance simple est décidée. Six mois plus tard, toujours aucun signe de néovaisseau ; l’acuité visuelle est stable.
+
+**Fond d’œil.** Au centre de la macula, une petite lésion blanc-jaunâtre, bien limitée ; le nerf optique est à droite.
+
+**OCT.** Sous le centre de la macula, la ligne profonde (épithélium pigmentaire et membrane de Bruch) se soulève puis s’interrompt ; la lumière passe dans la choroïde. Aucun liquide.
+
+**Infrarouge.** La lésion, irrégulière, se détache au centre de la macula.
+
+**Autofluorescence.** Zones sombres là où l’épithélium pigmentaire manque, points clairs autour : la lésion reste bien limitée.
+
+*Chaque œil est différent : une rupture de la membrane de Bruch peut rester stable des années ou se compliquer de néovaisseaux. La surveillance reste indispensable.*
+
+#### Questions fréquentes des patients
+
+##### Une rupture de la membrane de Bruch peut-elle se réparer ?
+
+**Non.** La membrane ne se referme pas et la fissure reste visible à l’examen. Ce n’est pas grave en soi : tant qu’aucun néovaisseau n’apparaît, la vision reste le plus souvent stable et aucun traitement n’est nécessaire.
+
+##### Faut-il un traitement ?
+
+Seulement si un **néovaisseau** apparaît : il est alors traité par injections intravitréennes d’anti-VEGF. Sans néovaisseau, la surveillance suffit.
+
+##### Quels signes doivent me faire consulter rapidement ?
+
+Des lignes droites qui se déforment, une tache sombre ou un flou récent de l’œil atteint : consultez sous **24-48 h**. Une baisse brutale de la vision justifie une consultation le jour même.
+
+##### J’ai des stries angioïdes : dois-je faire d’autres examens ?
+
+**Oui.** Les stries angioïdes révèlent souvent une maladie générale, le plus souvent un pseudoxanthome élastique. Un bilan (examen de la peau, du cœur et des artères, parfois analyse génétique) est organisé avec votre médecin traitant. Une protection des yeux est conseillée pour les sports à risque de choc.
+
+##### Mon autre œil est-il concerné ?
+
+Cela dépend de la cause. Après un choc, seul l’œil touché l’est. Dans la myopie forte et surtout dans les stries angioïdes, les deux yeux sont souvent atteints : la surveillance porte alors sur les deux.
+
+##### Auteur et révision médicale
+
+**Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
+
+Rédigé à partir de la [série de ruptures choroïdiennes traumatiques d’Ament et coll. (2006)](https://doi.org/10.1001/archopht.124.7.957), de l’[étude des *lacquer cracks* d’Ohno-Matsui et coll. (2003)](https://doi.org/10.1136/bjo.87.5.570), de la [classification internationale de la maculopathie myopique (META-PM, 2015)](https://pubmed.ncbi.nlm.nih.gov/25634530/), des revues sur les [stries angioïdes (2019)](https://doi.org/10.1097/IAE.0000000000002327) et leurs [néovaisseaux (2013)](https://doi.org/10.1097/IAE.0b013e3182914d2b), sur le [pseudoxanthome élastique (2017)](https://doi.org/10.1186/s13023-017-0639-8) et sur le [vieillissement de la membrane de Bruch (2010)](https://doi.org/10.1016/j.preteyeres.2009.08.003). / RPPS : 10101500121 — Dernière révision : 3 décembre 2026 · Dernière mise à jour : 3 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -6235,7 +6402,7 @@ Non. Les larmes sans conservateur peuvent être utilisées aussi souvent que né
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Society) : [rapport sur le diagnostic de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.033) et [rapport sur la prise en charge de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.039). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 28 octobre 2026.
+Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Society) : [rapport sur le diagnostic de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.033) et [rapport sur la prise en charge de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.039). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 5 décembre 2026.
 
 #### Sources et références
 
@@ -6243,6 +6410,160 @@ Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Societ
 - Jones L, Craig JP, Markoulli M, et al. *TFOS DEWS III: Management and Therapy.* Am J Ophthalmol. 2025;279:289-386 — [doi:10.1016/j.ajo.2025.05.039](https://doi.org/10.1016/j.ajo.2025.05.039)
 - Craig JP, Nichols KK, Akpek EK, et al. *TFOS DEWS II Definition and Classification Report.* Ocul Surf. 2017;15(3):276-283 — [doi:10.1016/j.jtos.2017.05.008](https://doi.org/10.1016/j.jtos.2017.05.008)
 - Société Française d’Ophtalmologie. *Surface oculaire.* Rapport annuel de la SFO, 2015 (dir. P.-J. Pisella, C. Baudouin, T. Hoang-Xuan).
+
+### Épisclérite : un œil rouge localisé, le plus souvent bénin
+
+- URL : https://docteurmajoulet.com/episclerite
+- Description : Plaque rouge sur le blanc de l’œil, peu douloureuse, vision normale : l’épisclérite, le test à la néosynéphrine, la différence avec une sclérite et le traitement.
+- Relu le : 2026-12-05
+
+Une plaque rouge sur le blanc de l’œil, peu douloureuse, avec une vision normale : la reconnaître, la distinguer d’une sclérite, la traiter
+
+L’**épisclérite** est une inflammation de l’épisclère, la fine couche de tissu qui recouvre le blanc de l’œil, juste sous sa membrane de surface. Elle se traduit par une rougeur souvent limitée à un secteur de l’œil, peu ou pas douloureuse, sans baisse de la vision. Elle touche surtout l’adulte jeune, guérit le plus souvent seule en une à trois semaines et ne menace pas la vue ; elle a en revanche tendance à revenir. Tout l’enjeu de la consultation est de la distinguer des causes d’œil rouge qui, elles, ne doivent pas attendre : la sclérite, l’uvéite, la kératite.
+
+#### En bref
+
+**Est-ce grave ?**
+
+Non, dans l’immense majorité des cas. La vision n’est pas touchée et l’épisclérite ne se transforme pas en sclérite. Une poussée guérit en général en une à trois semaines, mais d’autres peuvent suivre.
+
+**Comment la reconnaître ?**
+
+Une rougeur en plaque, rose saumon à rouge vif, souvent d’un seul côté de l’œil, avec une gêne modérée, sans écoulement ni baisse de vision. L’examen à la lampe à fente et le test à la néosynéphrine confirment le diagnostic.
+
+**Que faire en attendant ?**
+
+Des larmes artificielles sans conservateur, gardées au frais, et pas de collyre à la cortisone sans examen. Douleur forte, baisse de vision ou lumière insupportable : consultation dans la journée.
+
+**Ce que je fais au cabinet :**
+
+Examen à la lampe à fente, test à la néosynéphrine, pression de l’œil et fond d’œil, dans la même consultation ; un traitement court, et un bilan général seulement si les poussées se répètent ou s’accompagnent d’autres signes.
+
+- **1 à 3 sem.** — Durée habituelle d’une poussée, même sans traitement
+- **4 / 10 000** — Personnes touchées chaque année, surtout des adultes jeunes
+- **1 sur 4** — Patients qui refont une poussée dans l’année et demie qui suit
+
+#### Qu’est-ce que l’épisclérite ?
+
+Le blanc de l’œil est fait de trois couches superposées. En surface, la **conjonctive**, une membrane fine et transparente. Dessous, l’**épisclère**, un tissu souple parcouru d’un réseau de petits vaisseaux. Au fond, la **sclère**, la coque blanche et solide du globe. Dans l’épisclérite, c’est la couche du milieu qui s’enflamme : ses vaisseaux se dilatent et dessinent une plaque rouge sous la conjonctive. La sclère, elle, n’est pas touchée.
+
+Depuis la description de deux ophtalmologistes britanniques, Watson et Hayreh ([British Journal of Ophthalmology, 1976](https://doi.org/10.1136/bjo.60.3.163)), on en distingue deux formes.
+
+##### L’épisclérite simple (environ 4 cas sur 5)
+
+La rougeur s’installe en quelques heures, sur un secteur de l’œil (forme sectorielle) ou sur une plus grande surface (forme diffuse). C’est la forme la plus fréquente et la plus courte : elle s’éteint en général en une à trois semaines.
+
+##### L’épisclérite nodulaire (environ 1 cas sur 5)
+
+L’inflammation se concentre en un petit nodule rouge, mobile sous la conjonctive et sensible quand on appuie dessus. Elle dure plus longtemps et répond parfois moins bien aux collyres.
+
+#### Les signes : un œil rouge, une vision normale
+
+- **Une rougeur en plaque**, rose saumon à rouge vif, apparue en quelques heures, le plus souvent sur un seul œil (les deux yeux sont parfois touchés, ensemble ou l’un après l’autre).
+- **Une gêne modérée** : sensation de grain de sable ou de corps étranger, œil sensible quand on appuie sur la zone rouge, larmoiement possible.
+- **Ce qui manque** : pas de baisse de la vision, pas d’écoulement ni de paupières collées le matin, pas de gêne franche à la lumière, pas de douleur profonde.
+
+Les signes absents comptent autant que les signes présents : une douleur profonde, une baisse de la vision ou une lumière insupportable orientent vers un autre diagnostic, qui ne doit pas attendre (voir plus bas).
+
+#### Épisclérite ou sclérite : le test à la néosynéphrine
+
+La **sclérite** est l’inflammation de la sclère elle-même. Elle est plus de dix fois moins fréquente que l’épisclérite, mais bien plus sérieuse : douleur profonde, qui irradie vers la tempe ou la mâchoire et réveille la nuit, teinte rouge violacée, risque de complications pour l’œil. Elle est associée à une maladie générale (rhumatisme inflammatoire, vascularite) dans environ un cas sur trois, se traite par voie générale et doit être vue rapidement. À la lampe à fente, deux éléments permettent de faire la différence :
+
+- **La profondeur des vaisseaux** : dans l’épisclérite, les vaisseaux enflammés sont superficiels et glissent avec la conjonctive quand on la mobilise ; dans la sclérite, ils sont profonds et fixes, sur une sclère épaissie.
+- **Le test à la néosynéphrine** : une goutte de phényléphrine (la « néosynéphrine »), un collyre qui contracte les vaisseaux, fait pâlir en quelques minutes les vaisseaux superficiels de l’épisclérite. Ceux de la sclérite, plus profonds, ne réagissent pas ou peu. Le test est simple et indolore ; la pupille peut rester un peu dilatée quelques heures.
+
+##### Un cas, en images : le test à la néosynéphrine
+
+Un homme d’une trentaine d’années consulte pour un œil droit rouge depuis trois ou quatre jours, avec une sensation de grain de sable déjà moins gênante. Sa vision est normale : 10/10, et il lit les plus petits caractères. La rougeur occupe un secteur du blanc de l’œil, côté tempe ; la cornée est claire, l’intérieur de l’œil calme, la pression de l’œil et le fond d’œil normaux. Quelques minutes après une goutte de néosynéphrine, les vaisseaux enflammés ont nettement pâli : c’est une épisclérite simple, un premier épisode. Traitement : un collyre à la cortisone pendant deux semaines, à doses dégressives, et des larmes artificielles, avec la consigne de revenir si la gêne persiste.
+
+**Avant la goutte.** Les vaisseaux de l’épisclère, dilatés et tortueux, dessinent la plaque rouge.
+
+**Quelques minutes après la néosynéphrine.** Les mêmes vaisseaux ont pâli : ils sont superficiels, c’est une épisclérite.
+
+*Ce cas illustre une forme typique. Il ne remplace pas un examen : seul l’examen à la lampe à fente permet de poser le diagnostic et d’écarter une autre cause d’œil rouge.*
+
+#### Les autres causes d’œil rouge
+
+| Cause | Ce qui l’évoque | Délai pour consulter |
+|---|---|---|
+| Épisclérite | Plaque rouge localisée, gêne modérée, vision normale | 24-72 h |
+| Conjonctivite | Rougeur diffuse, souvent des deux yeux ; sécrétions, paupières collées le matin ; démangeaisons si allergie | Consultation programmée (le jour même chez le porteur de lentilles) |
+| Hémorragie sous la conjonctive | Tache rouge vif et uniforme, sans aucune gêne, souvent découverte dans le miroir | Non urgente, sauf après un choc |
+| Sclérite | Douleur profonde et intense qui réveille la nuit, teinte violacée, œil douloureux au toucher | < 24 h |
+| Uvéite antérieure (iritis) | Rougeur en couronne autour de la cornée, douleur, lumière insupportable, vision trouble | < 24 h |
+| Kératite, abcès de cornée | Douleur vive, larmoiement, lumière insupportable, souvent chez le porteur de lentilles | Le jour même |
+| Glaucome aigu | Œil rouge et très douloureux, vision brouillée, halos, maux de tête, nausées | Urgence hospitalière |
+
+#### D’où vient-elle ? Causes et bilan
+
+Le plus souvent, aucune cause n’est retrouvée : l’épisclérite est dite idiopathique. Elle survient volontiers sur un œil dont la surface est déjà fragile : [sécheresse oculaire](https://docteurmajoulet.com/secheresse-oculaire), [blépharite](https://docteurmajoulet.com/secheresse-oculaire#blepharite), rosacée, allergie. Dans une série de cent patients, la moitié avait une autre maladie de l’œil associée.
+
+Plus rarement, elle accompagne une maladie générale : polyarthrite rhumatoïde, maladie inflammatoire de l’intestin (maladie de Crohn, rectocolite hémorragique), lupus, vascularite, goutte, ou une infection comme le zona ophtalmique. Dans les centres spécialisés, qui voient les formes les plus tenaces, une maladie associée est retrouvée chez un patient sur quatre à un sur trois (27 % et 36 % dans deux grandes séries) ; en consultation courante, la proportion est probablement plus faible. Exceptionnellement, l’épisclérite précède le diagnostic de la maladie générale.
+
+Pour un premier épisode chez une personne en bonne santé, aucun bilan n’est nécessaire. On le discute :
+
+- quand les poussées se répètent ou se rapprochent ;
+- quand les deux yeux sont touchés, ou devant une forme nodulaire qui traîne ;
+- devant des signes généraux : douleurs ou gonflements des articulations, troubles digestifs, éruption, fièvre, fatigue inhabituelle.
+
+Le bilan est alors orienté par l’interrogatoire et l’examen, en lien avec le médecin traitant et, si besoin, un médecin interniste.
+
+#### Le traitement
+
+L’épisclérite guérit souvent seule. Le traitement vise surtout le confort et, quand la gêne est marquée, à raccourcir la poussée.
+
+- **Larmes artificielles sans conservateur**, gardées au réfrigérateur, et compresses fraîches : elles soulagent. Dans un essai randomisé en double aveugle, un collyre anti-inflammatoire non stéroïdien (le kétorolac) ne faisait pas mieux que de simples larmes artificielles : dans les deux groupes, la rougeur diminuait de moitié en quatre à six jours ([Eye, 2005](https://doi.org/10.1038/sj.eye.6701632)).
+- **Collyre à la cortisone, en cure courte et à doses dégressives**, quand la gêne est marquée : il calme l’inflammation en quelques jours. Toujours après un examen : il peut aggraver une kératite à herpès passée inaperçue, faire monter la pression de l’œil s’il est prolongé, et un arrêt brutal expose à un rebond. Un fond de flacon gardé d’une poussée précédente ne doit pas être réutilisé sans avis.
+- **Anti-inflammatoires par la bouche** : pour les formes nodulaires, récidivantes ou qui ne cèdent pas aux collyres, en l’absence de contre-indication (estomac, reins, grossesse).
+- **Lentilles de contact** : à suspendre pendant la poussée et jusqu’à la fin du collyre.
+- **Le terrain** : soins des paupières en cas de blépharite, traitement d’une [sécheresse oculaire](https://docteurmajoulet.com/secheresse-oculaire), pour espacer les poussées.
+
+##### Ma pratique
+
+Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
+
+- **L’examen** : lampe à fente, test à la néosynéphrine, pression de l’œil et fond d’œil, dans la même consultation.
+- **Le traitement** : court, à doses dégressives, avec sa date d’arrêt écrite sur l’ordonnance.
+- **En cas de récidives** : recherche d’une cause à la surface de l’œil (blépharite, sécheresse) et, si besoin, bilan général coordonné avec le médecin traitant.
+- **Œil rouge récent** : le cabinet reçoit les urgences ambulatoires aux heures d’ouverture : [01 84 19 11 66](tel:+33184191166).
+
+**Ce n’est probablement pas une épisclérite si :** la douleur est profonde ou intense, au point de réveiller la nuit ; la vision baisse ; la lumière devient insupportable ; la rougeur forme une couronne autour de la cornée ou prend une teinte violacée ; l’œil rouge survient chez un porteur de lentilles, ou après un choc ou une projection. Consultation **dans la journée**.
+
+[Appeler le cabinet — 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
+
+#### Questions fréquentes
+
+##### L’épisclérite est-elle contagieuse ?
+
+Non. C’est une inflammation, pas une infection : elle ne se transmet pas, et il n’y a pas lieu de s’isoler ni d’arrêter le travail pour cette raison.
+
+##### Peut-elle abîmer la vue ?
+
+Non, sauf exception. Dans les grandes séries de patients, la vision est préservée chez la quasi-totalité d’entre eux ; les rares complications (une petite inflammation de la cornée ou de l’intérieur de l’œil) se dépistent à l’examen et se traitent. Une épisclérite ne se transforme pas en sclérite.
+
+##### Pourquoi revient-elle ?
+
+La tendance aux récidives fait partie de la maladie : dans une série de cent patients, environ un sur quatre a refait au moins une poussée en un an et demi. Une poussée de plus ne veut pas dire une maladie plus grave. Ce sont les poussées rapprochées, ou les signes associés, qui font rechercher une cause : sécheresse, blépharite, maladie générale.
+
+##### Faut-il faire une prise de sang ?
+
+Pas pour un premier épisode chez une personne en bonne santé. Un bilan se discute en cas de poussées répétées, d’atteinte des deux yeux, de forme nodulaire qui traîne ou de signes généraux (douleurs articulaires, troubles digestifs, éruption, fièvre) ; il est orienté par l’interrogatoire et l’examen, en lien avec le médecin traitant.
+
+##### Puis-je mettre un collyre qui blanchit l’œil ?
+
+Mieux vaut l’éviter. Ces collyres vasoconstricteurs, vendus sans ordonnance, masquent la rougeur quelques heures sans traiter l’inflammation, et leur usage répété entretient une rougeur de rebond. Des larmes artificielles sans conservateur sont un meilleur choix en attendant la consultation.
+
+##### Puis-je porter mes lentilles ?
+
+Pas pendant la poussée : retirez-les jusqu’à la guérison et la fin du collyre. Chez un porteur de lentilles, un œil rouge et douloureux doit d’ailleurs faire écarter d’abord une infection de la cornée, le jour même.
+
+##### Auteur et révision médicale
+
+**[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
+
+Rédigé à partir de la [classification de Watson et Hayreh (1976)](https://doi.org/10.1136/bjo.60.3.163), de la [mise au point sur les sclérites et épisclérites de La Revue de médecine interne (2014)](https://doi.org/10.1016/j.revmed.2014.02.004), de trois séries de patients ([1999](https://doi.org/10.1016/S0161-6420(99)90157-4), [2012](https://doi.org/10.1016/j.ophtha.2011.07.013) et [2013](https://doi.org/10.1097/ICO.0b013e3182a407c3)) et d’un [essai randomisé sur le traitement par collyre (2005)](https://doi.org/10.1038/sj.eye.6701632). / Dernière révision : 5 décembre 2026 · Dernière mise à jour : 5 décembre 2026.
+
+*Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
 ## Vue et corrections optiques
 
