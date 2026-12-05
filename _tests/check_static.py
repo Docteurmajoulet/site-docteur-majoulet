@@ -1188,7 +1188,7 @@ def check(root):
     _FERME69AP = {'baisse-brutale-vision': 'urgences', 'dechirure-retine-corps-flottants': 'urgences', 'decollement-posterieur-vitre': 'urgences',
                   'decollement-retine': 'urgences', 'flashs-phosphenes-myodesopsies': 'urgences', '404': 'urgences', 'pathologies': 'urgences',
                   'cataracte': 'urgences', 'myopie-forte': 'urgences', 'luxation-cristallin-implant': 'urgences', 'chirurgie-retine': 'urgences',
-                  'neovaisseaux-choroidiens-myope-fort': 'urgences', 'secheresse-oculaire': 'urgences', 'index': 'urgences',
+                  'neovaisseaux-choroidiens-myope-fort': 'urgences', 'rupture-membrane-bruch': 'urgences', 'secheresse-oculaire': 'urgences', 'index': 'urgences',
                   'occlusion-artere-centrale-retine': 'rothschild'}
     for name, pg in pages.items():
         _vus = re.findall(r'<(?:div|section) class="alert-urgence[^"]*" data-ferme="([a-z]+)"', pg.txt)
@@ -1296,7 +1296,8 @@ def check(root):
         for _fig in re.findall(r'<figure class="schema (?:schema-planche|schema-vignette) schema-cliche">(.*?)</figure>', pg.txt, re.S):
             if not re.search(r'<img [^>]*alt="[^"]{20,}"', _fig) or 'loading="lazy"' not in _fig or not re.search(r'<figcaption>\s*<strong>', _fig):
                 E(f'{name} : image clinique sans texte de remplacement, légende ou chargement différé — TECH69AW')
-        if re.search(r'<img [^>]*src="/img/(?:oct|fond-oeil|photo)-', pg.txt) and pg.txt.count('schema-cliche') != len(re.findall(r'<img [^>]*src="/img/(?:oct|fond-oeil|photo)-', pg.txt)):
+        # (03/12) les photos à la lampe à fente (img/lampe-fente-*) et (05/12) les photos externes (img/photo-*) sont des images cliniques comme les OCT et les fonds d’œil
+        if re.search(r'<img [^>]*src="/img/(?:oct|fond-oeil|lampe-fente|photo)-', pg.txt) and pg.txt.count('schema-cliche') != len(re.findall(r'<img [^>]*src="/img/(?:oct|fond-oeil|lampe-fente|photo)-', pg.txt)):
             E(f'{name} : image clinique hors d’une figure .schema-cliche — TECH69AW')
     # ---- cohérence des versions
     if len(css_versions) != 1: E(f'main.css référencé avec {len(css_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in css_versions.items()))

@@ -33,7 +33,7 @@ GROUPES = [
     ('Signes d’alerte — le jour même ou sous 24-48 h', ['dechirure-retine-corps-flottants', 'flashs-phosphenes-myodesopsies', 'decollement-posterieur-vitre', 'baisse-brutale-vision']),
     ('Cataracte et implants', ['chirurgie-cataracte', 'cataracte', 'implants-monofocaux', 'implants-toriques', 'implants-multifocaux', 'cataracte-secondaire-laser-yag']),
     ('Lasers', ['photocoagulation-laser']),
-    ('Rétine médicale', ['retinopathie-diabetique', 'occlusions-veineuses', 'occlusion-artere-centrale-retine', 'oedeme-maculaire-cystoide', 'chorioretinopathie-sereuse-centrale', 'myopie-forte', 'neovaisseaux-choroidiens-myope-fort', 'retinite-pigmentaire', 'suivi-diabete-hta']),
+    ('Rétine médicale', ['retinopathie-diabetique', 'occlusions-veineuses', 'occlusion-artere-centrale-retine', 'oedeme-maculaire-cystoide', 'chorioretinopathie-sereuse-centrale', 'myopie-forte', 'neovaisseaux-choroidiens-myope-fort', 'rupture-membrane-bruch', 'retinite-pigmentaire', 'suivi-diabete-hta']),
     ('Glaucome', ['glaucome']),
     ('Surface oculaire', ['secheresse-oculaire', 'episclerite']),
     ('Vue et corrections optiques', ['suivi-corrections-optiques', 'myopie', 'hypermetropie']),
