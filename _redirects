@@ -159,6 +159,9 @@ http://www.docteurmajoulet.com/*   https://docteurmajoulet.com/:splat     301!
 /dmla-humide.html                /dmla-humide                301!
 /drusen.html                     /drusen                     301!
 
+# Surface oculaire (2026-12-05) : nouvelle fiche
+/episclerite.html                /episclerite                301!
+
 # ==============================================================
 # Simplification 2026-08-20 : 3 onglets (DMLA / Chirurgies / Autres pathologies)
 # Contenu cornée retiré -> fiche unique /secheresse-oculaire ; hub /retine fusionné dans /pathologies

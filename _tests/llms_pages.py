@@ -35,7 +35,7 @@ GROUPES = [
     ('Lasers', ['photocoagulation-laser']),
     ('Rétine médicale', ['retinopathie-diabetique', 'occlusions-veineuses', 'occlusion-artere-centrale-retine', 'oedeme-maculaire-cystoide', 'chorioretinopathie-sereuse-centrale', 'myopie-forte', 'neovaisseaux-choroidiens-myope-fort', 'retinite-pigmentaire', 'suivi-diabete-hta']),
     ('Glaucome', ['glaucome']),
-    ('Surface oculaire', ['secheresse-oculaire']),
+    ('Surface oculaire', ['secheresse-oculaire', 'episclerite']),
     ('Vue et corrections optiques', ['suivi-corrections-optiques', 'myopie', 'hypermetropie']),
     ('Enfant', ['depistage-visuel-enfant', 'amblyopie']),
     ('Optional', ['mentions-legales', 'confidentialite']),

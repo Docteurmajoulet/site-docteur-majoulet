@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-12-04
+Dernière mise à jour : 2026-12-05
 
 ## Identité et coordonnées
 
@@ -646,7 +646,7 @@ Une **urgence ophtalmologique** se définit par un risque de **perte visuelle ir
 
 #### Signes qui peuvent attendre une consultation programmée
 
-- Œil rouge sans douleur intense ni baisse de vision (conjonctivite).
+- Œil rouge sans douleur intense ni baisse de vision (conjonctivite, [épisclérite](https://docteurmajoulet.com/episclerite)).
 - Sensation de corps étranger léger, larmoiement transitoire.
 - Chalazion, orgelet non compliqué.
 - Baisse de vision progressive sur plusieurs semaines.
@@ -736,7 +736,7 @@ L’apparition récente de flashs lumineux ou de nombreux corps flottants justif
 
 Rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris.
 
-Dernière révision : 19 avril 2026 · Dernière mise à jour : 1er décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
+Dernière révision : 19 avril 2026 · Dernière mise à jour : 5 décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
 
 ### Publications scientifiques
 
@@ -870,6 +870,7 @@ Cabinet ouvert du lundi au jeudi 9 h-20 h · vendredi et samedi 9 h-18 h. En deh
 - [Éclairs lumineux, mouches volantes récentes Déchirure de rétine, sous 24-48 h](https://docteurmajoulet.com/dechirure-retine-corps-flottants)
 - [La vision baisse lentement, éblouissement, halos la nuit Cataracte](https://docteurmajoulet.com/cataracte)
 - [Yeux qui brûlent, paupières collées le matin, chalazions Sécheresse oculaire](https://docteurmajoulet.com/secheresse-oculaire)
+- [Une plaque rouge sur le blanc de l’œil, peu douloureuse, vision normale Épisclérite](https://docteurmajoulet.com/episclerite)
 - [Diabète connu Rétinopathie diabétique, dépistage annuel](https://docteurmajoulet.com/retinopathie-diabetique)
 - [Pression oculaire élevée, antécédent familial Glaucome](https://docteurmajoulet.com/glaucome)
 
@@ -1045,6 +1046,7 @@ Inflammations de la choroïde et de la rétine, infectieuses (toxoplasmose, herp
 - [IPL (lumière pulsée)](https://docteurmajoulet.com/secheresse-oculaire#ipl)
 - [Bouchons méatiques](https://docteurmajoulet.com/secheresse-oculaire#bouchons-meatiques)
 - [Chalazion](https://docteurmajoulet.com/secheresse-oculaire#chalazion)
+- [Épisclérite (œil rouge localisé)](https://docteurmajoulet.com/episclerite)
 
 ##### Vue et enfant
 
@@ -1058,7 +1060,7 @@ Inflammations de la choroïde et de la rétine, infectieuses (toxoplasmose, herp
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 24 août 2026 · Dernière mise à jour : 4 décembre 2026.
+Dernière révision : 24 août 2026 · Dernière mise à jour : 5 décembre 2026.
 
 #### Une question sur votre vision ?
 
@@ -6235,7 +6237,7 @@ Non. Les larmes sans conservateur peuvent être utilisées aussi souvent que né
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Society) : [rapport sur le diagnostic de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.033) et [rapport sur la prise en charge de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.039). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 28 octobre 2026.
+Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Society) : [rapport sur le diagnostic de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.033) et [rapport sur la prise en charge de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.039). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 5 décembre 2026.
 
 #### Sources et références
 
@@ -6243,6 +6245,162 @@ Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Societ
 - Jones L, Craig JP, Markoulli M, et al. *TFOS DEWS III: Management and Therapy.* Am J Ophthalmol. 2025;279:289-386 — [doi:10.1016/j.ajo.2025.05.039](https://doi.org/10.1016/j.ajo.2025.05.039)
 - Craig JP, Nichols KK, Akpek EK, et al. *TFOS DEWS II Definition and Classification Report.* Ocul Surf. 2017;15(3):276-283 — [doi:10.1016/j.jtos.2017.05.008](https://doi.org/10.1016/j.jtos.2017.05.008)
 - Société Française d’Ophtalmologie. *Surface oculaire.* Rapport annuel de la SFO, 2015 (dir. P.-J. Pisella, C. Baudouin, T. Hoang-Xuan).
+
+### Épisclérite : un œil rouge localisé, le plus souvent bénin
+
+- URL : https://docteurmajoulet.com/episclerite
+- Description : Plaque rouge sur le blanc de l’œil, peu douloureuse, vision normale : l’épisclérite, le test à la néosynéphrine, la différence avec une sclérite et le traitement.
+- Relu le : 2026-12-05
+
+Une plaque rouge sur le blanc de l’œil, peu douloureuse, avec une vision normale : la reconnaître, la distinguer d’une sclérite, la traiter
+
+L’**épisclérite** est une inflammation de l’épisclère, la fine couche de tissu qui recouvre le blanc de l’œil, juste sous sa membrane de surface. Elle se traduit par une rougeur souvent limitée à un secteur de l’œil, peu ou pas douloureuse, sans baisse de la vision. Elle touche surtout l’adulte jeune, guérit le plus souvent seule en une à trois semaines et ne menace pas la vue ; elle a en revanche tendance à revenir. Tout l’enjeu de la consultation est de la distinguer des causes d’œil rouge qui, elles, ne doivent pas attendre : la sclérite, l’uvéite, la kératite.
+
+#### En bref
+
+**Est-ce grave ?**
+
+Non, dans l’immense majorité des cas. La vision n’est pas touchée et l’épisclérite ne se transforme pas en sclérite. Une poussée guérit en général en une à trois semaines, mais d’autres peuvent suivre.
+
+**Comment la reconnaître ?**
+
+Une rougeur en plaque, rose saumon à rouge vif, souvent d’un seul côté de l’œil, avec une gêne modérée, sans écoulement ni baisse de vision. L’examen à la lampe à fente et le test à la néosynéphrine confirment le diagnostic.
+
+**Que faire en attendant ?**
+
+Des larmes artificielles sans conservateur, gardées au frais, et pas de collyre à la cortisone sans examen. Douleur forte, baisse de vision ou lumière insupportable : consultation dans la journée.
+
+**Ce que je fais au cabinet :**
+
+Examen à la lampe à fente, test à la néosynéphrine, pression de l’œil et fond d’œil, dans la même consultation ; un traitement court, et un bilan général seulement si les poussées se répètent ou s’accompagnent d’autres signes.
+
+- **1 à 3 sem.** — Durée habituelle d’une poussée, même sans traitement
+- **4 / 10 000** — Personnes touchées chaque année, surtout des adultes jeunes
+- **1 sur 4** — Patients qui refont une poussée dans l’année et demie qui suit
+
+#### Qu’est-ce que l’épisclérite ?
+
+Le blanc de l’œil est fait de trois couches superposées. En surface, la **conjonctive**, une membrane fine et transparente. Dessous, l’**épisclère**, un tissu souple parcouru d’un réseau de petits vaisseaux. Au fond, la **sclère**, la coque blanche et solide du globe. Dans l’épisclérite, c’est la couche du milieu qui s’enflamme : ses vaisseaux se dilatent et dessinent une plaque rouge sous la conjonctive. La sclère, elle, n’est pas touchée.
+
+Depuis la description de deux ophtalmologistes britanniques, Watson et Hayreh ([British Journal of Ophthalmology, 1976](https://doi.org/10.1136/bjo.60.3.163)), on en distingue deux formes.
+
+##### L’épisclérite simple (environ 4 cas sur 5)
+
+La rougeur s’installe en quelques heures, sur un secteur de l’œil (forme sectorielle) ou sur une plus grande surface (forme diffuse). C’est la forme la plus fréquente et la plus courte : elle s’éteint en général en une à trois semaines.
+
+##### L’épisclérite nodulaire (environ 1 cas sur 5)
+
+L’inflammation se concentre en un petit nodule rouge, mobile sous la conjonctive et sensible quand on appuie dessus. Elle dure plus longtemps et répond parfois moins bien aux collyres.
+
+**Épisclérite simple, sectorielle.** Œil droit vu de face : la rougeur se cantonne au secteur du blanc de l’œil situé côté tempe (à gauche sur la photo) ; ailleurs, le blanc de l’œil reste blanc. La cornée est claire, la vision normale.
+
+#### Les signes : un œil rouge, une vision normale
+
+- **Une rougeur en plaque**, rose saumon à rouge vif, apparue en quelques heures, le plus souvent sur un seul œil (les deux yeux sont parfois touchés, ensemble ou l’un après l’autre).
+- **Une gêne modérée** : sensation de grain de sable ou de corps étranger, œil sensible quand on appuie sur la zone rouge, larmoiement possible.
+- **Ce qui manque** : pas de baisse de la vision, pas d’écoulement ni de paupières collées le matin, pas de gêne franche à la lumière, pas de douleur profonde.
+
+Les signes absents comptent autant que les signes présents : une douleur profonde, une baisse de la vision ou une lumière insupportable orientent vers un autre diagnostic, qui ne doit pas attendre (voir plus bas).
+
+#### Épisclérite ou sclérite : le test à la néosynéphrine
+
+La **sclérite** est l’inflammation de la sclère elle-même. Elle est plus de dix fois moins fréquente que l’épisclérite, mais bien plus sérieuse : douleur profonde, qui irradie vers la tempe ou la mâchoire et réveille la nuit, teinte rouge violacée, risque de complications pour l’œil. Elle est associée à une maladie générale (rhumatisme inflammatoire, vascularite) dans environ un cas sur trois, se traite par voie générale et doit être vue rapidement. À la lampe à fente, deux éléments permettent de faire la différence :
+
+- **La profondeur des vaisseaux** : dans l’épisclérite, les vaisseaux enflammés sont superficiels et glissent avec la conjonctive quand on la mobilise ; dans la sclérite, ils sont profonds et fixes, sur une sclère épaissie.
+- **Le test à la néosynéphrine** : une goutte de phényléphrine (la « néosynéphrine »), un collyre qui contracte les vaisseaux, fait pâlir en quelques minutes les vaisseaux superficiels de l’épisclérite. Ceux de la sclérite, plus profonds, ne réagissent pas ou peu. Le test est simple et indolore ; la pupille peut rester un peu dilatée quelques heures.
+
+##### Un cas, en images : le test à la néosynéphrine
+
+Un homme d’une trentaine d’années consulte pour un œil droit rouge depuis trois ou quatre jours, avec une sensation de grain de sable déjà moins gênante. Sa vision est normale : 10/10, et il lit les plus petits caractères. La rougeur occupe un secteur du blanc de l’œil, côté tempe ; la cornée est claire, l’intérieur de l’œil calme, la pression de l’œil et le fond d’œil normaux. Quelques minutes après une goutte de néosynéphrine, les vaisseaux enflammés ont nettement pâli : c’est une épisclérite simple, un premier épisode. Traitement : un collyre à la cortisone pendant deux semaines, à doses dégressives, et des larmes artificielles, avec la consigne de revenir si la gêne persiste.
+
+**Avant la goutte.** Les vaisseaux de l’épisclère, dilatés et tortueux, dessinent la plaque rouge.
+
+**Quelques minutes après la néosynéphrine.** Les mêmes vaisseaux ont pâli : ils sont superficiels, c’est une épisclérite.
+
+*Ce cas illustre une forme typique. Il ne remplace pas un examen : seul l’examen à la lampe à fente permet de poser le diagnostic et d’écarter une autre cause d’œil rouge.*
+
+#### Les autres causes d’œil rouge
+
+| Cause | Ce qui l’évoque | Délai pour consulter |
+|---|---|---|
+| Épisclérite | Plaque rouge localisée, gêne modérée, vision normale | 24-72 h |
+| Conjonctivite | Rougeur diffuse, souvent des deux yeux ; sécrétions, paupières collées le matin ; démangeaisons si allergie | Consultation programmée (le jour même chez le porteur de lentilles) |
+| Hémorragie sous la conjonctive | Tache rouge vif et uniforme, sans aucune gêne, souvent découverte dans le miroir | Non urgente, sauf après un choc |
+| Sclérite | Douleur profonde et intense qui réveille la nuit, teinte violacée, œil douloureux au toucher | < 24 h |
+| Uvéite antérieure (iritis) | Rougeur en couronne autour de la cornée, douleur, lumière insupportable, vision trouble | < 24 h |
+| Kératite, abcès de cornée | Douleur vive, larmoiement, lumière insupportable, souvent chez le porteur de lentilles | Le jour même |
+| Glaucome aigu | Œil rouge et très douloureux, vision brouillée, halos, maux de tête, nausées | Urgence hospitalière |
+
+#### D’où vient-elle ? Causes et bilan
+
+Le plus souvent, aucune cause n’est retrouvée : l’épisclérite est dite idiopathique. Elle survient volontiers sur un œil dont la surface est déjà fragile : [sécheresse oculaire](https://docteurmajoulet.com/secheresse-oculaire), [blépharite](https://docteurmajoulet.com/secheresse-oculaire#blepharite), rosacée, allergie. Dans une série de cent patients, la moitié avait une autre maladie de l’œil associée.
+
+Plus rarement, elle accompagne une maladie générale : polyarthrite rhumatoïde, maladie inflammatoire de l’intestin (maladie de Crohn, rectocolite hémorragique), lupus, vascularite, goutte, ou une infection comme le zona ophtalmique. Dans les centres spécialisés, qui voient les formes les plus tenaces, une maladie associée est retrouvée chez un patient sur quatre à un sur trois (27 % et 36 % dans deux grandes séries) ; en consultation courante, la proportion est probablement plus faible. Exceptionnellement, l’épisclérite précède le diagnostic de la maladie générale.
+
+Pour un premier épisode chez une personne en bonne santé, aucun bilan n’est nécessaire. On le discute :
+
+- quand les poussées se répètent ou se rapprochent ;
+- quand les deux yeux sont touchés, ou devant une forme nodulaire qui traîne ;
+- devant des signes généraux : douleurs ou gonflements des articulations, troubles digestifs, éruption, fièvre, fatigue inhabituelle.
+
+Le bilan est alors orienté par l’interrogatoire et l’examen, en lien avec le médecin traitant et, si besoin, un médecin interniste.
+
+#### Le traitement
+
+L’épisclérite guérit souvent seule. Le traitement vise surtout le confort et, quand la gêne est marquée, à raccourcir la poussée.
+
+- **Larmes artificielles sans conservateur**, gardées au réfrigérateur, et compresses fraîches : elles soulagent. Dans un essai randomisé en double aveugle, un collyre anti-inflammatoire non stéroïdien (le kétorolac) ne faisait pas mieux que de simples larmes artificielles : dans les deux groupes, la rougeur diminuait de moitié en quatre à six jours ([Eye, 2005](https://doi.org/10.1038/sj.eye.6701632)).
+- **Collyre à la cortisone, en cure courte et à doses dégressives**, quand la gêne est marquée : il calme l’inflammation en quelques jours. Toujours après un examen : il peut aggraver une kératite à herpès passée inaperçue, faire monter la pression de l’œil s’il est prolongé, et un arrêt brutal expose à un rebond. Un fond de flacon gardé d’une poussée précédente ne doit pas être réutilisé sans avis.
+- **Anti-inflammatoires par la bouche** : pour les formes nodulaires, récidivantes ou qui ne cèdent pas aux collyres, en l’absence de contre-indication (estomac, reins, grossesse).
+- **Lentilles de contact** : à suspendre pendant la poussée et jusqu’à la fin du collyre.
+- **Le terrain** : soins des paupières en cas de blépharite, traitement d’une [sécheresse oculaire](https://docteurmajoulet.com/secheresse-oculaire), pour espacer les poussées.
+
+##### Ma pratique
+
+Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
+
+- **L’examen** : lampe à fente, test à la néosynéphrine, pression de l’œil et fond d’œil, dans la même consultation.
+- **Le traitement** : court, à doses dégressives, avec sa date d’arrêt écrite sur l’ordonnance.
+- **En cas de récidives** : recherche d’une cause à la surface de l’œil (blépharite, sécheresse) et, si besoin, bilan général coordonné avec le médecin traitant.
+- **Œil rouge récent** : le cabinet reçoit les urgences ambulatoires aux heures d’ouverture : [01 84 19 11 66](tel:+33184191166).
+
+**Ce n’est probablement pas une épisclérite si :** la douleur est profonde ou intense, au point de réveiller la nuit ; la vision baisse ; la lumière devient insupportable ; la rougeur forme une couronne autour de la cornée ou prend une teinte violacée ; l’œil rouge survient chez un porteur de lentilles, ou après un choc ou une projection. Consultation **dans la journée**.
+
+[Appeler le cabinet — 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
+
+#### Questions fréquentes
+
+##### L’épisclérite est-elle contagieuse ?
+
+Non. C’est une inflammation, pas une infection : elle ne se transmet pas, et il n’y a pas lieu de s’isoler ni d’arrêter le travail pour cette raison.
+
+##### Peut-elle abîmer la vue ?
+
+Non, sauf exception. Dans les grandes séries de patients, la vision est préservée chez la quasi-totalité d’entre eux ; les rares complications (une petite inflammation de la cornée ou de l’intérieur de l’œil) se dépistent à l’examen et se traitent. Une épisclérite ne se transforme pas en sclérite.
+
+##### Pourquoi revient-elle ?
+
+La tendance aux récidives fait partie de la maladie : dans une série de cent patients, environ un sur quatre a refait au moins une poussée en un an et demi. Une poussée de plus ne veut pas dire une maladie plus grave. Ce sont les poussées rapprochées, ou les signes associés, qui font rechercher une cause : sécheresse, blépharite, maladie générale.
+
+##### Faut-il faire une prise de sang ?
+
+Pas pour un premier épisode chez une personne en bonne santé. Un bilan se discute en cas de poussées répétées, d’atteinte des deux yeux, de forme nodulaire qui traîne ou de signes généraux (douleurs articulaires, troubles digestifs, éruption, fièvre) ; il est orienté par l’interrogatoire et l’examen, en lien avec le médecin traitant.
+
+##### Puis-je mettre un collyre qui blanchit l’œil ?
+
+Mieux vaut l’éviter. Ces collyres vasoconstricteurs, vendus sans ordonnance, masquent la rougeur quelques heures sans traiter l’inflammation, et leur usage répété entretient une rougeur de rebond. Des larmes artificielles sans conservateur sont un meilleur choix en attendant la consultation.
+
+##### Puis-je porter mes lentilles ?
+
+Pas pendant la poussée : retirez-les jusqu’à la guérison et la fin du collyre. Chez un porteur de lentilles, un œil rouge et douloureux doit d’ailleurs faire écarter d’abord une infection de la cornée, le jour même.
+
+##### Auteur et révision médicale
+
+**[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
+
+Rédigé à partir de la [classification de Watson et Hayreh (1976)](https://doi.org/10.1136/bjo.60.3.163), de la [mise au point sur les sclérites et épisclérites de La Revue de médecine interne (2014)](https://doi.org/10.1016/j.revmed.2014.02.004), de trois séries de patients ([1999](https://doi.org/10.1016/S0161-6420(99)90157-4), [2012](https://doi.org/10.1016/j.ophtha.2011.07.013) et [2013](https://doi.org/10.1097/ICO.0b013e3182a407c3)) et d’un [essai randomisé sur le traitement par collyre (2005)](https://doi.org/10.1038/sj.eye.6701632). / Dernière révision : 5 décembre 2026 · Dernière mise à jour : 5 décembre 2026.
+
+*Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
 ## Vue et corrections optiques
 

@@ -1296,7 +1296,7 @@ def check(root):
         for _fig in re.findall(r'<figure class="schema (?:schema-planche|schema-vignette) schema-cliche">(.*?)</figure>', pg.txt, re.S):
             if not re.search(r'<img [^>]*alt="[^"]{20,}"', _fig) or 'loading="lazy"' not in _fig or not re.search(r'<figcaption>\s*<strong>', _fig):
                 E(f'{name} : image clinique sans texte de remplacement, légende ou chargement différé — TECH69AW')
-        if re.search(r'<img [^>]*src="/img/(?:oct|fond-oeil)-', pg.txt) and pg.txt.count('schema-cliche') != len(re.findall(r'<img [^>]*src="/img/(?:oct|fond-oeil)-', pg.txt)):
+        if re.search(r'<img [^>]*src="/img/(?:oct|fond-oeil|photo)-', pg.txt) and pg.txt.count('schema-cliche') != len(re.findall(r'<img [^>]*src="/img/(?:oct|fond-oeil|photo)-', pg.txt)):
             E(f'{name} : image clinique hors d’une figure .schema-cliche — TECH69AW')
     # ---- cohérence des versions
     if len(css_versions) != 1: E(f'main.css référencé avec {len(css_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in css_versions.items()))
