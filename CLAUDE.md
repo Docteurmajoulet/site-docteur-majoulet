@@ -58,3 +58,5 @@ attendaient sans être en ligne.
   dans la même réponse, jamais laissées seulement dans l'espace temporaire.
 - **Fin de tâche sur le site** : dire en une ligne si c'est en ligne ou non ;
   si non, demander l'accord pour fusionner dans `main` (c'est ce qui publie).
+  Pas d'autorisation permanente (décision du 05/12) : chaque mise en ligne
+  attend un accord explicite du Dr Majoulet (« fusionne », « mets en ligne »).
