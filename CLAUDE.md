@@ -24,3 +24,22 @@ filigrane. Ne jamais livrer une image clinique sans lui.
   images natives extraites du PDF.
 - Ne jamais déposer de document patient source dans le dépôt ; supprimer les
   extractions intermédiaires identifiantes une fois l'image produite.
+
+## Rien ne doit rester en suspens entre deux sessions
+
+Les sessions de travail partent de `main` et leur espace temporaire est effacé
+à la fin : en décembre 2026, une planche n'existait plus que dans une
+conversation passée, et trois branches (anneau de Weiss, rupture de Bruch…)
+attendaient sans être en ligne.
+
+- **Début de session** : repérer le travail non fusionné des 15 derniers jours
+  (`git cherry origin/main origin/claude/<branche>` : lignes `+`) et le
+  signaler avant de commencer ; ne pas lister les vieilles branches
+  `chantier/*` et `codex/*`.
+- **Toute image produite** (site, planche, cas clinique, cours) est envoyée en
+  pièce jointe dans la conversation sous son nom final, et le récapitulatif
+  liste les fichiers livrés.
+- **Images et pages du site** : commitées et poussées sur la branche de travail
+  dans la même réponse, jamais laissées seulement dans l'espace temporaire.
+- **Fin de tâche sur le site** : dire en une ligne si c'est en ligne ou non ;
+  si non, demander l'accord pour fusionner dans `main` (c'est ce qui publie).
