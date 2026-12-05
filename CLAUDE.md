@@ -25,6 +25,21 @@ filigrane. Ne jamais livrer une image clinique sans lui.
 - Ne jamais déposer de document patient source dans le dépôt ; supprimer les
   extractions intermédiaires identifiantes une fois l'image produite.
 
+## Fichiers envoyés : à intégrer au site
+
+Quand le Dr Majoulet envoie des fichiers contenant des images (compte rendu de
+consultation ou d'imagerie en PDF, photos, captures), c'est pour les intégrer
+au site, même s'il ne le précise pas. Seule exception : s'il dit que c'est pour
+un staff, un cours ou une présentation.
+
+- Choisir la page concernée, ou créer la fiche si la pathologie n'en a pas, et
+  le dire en une ligne.
+- Produire les images selon les règles ci-dessus (filigrane, anonymisation),
+  les intégrer dans la page et lancer les contrôles du site.
+- Commiter et pousser dans la même réponse.
+- Ne poser une question que si le document ne permet pas de trancher (par
+  exemple, l'ordre avant/après de deux clichés).
+
 ## Rien ne doit rester en suspens entre deux sessions
 
 Les sessions de travail partent de `main` et leur espace temporaire est effacé
