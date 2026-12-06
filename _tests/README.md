@@ -113,6 +113,11 @@ Depuis le tour 16 (TECH16AL-2026-09-14), le `lastmod` du sitemap est la date de 
 affichée aux patients) — plus une troisième date tenue à la main : `python3 _tests/sitemap_dates.py --write` réécrit les lastmod, à lancer par
 tout lot qui change la date d'une page ; `check_static.py` exige l'égalité.
 
+Depuis le 06/12/2026 (SEO-IMG-2026-12-06), chaque `<url>` du sitemap déclare en `<image:image>` les images de contenu de sa page
+(`<img>` sous `/img/` avec un alt non vide ; seul `<image:loc>` est écrit, Google ignorant les autres balises depuis 2022) :
+`python3 _tests/sitemap_images.py --write` les réécrit, à lancer par tout lot qui ajoute, retire ou renomme une image ; `check_static.py`
+exige la correspondance exacte.
+
 Depuis le tour 17 (TECH17AM-2026-09-15), le site reste utilisable en mode « contraste élevé » (thèmes de contraste de Windows,
 `forced-colors: active`) : le navigateur y efface les fonds, et tout ce qui était dessiné par un fond disparaissait — barres du bouton
 de menu (plus aucun accès au menu sous 64 em ni au zoom 400 %), bordure du CTA « Prendre rendez-vous », puces, flèches en masque SVG.
