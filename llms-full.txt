@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-12-05
+Dernière mise à jour : 2026-12-06
 
 ## Identité et coordonnées
 
@@ -1509,9 +1509,25 @@ Non. « Occulte » est l’ancien nom des néovaisseaux de type 1, qui poussent 
 
 Pas le traitement de fond : les anti-VEGF sont indiqués dans tous les types. Le sous-type ajuste le reste : rythme des contrôles, examens complémentaires, vigilance sur l’autre œil. Seule la vasculopathie polypoïdale fait exception partielle, avec une photothérapie dynamique possible en complément lorsque les polypes résistent aux injections.
 
+##### Combien d’injections faut-il ?
+
+Trois ou quatre injections mensuelles au début. Ensuite, elles sont de plus en plus espacées tant que la rétine reste sèche à l’OCT, jusqu’à 12 à 16 semaines chez certains patients. Le nombre total varie d’une personne à l’autre : le traitement dure le plus souvent plusieurs années. Le rythme est revu à chaque visite.
+
 ##### Les injections seront-elles à vie ?
 
 Le traitement est prolongé, souvent sur plusieurs années, car la maladie reste chronique. Beaucoup de patients stabilisés sont espacés à 12-16 semaines ; chez certains, une pause sous surveillance rapprochée est possible. L’arrêt complet expose à la récidive : la décision se prend au cas par cas, sur l’OCT.
+
+##### L’injection fait-elle mal ?
+
+Non. L’œil est anesthésié par un collyre, et la plupart des patients ne sentent qu’une brève pression. Le geste dure environ 5 minutes. Une sensation de sable ou une rougeur peut persister 24 à 48 heures : elle vient du produit qui désinfecte l’œil.
+
+##### Combien de temps dure un rendez-vous d’injection ?
+
+Le rendez-vous est un créneau de 20 minutes, mais prévoyez environ 30 à 45 minutes sur place. Le geste lui-même dure environ 5 minutes.
+
+##### La vision peut-elle revenir ?
+
+Le traitement stabilise, voire améliore, la vision chez la majorité des patients. Le résultat est d’autant meilleur que le traitement a commencé tôt. Les injections contrôlent la maladie sans la guérir : le suivi dure donc plusieurs années.
 
 ##### Une forme humide peut-elle devenir sèche ?
 
@@ -1525,7 +1541,7 @@ Non, jamais complètement : la vision périphérique est toujours préservée, e
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 4 décembre 2026 · Dernière mise à jour : 4 décembre 2026.
+Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 4 décembre 2026 · Dernière mise à jour : 6 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -2737,6 +2753,10 @@ Un patient d’environ 70 ans voit les lignes se déformer et sa vision baisser 
 
 Non. Lorsque la membrane est fine, peu symptomatique et que l’acuité visuelle reste satisfaisante, une simple **surveillance par OCT tous les 6 mois** est recommandée. L’indication opératoire est posée en présence de métamorphopsies invalidantes, d’une macropsie gênante (objets vus plus grands), d’une baisse d’acuité significative ou d’une désorganisation architecturale de la fovéa sur l’OCT.
 
+##### Peut-on traiter une membrane épirétinienne par laser ou par des gouttes ?
+
+Non. Aucun collyre, aucun médicament et aucun laser ne fait disparaître une membrane épirétinienne. Le seul traitement est l’opération : une [vitrectomie](https://docteurmajoulet.com/vitrectomie), au cours de laquelle la membrane est retirée à la pince. Tant que la membrane ne gêne pas, on ne la traite pas : on la surveille par un OCT tous les 6 mois.
+
 ##### Combien de temps pour récupérer la vision après la chirurgie ?
 
 La récupération est **progressive sur 3 à 6 mois**. Le but de la chirurgie est d’abord de **stopper la dégradation de la vision** ; le gain est en moyenne de 1 à 2 dixièmes. Les métamorphopsies régressent plus lentement et partiellement.
@@ -2749,6 +2769,10 @@ La récupération est **progressive sur 3 à 6 mois**. Le but de la chirurgie es
 
 La récidive est **rare (< 5 %)** lorsque le pelage associe la membrane épirétinienne et la membrane limitante interne. Cette association est devenue la **technique de référence** pour limiter le risque de reprolifération.
 
+##### Quels sont les risques de l’opération ?
+
+Les complications graves sont rares. Pendant l’opération, une déchirure de la rétine survient dans environ 2 % des cas ; elle est traitée dans le même temps. Après l’opération, un décollement de rétine survient dans moins de 1 % des cas, une infection de l’œil dans moins d’un cas sur 1 000. Si le cristallin est encore en place, la cataracte progresse chez presque tous les patients dans les deux ans : c’est pourquoi elle est souvent opérée dans le même temps.
+
 ##### Aurai-je besoin d’une chirurgie de la cataracte après ?
 
 Chez un patient phaque de plus de 50 ans, la **cataracte** progresse dans plus de 95 % des yeux dans les 2 ans qui suivent la vitrectomie. C’est pourquoi la **chirurgie de la cataracte est souvent proposée dans le même temps opératoire** (vitrectomie + phacoémulsification + implant), ce qui évite une seconde intervention.
@@ -2760,6 +2784,10 @@ Chez un patient phaque de plus de 50 ans, la **cataracte** progresse dans plus d
 ##### Si je ne me fais pas opérer, la vision va-t-elle continuer à baisser ?
 
 L’évolution d’une MER peut être lente et rester stable pendant des années, ou au contraire progresser sur plusieurs mois. Un **suivi OCT tous les 6 mois** permet de documenter l’évolution (épaisseur fovéolaire, apparition d’*ectopic inner foveal layers*, apparition de kystes). Une chirurgie trop tardive, sur une rétine très désorganisée, donne un résultat fonctionnel moins favorable — d’où l’importance de ne pas tarder lorsque la gêne s’installe.
+
+##### Membrane épirétinienne ou DMLA : comment faire la différence ?
+
+Les deux déforment les lignes droites, mais ce ne sont pas les mêmes maladies. La membrane est une pellicule posée à la surface de la rétine ; on la retire par une opération. La [DMLA](https://docteurmajoulet.com/dmla) est une usure des couches profondes de la macula ; sa [forme humide](https://docteurmajoulet.com/dmla-humide) se traite par des injections. Seul l’OCT, fait au cabinet, permet de les distinguer. Une déformation récente des lignes justifie une consultation sous 24 à 48 heures.
 
 ##### Quand peut-on reprendre la voiture après l’opération d’une membrane épirétinienne ?
 
@@ -2797,7 +2825,7 @@ Références indicatives pour le lecteur averti ; elles ne se substituent pas à
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne et la traction vitréomaculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 3 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne et la traction vitréomaculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 6 décembre 2026.
 
 **Un avis sur une intervention de la rétine**
 
