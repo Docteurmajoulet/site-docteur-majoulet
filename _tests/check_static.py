@@ -28,6 +28,7 @@ from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit, unquote
 import xml.etree.ElementTree as ET
 from page_dates import check_visible_dates
+import sitemap_images   # SEO-IMG-2026-12-06
 
 DOMAIN = 'https://docteurmajoulet.com'
 NOINDEX_OK_OUTSIDE_SITEMAP = True
@@ -157,6 +158,9 @@ def check(root):
     for m in re.finditer(r'<lastmod>([^<]+)</lastmod>', sitemap):
         d = m.group(1).strip()
         if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', d) or d > today: E(f'sitemap : lastmod invalide ou futur « {d} »')
+    # SEO-IMG-2026-12-06 : chaque <url> déclare les images de contenu (alt non vide, sous /img/) de sa page
+    if sitemap:
+        for _e in sitemap_images.diverges(root, sitemap): E(_e + ' (python3 _tests/sitemap_images.py --write)')
     if exists('site.webmanifest'):
         try:
             man = json.load(open(os.path.join(root, 'site.webmanifest'), encoding='utf-8'))

@@ -36,6 +36,8 @@ un staff, un cours ou une présentation.
   le dire en une ligne.
 - Produire les images selon les règles ci-dessus (filigrane, anonymisation),
   les intégrer dans la page et lancer les contrôles du site.
+- Déclarer les nouvelles images dans le sitemap :
+  `python3 _tests/sitemap_images.py --write` (check_static.py l'exige).
 - Commiter et pousser dans la même réponse.
 - Ne poser une question que si le document ne permet pas de trancher (par
   exemple, l'ordre avant/après de deux clichés).
