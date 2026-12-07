@@ -1256,8 +1256,8 @@ def check(root):
     if 'GABARIT-FICHES-2026-11-22 (TECH69AS)' not in css_txt: E('main.css : bloc TECH69AS (gabarit des fiches) absent — TECH69AS')
     if exists('nav.js') and "querySelectorAll('.volet')" not in open(os.path.join(root, 'nav.js'), encoding='utf-8').read(): E('nav.js : volets TECH69AS absents — TECH69AS')
     # ---- TECH69AU-2026-12-01 : page « Chirurgien de la rétine à Paris » (priorité donnée à Paris par le Dr Majoulet, 01/12).
-    # Ses réponses du 01/12 : à la Clinique Jouvenet il opère et ne consulte pas ; aux Quinze-Vingts, un patient peut prendre
-    # rendez-vous avec lui ; le cabinet est à Boulogne (métro Marcel Sembat et Boulogne-Jean Jaurès). La page ne doit jamais
+    # Ses réponses du 01/12 : à la Clinique Jouvenet il opère et ne consulte pas ; le cabinet est à Boulogne (métro Marcel
+    # Sembat et Boulogne-Jean Jaurès). Les Quinze-Vingts ne sont plus présentés comme lieu de consultation (TECH69AX). La page ne doit jamais
     # laisser croire que le cabinet est dans Paris, ni qu'il consulte à la clinique.
     _paris = pages.get('chirurgien-retine-paris.html')
     if _paris:
@@ -1267,6 +1267,13 @@ def check(root):
     for name, pg in pages.items():
         if re.search(r'consult\w*\s+(?:aussi\s+)?à la (?:<strong>)?Clinique Jouvenet', re.sub(r'ne consulte pas à la Clinique Jouvenet', '', pg.txt)):
             E(f'{name} : la page dit qu’il consulte à la Clinique Jouvenet (il y opère, il n’y consulte pas) — TECH69AU')
+    # ---- TECH69AX-2026-12-07 : aucune page n'oriente vers une consultation aux Quinze-Vingts (décision du Dr Majoulet, 07/12 :
+    # « éviter de mener vers une consultation au 15-20 », pour ne pas perdre de patients). Restent cités : son poste de praticien
+    # contractuel (parcours, bloc auteur) et les urgences 24h/24 des Quinze-Vingts.
+    for name, pg in pages.items():
+        if re.search(r'consult\w*\s+(?:aussi\s+)?aux?\s+(?:<strong>)?(?:CHNO des\s+)?Quinze-Vingts|Consultation à Paris 12'
+                     r'|consultations à Boulogne-Billancourt et aux Quinze-Vingts|rendez-vous se prend auprès de|sees patients at the Quinze', pg.txt):
+            E(f'{name} : la page oriente vers une consultation aux Quinze-Vingts (décision du 07/12) — TECH69AX')
     # ---- TECH69AW-2026-12-03 : images cliniques (OCT, fonds d'œil). Le 03/12, un compte rendu PDF déposé par le Dr Majoulet portait
     # dans son titre caché le nom et un identifiant du patient : rien de ce qui est publié ne doit garder de métadonnées.
     # (a) aucune image du dossier img/ (JPEG, WebP), où vont les images cliniques, ne porte de bloc EXIF, XMP, IPTC, ICC ni de

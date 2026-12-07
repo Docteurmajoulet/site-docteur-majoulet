@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-12-06
+Dernière mise à jour : 2026-12-07
 
 ## Identité et coordonnées
 
@@ -515,17 +515,13 @@ Dernière mise à jour : 1er décembre 2026.
 
 Dr Alexandre Majoulet · Chirurgien ophtalmologue – rétinologue · Clinique Jouvenet (Paris 16e)
 
-Le **Dr Alexandre Majoulet** est **chirurgien de la rétine**. Il opère à la **Clinique Jouvenet**, à Paris 16e, et consulte au **Cabinet Ophtalife**, à Boulogne-Billancourt, commune voisine du 16e arrondissement. Il consulte aussi au **CHNO des Quinze-Vingts**, à Paris 12e.
+Le **Dr Alexandre Majoulet** est **chirurgien de la rétine**. Il opère à la **Clinique Jouvenet**, à Paris 16e, et consulte au **Cabinet Ophtalife**, à Boulogne-Billancourt, commune voisine du 16e arrondissement. Il est aussi praticien contractuel au **CHNO des Quinze-Vingts**, à Paris 12e.
 
 #### Où consulter, où être opéré
 
 ##### Consultation à Boulogne-Billancourt
 
 **Cabinet Ophtalife** / 37 rue d’Aguesseau, 92100 Boulogne-Billancourt / L’OCT est fait sur place, les injections dans une salle dédiée.
-
-##### Consultation à Paris 12e
-
-**CHNO des Quinze-Vingts**, service du Pr Baudouin / 28 rue de Charenton, 75012 Paris / Le rendez-vous se prend auprès de [l’hôpital](https://www.15-20.fr).
 
 ##### Opération à Paris 16e
 
@@ -576,9 +572,9 @@ Le Dr Majoulet exerce en **secteur 2 conventionné** (honoraires libres). Les ho
 
 À la Clinique Jouvenet, 6 square Jouvenet, Paris 16e, en ambulatoire.
 
-##### Peut-on consulter le Dr Majoulet dans Paris ?
+##### Où consulter le Dr Majoulet quand on habite Paris ?
 
-Oui, au CHNO des Quinze-Vingts, à Paris 12e. Il consulte aussi à Boulogne-Billancourt, sur les lignes 9 et 10 du métro. Il ne consulte pas à la Clinique Jouvenet.
+Au Cabinet Ophtalife, à Boulogne-Billancourt, juste à côté du 16e arrondissement, sur les lignes 9 et 10 du métro. Les opérations ont lieu à Paris 16e. Il ne consulte pas à la Clinique Jouvenet.
 
 ##### Quel délai pour un avis sur la rétine ?
 
@@ -588,7 +584,7 @@ Habituellement dans la semaine. Pour des éclairs ou des corps flottants récent
 
 Page rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife.
 
-Dernière mise à jour : 1er décembre 2026.
+Dernière mise à jour : 7 décembre 2026.
 
 ### Urgences ophtalmologiques
 
