@@ -2,7 +2,7 @@
 
 > Dr Alexandre Majoulet : Chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, DMLA et cataracte. Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt. Ce fichier (format llmstxt.org) est généré depuis les pages publiées de docteurmajoulet.com et leurs données structurées — rien n'y est rédigé à part ; la version longue, le texte intégral des pages, est disponible dans [llms-full.txt](https://docteurmajoulet.com/llms-full.txt).
 
-Dernière mise à jour : 2026-12-05
+Dernière mise à jour : 2026-12-07
 
 ## Identité et coordonnées
 
@@ -77,7 +77,6 @@ Dernière mise à jour : 2026-12-05
 - [Cabinet Ophtalife (site du cabinet)](https://www.ophtalife.fr)
 - [LinkedIn](https://www.linkedin.com/in/alexandre-majoulet-112134258/)
 - [ORCID](https://orcid.org/0000-0003-1116-1937)
-- [Annuaire Santé (Assurance Maladie)](https://annuairesante.ameli.fr/professionnels-de-sante/fiche-detaillee-majoulet-alexandre-CbA1lTA1NTO2)
 - [sante.fr](https://www.sante.fr/ophtalmologie/boulogne-billancourt/dr-majoulet-alexandre)
 - [Fiche Google (Maps)](https://www.google.com/maps/place/?q=place_id:ChIJJ2pdc01gamsRjxCY0-gYVWg)
 
