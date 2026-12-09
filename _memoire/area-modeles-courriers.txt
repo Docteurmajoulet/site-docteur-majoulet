@@ -1,0 +1,404 @@
+MODÈLES DE COURRIERS AREA – v3 (syntaxe Area : <variable>)
+Dr Majoulet – Cabinet Ophtalife
+
+MODE D'EMPLOI
+- Copier chaque modèle (entre les lignes ====) dans un nouveau modèle de lettre Area.
+- <variable> : rempli automatiquement par Area.
+- [ ] : à compléter ou à choisir au moment du courrier ; supprimer la ligne si sans objet.
+- Le bloc EN BREF se remplit à partir de trois rubriques de la consultation :
+    <ccoph>  (CC ophtalmologique)  -> rédiger la conclusion en clair : c'est la ligne « Diagnostic » que lit le médecin traitant.
+    <cat>    (Conduite à tenir)    -> la décision.
+    <rdv_futur_date_heure_1>       -> le prochain rendez-vous (générer le courrier après avoir pris le rendez-vous).
+- Ne jamais insérer <secre> (rubrique secrète), <mes> (message secrétaire) ni <cclsec> : ces contenus partiraient chez le correspondant et dans le DMP.
+- En-tête : sélectionner « Entête de lettre – Dr Alexandre MAJOULET » (ID 50). Les entêtes de votre dossier cataracte portent déjà
+  « Boulogne-Billancourt, le <acte_date> » : les modèles ci-dessous commencent donc au bloc destinataire
+  (si l'entête de lettre n'a pas de date, ajouter « Boulogne-Billancourt, le <acte_date> » en tête de modèle).
+  Si cette entête affiche aussi la ligne patient (<patient_prefix> <patient_nom> <patient_prenom>) à l'emplacement de l'adresse,
+  la retirer de l'entête de lettre (la garder sur l'entête d'ordonnance) : dans un courrier, cette place revient au destinataire.
+- Courrier au médecin traitant = document Area séparé, à imprimer seul vers Lifen : s'il était une page du dossier patient,
+  tout le dossier (ordonnances, devis…) partirait au correspondant et dans le DMP.
+
+
+==================================================================
+MODÈLE : MT – Gabarit général
+==================================================================
+<contact_titre_nom>
+<contact_adresse1>
+<contact_adresse2>
+<contact_codepostal> <contact_ville>
+
+Objet : <patient_prefix> <patient_nom> <patient_prenom>, né(e) le <patient_datedenaissance> – [motif]
+<patient_ins_cartouche_1>
+<patient_ins_data_matrix>
+
+<contact_formule>,
+
+J'ai vu le <acte_date> votre patient(e) pour <m>.
+[Avis ponctuel de consultant à votre demande.]
+
+EN BREF
+• Diagnostic : <ccoph>
+• Décision : <cat>
+• Pour vous : [ ]
+• Prochain rendez-vous : <rdv_futur_date_heure_1>
+
+DÉTAIL
+Antécédents ophtalmologiques : <atcdo>
+Traitements en cours : <tt>
+Acuité visuelle : <av>
+Tonus oculaire : <to>
+Lampe à fente : <laf>
+Fond d'œil : <fo>
+[OCT : <oct>]
+
+Bien confraternellement,
+
+<acte_praticien_signature>
+Dr <acte_pratprenom> <acte_pratnom>
+
+Copie : <contact_liste_copie>
+
+
+==================================================================
+MODÈLE : MT – Cataracte – indication opératoire
+==================================================================
+<contact_titre_nom>
+<contact_adresse1>
+<contact_adresse2>
+<contact_codepostal> <contact_ville>
+
+Objet : <patient_prefix> <patient_nom> <patient_prenom>, né(e) le <patient_datedenaissance> – chirurgie de la cataracte
+<patient_ins_cartouche_1>
+<patient_ins_data_matrix>
+
+<contact_formule>,
+
+J'ai vu le <acte_date> votre patient(e) pour <m>.
+[Avis ponctuel de consultant à votre demande.]
+
+EN BREF
+• Diagnostic : <ccoph>
+• Décision : chirurgie de la cataracte
+  Œil : <coteop> | Date : <dateinte> | Lieu : <siteint> | Anesthésie : <anes>
+  [Second œil : <coteop2> le <dateinte2>]
+• Pour vous :
+  – Anticoagulants et antiagrégants : à poursuivre sans interruption. [AVK : INR de contrôle avant l'intervention.]
+  – [Alphabloquant (tamsulosine, alfuzosine, silodosine) : ne pas l'arrêter, il est pris en compte au bloc.]
+  – [Consultation d'anesthésie le [date].]
+• Suite : collyres pendant [x] semaines ; arrêt de travail de [x] jours si besoin ; nouvelles lunettes vers 1 mois.
+  Consulter en urgence en cas de douleur, de baisse de vision ou de rougeur croissante dans les jours qui suivent l'intervention.
+
+DÉTAIL
+Acuité visuelle : <av>
+Traitements en cours : <tt>
+Anticoagulant / antiagrégant : <antico>
+Allergies : <ci-allerg>
+
+Bien confraternellement,
+
+<acte_praticien_signature>
+Dr <acte_pratprenom> <acte_pratnom>
+
+Copie : <contact_liste_copie>
+
+
+==================================================================
+MODÈLE : MT – IVT – mise en route
+==================================================================
+<contact_titre_nom>
+<contact_adresse1>
+<contact_adresse2>
+<contact_codepostal> <contact_ville>
+
+Objet : <patient_prefix> <patient_nom> <patient_prenom>, né(e) le <patient_datedenaissance> – injections intravitréennes
+<patient_ins_cartouche_1>
+<patient_ins_data_matrix>
+
+<contact_formule>,
+
+J'ai vu le <acte_date> votre patient(e) pour <m>.
+
+EN BREF
+• Diagnostic : <ccoph>
+• Décision : injections intravitréennes – <ivt>
+  [3/4] injections mensuelles, puis intervalles adaptés à la réponse ; traitement prolongé, souvent sur plusieurs années.
+• Pour vous :
+  – Anticoagulants et antiagrégants : aucune modification.
+  – Merci de me signaler un accident cardiovasculaire récent ou une grossesse.
+  – [DMLA : arrêt du tabac ; complément de type AREDS2 conseillé.]
+  – [Occlusion veineuse : bilan des facteurs de risque vasculaire (tension artérielle, diabète, lipides).]
+  – [Œdème maculaire diabétique : équilibre glycémique et tensionnel.]
+• Prochaine injection : <rdv_futur_date_heure_1>
+  Pas de conduite le jour de l'injection. Consulter en urgence en cas de douleur, de baisse de vision ou de rougeur croissante dans la semaine qui suit une injection.
+
+DÉTAIL
+Acuité visuelle : <av>
+OCT : <oct>
+Traitements en cours : <tt>
+
+Bien confraternellement,
+
+<acte_praticien_signature>
+Dr <acte_pratprenom> <acte_pratnom>
+
+Copie : <contact_liste_copie>
+
+
+==================================================================
+MODÈLE : MT – Rétinopathie diabétique (copie : diabétologue)
+==================================================================
+À saisir dans la conclusion <ccoph> : « Rétinopathie diabétique [absente / non proliférante minime, modérée ou sévère / proliférante] ; [pas d'œdème maculaire / œdème maculaire central ou non central] ».
+
+<contact_titre_nom>
+<contact_adresse1>
+<contact_adresse2>
+<contact_codepostal> <contact_ville>
+
+Objet : <patient_prefix> <patient_nom> <patient_prenom>, né(e) le <patient_datedenaissance> – bilan de rétinopathie diabétique
+<patient_ins_cartouche_1>
+<patient_ins_data_matrix>
+
+<contact_formule>,
+
+J'ai vu le <acte_date> votre patient(e) pour <m>.
+
+EN BREF
+• Diagnostic : <ccoph>
+• Décision : <cat>
+• Pour vous :
+  – HbA1c communiquée : <hg>. L'équilibre glycémique et tensionnel reste le premier levier sur l'évolution.
+  – [En cas d'intensification rapide du traitement (insuline, aGLP-1, chirurgie bariatrique), une aggravation transitoire de la rétinopathie est possible : prévenez-moi pour avancer le contrôle.]
+  – [Projet de grossesse : examen avant la conception, puis surveillance rapprochée.]
+• Prochain examen : <rdv_futur_date_heure_1> [ou dans [délai]]
+
+DÉTAIL
+Acuité visuelle : <av>
+Fond d'œil : <fo>
+OCT : <oct>
+
+Bien confraternellement,
+
+<acte_praticien_signature>
+Dr <acte_pratprenom> <acte_pratnom>
+
+Copie : <contact_liste_copie>
+
+
+==================================================================
+MODÈLE : MT – Chirurgie vitréo-rétinienne (après l'intervention)
+==================================================================
+<contact_titre_nom>
+<contact_adresse1>
+<contact_adresse2>
+<contact_codepostal> <contact_ville>
+
+Objet : <patient_prefix> <patient_nom> <patient_prenom>, né(e) le <patient_datedenaissance> – chirurgie rétinienne
+<patient_ins_cartouche_1>
+<patient_ins_data_matrix>
+
+<contact_formule>,
+
+J'ai opéré votre patient(e) [en urgence] pour <m>.
+
+EN BREF
+• Diagnostic : <ccoph>
+• Intervention : <typeint>
+  Œil : <coteop> | Date : <dateinte> | Lieu : <siteint>
+  Tamponnement : [gaz [SF6/C2F6/C3F8] / huile de silicone / aucun]
+• Pour vous :
+  – [Gaz pendant environ [x] semaines : avion, séjour en altitude et anesthésie au protoxyde d'azote contre-indiqués (risque d'hypertonie majeure). Le patient porte un bracelet d'information.]
+  – Positionnement : [ ] pendant [x] jours. Arrêt de travail : [x] semaines.
+  – Anticoagulants : [poursuivis / repris le [date]].
+  – [Patient non opéré de la cataracte : une cataracte peut apparaître dans les mois qui suivent.]
+• Prochain contrôle : <rdv_futur_date_heure_1>
+  Consulter en urgence en cas de douleur intense avec nausées, de baisse de vision brutale, ou d'éclairs ou de voile sur l'autre œil.
+
+DÉTAIL
+Acuité visuelle : <av>
+Fond d'œil : <fo>
+
+Bien confraternellement,
+
+<acte_praticien_signature>
+Dr <acte_pratprenom> <acte_pratnom>
+
+Copie : <contact_liste_copie>
+
+
+==================================================================
+MODÈLE : MT – Glaucome – mise en route
+==================================================================
+<contact_titre_nom>
+<contact_adresse1>
+<contact_adresse2>
+<contact_codepostal> <contact_ville>
+
+Objet : <patient_prefix> <patient_nom> <patient_prenom>, né(e) le <patient_datedenaissance> – glaucome
+<patient_ins_cartouche_1>
+<patient_ins_data_matrix>
+
+<contact_formule>,
+
+J'ai vu le <acte_date> votre patient(e) pour <m>.
+[Avis ponctuel de consultant à votre demande.]
+
+EN BREF
+• Diagnostic : <ccoph>
+• Traitement : <cat>
+  Traitement au long cours ; maladie silencieuse : l'observance est essentielle.
+• Pour vous :
+  – [Bêtabloquant en collyre : passage systémique ; contre-indiqué en cas d'asthme, de BPCO sévère, de bradycardie ou de BAV de haut degré non appareillé ; prudence avec un bêtabloquant ou un inhibiteur calcique bradycardisant per os.]
+  – [Angle étroit, avant iridotomie : éviter les traitements anticholinergiques ou mydriatiques sans avis.]
+  – Corticothérapie prolongée, même locale ou inhalée : merci de me la signaler (hausse de pression possible).
+  – Examen ophtalmologique conseillé aux apparentés du premier degré.
+• Prochain contrôle (pression, champ visuel, OCT) : <rdv_futur_date_heure_1>
+
+DÉTAIL
+Tonus oculaire : <to>
+[Gonioscopie : <gonio>]
+[Pachymétrie : <pachy>]
+Champ visuel : <cv>
+OCT : <oct>
+
+Bien confraternellement,
+
+<acte_praticien_signature>
+Dr <acte_pratprenom> <acte_pratnom>
+
+Copie : <contact_liste_copie>
+
+
+==================================================================
+MODÈLE : MT – Hydroxychloroquine – dépistage (copie : prescripteur)
+==================================================================
+<contact_titre_nom>
+<contact_adresse1>
+<contact_adresse2>
+<contact_codepostal> <contact_ville>
+
+Objet : <patient_prefix> <patient_nom> <patient_prenom>, né(e) le <patient_datedenaissance> – dépistage de la rétinopathie à l'hydroxychloroquine
+<patient_ins_cartouche_1>
+<patient_ins_data_matrix>
+
+<contact_formule>,
+
+J'ai vu le <acte_date> votre patient(e) pour le dépistage de la rétinopathie à l'hydroxychloroquine.
+
+EN BREF
+• Résultat : <ccoph>
+• Dose : [x] mg/j, soit [x] mg/kg/j rapportés au poids réel (repère recommandé ≤ 5 mg/kg/j, AAO 2025).
+• Facteurs de risque : [aucun / dose > 5 mg/kg/j, durée > 5 ans, insuffisance rénale, tamoxifène].
+• Pour vous : [aucune modification / à discuter avec le prescripteur : réduction ou arrêt].
+• Prochain dépistage : <rdv_futur_date_heure_1> [ou dans 1 an]
+
+DÉTAIL
+Acuité visuelle : <av>
+OCT maculaire et autofluorescence : <oct>
+[Champ visuel 10-2 : <cv>]
+
+Bien confraternellement,
+
+<acte_praticien_signature>
+Dr <acte_pratprenom> <acte_pratnom>
+
+Copie : <contact_liste_copie>
+
+
+==================================================================
+MODÈLE : ADR – Retour à l'ophtalmologiste adresseur (technique)
+==================================================================
+<contact_titre_nom>
+<contact_adresse1>
+<contact_adresse2>
+<contact_codepostal> <contact_ville>
+
+Objet : <patient_prefix> <patient_nom> <patient_prenom>, né(e) le <patient_datedenaissance> – [motif]
+<patient_ins_cartouche_1>
+<patient_ins_data_matrix>
+
+<contact_formule>,
+
+Merci de m'avoir adressé <patient_prefix> <patient_nom> pour <m>. Examen du <acte_date> :
+
+• Réfraction et acuité : <av>
+• Tonus : <to>
+• Segment antérieur : <laf>
+• Fond d'œil : <fo>
+• Imagerie : <oct> [<ang>]
+
+Conclusion : <ccoph>
+Prise en charge : <cat>
+[Intervention : <typeint> – œil <coteop> le <dateinte>]
+[Implant : <impl> <pimpl> – réfraction cible : <refcib>]
+[Compte rendu opératoire : <cro>]
+
+Suite : prochain rendez-vous chez moi le <rdv_futur_date_heure_1>, puis [je vous le réadresse pour la suite du suivi / suivi partagé : IVT chez moi, suivi habituel chez vous].
+Je reste joignable directement : [ligne directe / adresse MSSanté].
+
+[<oct-i>]
+
+Bien amicalement,
+
+<acte_praticien_signature>
+Dr <acte_pratprenom> <acte_pratnom>
+
+Copie : <contact_liste_copie>
+
+
+==================================================================
+DOSSIER CATARACTE – PAGE 1 « Anesthésiste » (version révisée)
+Remplace les choix surlignés en jaune par des variables remplies en consultation.
+==================================================================
+[bloc destinataire actuel inchangé : consultation d'anesthésie, clinique Jouvenet]
+
+Objet : consultation d'anesthésie avant chirurgie de la cataracte – <patient_prefix> <patient_nom> <patient_prenom>, né(e) le <patient_datedenaissance>
+
+Chère consœur, cher confrère,
+
+Je vous adresse <patient_prefix> <patient_nom> <patient_prenom>, <patient_age> ans, pour la consultation d'anesthésie avant une chirurgie de la cataracte.
+
+• Intervention : œil <coteop> le <dateinte>, en ambulatoire à la clinique Jouvenet
+  [Second œil : <coteop2> le <dateinte2>]
+• Anesthésie envisagée : <anes>
+• Antécédents : <atcd>
+• Traitements en cours : <tt>
+• Anticoagulant / antiagrégant : <antico> – [maintenu(s) sans interruption / à discuter]
+• Allergies : <ci-allerg>
+• [Points d'attention : alphabloquant ; difficulté à rester allongé à plat et immobile (dos, toux, tremblements, claustrophobie) ; anxiété importante ; difficultés de compréhension ou de communication.]
+
+Les bénéfices et les risques de l'intervention ont été expliqués et discutés en consultation.
+
+Avec tous mes remerciements,
+
+
+==================================================================
+DOSSIER CATARACTE – PAGE 2 « Convocation » (lignes à modifier)
+==================================================================
+Remplacer :  Votre intervention aura lieu en ambulatoire le : …/ … / …
+Par       :  Votre intervention (œil <coteop>) aura lieu en ambulatoire le : <dateinte>
+
+Ajouter sous « 3/ RENDEZ-VOUS POST-OPERATOIRE avec le Dr Alexandre MAJOULET » :
+             Le <dtpo>, au Cabinet OPHTALIFE, 37 rue d'Aguesseau – 92100 Boulogne-Billancourt
+
+
+==================================================================
+PHRASES TYPES (à coller dans « Pour vous » selon le cas)
+==================================================================
+– Sémaglutide : la neuropathie optique ischémique antérieure non artéritique (NOIAN) est un effet indésirable très rare du sémaglutide (EMA, 2025) : une baisse de vision brutale impose une consultation rapide.
+– Conduite : acuité binoculaire actuelle [x]/10 : [compatible / incompatible] avec la conduite (groupe léger : seuil réglementaire de 5/10).
+– Alerte décollement de rétine : éclairs, corps flottants nouveaux ou voile : consulter en urgence.
+– Corticoïdes : une corticothérapie prolongée peut élever la pression oculaire : merci de me la signaler.
+– Arrêt de travail : arrêt de travail de [x] jours/semaines remis au patient.
+
+
+==================================================================
+À TESTER SUR UN PATIENT FICTIF (sans envoi Lifen)
+==================================================================
+1. <contact_formule> : donne-t-il bien « Cher confrère », « Chère amie »… ?
+2. <patient_ins_cartouche_1> / _2 et <patient_ins_data_matrix> : quel cartouche est le bon ? le datamatrix s'affiche-t-il ?
+3. <av>, <to>, <oct>, <ivt> : rendu trop long ou illisible ? Si oui, utiliser les sous-variables (colonne « Détails » de la liste).
+4. <coteop>, <anes>, <siteint>, <typeint> : libellés lisibles pour un médecin traitant (« œil droit » plutôt que « OD ») ?
+5. <rdv_futur_date_heure_1> : correct si le rendez-vous est déjà pris ; vide sinon.
+6. <acte_praticien_signature> : image de signature ou texte ?
+7. Entête de lettre (ID 50) : contenu exact (date, ligne patient, adresse) – à vérifier avec « Prévisualiser ».
+8. <e> (variable « Commun » sans description) : s'il produit l'accord féminin, remplacer « patient(e) » par « patient<e> » et « né(e) » par « né<e> ».

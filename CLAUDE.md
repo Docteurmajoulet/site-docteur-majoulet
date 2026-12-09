@@ -62,3 +62,15 @@ attendaient sans être en ligne.
   si non, demander l'accord pour fusionner dans `main` (c'est ce qui publie).
   Pas d'autorisation permanente (décision du 05/12) : chaque mise en ligne
   attend un accord explicite du Dr Majoulet (« fusionne », « mets en ligne »).
+
+## Courriers Area / Lifen
+
+Le fonctionnement d'Area (documents, pages, entêtes, variables `<…>`) et les
+modèles de courriers sont dans `_memoire/area-courriers.md` et
+`_memoire/area-modeles-courriers.txt`.
+
+- Les lire avant toute demande sur les courriers, modèles Area ou envois Lifen,
+  au lieu de redemander des captures déjà fournies.
+- Les mettre à jour (et commiter) à chaque nouvelle information sur Area.
+- Dépôt public : jamais de donnée patient, de tarif ni de nom de confrère dans
+  ces fichiers ; `_memoire/` n'est pas servi par le site (règle `_redirects`).
