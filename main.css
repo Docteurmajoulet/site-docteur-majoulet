@@ -9120,3 +9120,109 @@ article.pathology-content .volet-contenu { padding-bottom: 18px; }
     article.pathology-content .volet-titre .volet-bascule::after { display: none; }
     article.pathology-content .ma-pratique { margin-inline: 0; background: none; border: 1px solid #999; }
 }
+/* TECH69BE-2026-12-12 — menu : sixième entrée, « Symptômes » (audit du 12/12). De 1 025 à 1 199 px, les six entrées, le logo et
+   le bouton de rendez-vous ne tiennent qu’avec des marges réduites (débordement de 18 px à 1 026 px sinon). */
+@media (min-width: 64.0625em) and (max-width: 74.9375em) {
+    header.site-header nav.main-nav .nav-link {
+        padding-left: 5px;
+        padding-right: 5px;
+        gap: 4px;
+    }
+}
+@media (min-width: 64.0625em) and (max-width: 69.9375em) {
+    header.site-header nav.main-nav .nav-link {
+        padding-left: 3px;
+        padding-right: 3px;
+        gap: 3px;
+        letter-spacing: 0;
+    }
+}
+@media (min-width: 64.0625em) and (max-width: 67.4375em) {
+    header.site-header .header-inner,
+    .topbar .topbar-inner {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}
+/* Accueil, sous l’encadré d’urgence : cinq entrées par symptôme, en lignes (pas en cartes). Même bord gauche que le reste de la page. */
+.accueil-acces .accueil-symptomes {
+    margin: 36px 0 0;
+    padding: 0;
+}
+body.page-index.page-index .accueil-symptomes h2 {
+    margin: 0 0 6px;
+    padding: 0;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 0;
+    text-align: left;
+    text-transform: none;
+    color: var(--prusse);
+}
+body.page-index.page-index .accueil-symptomes h2::after {
+    content: none;
+}
+.accueil-symptomes ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.accueil-symptomes li {
+    border-top: 1px solid var(--border);
+}
+.accueil-symptomes li:last-child {
+    border-bottom: 1px solid var(--border);
+}
+.accueil-symptomes a {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 2px 16px;
+    min-height: 56px;
+    padding: 10px 0;
+    color: var(--text);
+    text-decoration: none;
+}
+.accueil-symptomes .signe {
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--prusse);
+}
+.accueil-symptomes .conduite {
+    grid-column: 1;
+    font-size: 0.96rem;
+    line-height: 1.5;
+    color: var(--text-light);
+}
+.accueil-symptomes .ico {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: 18px;
+    height: 18px;
+    color: var(--prusse);
+}
+.accueil-symptomes a:focus-visible .signe {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+@media (hover: hover) {
+    .accueil-symptomes a:hover .signe {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+}
+@media (min-width: 48em) {
+    .accueil-symptomes a {
+        grid-template-columns: minmax(0, 24rem) minmax(0, 1fr) auto;
+        min-height: 52px;
+    }
+    .accueil-symptomes .conduite {
+        grid-column: 2;
+    }
+    .accueil-symptomes .ico {
+        grid-column: 3;
+        grid-row: 1;
+    }
+}
