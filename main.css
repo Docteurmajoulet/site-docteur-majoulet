@@ -9354,3 +9354,17 @@ html.contraste .page-header .confort button[aria-pressed="true"],
 html.contraste .page-header .confort button[aria-pressed="true"] span { color: #10171b; }
 html.contraste header.site-header { background: #ffffff; }
 html.contraste .sticky-rdv { background: #ffffff; }
+/* TECH69BI-2026-12-12 — simulateurs (implants de cataracte, vision et maladies de la rétine). Ici, seulement leur place dans la page ;
+   leur dessin est dans simulateurs/simulateurs.css, chargé quand on s’en approche. */
+.simulation {
+    margin: 32px 0 36px;
+}
+iol-simulator,
+retinal-vision-simulator {
+    display: block;
+}
+@media print {
+    .simulation {
+        display: none;
+    }
+}

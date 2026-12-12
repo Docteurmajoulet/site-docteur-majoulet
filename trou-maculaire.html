@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261212a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
     <title>Trou maculaire : opération à Paris 16 | Dr Alexandre Majoulet</title>
@@ -592,6 +592,12 @@
                 </figure>
             </div>
 
+            <section class="simulation" aria-labelledby="simulation-titre">
+                <h3 id="simulation-titre">Simulation&nbsp;: la vision avec un trou maculaire</h3>
+                <p>Ces images montrent ce que décrivent les patients. Faites varier le stade, puis déplacez le regard sur l’image.</p>
+                <retinal-vision-simulator pathology="trou_maculaire"></retinal-vision-simulator>
+            </section>
+
             <h2 id="comment-est-pose-le-diagnostic">Comment est posé le diagnostic&nbsp;?</h2>
             <p>
                 Le diagnostic repose essentiellement sur deux examens&nbsp;:
@@ -988,7 +994,8 @@
     </div>
 </footer>
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261212a" defer></script>
+<script type="module" src="/simulateurs/charger.js?v=20261212a"></script>
 
 </body>
 </html>

@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261212a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
     <title>Implants multifocaux et à profondeur de champ | Dr Alexandre Majoulet</title>
@@ -463,6 +463,12 @@
             </div>
 </section>
 
+            <section class="simulation" aria-labelledby="simulation-titre">
+                <h2 id="simulation-titre">Simulation&nbsp;: la vision avec chaque implant</h2>
+                <p>La même scène, vue sans lunettes après l’opération de la cataracte. Choisissez un implant, et comparez de loin, sur écran, de près et la nuit.</p>
+                <iol-simulator implant="trifocal"></iol-simulator>
+            </section>
+
 <section class="page-section">
   <h2 id="bilan-preoperatoire">Bilan préopératoire</h2>
   <ul>
@@ -577,7 +583,8 @@
 
 
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261212a" defer></script>
+<script type="module" src="/simulateurs/charger.js?v=20261212a"></script>
 
 </body>
 </html>

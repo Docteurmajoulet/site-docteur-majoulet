@@ -882,6 +882,10 @@ Cabinet ouvert du lundi au jeudi 9 h-20 h · vendredi et samedi 9 h-18 h. En deh
 - [Diabète connu Rétinopathie diabétique, dépistage annuel](https://docteurmajoulet.com/retinopathie-diabetique)
 - [Pression oculaire élevée, antécédent familial Glaucome](https://docteurmajoulet.com/glaucome)
 
+#### Simulation : la vision avec une maladie de la rétine
+
+Ces images montrent ce que décrivent les patients. Choisissez une maladie, faites varier le stade, puis déplacez le regard sur l’image.
+
 #### DMLA
 
 Première cause de malvoyance après 50 ans dans les pays industrialisés. Dépistage, suivi OCT le jour même et injections intravitréennes en salle dédiée, au cabinet.
@@ -1162,6 +1166,10 @@ Un **test simple d’autosurveillance** existe : la [**grille d’Amsler**](http
 **Signes d’alerte imposant une consultation rapide :** baisse visuelle centrale **rapide** d’un œil, **déformation des lignes droites** (métamorphopsies — tester avec la [grille d’Amsler](https://docteurmajoulet.com/grille-amsler)), **tache centrale** (scotome) gênant la lecture, sensation de voile. Ces signes imposent une consultation **dans les 24 à 48 heures**.
 
 [Appeler le cabinet — 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
+
+##### Simulation : la vision avec une DMLA
+
+Ces images montrent ce que décrivent les patients. Faites varier le stade, puis déplacez le regard sur l’image.
 
 #### Qu’est-ce que la DMLA exactement ?
 
@@ -2475,6 +2483,10 @@ L’apparition brutale de **corps flottants** ou d’**éclairs lumineux** peut 
 
 **Corps flottants et éclairs.** Mouches, filaments ou anneau qui bougent avec le regard ; éclairs lumineux brefs, souvent latéraux.
 
+##### Simulation : le voile d’un décollement de rétine
+
+Ces images montrent ce que décrivent les patients. Faites varier le stade, puis déplacez le regard sur l’image.
+
 #### Les trois types de décollement de rétine
 
 ##### Décollement rhegmatogène (par déchirure) — le plus fréquent
@@ -2644,6 +2656,10 @@ Elle complique une autre affection oculaire : **déchirure ou décollement de r�
 - Aucune douleur ni rougeur : la MER est **toujours indolore**.
 
 **Métamorphopsies.** Les lignes droites apparaissent ondulées.
+
+##### Simulation : la vision avec une membrane épirétinienne
+
+Ces images montrent ce que décrivent les patients. Faites varier le stade, puis déplacez le regard sur l’image.
 
 #### Diagnostic : l’OCT est l’examen clé
 
@@ -2936,6 +2952,10 @@ Le taux de fermeture reste élevé (≈ 90 %) jusqu’à 650 µm environ, puis d
 **Métamorphopsies.** Les lignes droites apparaissent ondulées.
 
 **Scotome central.** Tache floue ou sombre au centre de la vision.
+
+##### Simulation : la vision avec un trou maculaire
+
+Ces images montrent ce que décrivent les patients. Faites varier le stade, puis déplacez le regard sur l’image.
 
 #### Comment est posé le diagnostic ?
 
@@ -3573,6 +3593,10 @@ Le vitré est un gel transparent qui remplit la cavité oculaire. Avec l’âge 
 
 Cabinet ouvert du lundi au jeudi 9 h-20 h · vendredi et samedi 9 h-18 h. En dehors : urgences ophtalmologiques hospitalières 24h/24 (Quinze-Vingts, Rothschild, Cochin).
 
+##### Simulation : corps flottants et éclairs
+
+Ces images montrent ce que décrivent les patients. Faites varier le stade, puis déplacez le regard sur l’image.
+
 #### Examen ophtalmologique nécessaire
 
 1. Acuité visuelle de chaque œil.
@@ -3693,6 +3717,10 @@ Ces symptômes évoquent une **déchirure rétinienne** ou un **décollement de 
 [Créneau urgence sur Doctolib](https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&source=profile&speciality_ids%5B%5D=4&telehealth=false&vmids%5B%5D=13767008)
 
 Cabinet ouvert du lundi au jeudi 9 h-20 h · vendredi et samedi 9 h-18 h. En dehors : urgences ophtalmologiques hospitalières 24h/24 (Quinze-Vingts, Rothschild, Cochin).
+
+##### Simulation : corps flottants et éclairs
+
+Ces images montrent ce que décrivent les patients. Faites varier le stade, puis déplacez le regard sur l’image.
 
 #### Diagnostic : l’examen du fond d’œil dilaté est indispensable
 
@@ -4150,6 +4178,10 @@ Offre une **indépendance large aux lunettes** à toutes les distances. En contr
 
 [En savoir plus](https://docteurmajoulet.com/implants-multifocaux)
 
+##### Simulation : la vision avec chaque implant
+
+La même scène, vue sans lunettes après l’opération de la cataracte. Choisissez un implant, et comparez de loin, sur écran, de près et la nuit.
+
 #### La chirurgie par phacoémulsification
 
 C’est une chirurgie très fréquente (environ 640 000 opérations par an en France, en moyenne sur 2005-2014) et standardisée ; les complications graves sont rares. Elle est réalisée en **ambulatoire**, sous **anesthésie locale**, avec une sédation donnée par l’anesthésiste, et dure habituellement **10 à 15 minutes**.
@@ -4320,6 +4352,10 @@ La chirurgie de la cataracte est une intervention courante et très encadrée ; 
 - **Endophtalmie** (infection intraoculaire) : de l’ordre de 2 à 3 cas pour 10 000 opérations, et 0,007 % sur la dernière décennie au CHNO des Quinze-Vingts — prévenue par antibiotique intracamérulaire (céfuroxime).
 - **Décentrement ou [luxation tardive de l’implant](https://docteurmajoulet.com/luxation-cristallin-implant)** : rare (environ 1 à 2 % à 25 ans), plus fréquent en cas de pseudo-exfoliation.
 - **Erreur biométrique résiduelle** : rare avec les formules modernes ; peut conduire à une petite correction par lunettes, lentilles ou, dans de rares cas, un geste de retouche (échange d’implant, LASIK de retouche).
+
+#### Simulation : la vision avec chaque implant
+
+La même scène, vue sans lunettes après l’opération de la cataracte. Choisissez un implant, et comparez de loin, sur écran, de près et la nuit.
 
 #### Alternatives aux implants monofocaux
 
@@ -4501,6 +4537,10 @@ Les contre-indications (absolues ou relatives) sont aussi importantes à connaî
 **Trifocal.** 3 foyers (loin, intermédiaire ~60-80 cm, près ~40 cm). Le partage de la lumière entre plusieurs foyers peut générer des halos nocturnes et une légère baisse du contraste.
 
 **EDOF.** Profondeur de champ continue, de loin à intermédiaire ; vision de près souvent limitée.
+
+#### Simulation : la vision avec chaque implant
+
+La même scène, vue sans lunettes après l’opération de la cataracte. Choisissez un implant, et comparez de loin, sur écran, de près et la nuit.
 
 #### Bilan préopératoire
 
@@ -4824,6 +4864,10 @@ Apparition de **néovaisseaux** à la surface de la rétine ou de la papille. St
 **Œdème maculaire diabétique.** Épaississement de la macula par accumulation de liquide et d’exsudats, à partir de capillaires qui fuient.
 
 **Coupe OCT d’un œdème maculaire diabétique.** Au centre, la rétine est gonflée par du liquide : une grande poche noire et plusieurs plus petites.
+
+##### Simulation : la vision dans la rétinopathie diabétique
+
+Ces images montrent ce que décrivent les patients. Faites varier le stade, puis déplacez le regard sur l’image.
 
 #### Facteurs de risque et d’aggravation
 

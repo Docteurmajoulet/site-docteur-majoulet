@@ -1245,6 +1245,32 @@ def check(root):
             if 'aria-hidden="true"' in _m.group(0):
                 if not re.match(r'\s*<figcaption\b[^>]*>\s*\S', pg.txt[_m.start() + len(_bloc):]): E(f'{name} : schéma masqué aux lecteurs d’écran sans légende juste après — TECH69BB')
             elif not re.search(r'role="img"[^>]*aria-label="[^"]{20,}"', _m.group(0)): E(f'{name} : schéma ni décoratif (aria-hidden) ni décrit (role="img" + aria-label) — TECH69BB')
+    # ---- TECH69BI-2026-12-12 : simulateurs (implants, vision). Chargés en différé par simulateurs/charger.js, sous la même CSP que le reste
+    # (aucun puits d'exécution, aucun <style>) ; même ?v= que nav.js ; flou calculé, jamais ctx.filter (ignoré par Safari : toutes les
+    # distances paraîtraient nettes) ; conduites à tenir conformes aux règles du site.
+    _SIM = {'cataracte': 'iol', 'implants-monofocaux': 'iol', 'implants-multifocaux': 'iol', 'dmla': 'dmla', 'membrane-epiretinienne': 'mer', 'trou-maculaire': 'trou_maculaire',
+            'decollement-posterieur-vitre': 'dpv', 'flashs-phosphenes-myodesopsies': 'dpv', 'decollement-retine': 'decollement', 'retinopathie-diabetique': 'diabete', 'pathologies': ''}
+    for name, pg in pages.items():
+        _vus = re.findall(r'<(iol-simulator|retinal-vision-simulator)(?: pathology="([a-z_]+)")?', pg.txt); _att = _SIM.get(name[:-5])
+        if _att is None:
+            if _vus or 'simulateurs/charger.js' in pg.txt: E(f'{name} : simulateur non prévu — TECH69BI')
+            continue
+        if len(_vus) != 1 or (_att == 'iol') != (_vus[0][0] == 'iol-simulator') or (_att != 'iol' and _vus[0][1] != _att): E(f'{name} : simulateur attendu « {_att or "toutes les maladies"} », trouvé {_vus} — TECH69BI')
+        _v = re.search(r'/nav\.js\?v=([^"]+)"', pg.txt)
+        if not _v or f'<script type="module" src="/simulateurs/charger.js?v={_v.group(1)}"></script>' not in pg.txt: E(f'{name} : charger.js absent ou d’une autre version que nav.js — TECH69BI')
+    for _f in ('charger.js', 'outils.js', 'implants.js', 'vision.js'):
+        if not exists('simulateurs/' + _f): E(f'simulateurs/{_f} absent — TECH69BI'); continue
+        _s = re.sub(r'/\*.*?\*/|(?<![:\w])//[^\n]*', '', open(os.path.join(root, 'simulateurs', _f), encoding='utf-8').read(), flags=re.S)
+        for _sink in (r'\.innerHTML', r'\.outerHTML', r'insertAdjacentHTML', r'\bsrcdoc\b', r'\beval\s*\(', r'new\s+Function', r'document\.write', r"createElement\('style'\)", r'\.filter\s*=', r'\.style\b'):
+            if re.search(_sink, _s): E(f'simulateurs/{_f} : « {_sink} » interdit (CSP, Trusted Types ou flou ignoré par Safari) — TECH69BI')
+        for _mot in ('24/7', 'meilleur', 'optimal', 'garanti', '€'):
+            if _mot in _s: E(f'simulateurs/{_f} : « {_mot} » (déontologie, ou montant hors de cabinet.json) — TECH69BI')
+    if exists('simulateurs/vision.js'):
+        _s = open(os.path.join(root, 'simulateurs/vision.js'), encoding='utf-8').read()
+        for _m, _d in (('dmla', '24-48 h'), ('mer', '24-48 h'), ('trou_maculaire', '24-48 h'), ('dpv', '24-48 h'), ('dpv', 'le jour même'), ('decollement', 'le jour même'), ('diabete', 'le jour même')):
+            _b = re.search(r'\n    ' + _m + r': \{(.*?)\n    \}', _s, re.S)
+            if not _b or _d not in re.search(r"conduite: '(.*?)',", _b.group(1)).group(1): E(f'simulateurs/vision.js : conduite à tenir « {_m} » sans « {_d} » — TECH69BI')
+    if not re.search(r'^/simulateurs/\*\n  Cache-Control: public, max-age=31536000, immutable', headers, re.M): E('_headers : cache de /simulateurs/* absent — TECH69BI')
     # ---- TECH69BH-2026-12-12 : fin de fiche dans le même ordre partout (auteur et révision médicale, rendez-vous, pour aller plus loin) et
     # mêmes intitulés, sur le modèle de /dmla et /episclerite. Contact, /le-dr-majoulet et les deux pages de lieu ne sont pas des fiches.
     for name, pg in pages.items():

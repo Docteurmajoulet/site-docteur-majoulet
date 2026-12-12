@@ -90,6 +90,10 @@
 /*.js
   Cache-Control: public, max-age=31536000, immutable
 
+# TECH69BI-2026-12-12 : simulateurs, chargés en différé avec le même ?v= que les pages (charger.js le transmet aux autres fichiers)
+/simulateurs/*
+  Cache-Control: public, max-age=31536000, immutable
+
 # ---------- Cache : HTML (revalidation systématique) ----------
 /*.html
   Cache-Control: public, max-age=0, must-revalidate

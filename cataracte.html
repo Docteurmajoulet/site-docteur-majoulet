@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261212a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
     <title>Cataracte | Dr Alexandre Majoulet, ophtalmologue à Boulogne</title>
@@ -705,6 +705,12 @@
     <a class="implant-card" href="/implants-multifocaux"><p class="ic-title">Multifocal &amp; EDOF</p><p class="ic-text">Réduire la dépendance aux lunettes à toutes les distances, après sélection rigoureuse.</p><span class="ic-more">En savoir plus<svg class="ico ico-arrow" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
 </div>
 
+            <section class="simulation" aria-labelledby="simulation-titre">
+                <h3 id="simulation-titre">Simulation&nbsp;: la vision avec chaque implant</h3>
+                <p>La même scène, vue sans lunettes après l’opération de la cataracte. Choisissez un implant, et comparez de loin, sur écran, de près et la nuit.</p>
+                <iol-simulator></iol-simulator>
+            </section>
+
 <h2 id="la-chirurgie-par-phacoemulsification">La chirurgie par phacoémulsification</h2>
             <p>
                 C’est une chirurgie très fréquente (environ 640&nbsp;000 opérations par an en France,
@@ -900,7 +906,8 @@
     </div>
 </footer>
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261212a" defer></script>
+<script type="module" src="/simulateurs/charger.js?v=20261212a"></script>
 
 </body>
 </html>

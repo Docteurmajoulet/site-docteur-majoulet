@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261212a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
     <title>DMLA à Boulogne : diagnostic et suivi | Dr Alexandre Majoulet</title>
@@ -528,6 +528,12 @@
             </p>
             </div>
 
+            <section class="simulation" aria-labelledby="simulation-titre">
+                <h3 id="simulation-titre">Simulation&nbsp;: la vision avec une DMLA</h3>
+                <p>Ces images montrent ce que décrivent les patients. Faites varier le stade, puis déplacez le regard sur l’image.</p>
+                <retinal-vision-simulator pathology="dmla"></retinal-vision-simulator>
+            </section>
+
             <h2 id="qu-est-ce-que-la-dmla-exactement">Qu’est-ce que la DMLA exactement&nbsp;?</h2>
             <p>
                 La DMLA correspond à un <strong>vieillissement pathologique</strong> de la macula.
@@ -827,7 +833,8 @@
     </div>
 </footer>
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261212a" defer></script>
+<script type="module" src="/simulateurs/charger.js?v=20261212a"></script>
 
 </body>
 </html>
