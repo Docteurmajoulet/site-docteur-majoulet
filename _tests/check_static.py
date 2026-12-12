@@ -1208,12 +1208,22 @@ def check(root):
         # « préciser cabinet actuellement fermé »). Le numéro ne disparaît plus sans explication : la mention le remplace dans le bandeau
         # et dans le menu mobile de chaque page, et ouvre le bloc des urgences 24h/24 (nav.js, /urgences). Masquée par l'attribut hidden
         # tant que nav.js n'a pas constaté la fermeture : sans JavaScript, le numéro et les horaires restent seuls.
-        if "fort.textContent = 'Cabinet actuellement fermé.';" not in _nav2: E('nav.js : le bloc des urgences 24h/24 ne commence plus par « Cabinet actuellement fermé. » — TECH69AT')
+        # TECH69BA-2026-12-12 : la mention n'est plus écrite dans les pages (Google l'affichait dans ses résultats, à toute heure, et les
+        # robots qui n'exécutent pas JavaScript la lisaient comme un fait). nav.js la pose dans des éléments vides [data-mention-ferme],
+        # qui portent data-nosnippet dès le HTML (attribut valable sur div, span et section seulement) ou dont le parent le porte.
+        if "var CABINET_FERME = 'Cabinet actuellement fermé';" not in _nav2 or "fort.textContent = CABINET_FERME + '.';" not in _nav2: E('nav.js : le bloc des urgences 24h/24 ne commence plus par « Cabinet actuellement fermé. » — TECH69AT')
         # de 1000 à 1059 px, la mention du bandeau est masquée : plus longue que le numéro, elle renverrait le message d'urgence sur deux lignes
         if not re.search(r'@media \(min-width: 62\.5em\) and \(max-width: 66\.1875em\)\s*\{\s*\.topbar-info \[data-si-ferme\]\s*\{\s*display:\s*none !important;', css_txt): E('main.css : mention « Cabinet actuellement fermé » du bandeau non masquée de 1000 à 1059 px (message d’urgence sur deux lignes) — TECH69AT')
         for name, pg in pages.items():
-            if '</span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue' not in pg.txt: E(f'{name} : bandeau sans la mention « Cabinet actuellement fermé » à la place du numéro — TECH69AT')
-            if '<p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi' not in pg.txt: E(f'{name} : menu mobile sans la mention « Cabinet actuellement fermé » devant les horaires — TECH69AT')
+            if '</span><span data-si-ferme data-nosnippet data-mention-ferme="bandeau" hidden></span>37 rue' not in pg.txt: E(f'{name} : bandeau sans l’emplacement de la mention « Cabinet actuellement fermé » à la place du numéro — TECH69AT')
+            if '<p class="drawer-horaires"><span data-si-ferme data-nosnippet data-mention-ferme="menu" hidden></span><span data-si-ouvert>Cabinet ouvert</span> du lundi' not in pg.txt: E(f'{name} : menu mobile sans l’emplacement de la mention « Cabinet actuellement fermé » devant les horaires — TECH69AT')
+            if re.search(r'actuellement\s+ferm(?:é|&eacute;)', pg.txt): E(f'{name} : « actuellement fermé » écrit dans la page (Google et les assistants le citeraient à toute heure) — nav.js le pose, TECH69BA')
+            for _m in re.finditer(r'<(\w+)\b[^>]*\bdata-nosnippet\b', pg.txt):
+                if _m.group(1) not in ('div', 'span', 'section'): E(f'{name} : data-nosnippet sur <{_m.group(1)}> (ignoré par Google : div, span ou section seulement) — TECH69BA')
+            for _m in re.finditer(r'(<span data-nosnippet>)?<(\w+)([^>]*)\bdata-mention-ferme="([a-z]+)"([^>]*)>([^<]*)</', pg.txt):
+                if not _m.group(1) and 'data-nosnippet' not in _m.group(3) + _m.group(5): E(f'{name} : [data-mention-ferme="{_m.group(4)}"] sans data-nosnippet — TECH69BA')
+                if _m.group(6).strip(): E(f'{name} : [data-mention-ferme="{_m.group(4)}"] non vide dans le HTML — TECH69BA')
+                if not re.search(r'\b' + _m.group(4) + r': CABINET_FERME', _nav2): E(f'nav.js : texte de la mention « {_m.group(4)} » absent — TECH69BA')
             if re.search(r'Cabinet fermé\s*\.', re.sub(r'<script\b.*?</script>', '', pg.txt, flags=re.S)): E(f'{name} : « Cabinet fermé. » sans « actuellement » — TECH69AT')
     # TECH69AR-2026-11-22 : sur téléphone, les tableaux des fiches s'empilent (table.empile) ; chaque cellule après la première porte
     # le nom de sa colonne (data-label), sans quoi la valeur s'afficherait sans son intitulé. Les paliers de /secheresse-oculaire gardent leur règle.
