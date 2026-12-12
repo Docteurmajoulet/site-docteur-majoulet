@@ -576,7 +576,9 @@
             /* la barre reste sous le doigt : agrandir le texte au-dessus d’elle la décalerait */
             var avant = bouton.getBoundingClientRect().top;
             poserConfort(choix);
-            window.scrollBy({ top: bouton.getBoundingClientRect().top - avant, behavior: 'instant' });
+            var decalage = bouton.getBoundingClientRect().top - avant;
+            if (nav && nav.contains(bouton)) { sizeDrawer(); nav.scrollTop += bouton.getBoundingClientRect().top - avant; }
+            else { window.scrollBy({ top: decalage, behavior: 'instant' }); }
             try { if (choix) { window.localStorage.setItem('confort', choix); } else { window.localStorage.removeItem('confort'); } } catch (err) { /* stockage refusé : le choix vaut pour la page */ }
         });
     }

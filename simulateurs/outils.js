@@ -38,6 +38,9 @@ export function toile(l, h, d = 1) {
     return c;
 }
 
+/** Rend tout de suite la mémoire d’une toile : Safari sur iPhone en plafonne le total, et une toile de trop reste vide. */
+export const liberer = (...toiles) => toiles.forEach(t => { if (t) { t.width = t.height = 0; } });
+
 /** Ajuste une toile affichée à `l` × `h` px CSS ; le dessin se fait en px CSS. */
 export function ajuster(c, l, h, d) {
     c.width = Math.round(l * d);
@@ -91,6 +94,7 @@ export function flouter(source, sigma) {
     p.putImageData(image, 0, 0);
     x.imageSmoothingQuality = 'high';
     x.drawImage(petite, 0, 0, source.width, source.height);
+    liberer(petite);
     return copie;
 }
 

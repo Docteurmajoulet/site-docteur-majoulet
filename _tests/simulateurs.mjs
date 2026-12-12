@@ -22,11 +22,15 @@ const nettete = page => page.evaluate(() => [...document.querySelectorAll('.sim 
   return s / (d.length / 4);
 }));
 const empreinte = page => page.evaluate(() => { const c = [...document.querySelectorAll('.sim canvas')].find(c => c.offsetWidth); const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let h = 0; for (let i = 0; i < d.length; i += 41) { h = (h * 31 + d[i]) | 0; } return h; });
-const regler = (page, v) => page.evaluate(v => { const r = document.querySelector('.sim input[type="range"]'); r.value = v; r.dispatchEvent(new Event('input')); }, v);
+const regler = async (page, v) => {
+  const duo = page.locator('.sim-duo:not([hidden]) button');   // corps flottants : deux boutons, pas de curseur
+  if (await duo.count()) { await duo.nth(v >= 50 ? 1 : 0).click(); return; }
+  await page.evaluate(v => { const r = document.querySelector('.sim input[type="range"]'); r.value = v; r.dispatchEvent(new Event('input')); return new Promise(f => requestAnimationFrame(() => requestAnimationFrame(f))); }, v);
+};
 
 for (const nom of choisis) {
   const navigateur = await moteurs[nom].launch();
-  const essai = async (titre, largeur, slug, fn, options = {}) => {
+  const essai = async (titre, largeur, slug, fn, { toleree, ...options } = {}) => {
     total++;
     const contexte = await navigateur.newContext({ viewport: { width: largeur, height: 900 }, ignoreHTTPSErrors: true, locale: 'fr-FR', ...options });
     contexte.setDefaultTimeout(12000);
@@ -38,7 +42,7 @@ for (const nom of choisis) {
       await page.goto(`${origine}/${slug}`); await page.evaluate(() => document.fonts.ready);
       await fn(page, demandes);
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'débordement horizontal');
-      assert.deepEqual(erreurs, [], 'erreurs de console');
+      assert.deepEqual(erreurs.filter(e => !toleree || !toleree.test(e)), [], 'erreurs de console');
     } catch (e) { echecs.push(`${nom} ${largeur} /${slug} — ${titre} : ${e.message.split('\n')[0]}`); }
     await contexte.close();
   };
@@ -67,7 +71,7 @@ for (const nom of choisis) {
     assert.ok(!eloigne || !demandes.some(d => /vision\.js/.test(d)), 'simulateur chargé avant que le patient s’en approche');
     await ouvrir(page);
     if (maladie) assert.equal(await page.evaluate(() => document.querySelector('retinal-vision-simulator').maladie), maladie);
-    const boutons = await page.locator('.sim-pilules button').count(); assert.equal(boutons, 6);
+    assert.equal(await page.locator('.sim-pilules:not(.sim-duo) button').count(), 6);
     await regler(page, 100); const atteinte = await empreinte(page);
     await page.locator('.sim-comparer').click(); const normale = await empreinte(page); assert.notEqual(atteinte, normale, 'la vision normale est identique à la maladie');
     await page.locator('.sim-comparer').click(); assert.equal(await empreinte(page), atteinte);
@@ -76,7 +80,7 @@ for (const nom of choisis) {
     assert.notEqual(await empreinte(page), atteinte, 'le regard ne se déplace pas au clavier');
     const repos = await empreinte(page); await page.waitForTimeout(900);
     assert.equal(await empreinte(page), repos, 'l’image bouge sans action du lecteur (WCAG 2.2.2)');
-    assert.equal(await page.locator('.sim-cadre').evaluate(e => getComputedStyle(e).touchAction), 'pan-y', 'le doigt ne fait plus défiler la page');
+    assert.equal(await page.locator('.sim-cadre').evaluate(e => getComputedStyle(e).touchAction), 'pan-y pinch-zoom', 'le doigt ne fait plus défiler ou zoomer la page');
     await page.locator('.sim-segments button').nth(1).click(); assert.notEqual(await empreinte(page), repos);
   });
 
@@ -87,7 +91,13 @@ for (const nom of choisis) {
   await essai('animations réduites : pas d’inertie', 390, 'flashs-phosphenes-myodesopsies', async page => {
     await ouvrir(page); await regler(page, 100); await page.locator('.sim-cadre').focus(); await page.keyboard.press('ArrowRight');
     assert.equal(await page.evaluate(() => Boolean(document.querySelector('retinal-vision-simulator').boucle)), false);
+    const avec = await empreinte(page); await regler(page, 10); assert.notEqual(await empreinte(page), avec, 'éclair annoncé mais invisible');
   }, { reducedMotion: 'reduce' });
+
+  await essai('réseau coupé : section masquée', 390, 'dmla', async page => {
+    await page.route('**/simulateurs/vision.js*', r => r.abort()); await page.reload();
+    await page.locator('.simulation').scrollIntoViewIfNeeded(); await page.waitForFunction(() => document.querySelector('.simulation').hidden);
+  }, { toleree: /ERR_FAILED|NetworkError|Failed to load|Load failed|blocked/ });
 
   for (const [slug, reglage] of [['dmla', ''], ['cataracte', ''], ['dmla', 'texte-3 contraste'], ['cataracte', 'texte-3 contraste'], ['pathologies', 'contraste']]) for (const largeur of [360, 1366]) await essai(`axe ${reglage}`, largeur, slug, async page => {
     if (reglage) { await page.evaluate(r => localStorage.setItem('confort', r), reglage); await page.reload(); await page.evaluate(() => document.fonts.ready); }

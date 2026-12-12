@@ -8,7 +8,7 @@ RACINE = os.path.dirname(ICI)
 class Cabinet(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
-        for f in glob.glob(os.path.join(RACINE, '*.html')) + [os.path.join(RACINE, 'nav.js')]: shutil.copy(f, self.tmp)
+        for f in glob.glob(os.path.join(RACINE, '*.html')) + [os.path.join(RACINE, 'nav.js'), os.path.join(RACINE, 'main.css')]: shutil.copy(f, self.tmp)
         self.d = cabinet.donnees(); self.origine = cabinet.donnees
 
     def tearDown(self):
@@ -38,6 +38,8 @@ class Cabinet(unittest.TestCase):
         self.assertIn('{ Mon: 19, Tue: 19, Wed: 19, Thu: 19, Fri: 18, Sat: 18 }', self.lire('nav.js'))
         tout = ''.join(self.lire(os.path.basename(f)) for f in glob.glob(os.path.join(self.tmp, '*.html')))
         self.assertNotIn('+33184191166', tout); self.assertNotIn('37 rue d’Aguesseau', tout)
+        self.assertIn('a[href="tel:+33102030405"]', self.lire('main.css'))     # le numéro reste masqué cabinet fermé
+        self.assertNotIn('84&nbsp;19&nbsp;11&nbsp;66', tout)                  # forme internationale de /en comprise
         self.assertIn('6 square Jouvenet', tout)                         # l'adresse de la clinique ne bouge pas
         self.assertIn('tel:+33140021680', tout)                          # ni les urgences
 

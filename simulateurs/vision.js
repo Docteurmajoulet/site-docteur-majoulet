@@ -27,14 +27,17 @@ const MALADIES = {
         conduite: 'Déformation ou tache centrale récente : consultation sous 24-48 h, avec un OCT.', alerte: true
     },
     dpv: {
-        nom: 'Corps flottants et éclairs', depart: 40,
-        stade: v => v < 50 ? 'Corps flottants' : 'Corps flottants et éclairs sur le côté',
+        nom: 'Corps flottants et éclairs', depart: 10,
+        /* pas de « stade » : des éclairs accompagnent souvent un décollement du vitré sans gravité, et quelques mouches récentes ne sont pas
+           un « début » rassurant. Deux images, deux boutons. */
+        duo: [['10', 'Corps flottants seuls'], ['100', 'Avec des éclairs']],
+        stade: v => v < 50 ? 'Corps flottants seuls' : 'Corps flottants et éclairs sur le côté',
         texte: 'Des filaments ou des taches suivent le regard avec un léger retard. Des éclairs brefs, sur le côté, viennent d’une traction sur la rétine.',
         conduite: 'Corps flottants ou éclairs récents : fond d’œil dilaté sous 24-48 h. Voile noir ou baisse brutale de la vision : le jour même.', alerte: true, lien: URGENCES
     },
     decollement: {
         nom: 'Décollement de rétine', depart: 40,
-        stade: v => v < 45 ? 'Voile sur le côté, centre encore net' : v < 70 ? 'Le voile approche du centre' : 'Le centre est atteint',
+        stade: v => v < 45 ? 'Voile en périphérie, centre encore net' : v < 70 ? 'Le voile approche du centre' : 'Le centre est atteint',
         texte: 'Une ombre, comme un rideau, cache une partie de la vision. Elle ne part pas en clignant des yeux et s’étend vers le centre.',
         conduite: 'Voile noir, rideau ou baisse brutale de la vision : l’œil doit être examiné le jour même.', alerte: true, lien: URGENCES
     },
@@ -110,12 +113,13 @@ class SimulateurVision extends HTMLElement {
         this.etat = { x: 0.5, y: 0.5, cx: 0.5, cy: 0.5, tx: 0, ty: 0, eclair: 0, dernier: -9999, course: 0 };
 
         const choix = groupe('Maladie', 'sim-pilules', Object.entries(MALADIES).map(([k, m]) => [k, m.nom]), this.maladie, v => {
-            this.maladie = v; this.force = MALADIES[v].depart; this.reglage.value = this.force; this.textes(); this.calculer();
+            this.maladie = v; this.force = MALADIES[v].depart; this.reglage.value = this.force; this.duo.querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', String(i === 0))); this.textes(); this.calculer();
         });
         this.titre = el('p', { class: 'sim-titre' });
         this.c = el('canvas', { role: 'img' });
         this.cadre = el('div', { class: 'sim-cadre', tabindex: 0, role: 'group', 'aria-label': 'Image : déplacez le regard avec le doigt, la souris ou les flèches du clavier' }, this.c);
-        this.reglage = el('input', { type: 'range', min: 10, max: 100, step: 5, value: this.force, 'aria-label': 'Stade de la maladie', oninput: () => { this.force = Number(this.reglage.value); this.textes(); this.calculer(); } });
+        this.reglage = el('input', { type: 'range', min: 10, max: 100, step: 5, value: this.force, 'aria-label': 'Stade de la maladie', oninput: () => { this.force = Number(this.reglage.value); this.textes(); cancelAnimationFrame(this.attente); this.attente = requestAnimationFrame(() => this.calculer()); } });
+        this.duo = groupe('Éclairs', 'sim-pilules sim-duo', MALADIES.dpv.duo, '10', v => { this.force = Number(v); this.textes(); this.calculer(); });
         this.stade = el('strong', { class: 'sim-stade', 'aria-hidden': 'true' });
         this.comparer = el('button', { type: 'button', class: 'sim-comparer', 'aria-pressed': false, onclick: () => { this.normale = !this.normale; this.comparer.setAttribute('aria-pressed', String(this.normale)); this.textes(); this.peindre(); } }, 'Voir la vision normale');
         this.texte = el('p', { class: 'sim-note' });
@@ -125,8 +129,8 @@ class SimulateurVision extends HTMLElement {
             groupe('Image', 'sim-segments', [['piece', 'Dans une pièce'], ['lecture', 'En lisant']], this.scene, v => { this.scene = v; this.placerRegard(); this.decor(); this.calculer(); }),
             this.cadre,
             el('p', { class: 'sim-aide' }, 'Touchez l’image, ou déplacez-y la souris, pour changer l’endroit que vous regardez.'),
-            el('div', { class: 'sim-reglages' }, el('div', { class: 'sim-curseur' }, el('div', { class: 'sim-curseur-tete' }, el('span', {}, 'Stade'), this.stade), this.reglage, el('div', { class: 'sim-bornes', 'aria-hidden': 'true' }, el('span', {}, 'débutant'), el('span', {}, 'avancé'))), this.comparer),
-            this.texte, this.conduite,
+            el('div', { class: 'sim-reglages' }, this.curseur = el('div', { class: 'sim-curseur' }, el('div', { class: 'sim-curseur-tete' }, el('span', {}, 'Stade'), this.stade), this.reglage, el('div', { class: 'sim-bornes', 'aria-hidden': 'true' }, el('span', {}, 'débutant'), el('span', {}, 'avancé'))), this.duo, this.comparer),
+            el('div', { role: 'status' }, this.texte, this.conduite),
             impose ? el('details', { class: 'sim-autres' }, el('summary', {}, 'Voir une autre maladie'), choix) : null,
             el('p', { class: 'sim-reserve' }, 'Images indicatives, d’après les symptômes décrits par les patients. Ce que vous voyez peut être différent. Elles ne remplacent pas un examen avec fond d’œil et OCT.')));
 
@@ -151,9 +155,13 @@ class SimulateurVision extends HTMLElement {
         this.titre.hidden = this.maladie === this.getAttribute('pathology');   /* l’intertitre de la fiche la nomme déjà */
         this.stade.textContent = o.fr(stade);
         this.reglage.setAttribute('aria-valuetext', stade);
-        this.texte.textContent = o.fr(m.texte);
-        this.conduite.className = 'sim-conduite' + (m.alerte ? ' sim-conduite--alerte' : '');
-        this.conduite.replaceChildren(...o.delais(m.conduite), ...(m.lien ? [' ', o.el('a', { href: m.lien[0] }, m.lien[1])] : []));
+        this.curseur.hidden = Boolean(m.duo); this.duo.hidden = !m.duo;
+        if (this.affichee !== this.maladie) {   /* annoncé au lecteur d’écran au changement de maladie, pas à chaque cran du curseur */
+            this.affichee = this.maladie;
+            this.texte.textContent = o.fr(m.texte);
+            this.conduite.className = 'sim-conduite' + (m.alerte ? ' sim-conduite--alerte' : '');
+            this.conduite.replaceChildren(...o.delais(m.conduite), ...(m.lien ? [' ', o.el('a', { href: m.lien[0] }, m.lien[1])] : []));
+        }
         this.c.setAttribute('aria-label', this.normale ? 'La même scène, en vision normale' : `${m.nom}. ${stade}. ${m.texte}`);
     }
 
@@ -191,6 +199,7 @@ class SimulateurVision extends HTMLElement {
     }
 
     decor() {
+        o.liberer(this.source);
         this.source = o.toile(this.l, this.h, this.d);
         const x = this.source.getContext('2d', { willReadFrequently: true });
         x.scale(this.d, this.d);
@@ -202,6 +211,7 @@ class SimulateurVision extends HTMLElement {
     calculer() {
         if (!this.source) { return; }
         const { l, h, d } = this, u = Math.min(1, l / 760), k = this.force / 100, m = this.maladie;
+        if (this.f) { o.liberer(this.f.floue, this.f.voile, this.f.sang); }
         const f = this.f = {};
         const flou = px => o.flouter(this.source, px * d);
         if (m === 'dmla') {
@@ -213,7 +223,11 @@ class SimulateurVision extends HTMLElement {
         } else if (m === 'trou_maculaire') {
             f.carte = this.deformer((90 + k * 25) * (0.66 + 0.34 * u), 'pince', 0.55 + k * 0.65);
             if (this.force >= 45) { f.tache = { r: (18 + k * 24) * (0.74 + 0.26 * u), o: 0.45 + k * 0.42 }; f.floue = flou(Math.max(2, f.tache.r * 0.12)); }
-        } else if (m === 'dpv') { f.corps = this.corpsFlottants(u); }
+        } else if (m === 'dpv') {
+            if (!this.corps || this.corps.u !== u) { if (this.corps) { o.liberer(this.corps.t); } this.corps = this.corpsFlottants(u); }   /* une seule image, gardée */
+            f.corps = this.corps;
+            if (this.calme.matches) { this.etat.eclair = this.force >= 50 ? 0.8 : 0; }   /* animations réduites : éclair montré, fixe */
+        }
         else if (m === 'decollement') {
             f.voile = this.rideau(k);
             if (k > 0.66) { f.floue = flou((k - 0.58) * 20); f.partout = borne((k - 0.66) / 0.14, 0, 1); }
@@ -245,17 +259,19 @@ class SimulateurVision extends HTMLElement {
     }
 
     corpsFlottants(u) {
-        const { d } = this, c = 300, t = o.toile(c * 2, c * 2, d), x = t.getContext('2d'), e = 0.7 + 0.3 * u;
+        const d = 1, c = 160, t = o.toile(c * 2, c * 2, d), x = t.getContext('2d'), e = 0.7 + 0.3 * u;
         x.scale(d, d); x.translate(c, c); x.scale(e, e);
         const formes = [[-45, -22, 'a', 16], [38, 28, 'f', 54], [-90, 45, 'p', 6], [82, -48, 'f', 38], [12, -66, 'p', 8], [-24, 72, 'p', 5], [112, 14, 'f', 42]];
         x.strokeStyle = 'rgba(40, 51, 57, 0.5)'; x.fillStyle = 'rgba(40, 51, 57, 0.42)';
-        formes.slice(0, this.force > 50 ? 7 : 4).forEach(([g, y, genre, r]) => {
+        formes.forEach(([g, y, genre, r]) => {
             x.beginPath();
             if (genre === 'a') { x.lineWidth = 3; x.ellipse(g, y, r, r * 0.72, 0.4, 0, Math.PI * 2); x.stroke(); }
             else if (genre === 'f') { x.lineWidth = 2.2; x.moveTo(g - r / 2, y); x.bezierCurveTo(g - 10, y - 16, g + 12, y + 18, g + r / 2, y - 4); x.stroke(); }
             else { x.arc(g, y, r, 0, Math.PI * 2); x.fill(); }
         });
-        return { t: o.flouter(t, 1.4 * d), c };
+        const floue = o.flouter(t, 1.4 * d);
+        o.liberer(t);
+        return { t: floue, c, u };
     }
 
     /** Le voile est attaché à la rétine : dessiné sur une toile deux fois plus grande que l’image, il se déplace avec le regard. */
@@ -266,7 +282,9 @@ class SimulateurVision extends HTMLElement {
         x.beginPath(); x.moveTo(-20, -20); x.lineTo(l * 2 + 20, -20); x.lineTo(l * 2 + 20, bas - h * 0.34);
         x.quadraticCurveTo(l * 1.15, bas - h * 0.12, l, bas); x.quadraticCurveTo(l * 0.7, bas + h * 0.16, -20, bas + h * 0.2); x.closePath();
         x.fillStyle = '#0b1216'; x.fill();
-        return o.flouter(t, 7);
+        const floue = o.flouter(t, 7);
+        o.liberer(t);
+        return floue;
     }
 
     saignement(k, u) {
@@ -285,7 +303,9 @@ class SimulateurVision extends HTMLElement {
         [[-120, -90, 5, 40, -60, 120], [40, -130, 6, -50, 60, 90], [110, -40, 4, 60, 40, 110], [-30, -20, 5, 50, 90, 60]].forEach(([g, y, l2, a, c, n]) => {
             x.lineWidth = l2; x.beginPath(); x.moveTo(g, y); x.bezierCurveTo(g + a, y + 30, g - a, y + n * 0.6, g + c, y + n); x.stroke();
         });
-        return o.flouter(t, 2.2);
+        const floue = o.flouter(t, 2.2);
+        o.liberer(t);
+        return floue;
     }
 
     /** Pose l’image floue dans un disque aux bords fondus. */
@@ -331,7 +351,7 @@ class SimulateurVision extends HTMLElement {
         }
         if (f.corps) {
             x.drawImage(f.corps.t, rx + e.tx - f.corps.c, ry + e.ty - f.corps.c, f.corps.c * 2, f.corps.c * 2);
-            if (e.eclair) {
+            if (e.eclair && this.force >= 50) {
                 const R = h * 0.36, cx = borne(rx + l * 0.42, l * 0.6, l * 1.05), cy = ry;
                 x.save(); x.globalAlpha = e.eclair * 0.85; x.strokeStyle = '#fffdf0'; x.shadowColor = '#fffdf0'; x.shadowBlur = 14 * d; x.lineWidth = 5;
                 x.beginPath(); x.arc(cx, cy, R, Math.PI * 0.72, Math.PI * 1.28); x.stroke(); x.restore();

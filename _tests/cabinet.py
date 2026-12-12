@@ -78,7 +78,8 @@ def appliquer(t, d, releve=None):
 def coordonnees(d):
     """Formes du téléphone : liée, affichée avec insécables, affichée en attribut ou en données structurées."""
     n = d['telephone'].replace(' ', '')
-    return '+33' + n[1:], d['telephone'].replace(' ', '&nbsp;'), d['telephone'], '+33 ' + d['telephone'][1:]
+    international = '+33 ' + d['telephone'][1:]
+    return '+33' + n[1:], d['telephone'].replace(' ', '&nbsp;'), d['telephone'], international, international.replace(' ', '&nbsp;')
 
 
 def noeuds(x):
@@ -151,6 +152,11 @@ def controle(root):
     lj, vs = d['horaires']['lundi_jeudi'], d['horaires']['vendredi_samedi']
     if not m or [int(x) for x in m.groups()] != [lj['fermeture']] * 4 + [vs['fermeture']] * 2 or not o or int(o.group(1)) != lj['ouverture'] or lj['ouverture'] != vs['ouverture']:
         errs.append('nav.js : heures d’ouverture (etatCabinetParis) différentes de cabinet.json')
+    lien = coordonnees(d)[0]
+    if f'a[href="tel:{lien}"]' not in open(os.path.join(root, 'main.css'), encoding='utf-8').read(): errs.append(f'main.css : le numéro {lien} n’est plus masqué cabinet fermé (sélecteur a[href="tel:…"])')
+    # la page en anglais affiche le numéro sous sa forme internationale
+    m = re.search(r'<a [^>]*href="tel:' + re.escape(lien) + r'"[^>]*>([^<]*)', open(os.path.join(root, 'en.html'), encoding='utf-8').read().split('<main', 1)[-1])
+    if m and re.sub(r'\D', '', html.unescape(m.group(1)).replace('+33', '0')) != d['telephone'].replace(' ', ''): errs.append(f'en.html : numéro affiché « {html.unescape(m.group(1))} » ≠ cabinet.json')
     for nom, motif, _ in regles(d):
         if nom not in vus: errs.append(f'« {nom} » : plus aucune page ne l’écrit sous la forme attendue (phrase modifiée ? adapter la règle dans _tests/cabinet.py)')
     return errs, vus
@@ -159,13 +165,13 @@ def controle(root):
 def ecrire(root):
     d = donnees(); tel, rue = actuelles(root); n = 0
     ancien, neuf = coordonnees({'telephone': tel}), coordonnees(d)
-    for f in sorted(glob.glob(os.path.join(root, '*.html'))) + [os.path.join(root, 'nav.js')]:
+    for f in sorted(glob.glob(os.path.join(root, '*.html'))) + [os.path.join(root, 'nav.js'), os.path.join(root, 'main.css')]:   # main.css masque les liens d'appel, par leur numéro
         t = o = open(f, encoding='utf-8').read()
         if f.endswith('nav.js'):
             lj, vs = d['horaires']['lundi_jeudi'], d['horaires']['vendredi_samedi']
             t = re.sub(r'\{ Mon: \d+, Tue: \d+, Wed: \d+, Thu: \d+, Fri: \d+, Sat: \d+ \}', '{{ Mon: {0}, Tue: {0}, Wed: {0}, Thu: {0}, Fri: {1}, Sat: {1} }}'.format(lj['fermeture'], vs['fermeture']), t)
             t = re.sub(r'h >= \d+ && h < fin', f"h >= {lj['ouverture']} && h < fin", t)
-        else: t = appliquer(t, d)
+        elif f.endswith('.html'): t = appliquer(t, d)
         for a, b in zip(ancien, neuf): t = t.replace(a, b)
         if not meme_rue(rue, d): t = re.sub(re.escape(rue), d['adresse']['rue'], t, flags=re.I)
         if t != o:

@@ -1,20 +1,22 @@
 /* simulateurs/implants.js — TECH69BI-2026-12-12 — <iol-simulator> : la vision sans lunettes selon l’implant de cataracte.
-   Réglages de flou et de contraste : audit du 12/12/2026. Les textes suivent /implants-monofocaux et /implants-multifocaux
+   Contraste et halos : audit du 12/12/2026. Flous de jour recalculés, pour ne pas noircir l’implant remboursé : tache de flou =
+   pupille (3 mm) × défaut de mise au point (2,9 D à 35 cm, 1,4 D à 70 cm), rapportée à la taille des lettres dessinées ; l’écart-type
+   du flou vaut le quart de la tache. Les textes suivent /implants-monofocaux et /implants-multifocaux
    (halos : « sans différence nette » entre EDOF et trifocal, méta-analyse de 2023) ; à modifier en même temps que ces fiches. */
 let o;
 
 const PROFILS = {
     'monofocal-loin': {
         nom: 'Monofocal', precision: 'réglé pour voir de loin',
-        flou: { loin: 0, ecran: 2.6, pres: 5.8 }, nuit: { route: 0, bord: 2.8 }, contraste: 1, halo: null,
-        verdict: { loin: 'Nette', ecran: 'Floue : lunettes souvent utiles', pres: 'Floue : lunettes pour lire', nuit: 'Route nette, sans halo lié à l’implant ; tableau de bord flou' },
-        note: 'Des lunettes restent nécessaires pour lire, et souvent pour l’écran. Cet implant est pris en charge par l’Assurance Maladie.'
+        flou: { loin: 0, ecran: 2.2, pres: 3.2 }, nuit: { route: 0, bord: 2.8 }, contraste: 1, halo: null,
+        verdict: { loin: 'Nette', ecran: 'Floue : lunettes pour l’écran', pres: 'Floue : lunettes pour lire', nuit: 'Route nette, sans halo lié à l’implant ; tableau de bord flou' },
+        note: 'Des lunettes restent nécessaires pour lire et pour l’écran. Cet implant est pris en charge par l’Assurance Maladie.'
     },
     edof: {
         nom: 'EDOF', precision: 'profondeur de champ étendue',
-        flou: { loin: 0.2, ecran: 0.4, pres: 2.5 }, nuit: { route: 0.2, bord: 0.5 }, contraste: 0.97, halo: 'diffus',
-        verdict: { loin: 'Nette', ecran: 'Nette', pres: 'Limitée : lunettes pour les petits caractères', nuit: 'Route et tableau de bord nets, halos possibles' },
-        note: 'De loin et sur écran, la vision est nette ; pour lire longtemps ou de petits caractères, des lunettes sont souvent utiles. Un surcoût non pris en charge par l’Assurance Maladie peut s’ajouter.'
+        flou: { loin: 0.2, ecran: 0.4, pres: 1.6 }, nuit: { route: 0.2, bord: 0.5 }, contraste: 0.97, halo: 'diffus',
+        verdict: { loin: 'Nette', ecran: 'Nette', pres: 'Limitée : lunettes pour les petits caractères', nuit: 'Halos autour des lumières, contraste un peu réduit' },
+        note: 'De loin et sur écran, la vision est nette ; pour lire longtemps ou de petits caractères, des lunettes sont souvent utiles. Les halos la nuit sont fréquents, sans différence nette avec un trifocal. La macula et le nerf optique doivent être sains. Un surcoût non pris en charge par l’Assurance Maladie peut s’ajouter.'
     },
     trifocal: {
         nom: 'Trifocal', precision: 'un implant multifocal',
@@ -24,7 +26,7 @@ const PROFILS = {
     },
     'monofocal-pres': {
         nom: 'Monofocal', precision: 'réglé pour voir de près',
-        flou: { loin: 5.5, ecran: 2.2, pres: 0 }, nuit: { route: 5.5, bord: 1.6 }, contraste: 1, halo: 'myope',
+        flou: { loin: 3.2, ecran: 1.7, pres: 0 }, nuit: { route: 5.5, bord: 1.6 }, contraste: 1, halo: 'myope',
         verdict: { loin: 'Floue : lunettes pour conduire', ecran: 'Floue : lunettes souvent utiles', pres: 'Nette, sans lunettes', nuit: 'Floue sans lunettes : elles sont indispensables pour conduire' },
         note: 'Un choix possible, par exemple pour une personne myope qui a toujours lu sans lunettes. Il faut des lunettes pour conduire. Cet implant est pris en charge par l’Assurance Maladie.'
     }
@@ -168,7 +170,7 @@ class SimulateurImplants extends HTMLElement {
             groupe('Implant', 'sim-onglets', Object.entries(PROFILS).map(([k, p]) => [k, p.nom, p.precision]), this.profil, v => { this.profil = v; this.dessiner(); }),
             groupe('Moment', 'sim-segments', [['jour', 'De jour'], ['nuit', 'De nuit, au volant']], 'jour', v => { this.ambiance = v; this.jour.hidden = v !== 'jour'; this.nuit.hidden = v !== 'nuit'; this.preparer(); }),
             this.jour, this.nuit, this.note,
-            el('p', { class: 'sim-reserve' }, 'Images indicatives, œil opéré, sans lunettes. Le résultat réel dépend de votre œil : astigmatisme, pupille, larmes, rétine. Un implant multifocal est en général déconseillé en cas de maladie de la macula (DMLA, membrane épirétinienne) ou de glaucome évolué.')));
+            el('p', { class: 'sim-reserve' }, 'Images indicatives, œil opéré, sans lunettes. Le résultat réel dépend de votre œil : astigmatisme, pupille, larmes, rétine. Un implant multifocal ou EDOF est en général déconseillé en cas de maladie de la macula (DMLA, membrane épirétinienne) ou de glaucome évolué.')));
         document.fonts.ready.then(() => o.suivreLargeur(this, () => this.preparer()));
     }
 
@@ -180,6 +182,7 @@ class SimulateurImplants extends HTMLElement {
             const h = cle === 'nuit' ? Math.round(Math.min(440, Math.max(240, l * 0.58))) : Math.round(l > 420 ? Math.min(200, l * 0.4) : Math.max(150, Math.min(230, l * 0.5 + (l < 300 ? 70 : 0))));
             v.l = l; v.h = h; v.x = o.ajuster(v.c, l, h, d);
             const nette = dessin => { const t = o.toile(l, h, d), x = t.getContext('2d'); x.scale(d, d); dessin(x, l, h); return t; };
+            if (v.net) { o.liberer(...(v.net.route ? [v.net.route, v.net.bord] : [v.net])); }
             v.net = cle === 'nuit' ? { route: nette(route), bord: nette(bord) } : nette(SCENES[cle]);
         }
         this.dessiner();
@@ -191,7 +194,7 @@ class SimulateurImplants extends HTMLElement {
             v.verdict.textContent = o.fr(p.verdict[cle]);
             v.c.setAttribute('aria-label', `${v.titre}, avec l’implant ${nom} : ${p.verdict[cle].toLowerCase()}`);
             if (!v.net) { continue; }
-            const { x, l, h } = v, poser = (t, s) => x.drawImage(o.flouter(t, s * this.d), 0, 0, l, h);
+            const { x, l, h } = v, poser = (t, s) => { const f = o.flouter(t, s * this.d); x.drawImage(f, 0, 0, l, h); o.liberer(f); };
             x.clearRect(0, 0, l, h);
             if (cle === 'nuit') {
                 poser(v.net.route, p.nuit.route);

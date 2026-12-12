@@ -15,6 +15,7 @@ ICI = os.path.dirname(os.path.abspath(__file__))
 DOMAINE = 'https://docteurmajoulet.com'
 PORTRAIT = {'index', 'le-dr-majoulet'}
 SIGNATURE = ('Dr Alexandre Majoulet', 'Ophtalmologue rétinologue • Boulogne & Paris 16')
+SIGNATURE_EN = ('Dr Alexandre Majoulet', 'Retina and cataract surgeon • Boulogne-Billancourt')
 MODELE = 'v1'   # à changer quand le dessin change (images_partage.mjs) : toutes les images sont alors refaites
 
 # page : (titre, accroche, numéro du schéma de la page ou None)
@@ -81,9 +82,10 @@ def cartes(root):
     for slug, (titre, accroche, n) in CARTES.items():
         t = open(os.path.join(root, slug + '.html'), encoding='utf-8').read()
         svg = schema(t, n) if n is not None else ''
-        h = hashlib.sha1('\0'.join((MODELE, titre, accroche, svg) + SIGNATURE).encode('utf-8')).hexdigest()[:8]
+        signature = SIGNATURE_EN if slug == 'en' else SIGNATURE
+        h = hashlib.sha1('\0'.join((MODELE, titre, accroche, svg) + signature).encode('utf-8')).hexdigest()[:8]
         yield slug, f'img/partage/{slug}-{h}.jpg', f'{titre}. {accroche}.', \
-            {'titre': titre, 'accroche': accroche, 'svg': svg, 'signature': SIGNATURE}
+            {'titre': titre, 'accroche': accroche, 'svg': svg, 'signature': signature}
 
 
 def sans_metadonnees(f):

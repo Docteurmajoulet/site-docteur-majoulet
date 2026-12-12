@@ -255,7 +255,9 @@ def check(root):
             # ---- TECH69BC-2026-12-12 : un seul modèle de titre, « Sujet | Dr Alexandre Majoulet[, précision] » (une homonyme médecin est très
             # visible à Paris : le prénom est toujours là), 70 caractères au plus ; le titre de partage est le même.
             _ti = html.unescape(titles[0])
-            if len(_ti) > 70: E(f'{name} : title de {len(_ti)} caractères (> 70) — TECH69BC')
+            # quatre titres gardent les mots validés et cherchés par les patients (sigle et nom complet) : Google les affiche en entier, seul le nom est coupé
+            _max = 78 if name in ('occlusion-artere-centrale-retine.html', 'decollement-posterieur-vitre.html', 'luxation-cristallin-implant.html', 'flashs-phosphenes-myodesopsies.html') else 70
+            if len(_ti) > _max: E(f'{name} : title de {len(_ti)} caractères (> {_max}) — TECH69BC')
             if _ti.count(' | ') != 1 or ' — ' in _ti or ' - ' in _ti or 'Dr Alexandre Majoulet' not in _ti: E(f'{name} : title « {_ti} » hors du modèle « Sujet | Dr Alexandre Majoulet » — TECH69BC')
             for _k, _p in (('property', 'og:title'), ('name', 'twitter:title')):
                 if pg.meta(_k, _p) is not None and html.unescape(pg.meta(_k, _p)) != _ti: E(f'{name} : {_p} différent du title — TECH69BC')
@@ -1280,6 +1282,14 @@ def check(root):
         if -1 not in _pos and _pos != sorted(_pos): E(f'{name} : fin de fiche dans un autre ordre que « auteur, rendez-vous, pour aller plus loin » — TECH69BH')
         for _m in re.finditer(r'<h[23][^>]*>\s*(L’essentiel en 30(?:&nbsp;| )secondes|Questions fréquentes des patients|Pages liées|Pages associées|À propos de cette (?:page|fiche))\s*</h[23]>', _art):
             E(f'{name} : intertitre « {html.unescape(_m.group(1))} » hors du gabarit commun — TECH69BH')
+    # ---- TECH69BE-2026-12-12 : les deux entrées par symptôme (menu de chaque page, accueil) commencent par les signes à examiner le jour même,
+    # « baisse brutale de la vision » comprise : sans elle, un patient n'y trouvait que la baisse progressive, et partait vers la cataracte.
+    for name, pg in pages.items():
+        _p = re.search(r'id="mega-symptomes">(.*?)</ul>', pg.txt, re.S)
+        _un = re.search(r'<li><a href="([^"]+)">(.*?)</a></li>', _p.group(1), re.S) if _p else None
+        if not _un or _un.group(1) != '/urgences-ophtalmologiques' or not all(x in _un.group(2) for x in ('Voile noir', 'baisse brutale de la vision', 'le jour même')): E(f'{name} : le menu « Symptômes » ne commence pas par « Voile noir, rideau, baisse brutale de la vision : le jour même » → /urgences-ophtalmologiques — TECH69BE')
+    _s = re.search(r'<section class="accueil-symptomes"[^>]*>(.*?)</section>', pages['index.html'].txt, re.S)
+    if not _s or not re.search(r'<li><a href="/urgences-ophtalmologiques"><span class="signe">[^<]*Voile noir[^<]*baisse brutale de la vision</span>', _s.group(1)): E('index.html : « Par symptômes » ne commence pas par « Voile noir, rideau ou baisse brutale de la vision » — TECH69BE')
     # ---- TECH69BG-2026-12-12 : une image de partage par page (titre, accroche, schéma de la fiche, signature) ; l'accueil et /le-dr-majoulet
     # gardent le portrait. Le nom du fichier suit le contenu : un schéma ou un titre modifié demande une nouvelle image.
     for _e in images_partage.controle(root): E(f'{_e} — TECH69BG (python3 _tests/images_partage.py --write)')
@@ -1288,8 +1298,8 @@ def check(root):
     # ---- TECH69BF-2026-12-12 : confort de lecture (A, A+, A++, contraste) : une barre par page, quatre boutons, le choix relu par le script
     # du <head> (trois classes admises) avant le premier affichage, et les classes correspondantes dans main.css.
     for name, pg in pages.items():
-        _b = re.findall(r'<div class="confort(?: confort--clair)?" role="group" aria-label="[^"]+">(.*?)</div>', pg.txt, re.S)
-        if len(_b) != 1 or re.findall(r'data-texte="(\d)"', _b[0]) != ['1', '2', '3'] or 'data-contraste' not in _b[0]: E(f'{name} : barre « Confort de lecture » absente ou incomplète — TECH69BF')
+        _b = re.findall(r'<div class="confort(?: confort--clair)?(?: confort--menu)?" role="group" aria-label="[^"]+">(.*?)</div>', pg.txt, re.S)
+        if len(_b) != 2 or 'confort--menu' not in pg.txt or any(re.findall(r'data-texte="(\d)"', x) != ['1', '2', '3'] or 'data-contraste' not in x for x in _b): E(f'{name} : barre « Confort de lecture » absente ou incomplète — TECH69BF')
         if "localStorage.getItem('confort')" not in pg.txt or '/^(texte-2|texte-3|contraste)$/' not in pg.txt: E(f'{name} : le script du <head> ne repose plus le confort de lecture (flash au chargement) — TECH69BF')
     for _c in ('html.texte-2 {', 'html.texte-3 {', 'html.contraste {'):
         if _c not in css_txt: E(f'main.css : règle « {_c.strip(" {")} » absente — TECH69BF')

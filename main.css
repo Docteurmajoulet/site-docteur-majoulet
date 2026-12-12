@@ -9295,6 +9295,16 @@ html:not(.js) .confort {
 .confort--clair button:focus-visible {
     outline-color: var(--prusse);
 }
+/* Dans le menu du téléphone et de la tablette : le réglage est à portée sur toute la page, sans remonter en haut */
+nav.main-nav .confort--menu {
+    margin: 18px 0 8px;
+    padding: 0 12px;
+}
+@media (min-width: 64.0625em) {
+    nav.main-nav .confort--menu {
+        display: none;
+    }
+}
 @media (forced-colors: active) { .confort button[aria-pressed="true"] { forced-color-adjust: none; background: Highlight; border-color: Highlight; color: HighlightText; } }
 @media print {
     .confort {
@@ -9362,6 +9372,10 @@ html.contraste .sticky-rdv { background: #ffffff; }
 iol-simulator,
 retinal-vision-simulator {
     display: block;
+}
+html:not(.js) .simulation,
+.simulation[hidden] {
+    display: none;
 }
 @media print {
     .simulation {

@@ -151,7 +151,7 @@
 .sim-cadre {
     border-radius: var(--radius-sm);
     cursor: crosshair;
-    touch-action: pan-y;   /* le doigt déplace le regard de côté, la page défile toujours vers le haut et le bas */
+    touch-action: pan-y pinch-zoom;   /* le doigt déplace le regard de côté ; la page défile et se zoome toujours */
     user-select: none;
     -webkit-user-select: none;
 }
@@ -166,6 +166,13 @@
     flex-direction: column;
     gap: 14px;
     margin-top: 14px;
+}
+.sim-curseur[hidden],
+.sim-duo[hidden] {
+    display: none;
+}
+.sim-duo {
+    flex: 1;
 }
 .sim-curseur-tete,
 .sim-bornes {

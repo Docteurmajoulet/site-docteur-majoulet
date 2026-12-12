@@ -26,14 +26,17 @@ async function charger(balise) {
     if (!customElements.get(balise)) { module.definir(outils); }
 }
 
+/* Réseau coupé : pas de titre « Simulation » au-dessus d’un vide. Sans JavaScript, main.css masque déjà la section. */
+const masquer = cible => { const section = cible.closest('.simulation'); if (section) { section.hidden = true; } };
+
 const cibles = document.querySelectorAll(Object.keys(FICHIERS).join(','));
 if ('IntersectionObserver' in window) {
     const vigie = new IntersectionObserver(entrees => entrees.forEach(e => {
         if (!e.isIntersecting) { return; }
         vigie.unobserve(e.target);
-        charger(e.target.localName).catch(() => { /* réseau coupé : le texte de la page reste, sans image */ });
+        charger(e.target.localName).catch(() => masquer(e.target));
     }), { rootMargin: '500px 0px' });
     cibles.forEach(c => vigie.observe(c));
 } else {
-    cibles.forEach(c => charger(c.localName).catch(() => {}));
+    cibles.forEach(c => charger(c.localName).catch(() => masquer(c)));
 }
