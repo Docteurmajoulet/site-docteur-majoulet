@@ -23,7 +23,7 @@ Vérifie en quelques secondes ce qui casse silencieusement entre deux lots :
 Sortie : liste des erreurs (code 1) et des avertissements (code 0).
 """
 import argparse, base64, datetime, glob, hashlib, html, json, os, re, sys
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import faq_jsonld, schemaorg_vocab, llms_pages, llms_full   # TECH6H-2026-09-07, TECH9S-2026-09-12, TECH12AA-2026-09-12, TECH15AE-2026-09-14
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import cabinet, faq_jsonld, schemaorg_vocab, llms_pages, llms_full   # TECH6H-2026-09-07, TECH9S-2026-09-12, TECH12AA-2026-09-12, TECH15AE-2026-09-14
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit, unquote
 import xml.etree.ElementTree as ET
@@ -538,6 +538,9 @@ def check(root):
     for k, v in _hon.items():
         if None in k[:3] or not k[3]:
             E(f'honoraires de la rétine incomplets {k} sur {sorted(set(v))} : montant combiné, date « Montants au … » et « facturés à part » attendus — TECH69AD')
+    # ---- TECH69BD-2026-12-12 : honoraires, dates des montants, horaires, téléphone et adresse du cabinet : une source, _tests/cabinet.json
+    # (le site n'a pas d'étape de build). Toute valeur différente, tout montant en euros non déclaré, est une erreur.
+    for _e in cabinet.controle(root)[0]: E(f'{_e} — TECH69BD (source : _tests/cabinet.json ; recopie : python3 _tests/cabinet.py --write)')
     # TECH69AB-2026-10-28 : chaque <article> porte un intertitre à son propre niveau, pas seulement dans des <section>
     # imbriquées (avertissement « Article lacks heading » du W3C, qui ne tourne qu'en CI : /en le 28/10).
     for name, pg in pages.items():
