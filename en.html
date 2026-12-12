@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <script>document.documentElement.classList.add('js');document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
+    <script>document.documentElement.classList.add('js');try{(localStorage.getItem('confort')||'').split(' ').forEach(function(c){if(/^(texte-2|texte-3|contraste)$/.test(c)){document.documentElement.classList.add(c);}});}catch(x){}document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
@@ -380,6 +380,13 @@
         <nav class="breadcrumb-mini" aria-label="Breadcrumb"><a href="/" lang="fr">Accueil</a> &nbsp;›&nbsp; In English</nav>
         <h1>Eye surgeon in west Paris, consultations in English</h1>
         <p class="tagline">Dr&nbsp;Alexandre Majoulet · Retina and cataract surgery · Boulogne-Billancourt (92100)</p>
+        <div class="confort" role="group" aria-label="Reading comfort">
+            <span class="confort-nom" aria-hidden="true">Text</span>
+            <button type="button" data-texte="1" aria-pressed="true" aria-label="A, normal text size">A</button>
+            <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, larger text">A+</button>
+            <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, largest text">A++</button>
+            <button type="button" data-contraste aria-pressed="false"><span class="sr-only">High </span>Contrast</button>
+        </div>
     </div>
 </header>
 

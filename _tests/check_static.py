@@ -1245,6 +1245,15 @@ def check(root):
             if 'aria-hidden="true"' in _m.group(0):
                 if not re.match(r'\s*<figcaption\b[^>]*>\s*\S', pg.txt[_m.start() + len(_bloc):]): E(f'{name} : schéma masqué aux lecteurs d’écran sans légende juste après — TECH69BB')
             elif not re.search(r'role="img"[^>]*aria-label="[^"]{20,}"', _m.group(0)): E(f'{name} : schéma ni décoratif (aria-hidden) ni décrit (role="img" + aria-label) — TECH69BB')
+    # ---- TECH69BF-2026-12-12 : confort de lecture (A, A+, A++, contraste) : une barre par page, quatre boutons, le choix relu par le script
+    # du <head> (trois classes admises) avant le premier affichage, et les classes correspondantes dans main.css.
+    for name, pg in pages.items():
+        _b = re.findall(r'<div class="confort(?: confort--clair)?" role="group" aria-label="[^"]+">(.*?)</div>', pg.txt, re.S)
+        if len(_b) != 1 or re.findall(r'data-texte="(\d)"', _b[0]) != ['1', '2', '3'] or 'data-contraste' not in _b[0]: E(f'{name} : barre « Confort de lecture » absente ou incomplète — TECH69BF')
+        if "localStorage.getItem('confort')" not in pg.txt or '/^(texte-2|texte-3|contraste)$/' not in pg.txt: E(f'{name} : le script du <head> ne repose plus le confort de lecture (flash au chargement) — TECH69BF')
+    for _c in ('html.texte-2 {', 'html.texte-3 {', 'html.contraste {'):
+        if _c not in css_txt: E(f'main.css : règle « {_c.strip(" {")} » absente — TECH69BF')
+    if 'Confort de lecture' not in pages['confidentialite.html'].txt: E('confidentialite.html : le choix gardé dans le navigateur (confort de lecture) n’est plus mentionné — TECH69BF')
     # TECH69AR-2026-11-22 : sur téléphone, les tableaux des fiches s'empilent (table.empile) ; chaque cellule après la première porte
     # le nom de sa colonne (data-label), sans quoi la valeur s'afficherait sans son intitulé. Les paliers de /secheresse-oculaire gardent leur règle.
     for _n, _pg in pages.items():
