@@ -1245,6 +1245,15 @@ def check(root):
             if 'aria-hidden="true"' in _m.group(0):
                 if not re.match(r'\s*<figcaption\b[^>]*>\s*\S', pg.txt[_m.start() + len(_bloc):]): E(f'{name} : schéma masqué aux lecteurs d’écran sans légende juste après — TECH69BB')
             elif not re.search(r'role="img"[^>]*aria-label="[^"]{20,}"', _m.group(0)): E(f'{name} : schéma ni décoratif (aria-hidden) ni décrit (role="img" + aria-label) — TECH69BB')
+    # ---- TECH69BH-2026-12-12 : fin de fiche dans le même ordre partout (auteur et révision médicale, rendez-vous, pour aller plus loin) et
+    # mêmes intitulés, sur le modèle de /dmla et /episclerite. Contact, /le-dr-majoulet et les deux pages de lieu ne sont pas des fiches.
+    for name, pg in pages.items():
+        if 'class="pathology-content' not in pg.txt or name in ('contact.html', 'le-dr-majoulet.html', 'ophtalmologue-boulogne-billancourt.html', 'chirurgien-retine-paris.html'): continue
+        _art = pg.txt[pg.txt.find('class="pathology-content'):]
+        _pos = [_art.find(x) for x in ('class="eeat-block', 'class="cta-block', 'class="related-pathologies')]
+        if -1 not in _pos and _pos != sorted(_pos): E(f'{name} : fin de fiche dans un autre ordre que « auteur, rendez-vous, pour aller plus loin » — TECH69BH')
+        for _m in re.finditer(r'<h[23][^>]*>\s*(L’essentiel en 30(?:&nbsp;| )secondes|Questions fréquentes des patients|Pages liées|Pages associées|À propos de cette (?:page|fiche))\s*</h[23]>', _art):
+            E(f'{name} : intertitre « {html.unescape(_m.group(1))} » hors du gabarit commun — TECH69BH')
     # ---- TECH69BG-2026-12-12 : une image de partage par page (titre, accroche, schéma de la fiche, signature) ; l'accueil et /le-dr-majoulet
     # gardent le portrait. Le nom du fichier suit le contenu : un schéma ou un titre modifié demande une nouvelle image.
     for _e in images_partage.controle(root): E(f'{_e} — TECH69BG (python3 _tests/images_partage.py --write)')
