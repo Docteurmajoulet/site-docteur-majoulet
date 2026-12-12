@@ -23,7 +23,7 @@ Vérifie en quelques secondes ce qui casse silencieusement entre deux lots :
 Sortie : liste des erreurs (code 1) et des avertissements (code 0).
 """
 import argparse, base64, datetime, glob, hashlib, html, json, os, re, sys
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import cabinet, faq_jsonld, schemaorg_vocab, llms_pages, llms_full   # TECH6H-2026-09-07, TECH9S-2026-09-12, TECH12AA-2026-09-12, TECH15AE-2026-09-14
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import cabinet, images_partage, faq_jsonld, schemaorg_vocab, llms_pages, llms_full   # TECH6H-2026-09-07, TECH9S-2026-09-12, TECH12AA-2026-09-12, TECH15AE-2026-09-14
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit, unquote
 import xml.etree.ElementTree as ET
@@ -1245,6 +1245,11 @@ def check(root):
             if 'aria-hidden="true"' in _m.group(0):
                 if not re.match(r'\s*<figcaption\b[^>]*>\s*\S', pg.txt[_m.start() + len(_bloc):]): E(f'{name} : schéma masqué aux lecteurs d’écran sans légende juste après — TECH69BB')
             elif not re.search(r'role="img"[^>]*aria-label="[^"]{20,}"', _m.group(0)): E(f'{name} : schéma ni décoratif (aria-hidden) ni décrit (role="img" + aria-label) — TECH69BB')
+    # ---- TECH69BG-2026-12-12 : une image de partage par page (titre, accroche, schéma de la fiche, signature) ; l'accueil et /le-dr-majoulet
+    # gardent le portrait. Le nom du fichier suit le contenu : un schéma ou un titre modifié demande une nouvelle image.
+    for _e in images_partage.controle(root): E(f'{_e} — TECH69BG (python3 _tests/images_partage.py --write)')
+    for _f in glob.glob(os.path.join(root, 'img/partage/*.jpg')):
+        if _jpeg_size(_f) != (1200, 630): E(f'img/partage/{os.path.basename(_f)} : 1200 × 630 attendu — TECH69BG')
     # ---- TECH69BF-2026-12-12 : confort de lecture (A, A+, A++, contraste) : une barre par page, quatre boutons, le choix relu par le script
     # du <head> (trois classes admises) avant le premier affichage, et les classes correspondantes dans main.css.
     for name, pg in pages.items():
