@@ -266,6 +266,10 @@
         align-self: center;
     }
 }
+/* /pathologies, plus large que les fiches : textes et réglages gardent une longueur de ligne lisible */
+body.page-pathologies .sim :is(p, .sim-pilules, .sim-segments, .sim-reglages) {
+    max-width: 42em;
+}
 /* Fiches : les images débordent de la colonne de texte, comme les schémas (TECH69S) ; textes et réglages restent dans la colonne */
 @media (min-width: 60em) {
     article.pathology-content :is(.sim-jour, .sim-nuit, .sim-cadre) {

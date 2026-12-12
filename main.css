@@ -9373,6 +9373,10 @@ iol-simulator,
 retinal-vision-simulator {
     display: block;
 }
+/* /pathologies est plus large que la colonne des fiches : même longueur de ligne que partout (42 em au plus) */
+body.page-pathologies .simulation > p {
+    max-width: 42em;
+}
 html:not(.js) .simulation,
 .simulation[hidden] {
     display: none;
