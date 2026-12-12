@@ -251,7 +251,14 @@ def check(root):
         if 'name="viewport"' not in t: E(f'{name} : viewport absent')
         titles = re.findall(r'<title>(.*?)</title>', t, re.S)
         if len(titles) != 1: E(f'{name} : {len(titles)} <title>')
-        elif len(titles[0]) > 70: W(f'{name} : title de {len(titles[0])} caractères (> 70)')
+        else:
+            # ---- TECH69BC-2026-12-12 : un seul modèle de titre, « Sujet | Dr Alexandre Majoulet[, précision] » (une homonyme médecin est très
+            # visible à Paris : le prénom est toujours là), 70 caractères au plus ; le titre de partage est le même.
+            _ti = html.unescape(titles[0])
+            if len(_ti) > 70: E(f'{name} : title de {len(_ti)} caractères (> 70) — TECH69BC')
+            if _ti.count(' | ') != 1 or ' — ' in _ti or ' - ' in _ti or 'Dr Alexandre Majoulet' not in _ti: E(f'{name} : title « {_ti} » hors du modèle « Sujet | Dr Alexandre Majoulet » — TECH69BC')
+            for _k, _p in (('property', 'og:title'), ('name', 'twitter:title')):
+                if pg.meta(_k, _p) is not None and html.unescape(pg.meta(_k, _p)) != _ti: E(f'{name} : {_p} différent du title — TECH69BC')
         desc = pg.meta('name', 'description')
         if not desc: E(f'{name} : meta description absente')
         elif len(desc) > DESC_MAX: W(f'{name} : meta description de {len(desc)} caractères (> {DESC_MAX})')
