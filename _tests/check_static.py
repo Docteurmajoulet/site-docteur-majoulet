@@ -1225,6 +1225,16 @@ def check(root):
                 if _m.group(6).strip(): E(f'{name} : [data-mention-ferme="{_m.group(4)}"] non vide dans le HTML — TECH69BA')
                 if not re.search(r'\b' + _m.group(4) + r': CABINET_FERME', _nav2): E(f'nav.js : texte de la mention « {_m.group(4)} » absent — TECH69BA')
             if re.search(r'Cabinet fermé\s*\.', re.sub(r'<script\b.*?</script>', '', pg.txt, flags=re.S)): E(f'{name} : « Cabinet fermé. » sans « actuellement » — TECH69AT')
+    # ---- TECH69BB-2026-12-12 : le texte d'un schéma n'est écrit qu'une fois dans la page. Le <title> et le <desc> du SVG répétaient la
+    # légende (Google les lisait à la suite, au milieu des étiquettes). Un schéma décrit par sa <figcaption> est décoratif (aria-hidden) ;
+    # si la légende ne dit pas tout, la description reste en attribut (role="img" + aria-label), jamais en texte.
+    for name, pg in pages.items():
+        for _m in re.finditer(r'<svg class="schema-svg"[^>]*>', pg.txt):
+            _bloc = pg.txt[_m.start():pg.txt.find('</svg>', _m.end()) + 6]
+            if re.search(r'<(?:title|desc)\b', _bloc): E(f'{name} : schéma avec <title> ou <desc> (texte en double avec la légende) — TECH69BB')
+            if 'aria-hidden="true"' in _m.group(0):
+                if not re.match(r'\s*<figcaption\b[^>]*>\s*\S', pg.txt[_m.start() + len(_bloc):]): E(f'{name} : schéma masqué aux lecteurs d’écran sans légende juste après — TECH69BB')
+            elif not re.search(r'role="img"[^>]*aria-label="[^"]{20,}"', _m.group(0)): E(f'{name} : schéma ni décoratif (aria-hidden) ni décrit (role="img" + aria-label) — TECH69BB')
     # TECH69AR-2026-11-22 : sur téléphone, les tableaux des fiches s'empilent (table.empile) ; chaque cellule après la première porte
     # le nom de sa colonne (data-label), sans quoi la valeur s'afficherait sans son intitulé. Les paliers de /secheresse-oculaire gardent leur règle.
     for _n, _pg in pages.items():
