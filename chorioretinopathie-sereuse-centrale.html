@@ -2,14 +2,14 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <script>document.documentElement.classList.add('js');document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
+    <script>document.documentElement.classList.add('js');try{(localStorage.getItem('confort')||'').split(' ').forEach(function(c){if(/^(texte-2|texte-3|contraste)$/.test(c)){document.documentElement.classList.add(c);}});}catch(x){}document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261212a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
-    <title>Choriorétinopathie séreuse centrale (CRSC) | Dr Majoulet</title>
+    <title>Choriorétinopathie séreuse centrale (CRSC) | Dr Alexandre Majoulet</title>
     <meta name="description" content="Choriorétinopathie séreuse centrale (CRSC) : rôle du stress et des corticoïdes, diagnostic OCT, traitements. Dr Majoulet, rétinologue à Boulogne. Prenez RDV.">
     <meta name="author" content="Dr Alexandre Majoulet">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -22,21 +22,21 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-portrait.png">
     <link rel="manifest" href="/site.webmanifest">
 
-    <meta property="og:title" content="Choriorétinopathie séreuse centrale (CRSC) | Dr Majoulet">
+    <meta property="og:title" content="Choriorétinopathie séreuse centrale (CRSC) | Dr Alexandre Majoulet">
     <meta property="og:description" content="Choriorétinopathie séreuse centrale : formes aiguë et chronique, diagnostic OCT, prise en charge. Fiche patient rédigée par le Dr Alexandre Majoulet.">
     <meta property="og:type" content="article">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:url" content="https://docteurmajoulet.com/chorioretinopathie-sereuse-centrale">
-    <meta property="og:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta property="og:image" content="https://docteurmajoulet.com/img/partage/chorioretinopathie-sereuse-centrale-e07abfb3.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Dr Alexandre Majoulet — Chirurgien Ophtalmologue, Rétinologue, Boulogne-Billancourt">
+    <meta property="og:image:alt" content="Choriorétinopathie séreuse centrale. Symptômes, examens et suivi.">
     <meta property="og:site_name" content="Dr Alexandre Majoulet — Rétinologue">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Choriorétinopathie séreuse centrale (CRSC) | Dr Majoulet">
+    <meta name="twitter:title" content="Choriorétinopathie séreuse centrale (CRSC) | Dr Alexandre Majoulet">
     <meta name="twitter:description" content="Choriorétinopathie séreuse centrale : formes aiguë et chronique, diagnostic OCT, prise en charge. Fiche patient rédigée par le Dr Alexandre Majoulet.">
-    <meta name="twitter:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta name="twitter:image" content="https://docteurmajoulet.com/img/partage/chorioretinopathie-sereuse-centrale-e07abfb3.jpg">
     <!-- Schema.org — MedicalCondition + MedicalWebPage -->
     <script type="application/ld+json">
     {
@@ -239,7 +239,7 @@
 <div class="menu-overlay" aria-hidden="true"></div>
 
 <!-- Topbar urgence -->
-<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
+<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme data-nosnippet data-mention-ferme="bandeau" hidden></span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
 <header class="site-header">
     <div class="header-inner">
         <a href="/" class="site-logo" aria-label="Dr Majoulet — Rétinologue Boulogne-Billancourt — Accueil">
@@ -249,9 +249,29 @@
             <div class="drawer-actions">
                 <a class="drawer-tel" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a>
                 <a class="drawer-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
-                <p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
+                <p class="drawer-horaires"><span data-si-ferme data-nosnippet data-mention-ferme="menu" hidden></span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
             </div>
             <ul class="nav-list" role="list">
+                <li class="nav-item nav-item--compact" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-controls="mega-symptomes">
+                        Symptômes
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel mega-panel--compact" id="mega-symptomes">
+                        <div class="mega-grid-dmla">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/pathologies#hub-sym-title">Commencer par vos symptômes</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/urgences-ophtalmologiques"><span>Voile noir, rideau, baisse brutale de la vision&nbsp;: <span class="sans-coupure">le jour même</span></span></a></li>
+                                    <li><a href="/flashs-phosphenes-myodesopsies"><span>Éclairs, corps flottants récents&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/dmla#symptomes-et-signes-d-alerte"><span>Lignes déformées, tache centrale récentes&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe">Œil rouge ou douloureux</a></li>
+                                    <li><a href="/cataracte#les-symptomes-de-la-cataracte">Baisse progressive de la vision</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
                 <li class="nav-item nav-item--compact" data-megamenu>
                     <button class="nav-link" aria-expanded="false" aria-controls="mega-dmla">
                         DMLA
@@ -391,6 +411,13 @@
                 <li class="nav-item"><a href="/le-dr-majoulet" class="nav-link">À propos</a></li>
                 <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
             </ul>
+            <div class="confort confort--clair confort--menu" role="group" aria-label="Confort de lecture">
+                <span class="confort-nom" aria-hidden="true">Texte</span>
+                <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+                <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+                <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+                <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+            </div>
         </nav>
                 <a href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener" class="nav-cta desktop">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
         <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
@@ -412,6 +439,13 @@
         </nav>
         <h1>Choriorétinopathie séreuse centrale</h1>
         <p class="tagline">Une atteinte maculaire fréquente chez l’homme actif, souvent liée au stress</p>
+        <div class="confort" role="group" aria-label="Confort de lecture">
+            <span class="confort-nom" aria-hidden="true">Texte</span>
+            <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+            <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+            <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+            <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+        </div>
     </div>
 </header>
 
@@ -452,7 +486,7 @@
                     <li><a href="#formes-cliniques">Formes cliniques</a></li>
                     <li><a href="#prise-en-charge">Prise en charge</a></li>
                     <li><a href="#pronostic">Pronostic</a></li>
-                    <li><a href="#questions-frequentes-des-patients">Questions fréquentes des patients</a></li>
+                    <li><a href="#questions-frequentes-des-patients">Questions fréquentes</a></li>
                 </ol>
             </nav>
 
@@ -468,7 +502,7 @@
 
             <div class="schema-grille">
                 <figure class="schema schema-vignette">
-                    <svg class="schema-svg" viewBox="0 0 320 214" role="img" aria-labelledby="sch-med-csc-t sch-med-csc-d" xmlns="http://www.w3.org/2000/svg"><title id="sch-med-csc-t">Choriorétinopathie séreuse centrale</title><desc id="sch-med-csc-d">Du liquide passe sous la rétine et la décolle localement au niveau de la macula ; la choroïde est anormalement épaissie.</desc><rect x="0" y="159" width="320" height="55" fill="#dbd3bf"/><ellipse cx="214" cy="188" rx="19" ry="10.2" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="276" cy="194" rx="21" ry="11.6" fill="#ffffff" stroke="#283339" stroke-width="1"/><path d="M0 159 H320" stroke="#283339" stroke-width="1.25"/><path d="M0 150 H320" fill="none" stroke="#283339" stroke-width="7"/><path d="M0 146 H320 L320 145.0 L316 145.0 L312 144.9 L308 144.9 L304 144.9 L300 144.9 L296 144.8 L292 144.7 L288 144.7 L284 144.6 L280 144.4 L276 144.3 L272 144.1 L268 143.8 L264 143.6 L260 143.2 L256 142.8 L252 142.3 L248 141.8 L244 141.2 L240 140.5 L236 139.7 L232 138.8 L228 137.8 L224 136.7 L220 135.6 L216 134.4 L212 133.1 L208 131.8 L204 130.5 L200 129.2 L196 127.9 L192 126.6 L188 125.4 L184 124.3 L180 123.4 L176 122.5 L172 121.9 L168 121.4 L164 121.1 L160 121.0 L156 121.1 L152 121.4 L148 121.9 L144 122.5 L140 123.4 L136 124.3 L132 125.4 L128 126.6 L124 127.9 L120 129.2 L116 130.5 L112 131.8 L108 133.1 L104 134.4 L100 135.6 L96 136.7 L92 137.8 L88 138.8 L84 139.7 L80 140.5 L76 141.2 L72 141.8 L68 142.3 L64 142.8 L60 143.2 L56 143.6 L52 143.8 L48 144.1 L44 144.3 L40 144.4 L36 144.6 L32 144.7 L28 144.7 L24 144.8 L20 144.9 L16 144.9 L12 144.9 L8 144.9 L4 145.0 L0 145.0 Z" fill="#ffffff" stroke="#283339" stroke-width="1.25" stroke-dasharray="4 3"/><path d="M0 64.0 L0 64.0 L4 64.0 L8 63.9 L12 63.9 L16 63.9 L20 63.8 L24 63.8 L28 63.7 L32 63.6 L36 63.5 L40 63.4 L44 63.2 L48 63.0 L52 62.8 L56 62.5 L60 62.1 L64 61.7 L68 61.2 L72 60.6 L76 60.0 L80 59.2 L84 58.4 L88 57.5 L92 56.5 L96 55.4 L100 54.2 L104 53.1 L108 52.0 L112 51.1 L116 50.5 L120 50.4 L124 50.9 L128 52.3 L132 54.6 L136 57.9 L140 61.9 L144 66.4 L148 70.8 L152 74.5 L156 77.0 L160 77.9 L164 77.0 L168 74.5 L172 70.8 L176 66.4 L180 61.9 L184 57.9 L188 54.6 L192 52.3 L196 50.9 L200 50.4 L204 50.5 L208 51.1 L212 52.0 L216 53.1 L220 54.2 L224 55.4 L228 56.5 L232 57.5 L236 58.4 L240 59.2 L244 60.0 L248 60.6 L252 61.2 L256 61.7 L260 62.1 L264 62.5 L268 62.8 L272 63.0 L276 63.2 L280 63.4 L284 63.5 L288 63.6 L292 63.7 L296 63.8 L300 63.8 L304 63.9 L308 63.9 L312 63.9 L316 64.0 L320 64.0 L320 145.0 L316 145.0 L312 144.9 L308 144.9 L304 144.9 L300 144.9 L296 144.8 L292 144.7 L288 144.7 L284 144.6 L280 144.4 L276 144.3 L272 144.1 L268 143.8 L264 143.6 L260 143.2 L256 142.8 L252 142.3 L248 141.8 L244 141.2 L240 140.5 L236 139.7 L232 138.8 L228 137.8 L224 136.7 L220 135.6 L216 134.4 L212 133.1 L208 131.8 L204 130.5 L200 129.2 L196 127.9 L192 126.6 L188 125.4 L184 124.3 L180 123.4 L176 122.5 L172 121.9 L168 121.4 L164 121.1 L160 121.0 L156 121.1 L152 121.4 L148 121.9 L144 122.5 L140 123.4 L136 124.3 L132 125.4 L128 126.6 L124 127.9 L120 129.2 L116 130.5 L112 131.8 L108 133.1 L104 134.4 L100 135.6 L96 136.7 L92 137.8 L88 138.8 L84 139.7 L80 140.5 L76 141.2 L72 141.8 L68 142.3 L64 142.8 L60 143.2 L56 143.6 L52 143.8 L48 144.1 L44 144.3 L40 144.4 L36 144.6 L32 144.7 L28 144.7 L24 144.8 L20 144.9 L16 144.9 L12 144.9 L8 144.9 L4 145.0 L0 145.0 Z" fill="#BFB297"/><path d="M0 64.0 L0 64.0 L4 64.0 L8 63.9 L12 63.9 L16 63.9 L20 63.8 L24 63.8 L28 63.7 L32 63.6 L36 63.5 L40 63.4 L44 63.2 L48 63.0 L52 62.8 L56 62.5 L60 62.1 L64 61.7 L68 61.2 L72 60.6 L76 60.0 L80 59.2 L84 58.4 L88 57.5 L92 56.5 L96 55.4 L100 54.2 L104 53.1 L108 52.0 L112 51.1 L116 50.5 L120 50.4 L124 50.9 L128 52.3 L132 54.6 L136 57.9 L140 61.9 L144 66.4 L148 70.8 L152 74.5 L156 77.0 L160 77.9 L164 77.0 L168 74.5 L172 70.8 L176 66.4 L180 61.9 L184 57.9 L188 54.6 L192 52.3 L196 50.9 L200 50.4 L204 50.5 L208 51.1 L212 52.0 L216 53.1 L220 54.2 L224 55.4 L228 56.5 L232 57.5 L236 58.4 L240 59.2 L244 60.0 L248 60.6 L252 61.2 L256 61.7 L260 62.1 L264 62.5 L268 62.8 L272 63.0 L276 63.2 L280 63.4 L284 63.5 L288 63.6 L292 63.7 L296 63.8 L300 63.8 L304 63.9 L308 63.9 L312 63.9 L316 64.0 L320 64.0" fill="none" stroke="#283339" stroke-width="2"/><path d="M128.0 39.8 L128.0 132.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="128.0" cy="132.0" r="3.2" fill="#283339"/><text x="14.0" y="32.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Liquide sous la rétine</text><text x="8" y="206" font-size="17" font-weight="500" fill="#283339">Choroïde épaissie</text></svg>
+                    <svg class="schema-svg" viewBox="0 0 320 214" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="159" width="320" height="55" fill="#dbd3bf"/><ellipse cx="214" cy="188" rx="19" ry="10.2" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="276" cy="194" rx="21" ry="11.6" fill="#ffffff" stroke="#283339" stroke-width="1"/><path d="M0 159 H320" stroke="#283339" stroke-width="1.25"/><path d="M0 150 H320" fill="none" stroke="#283339" stroke-width="7"/><path d="M0 146 H320 L320 145.0 L316 145.0 L312 144.9 L308 144.9 L304 144.9 L300 144.9 L296 144.8 L292 144.7 L288 144.7 L284 144.6 L280 144.4 L276 144.3 L272 144.1 L268 143.8 L264 143.6 L260 143.2 L256 142.8 L252 142.3 L248 141.8 L244 141.2 L240 140.5 L236 139.7 L232 138.8 L228 137.8 L224 136.7 L220 135.6 L216 134.4 L212 133.1 L208 131.8 L204 130.5 L200 129.2 L196 127.9 L192 126.6 L188 125.4 L184 124.3 L180 123.4 L176 122.5 L172 121.9 L168 121.4 L164 121.1 L160 121.0 L156 121.1 L152 121.4 L148 121.9 L144 122.5 L140 123.4 L136 124.3 L132 125.4 L128 126.6 L124 127.9 L120 129.2 L116 130.5 L112 131.8 L108 133.1 L104 134.4 L100 135.6 L96 136.7 L92 137.8 L88 138.8 L84 139.7 L80 140.5 L76 141.2 L72 141.8 L68 142.3 L64 142.8 L60 143.2 L56 143.6 L52 143.8 L48 144.1 L44 144.3 L40 144.4 L36 144.6 L32 144.7 L28 144.7 L24 144.8 L20 144.9 L16 144.9 L12 144.9 L8 144.9 L4 145.0 L0 145.0 Z" fill="#ffffff" stroke="#283339" stroke-width="1.25" stroke-dasharray="4 3"/><path d="M0 64.0 L0 64.0 L4 64.0 L8 63.9 L12 63.9 L16 63.9 L20 63.8 L24 63.8 L28 63.7 L32 63.6 L36 63.5 L40 63.4 L44 63.2 L48 63.0 L52 62.8 L56 62.5 L60 62.1 L64 61.7 L68 61.2 L72 60.6 L76 60.0 L80 59.2 L84 58.4 L88 57.5 L92 56.5 L96 55.4 L100 54.2 L104 53.1 L108 52.0 L112 51.1 L116 50.5 L120 50.4 L124 50.9 L128 52.3 L132 54.6 L136 57.9 L140 61.9 L144 66.4 L148 70.8 L152 74.5 L156 77.0 L160 77.9 L164 77.0 L168 74.5 L172 70.8 L176 66.4 L180 61.9 L184 57.9 L188 54.6 L192 52.3 L196 50.9 L200 50.4 L204 50.5 L208 51.1 L212 52.0 L216 53.1 L220 54.2 L224 55.4 L228 56.5 L232 57.5 L236 58.4 L240 59.2 L244 60.0 L248 60.6 L252 61.2 L256 61.7 L260 62.1 L264 62.5 L268 62.8 L272 63.0 L276 63.2 L280 63.4 L284 63.5 L288 63.6 L292 63.7 L296 63.8 L300 63.8 L304 63.9 L308 63.9 L312 63.9 L316 64.0 L320 64.0 L320 145.0 L316 145.0 L312 144.9 L308 144.9 L304 144.9 L300 144.9 L296 144.8 L292 144.7 L288 144.7 L284 144.6 L280 144.4 L276 144.3 L272 144.1 L268 143.8 L264 143.6 L260 143.2 L256 142.8 L252 142.3 L248 141.8 L244 141.2 L240 140.5 L236 139.7 L232 138.8 L228 137.8 L224 136.7 L220 135.6 L216 134.4 L212 133.1 L208 131.8 L204 130.5 L200 129.2 L196 127.9 L192 126.6 L188 125.4 L184 124.3 L180 123.4 L176 122.5 L172 121.9 L168 121.4 L164 121.1 L160 121.0 L156 121.1 L152 121.4 L148 121.9 L144 122.5 L140 123.4 L136 124.3 L132 125.4 L128 126.6 L124 127.9 L120 129.2 L116 130.5 L112 131.8 L108 133.1 L104 134.4 L100 135.6 L96 136.7 L92 137.8 L88 138.8 L84 139.7 L80 140.5 L76 141.2 L72 141.8 L68 142.3 L64 142.8 L60 143.2 L56 143.6 L52 143.8 L48 144.1 L44 144.3 L40 144.4 L36 144.6 L32 144.7 L28 144.7 L24 144.8 L20 144.9 L16 144.9 L12 144.9 L8 144.9 L4 145.0 L0 145.0 Z" fill="#BFB297"/><path d="M0 64.0 L0 64.0 L4 64.0 L8 63.9 L12 63.9 L16 63.9 L20 63.8 L24 63.8 L28 63.7 L32 63.6 L36 63.5 L40 63.4 L44 63.2 L48 63.0 L52 62.8 L56 62.5 L60 62.1 L64 61.7 L68 61.2 L72 60.6 L76 60.0 L80 59.2 L84 58.4 L88 57.5 L92 56.5 L96 55.4 L100 54.2 L104 53.1 L108 52.0 L112 51.1 L116 50.5 L120 50.4 L124 50.9 L128 52.3 L132 54.6 L136 57.9 L140 61.9 L144 66.4 L148 70.8 L152 74.5 L156 77.0 L160 77.9 L164 77.0 L168 74.5 L172 70.8 L176 66.4 L180 61.9 L184 57.9 L188 54.6 L192 52.3 L196 50.9 L200 50.4 L204 50.5 L208 51.1 L212 52.0 L216 53.1 L220 54.2 L224 55.4 L228 56.5 L232 57.5 L236 58.4 L240 59.2 L244 60.0 L248 60.6 L252 61.2 L256 61.7 L260 62.1 L264 62.5 L268 62.8 L272 63.0 L276 63.2 L280 63.4 L284 63.5 L288 63.6 L292 63.7 L296 63.8 L300 63.8 L304 63.9 L308 63.9 L312 63.9 L316 64.0 L320 64.0" fill="none" stroke="#283339" stroke-width="2"/><path d="M128.0 39.8 L128.0 132.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="128.0" cy="132.0" r="3.2" fill="#283339"/><text x="14.0" y="32.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Liquide sous la rétine</text><text x="8" y="206" font-size="17" font-weight="500" fill="#283339">Choroïde épaissie</text></svg>
                     <figcaption><strong>Choriorétinopathie séreuse centrale.</strong> Du liquide passe sous la rétine et la décolle localement au niveau de la macula&nbsp;; la choroïde est anormalement épaissie.</figcaption>
                 </figure>
             </div>
@@ -613,7 +647,7 @@
                 <li>Dans les formes chroniques, l’OCT-angiographie retrouve des <strong>néovaisseaux</strong> chez une part importante des patients (30 à 45&nbsp;% dans certaines séries), souvent peu actifs&nbsp;; ils justifient un suivi régulier.</li>
             </ul>
 
-            <h2 id="questions-frequentes-des-patients">Questions fréquentes des patients</h2>
+            <h2 id="questions-frequentes-des-patients">Questions fréquentes</h2>
 
             <div class="qr-block">
                 <h3 class="q">La CRSC est-elle liée au stress&nbsp;?</h3>
@@ -710,7 +744,7 @@
     </div>
 </footer>
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261212a" defer></script>
 
 </body>
 </html>

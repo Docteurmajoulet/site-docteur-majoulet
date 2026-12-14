@@ -2,14 +2,14 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <script>document.documentElement.classList.add('js');document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
+    <script>document.documentElement.classList.add('js');try{(localStorage.getItem('confort')||'').split(' ').forEach(function(c){if(/^(texte-2|texte-3|contraste)$/.test(c)){document.documentElement.classList.add(c);}});}catch(x){}document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261212a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
-    <title>Urgence ophtalmologique à Boulogne-Billancourt | Dr Majoulet</title>
+    <title>Urgence ophtalmologique à Boulogne-Billancourt | Dr Alexandre Majoulet</title>
     <meta name="description" content="Voile noir, baisse brutale de la vision, éclairs : où aller maintenant. Le cabinet de Boulogne le jour même, sinon les urgences 24h/24 à Paris.">
     <meta name="author" content="Dr Alexandre Majoulet">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -22,21 +22,21 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-portrait.png">
     <link rel="manifest" href="/site.webmanifest">
 
-    <meta property="og:title" content="Urgence ophtalmologique à Boulogne-Billancourt | Dr Majoulet">
+    <meta property="og:title" content="Urgence ophtalmologique à Boulogne-Billancourt | Dr Alexandre Majoulet">
     <meta property="og:description" content="Voile noir, baisse brutale de la vision, éclairs : où aller maintenant. Le cabinet de Boulogne le jour même, sinon les urgences 24h/24 à Paris.">
     <meta property="og:type" content="article">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:url" content="https://docteurmajoulet.com/urgences-ophtalmologiques">
-    <meta property="og:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta property="og:image" content="https://docteurmajoulet.com/img/partage/urgences-ophtalmologiques-64e2ac7f.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Dr Alexandre Majoulet — Chirurgien Ophtalmologue, Rétinologue, Boulogne-Billancourt">
+    <meta property="og:image:alt" content="Urgences ophtalmologiques. Qui appeler, quand, où.">
     <meta property="og:site_name" content="Dr Alexandre Majoulet — Rétinologue">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Urgence ophtalmologique à Boulogne-Billancourt | Dr Majoulet">
+    <meta name="twitter:title" content="Urgence ophtalmologique à Boulogne-Billancourt | Dr Alexandre Majoulet">
     <meta name="twitter:description" content="Baisse brutale de la vision, flashs lumineux, œil rouge douloureux, traumatisme oculaire : comment reconnaître une urgence ophtalmologique et à qui s’adresser. Dr Alexandre Majoulet, ophtalmologue à Boulogne-Billancourt.">
-    <meta name="twitter:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta name="twitter:image" content="https://docteurmajoulet.com/img/partage/urgences-ophtalmologiques-64e2ac7f.jpg">
     <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -235,7 +235,7 @@
 <div class="menu-overlay" aria-hidden="true"></div>
 
 <!-- Topbar urgence -->
-<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
+<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme data-nosnippet data-mention-ferme="bandeau" hidden></span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
 <header class="site-header">
     <div class="header-inner">
         <a href="/" class="site-logo" aria-label="Dr Majoulet — Rétinologue Boulogne-Billancourt — Accueil">
@@ -245,9 +245,29 @@
             <div class="drawer-actions">
                 <a class="drawer-tel" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a>
                 <a class="drawer-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
-                <p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
+                <p class="drawer-horaires"><span data-si-ferme data-nosnippet data-mention-ferme="menu" hidden></span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
             </div>
             <ul class="nav-list" role="list">
+                <li class="nav-item nav-item--compact" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-controls="mega-symptomes">
+                        Symptômes
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel mega-panel--compact" id="mega-symptomes">
+                        <div class="mega-grid-dmla">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/pathologies#hub-sym-title">Commencer par vos symptômes</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/urgences-ophtalmologiques"><span>Voile noir, rideau, baisse brutale de la vision&nbsp;: <span class="sans-coupure">le jour même</span></span></a></li>
+                                    <li><a href="/flashs-phosphenes-myodesopsies"><span>Éclairs, corps flottants récents&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/dmla#symptomes-et-signes-d-alerte"><span>Lignes déformées, tache centrale récentes&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe">Œil rouge ou douloureux</a></li>
+                                    <li><a href="/cataracte#les-symptomes-de-la-cataracte">Baisse progressive de la vision</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
                 <li class="nav-item nav-item--compact" data-megamenu>
                     <button class="nav-link" aria-expanded="false" aria-controls="mega-dmla">
                         DMLA
@@ -387,6 +407,13 @@
                 <li class="nav-item"><a href="/le-dr-majoulet" class="nav-link">À propos</a></li>
                 <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
             </ul>
+            <div class="confort confort--clair confort--menu" role="group" aria-label="Confort de lecture">
+                <span class="confort-nom" aria-hidden="true">Texte</span>
+                <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+                <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+                <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+                <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+            </div>
         </nav>
                 <a href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener" class="nav-cta desktop">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
         <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
@@ -405,6 +432,13 @@
         <nav class="breadcrumb-mini" aria-label="Fil d’Ariane"><a href="/">Accueil</a> &nbsp;›&nbsp; <a href="/pathologies">Pathologies</a> &nbsp;›&nbsp; Urgences ophtalmologiques</nav>
         <h1>Urgences ophtalmologiques</h1>
         <p class="tagline">Savoir reconnaître les signes d’alerte — qui appeler, quand, où</p>
+        <div class="confort" role="group" aria-label="Confort de lecture">
+            <span class="confort-nom" aria-hidden="true">Texte</span>
+            <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+            <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+            <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+            <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+        </div>
     </div>
 </header>
 
@@ -416,7 +450,7 @@
                 <p class="etat-cabinet" data-tel-cabinet><a class="btn-etat-cabinet" href="tel:+33184191166"><span class="etat-pastille" data-etat-cabinet hidden></span> Appeler le cabinet — 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a></p>
                 <p class="etat-consigne">En l’absence de réponse, allez aux urgences 24h/24 ci-dessous.</p>
                 <div data-urgences-ferme hidden>
-                    <p><strong>Cabinet actuellement fermé.</strong> Voile noir ou baisse brutale de la vision&nbsp;: urgences 24h/24</p>
+                    <p><span data-nosnippet><strong data-mention-ferme="urgences"></strong></span> Voile noir ou baisse brutale de la vision&nbsp;: urgences 24h/24</p>
                     <ul class="maintenant-tels">
                         <li><span>Quinze-Vingts (Paris 12<sup>e</sup>)</span> <a href="tel:+33140021680">01&nbsp;40&nbsp;02&nbsp;16&nbsp;80</a></li>
                         <li><span>Fondation Rothschild (Paris 19<sup>e</sup>)</span> <a href="tel:+33148036884">01&nbsp;48&nbsp;03&nbsp;68&nbsp;84</a></li>
@@ -653,16 +687,10 @@
             </ul>
     
 
-            <div class="related-pathologies">
-                <h3>Pour aller plus loin</h3>
-                <div class="related-grid">
-                    <a href="/occlusion-artere-centrale-retine" class="related-link">Occlusion artère centrale rétine (OACR)</a>
-                    <a href="/baisse-brutale-vision" class="related-link">Baisse brutale de la vision</a>
-                    <a href="/flashs-phosphenes-myodesopsies" class="related-link">Flashs, phosphènes, corps flottants</a>
-                    <a href="/decollement-retine" class="related-link">Décollement de rétine</a>
-                    <a href="/dechirure-retine-corps-flottants" class="related-link">Déchirure rétinienne</a>
-                    <a href="/glaucome" class="related-link">Glaucome (dont crise aiguë)</a>
-                </div>
+            <div class="eeat-block">
+                <h3>Auteur et révision médicale</h3>
+                <p>Rédigée et relue par le <strong>Dr&nbsp;Alexandre Majoulet</strong>, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris.</p>
+                <p class="meta">Dernière révision&nbsp;: <time datetime="2026-04-19">19 avril 2026</time> · Dernière mise à jour&nbsp;: <time datetime="2026-12-05">5 décembre 2026</time> · Sources&nbsp;: recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.</p>
             </div>
 
             <div class="cta-block">
@@ -675,12 +703,17 @@
                 <p class="cta-alt cta-links"><a href="/ophtalmologue-boulogne-billancourt#le-cabinet-adresse-acces-equipement">Consulter à Boulogne-Billancourt&nbsp;: adresse, accès, horaires</a></p>
             </div>
 
-            <div class="eeat-block">
-                <h3>À propos de cette fiche</h3>
-                <p>Rédigée et relue par le <strong>Dr&nbsp;Alexandre Majoulet</strong>, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris.</p>
-                <p class="meta">Dernière révision&nbsp;: <time datetime="2026-04-19">19 avril 2026</time> · Dernière mise à jour&nbsp;: <time datetime="2026-12-05">5 décembre 2026</time> · Sources&nbsp;: recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.</p>
+            <div class="related-pathologies">
+                <h3>Pour aller plus loin</h3>
+                <div class="related-grid">
+                    <a href="/occlusion-artere-centrale-retine" class="related-link">Occlusion artère centrale rétine (OACR)</a>
+                    <a href="/baisse-brutale-vision" class="related-link">Baisse brutale de la vision</a>
+                    <a href="/flashs-phosphenes-myodesopsies" class="related-link">Flashs, phosphènes, corps flottants</a>
+                    <a href="/decollement-retine" class="related-link">Décollement de rétine</a>
+                    <a href="/dechirure-retine-corps-flottants" class="related-link">Déchirure rétinienne</a>
+                    <a href="/glaucome" class="related-link">Glaucome (dont crise aiguë)</a>
+                </div>
             </div>
-
         </article>
     </div>
 </main>
@@ -695,7 +728,7 @@
 
 
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261212a" defer></script>
 
 
 

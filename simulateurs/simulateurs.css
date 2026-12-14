@@ -1,0 +1,289 @@
+/* simulateurs.css — TECH69BI-2026-12-12 — chargé avec les simulateurs, jamais avant. Couleurs, rayons et police : variables de main.css
+   (le contraste renforcé et les tailles de texte s’appliquent donc ici aussi). */
+.sim {
+    margin: 20px 0 0;
+    color: var(--text);
+}
+.sim p,
+.sim figcaption {
+    margin: 0;
+    max-width: none;
+}
+.sim button {
+    font: inherit;
+    line-height: 1.3;
+    cursor: pointer;
+}
+.sim button:focus-visible,
+.sim summary:focus-visible,
+.sim-cadre:focus-visible,
+.sim input:focus-visible {
+    outline: 3px solid var(--prusse);
+    outline-offset: 2px;
+}
+.sim-onglets {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+.sim-onglets button {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-height: 60px;
+    padding: 10px 12px;
+    border: 1px solid var(--bleu-gris);
+    border-radius: var(--radius-sm);
+    background: var(--blanc);
+    color: var(--prusse);
+    text-align: left;
+}
+.sim-choix {
+    font-size: 1rem;
+    font-weight: 600;
+}
+.sim-precision {
+    font-size: 0.88rem;
+    color: var(--text-light);
+}
+.sim-onglets button[aria-pressed="true"],
+.sim-pilules button[aria-pressed="true"],
+.sim-comparer[aria-pressed="true"] {
+    background: var(--prusse);
+    border-color: var(--prusse);
+    color: var(--blanc-naturel);
+}
+.sim-onglets button[aria-pressed="true"] .sim-precision {
+    color: var(--blanc-naturel);
+}
+.sim-segments {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 24px;
+    margin: 14px 0 12px;
+    border-bottom: 1px solid var(--border);
+}
+.sim-segments button {
+    min-height: 44px;
+    padding: 8px 2px;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    background: none;
+    color: var(--text-light);
+}
+.sim-segments button[aria-pressed="true"] {
+    border-bottom-color: var(--prusse);
+    color: var(--prusse);
+}
+.sim-titre[hidden] {
+    display: none;
+}
+.sim-titre {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--prusse);
+}
+.sim-jour {
+    display: grid;
+    gap: 14px;
+}
+.sim-jour[hidden],
+.sim-nuit[hidden] {
+    display: none;
+}
+.sim-vue {
+    margin: 0;
+    min-width: 0;
+}
+.sim-vue canvas,
+.sim-cadre canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-sm);
+}
+.sim-vue figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    padding-top: 7px;
+    font-size: 0.96rem;
+    line-height: 1.4;
+}
+.sim-vue-titre {
+    color: var(--text-light);
+}
+.sim-vue-titre span::before {
+    content: " · ";
+}
+.sim-verdict {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--prusse);
+}
+.sim .sim-note {
+    margin-top: 16px;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+.sim .sim-reserve {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--text-light);
+}
+.sim-pilules {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.sim-pilules button,
+.sim-comparer {
+    min-height: 44px;
+    padding: 8px 16px;
+    border: 1px solid var(--bleu-gris);
+    border-radius: 999px;
+    background: var(--blanc);
+    color: var(--prusse);
+}
+.sim-cadre {
+    border-radius: var(--radius-sm);
+    cursor: crosshair;
+    touch-action: pan-y pinch-zoom;   /* le doigt déplace le regard de côté ; la page défile et se zoome toujours */
+    user-select: none;
+    -webkit-user-select: none;
+}
+.sim .sim-aide {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--text-light);
+}
+.sim-reglages {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 14px;
+}
+.sim-curseur[hidden],
+.sim-duo[hidden] {
+    display: none;
+}
+.sim-duo {
+    flex: 1;
+}
+.sim-curseur-tete,
+.sim-bornes {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 0.96rem;
+    line-height: 1.4;
+}
+.sim-bornes {
+    font-size: 0.88rem;
+    color: var(--text-light);
+}
+.sim-stade {
+    font-weight: 600;
+    text-align: right;
+    color: var(--prusse);
+}
+.sim-curseur input {
+    display: block;
+    width: 100%;
+    height: 44px;
+    margin: 0;
+    accent-color: var(--prusse);
+    cursor: pointer;
+}
+.sim-comparer {
+    align-self: flex-start;
+    font-weight: 600;
+}
+.sim .sim-conduite {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--blanc);
+    font-size: 1rem;
+    line-height: 1.55;
+    font-weight: 500;
+}
+.sim .sim-conduite--alerte {
+    border-color: rgba(217, 140, 42, 0.45);
+    background: #fdf3e0;
+    color: #283339;
+}
+.sim .sim-conduite a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.sim-autres {
+    margin-top: 14px;
+}
+.sim-autres summary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    font-weight: 600;
+    color: var(--prusse);
+    cursor: pointer;
+}
+.sim-autres summary::before {
+    content: "+";
+    content: "+" / "";
+    font-weight: 500;
+}
+.sim-autres[open] summary::before {
+    content: "−";
+    content: "−" / "";
+}
+.sim-autres summary::-webkit-details-marker {
+    display: none;
+}
+@media (min-width: 40em) {
+    .sim-onglets {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .sim-jour {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .sim-reglages {
+        flex-direction: row;
+        align-items: center;
+        gap: 28px;
+    }
+    .sim-curseur {
+        flex: 1;
+    }
+    .sim-comparer {
+        align-self: center;
+    }
+}
+/* /pathologies, plus large que les fiches : textes et réglages gardent une longueur de ligne lisible */
+body.page-pathologies .sim :is(p, .sim-pilules, .sim-segments, .sim-reglages) {
+    max-width: 42em;
+}
+/* Fiches : les images débordent de la colonne de texte, comme les schémas (TECH69S) ; textes et réglages restent dans la colonne */
+@media (min-width: 60em) {
+    article.pathology-content :is(.sim-jour, .sim-nuit, .sim-cadre) {
+        margin-inline: calc((100% - 812px) / 2);
+    }
+}
+@media (hover: hover) {
+    .sim-onglets button:not([aria-pressed="true"]):hover,
+    .sim-pilules button:not([aria-pressed="true"]):hover,
+    .sim-comparer:not([aria-pressed="true"]):hover {
+        border-color: var(--prusse);
+    }
+    .sim-segments button:hover {
+        color: var(--prusse);
+    }
+}
+@media (forced-colors: active) { .sim button[aria-pressed="true"] { forced-color-adjust: none; background: Highlight; border-color: Highlight; color: HighlightText; } .sim button[aria-pressed="true"] .sim-precision { color: HighlightText; } }

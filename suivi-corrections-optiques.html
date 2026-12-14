@@ -2,17 +2,17 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-    <script>document.documentElement.classList.add('js');document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
+    <script>document.documentElement.classList.add('js');try{(localStorage.getItem('confort')||'').split(' ').forEach(function(c){if(/^(texte-2|texte-3|contraste)$/.test(c)){document.documentElement.classList.add(c);}});}catch(x){}document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261212a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
 
     <!-- Preconnect Doctolib : anticipe TCP+TLS pour CTA prise de RDV -->
     <link rel="dns-prefetch" href="https://www.doctolib.fr">
-<title>Suivi &amp; corrections optiques | Dr Majoulet, Boulogne</title>
+<title>Suivi & corrections optiques | Dr Alexandre Majoulet, Boulogne</title>
 <meta name="description" content="Suivi ophtalmologique et corrections optiques : lunettes, lentilles, dépistage des pathologies. Dr Majoulet, ophtalmologue à Boulogne. Prenez RDV en ligne.">
 <meta name="author" content="Dr Alexandre Majoulet">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -27,20 +27,20 @@
     <meta name="theme-color" content="#283339">
     <meta name="format-detection" content="telephone=no">
     <meta name="color-scheme" content="only light">
-<meta property="og:title" content="Suivi &amp; corrections optiques | Dr Majoulet, Boulogne">
+<meta property="og:title" content="Suivi & corrections optiques | Dr Alexandre Majoulet, Boulogne">
 <meta property="og:description" content="Suivi ophtalmologique et corrections optiques : lunettes, lentilles, dépistage des pathologies. Dr Majoulet, ophtalmologue à Boulogne. Prenez RDV en ligne.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://docteurmajoulet.com/suivi-corrections-optiques">
-<meta property="og:image" content="https://docteurmajoulet.com/og-image.jpg">
+<meta property="og:image" content="https://docteurmajoulet.com/img/partage/suivi-corrections-optiques-63ad3f09.jpg">
 <meta property="og:site_name" content="Dr Alexandre Majoulet — Rétinologue">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Dr Alexandre Majoulet — Chirurgien Ophtalmologue, Rétinologue, Boulogne-Billancourt">
+<meta property="og:image:alt" content="Suivi et corrections optiques. Bilan, lunettes et lentilles.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Suivi &amp; corrections optiques | Dr Majoulet, Boulogne">
+    <meta name="twitter:title" content="Suivi & corrections optiques | Dr Alexandre Majoulet, Boulogne">
     <meta name="twitter:description" content="Suivi ophtalmologique régulier, correction des troubles visuels (myopie, hypermétropie, astigmatisme, presbytie), prescription de lunettes et de lentilles, dépistage des pathologies chroniques.">
-    <meta name="twitter:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta name="twitter:image" content="https://docteurmajoulet.com/img/partage/suivi-corrections-optiques-63ad3f09.jpg">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
@@ -203,7 +203,7 @@
 <div class="menu-overlay" aria-hidden="true"></div>
 
 <!-- Topbar urgence -->
-<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
+<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme data-nosnippet data-mention-ferme="bandeau" hidden></span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
 <header class="site-header">
     <div class="header-inner">
         <a href="/" class="site-logo" aria-label="Dr Majoulet — Rétinologue Boulogne-Billancourt — Accueil">
@@ -213,9 +213,29 @@
             <div class="drawer-actions">
                 <a class="drawer-tel" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a>
                 <a class="drawer-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
-                <p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
+                <p class="drawer-horaires"><span data-si-ferme data-nosnippet data-mention-ferme="menu" hidden></span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
             </div>
             <ul class="nav-list" role="list">
+                <li class="nav-item nav-item--compact" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-controls="mega-symptomes">
+                        Symptômes
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel mega-panel--compact" id="mega-symptomes">
+                        <div class="mega-grid-dmla">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/pathologies#hub-sym-title">Commencer par vos symptômes</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/urgences-ophtalmologiques"><span>Voile noir, rideau, baisse brutale de la vision&nbsp;: <span class="sans-coupure">le jour même</span></span></a></li>
+                                    <li><a href="/flashs-phosphenes-myodesopsies"><span>Éclairs, corps flottants récents&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/dmla#symptomes-et-signes-d-alerte"><span>Lignes déformées, tache centrale récentes&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe">Œil rouge ou douloureux</a></li>
+                                    <li><a href="/cataracte#les-symptomes-de-la-cataracte">Baisse progressive de la vision</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
                 <li class="nav-item nav-item--compact" data-megamenu>
                     <button class="nav-link" aria-expanded="false" aria-controls="mega-dmla">
                         DMLA
@@ -355,6 +375,13 @@
                 <li class="nav-item"><a href="/le-dr-majoulet" class="nav-link">À propos</a></li>
                 <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
             </ul>
+            <div class="confort confort--clair confort--menu" role="group" aria-label="Confort de lecture">
+                <span class="confort-nom" aria-hidden="true">Texte</span>
+                <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+                <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+                <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+                <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+            </div>
         </nav>
                 <a href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener" class="nav-cta desktop">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
         <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
@@ -372,6 +399,13 @@
         <nav class="breadcrumb-mini" aria-label="Fil d’Ariane"><a href="/">Accueil</a> &nbsp;›&nbsp; <a href="/pathologies">Pathologies</a> &nbsp;›&nbsp; Suivi & corrections optiques</nav>
         <h1>Suivi & corrections optiques</h1>
         <p class="tagline">Bilan annuel, amétropies, lunettes, lentilles, suivi des pathologies chroniques</p>
+        <div class="confort" role="group" aria-label="Confort de lecture">
+            <span class="confort-nom" aria-hidden="true">Texte</span>
+            <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+            <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+            <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+            <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+        </div>
     </div>
 </header>
     <div class="container">
@@ -407,9 +441,16 @@
 </section>
 
             <div class="eeat-block">
-                <h3>À propos de cette page</h3>
-                <p>Rédigée et relue par le Dr&nbsp;Alexandre Majoulet, ophtalmologue exerçant à Boulogne-Billancourt. Sources&nbsp;: recommandations HAS, SFO, ANSM, littérature indexée sur PubMed.</p>
-                <p class="meta">Dernière revue&nbsp;: 6 juillet 2026.</p>
+                <h3>Auteur et révision médicale</h3>
+                <p>
+        <strong>Dr&nbsp;Alexandre Majoulet</strong>, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt).<br>
+        Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris.<br>
+        Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). <strong>FEBO</strong> (<span lang="en">Fellow of the European Board of Ophthalmology</span>) depuis 2022.
+    </p>
+                <p class="meta">
+                    Sources&nbsp;: recommandations HAS, SFO, ANSM, littérature indexée sur PubMed.<br>
+                    Dernière révision&nbsp;: <time datetime="2026-07-06">6 juillet 2026</time>.
+                </p>
             </div>
 
             <div class="cta-block">
@@ -421,7 +462,7 @@
                 <p class="cta-alt" data-tel-cabinet>Ou par téléphone, aux horaires du cabinet&nbsp;: <a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a></p>
             </div>
 
-            <section class="related-pathologies"><h3>Pages associées</h3><div class="related-grid"><a href="/suivi-corrections-optiques#bilan" class="related-link">Bilan ophtalmologique</a><a href="/myopie" class="related-link">Myopie</a><a href="/hypermetropie" class="related-link">Hypermétropie</a><a href="/suivi-corrections-optiques#astigmatisme" class="related-link">Astigmatisme</a><a href="/suivi-corrections-optiques#presbytie" class="related-link">Presbytie</a><a href="/suivi-corrections-optiques#lunettes" class="related-link">Lunettes & prescription</a></div></section>
+            <section class="related-pathologies"><h3>Pour aller plus loin</h3><div class="related-grid"><a href="/suivi-corrections-optiques#bilan" class="related-link">Bilan ophtalmologique</a><a href="/myopie" class="related-link">Myopie</a><a href="/hypermetropie" class="related-link">Hypermétropie</a><a href="/suivi-corrections-optiques#astigmatisme" class="related-link">Astigmatisme</a><a href="/suivi-corrections-optiques#presbytie" class="related-link">Presbytie</a><a href="/suivi-corrections-optiques#lunettes" class="related-link">Lunettes & prescription</a></div></section>
         </article>
     </div>
 </main>
@@ -434,7 +475,7 @@
 </footer>
 
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261212a" defer></script>
 
 
 </body>

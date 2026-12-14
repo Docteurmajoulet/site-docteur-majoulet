@@ -2,14 +2,14 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <script>document.documentElement.classList.add('js');document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
+    <script>document.documentElement.classList.add('js');try{(localStorage.getItem('confort')||'').split(' ').forEach(function(c){if(/^(texte-2|texte-3|contraste)$/.test(c)){document.documentElement.classList.add(c);}});}catch(x){}document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261212a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
-    <title>Rétinite pigmentaire | Dr Majoulet, rétinologue Boulogne</title>
+    <title>Rétinite pigmentaire | Dr Alexandre Majoulet, rétinologue</title>
     <meta name="description" content="Rétinite pigmentaire : diagnostic (ERG, génétique), suivi, thérapie génique Luxturna. Dr Majoulet, rétinologue à Boulogne-Billancourt. Prenez RDV en ligne.">
     <meta name="author" content="Dr Alexandre Majoulet">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -22,21 +22,21 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-portrait.png">
     <link rel="manifest" href="/site.webmanifest">
 
-    <meta property="og:title" content="Rétinite pigmentaire | Dr Majoulet, rétinologue Boulogne">
+    <meta property="og:title" content="Rétinite pigmentaire | Dr Alexandre Majoulet, rétinologue">
     <meta property="og:description" content="Tout comprendre sur la rétinite pigmentaire et les dystrophies rétiniennes héréditaires : ERG, OCT, génétique, thérapie génique. Rédigé par le Dr Majoulet, rétinologue.">
     <meta property="og:type" content="article">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:url" content="https://docteurmajoulet.com/retinite-pigmentaire">
-    <meta property="og:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta property="og:image" content="https://docteurmajoulet.com/img/partage/retinite-pigmentaire-ae253240.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Dr Alexandre Majoulet — Chirurgien Ophtalmologue, Rétinologue, Boulogne-Billancourt">
+    <meta property="og:image:alt" content="Rétinite pigmentaire. Diagnostic et suivi.">
     <meta property="og:site_name" content="Dr Alexandre Majoulet — Rétinologue">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Rétinite pigmentaire | Dr Majoulet, rétinologue Boulogne">
+    <meta name="twitter:title" content="Rétinite pigmentaire | Dr Alexandre Majoulet, rétinologue">
     <meta name="twitter:description" content="Tout comprendre sur la rétinite pigmentaire et les dystrophies rétiniennes héréditaires : ERG, OCT, génétique, thérapie génique. Rédigé par le Dr Majoulet, rétinologue.">
-    <meta name="twitter:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta name="twitter:image" content="https://docteurmajoulet.com/img/partage/retinite-pigmentaire-ae253240.jpg">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -206,7 +206,7 @@
 <div class="menu-overlay" aria-hidden="true"></div>
 
 <!-- Topbar urgence -->
-<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
+<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme data-nosnippet data-mention-ferme="bandeau" hidden></span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
 <header class="site-header">
     <div class="header-inner">
         <a href="/" class="site-logo" aria-label="Dr Majoulet — Rétinologue Boulogne-Billancourt — Accueil">
@@ -216,9 +216,29 @@
             <div class="drawer-actions">
                 <a class="drawer-tel" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a>
                 <a class="drawer-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
-                <p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
+                <p class="drawer-horaires"><span data-si-ferme data-nosnippet data-mention-ferme="menu" hidden></span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
             </div>
             <ul class="nav-list" role="list">
+                <li class="nav-item nav-item--compact" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-controls="mega-symptomes">
+                        Symptômes
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel mega-panel--compact" id="mega-symptomes">
+                        <div class="mega-grid-dmla">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/pathologies#hub-sym-title">Commencer par vos symptômes</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/urgences-ophtalmologiques"><span>Voile noir, rideau, baisse brutale de la vision&nbsp;: <span class="sans-coupure">le jour même</span></span></a></li>
+                                    <li><a href="/flashs-phosphenes-myodesopsies"><span>Éclairs, corps flottants récents&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/dmla#symptomes-et-signes-d-alerte"><span>Lignes déformées, tache centrale récentes&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe">Œil rouge ou douloureux</a></li>
+                                    <li><a href="/cataracte#les-symptomes-de-la-cataracte">Baisse progressive de la vision</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
                 <li class="nav-item nav-item--compact" data-megamenu>
                     <button class="nav-link" aria-expanded="false" aria-controls="mega-dmla">
                         DMLA
@@ -358,6 +378,13 @@
                 <li class="nav-item"><a href="/le-dr-majoulet" class="nav-link">À propos</a></li>
                 <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
             </ul>
+            <div class="confort confort--clair confort--menu" role="group" aria-label="Confort de lecture">
+                <span class="confort-nom" aria-hidden="true">Texte</span>
+                <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+                <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+                <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+                <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+            </div>
         </nav>
                 <a href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener" class="nav-cta desktop">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
         <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
@@ -379,6 +406,13 @@
         </nav>
         <h1>Rétinite pigmentaire</h1>
         <p class="tagline">Dystrophies rétiniennes héréditaires — diagnostic, suivi et thérapie génique</p>
+        <div class="confort" role="group" aria-label="Confort de lecture">
+            <span class="confort-nom" aria-hidden="true">Texte</span>
+            <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+            <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+            <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+            <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+        </div>
     </div>
 </header>
 
@@ -440,7 +474,7 @@
 
             <div class="schema-grille">
                 <figure class="schema schema-vignette">
-                    <svg class="schema-svg" viewBox="0 0 320 214" role="img" aria-labelledby="sch-vis-tunnel-t sch-vis-tunnel-d" xmlns="http://www.w3.org/2000/svg"><title id="sch-vis-tunnel-t">Vision en tunnel</title><desc id="sch-vis-tunnel-d">Le champ de vision se rétrécit depuis la périphérie ; seul le centre reste visible.</desc><ellipse cx="100" cy="107" rx="90" ry="84" fill="#ffffff" stroke="none"/><path d="M60.3 41 L139.7 41" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M44.5 56 L155.5 56" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M34.7 71 L165.3 71" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M28.9 86 L124.9 86" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M26.2 101 L173.8 101" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M26.5 116 L173.5 116" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M29.8 131 L170.2 131" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M36.3 146 L122.3 146" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M47.1 161 L152.9 161" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M64.7 176 L135.3 176" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M190.0 107.0 L189.7 99.7 L188.6 92.4 L186.9 85.3 L184.6 78.3 L181.6 71.5 L177.9 65.0 L173.7 58.8 L168.9 53.0 L163.6 47.6 L157.9 42.7 L151.6 38.2 L145.0 34.3 L138.0 30.9 L130.8 28.1 L123.3 25.9 L115.6 24.3 L107.8 23.3 L100.0 23.0 L92.2 23.3 L84.4 24.3 L76.7 25.9 L69.2 28.1 L62.0 30.9 L55.0 34.3 L48.4 38.2 L42.1 42.7 L36.4 47.6 L31.1 53.0 L26.3 58.8 L22.1 65.0 L18.4 71.5 L15.4 78.3 L13.1 85.3 L11.4 92.4 L10.3 99.7 L10.0 107.0 L10.3 114.3 L11.4 121.6 L13.1 128.7 L15.4 135.7 L18.4 142.5 L22.1 149.0 L26.3 155.2 L31.1 161.0 L36.4 166.4 L42.1 171.3 L48.4 175.8 L55.0 179.7 L62.0 183.1 L69.2 185.9 L76.7 188.1 L84.4 189.7 L92.2 190.7 L100.0 191.0 L107.8 190.7 L115.6 189.7 L123.3 188.1 L130.8 185.9 L138.0 183.1 L145.0 179.7 L151.6 175.8 L157.9 171.3 L163.6 166.4 L168.9 161.0 L173.7 155.2 L177.9 149.0 L181.6 142.5 L184.6 135.7 L186.9 128.7 L188.6 121.6 L189.7 114.3 L190.0 107.0 Z M134.0 107.0 L133.9 110.0 L133.5 112.9 L132.8 115.8 L131.9 118.6 L130.8 121.4 L129.4 124.0 L127.9 126.5 L126.0 128.9 L124.0 131.0 L121.9 133.0 L119.5 134.9 L117.0 136.4 L114.4 137.8 L111.6 138.9 L108.8 139.8 L105.9 140.5 L103.0 140.9 L100.0 141.0 L97.0 140.9 L94.1 140.5 L91.2 139.8 L88.4 138.9 L85.6 137.8 L83.0 136.4 L80.5 134.9 L78.1 133.0 L76.0 131.0 L74.0 128.9 L72.1 126.5 L70.6 124.0 L69.2 121.4 L68.1 118.6 L67.2 115.8 L66.5 112.9 L66.1 110.0 L66.0 107.0 L66.1 104.0 L66.5 101.1 L67.2 98.2 L68.1 95.4 L69.2 92.6 L70.6 90.0 L72.1 87.5 L74.0 85.1 L76.0 83.0 L78.1 81.0 L80.5 79.1 L83.0 77.6 L85.6 76.2 L88.4 75.1 L91.2 74.2 L94.1 73.5 L97.0 73.1 L100.0 73.0 L103.0 73.1 L105.9 73.5 L108.8 74.2 L111.6 75.1 L114.4 76.2 L117.0 77.6 L119.5 79.1 L121.9 81.0 L124.0 83.0 L126.0 85.1 L127.9 87.5 L129.4 90.0 L130.8 92.6 L131.9 95.4 L132.8 98.2 L133.5 101.1 L133.9 104.0 L134.0 107.0 Z" fill="#283339" fill-opacity="0.85" fill-rule="evenodd" stroke="none"/><ellipse cx="100" cy="107" rx="90" ry="84" fill="none" stroke="#283339" stroke-width="2"/><path d="M94 107 L106 107 M100 101 L100 113" stroke="#283339" stroke-width="2"/><path d="M198.0 59.7 L120.0 85.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="120.0" cy="85.0" r="3.2" fill="#283339"/><text x="204.0" y="54.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Vision</text><text x="204.0" y="76.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">centrale</text><path d="M194.0 155.7 L162.0 149.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="162.0" cy="149.0" r="3.2" fill="#283339"/><text x="200.0" y="150.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Périphérie</text><text x="200.0" y="172.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">perdue</text></svg>
+                    <svg class="schema-svg" viewBox="0 0 320 214" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="100" cy="107" rx="90" ry="84" fill="#ffffff" stroke="none"/><path d="M60.3 41 L139.7 41" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M44.5 56 L155.5 56" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M34.7 71 L165.3 71" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M28.9 86 L124.9 86" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M26.2 101 L173.8 101" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M26.5 116 L173.5 116" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M29.8 131 L170.2 131" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M36.3 146 L122.3 146" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M47.1 161 L152.9 161" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M64.7 176 L135.3 176" stroke="#BFB297" stroke-width="6" stroke-linecap="round"/><path d="M190.0 107.0 L189.7 99.7 L188.6 92.4 L186.9 85.3 L184.6 78.3 L181.6 71.5 L177.9 65.0 L173.7 58.8 L168.9 53.0 L163.6 47.6 L157.9 42.7 L151.6 38.2 L145.0 34.3 L138.0 30.9 L130.8 28.1 L123.3 25.9 L115.6 24.3 L107.8 23.3 L100.0 23.0 L92.2 23.3 L84.4 24.3 L76.7 25.9 L69.2 28.1 L62.0 30.9 L55.0 34.3 L48.4 38.2 L42.1 42.7 L36.4 47.6 L31.1 53.0 L26.3 58.8 L22.1 65.0 L18.4 71.5 L15.4 78.3 L13.1 85.3 L11.4 92.4 L10.3 99.7 L10.0 107.0 L10.3 114.3 L11.4 121.6 L13.1 128.7 L15.4 135.7 L18.4 142.5 L22.1 149.0 L26.3 155.2 L31.1 161.0 L36.4 166.4 L42.1 171.3 L48.4 175.8 L55.0 179.7 L62.0 183.1 L69.2 185.9 L76.7 188.1 L84.4 189.7 L92.2 190.7 L100.0 191.0 L107.8 190.7 L115.6 189.7 L123.3 188.1 L130.8 185.9 L138.0 183.1 L145.0 179.7 L151.6 175.8 L157.9 171.3 L163.6 166.4 L168.9 161.0 L173.7 155.2 L177.9 149.0 L181.6 142.5 L184.6 135.7 L186.9 128.7 L188.6 121.6 L189.7 114.3 L190.0 107.0 Z M134.0 107.0 L133.9 110.0 L133.5 112.9 L132.8 115.8 L131.9 118.6 L130.8 121.4 L129.4 124.0 L127.9 126.5 L126.0 128.9 L124.0 131.0 L121.9 133.0 L119.5 134.9 L117.0 136.4 L114.4 137.8 L111.6 138.9 L108.8 139.8 L105.9 140.5 L103.0 140.9 L100.0 141.0 L97.0 140.9 L94.1 140.5 L91.2 139.8 L88.4 138.9 L85.6 137.8 L83.0 136.4 L80.5 134.9 L78.1 133.0 L76.0 131.0 L74.0 128.9 L72.1 126.5 L70.6 124.0 L69.2 121.4 L68.1 118.6 L67.2 115.8 L66.5 112.9 L66.1 110.0 L66.0 107.0 L66.1 104.0 L66.5 101.1 L67.2 98.2 L68.1 95.4 L69.2 92.6 L70.6 90.0 L72.1 87.5 L74.0 85.1 L76.0 83.0 L78.1 81.0 L80.5 79.1 L83.0 77.6 L85.6 76.2 L88.4 75.1 L91.2 74.2 L94.1 73.5 L97.0 73.1 L100.0 73.0 L103.0 73.1 L105.9 73.5 L108.8 74.2 L111.6 75.1 L114.4 76.2 L117.0 77.6 L119.5 79.1 L121.9 81.0 L124.0 83.0 L126.0 85.1 L127.9 87.5 L129.4 90.0 L130.8 92.6 L131.9 95.4 L132.8 98.2 L133.5 101.1 L133.9 104.0 L134.0 107.0 Z" fill="#283339" fill-opacity="0.85" fill-rule="evenodd" stroke="none"/><ellipse cx="100" cy="107" rx="90" ry="84" fill="none" stroke="#283339" stroke-width="2"/><path d="M94 107 L106 107 M100 101 L100 113" stroke="#283339" stroke-width="2"/><path d="M198.0 59.7 L120.0 85.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="120.0" cy="85.0" r="3.2" fill="#283339"/><text x="204.0" y="54.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Vision</text><text x="204.0" y="76.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">centrale</text><path d="M194.0 155.7 L162.0 149.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="162.0" cy="149.0" r="3.2" fill="#283339"/><text x="200.0" y="150.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Périphérie</text><text x="200.0" y="172.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">perdue</text></svg>
                     <figcaption><strong>Vision en tunnel.</strong> Le champ visuel se rétrécit de façon concentrique, avec une aggravation progressive.</figcaption>
                 </figure>
             </div>
@@ -735,7 +769,7 @@
     </div>
 </footer>
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261212a" defer></script>
 
 </body>
 </html>

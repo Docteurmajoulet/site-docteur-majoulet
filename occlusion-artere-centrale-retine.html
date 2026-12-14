@@ -2,14 +2,14 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <script>document.documentElement.classList.add('js');document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
+    <script>document.documentElement.classList.add('js');try{(localStorage.getItem('confort')||'').split(' ').forEach(function(c){if(/^(texte-2|texte-3|contraste)$/.test(c)){document.documentElement.classList.add(c);}});}catch(x){}document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261212a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
-    <title>OACR : occlusion de l’artère centrale de la rétine | Dr Majoulet</title>
+    <title>OACR : occlusion de l’artère centrale de la rétine | Dr Alexandre Majoulet</title>
     <meta name="description" content="Occlusion de l’artère centrale de la rétine : un AVC de l’œil, urgence absolue. Signes, bilan, prise en charge. Dr Majoulet, rétinologue à Boulogne.">
     <meta name="author" content="Dr Alexandre Majoulet">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -22,21 +22,21 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-portrait.png">
     <link rel="manifest" href="/site.webmanifest">
 
-    <meta property="og:title" content="OACR : occlusion de l’artère centrale de la rétine | Dr Majoulet">
+    <meta property="og:title" content="OACR : occlusion de l’artère centrale de la rétine | Dr Alexandre Majoulet">
     <meta property="og:description" content="Occlusion de l’artère centrale de la rétine : un AVC de l’œil, urgence absolue. Signes, bilan, prise en charge. Dr Majoulet, rétinologue à Boulogne.">
     <meta property="og:type" content="article">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:url" content="https://docteurmajoulet.com/occlusion-artere-centrale-retine">
-    <meta property="og:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta property="og:image" content="https://docteurmajoulet.com/img/partage/occlusion-artere-centrale-retine-21eee892.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Dr Alexandre Majoulet — Chirurgien Ophtalmologue, Rétinologue, Boulogne-Billancourt">
+    <meta property="og:image:alt" content="Occlusion de l’artère centrale de la rétine. Une urgence vasculaire.">
     <meta property="og:site_name" content="Dr Alexandre Majoulet — Rétinologue">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="OACR : occlusion de l’artère centrale de la rétine | Dr Majoulet">
+    <meta name="twitter:title" content="OACR : occlusion de l’artère centrale de la rétine | Dr Alexandre Majoulet">
     <meta name="twitter:description" content="L’occlusion de l’artère centrale de la rétine (OACR) est un AVC rétinien : baisse brutale de la vision indolore, fenêtre thérapeutique courte. Bilan étiologique (Doppler, cœur, Horton), prise en charge UNV. Dr Alexandre Majoulet, rétinologue Boulogne.">
-    <meta name="twitter:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta name="twitter:image" content="https://docteurmajoulet.com/img/partage/occlusion-artere-centrale-retine-21eee892.jpg">
     <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -208,7 +208,7 @@
 <div class="menu-overlay" aria-hidden="true"></div>
 
 <!-- Topbar urgence -->
-<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
+<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme data-nosnippet data-mention-ferme="bandeau" hidden></span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
 <header class="site-header">
     <div class="header-inner">
         <a href="/" class="site-logo" aria-label="Dr Majoulet — Rétinologue Boulogne-Billancourt — Accueil">
@@ -218,9 +218,29 @@
             <div class="drawer-actions">
                 <a class="drawer-tel" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a>
                 <a class="drawer-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
-                <p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
+                <p class="drawer-horaires"><span data-si-ferme data-nosnippet data-mention-ferme="menu" hidden></span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
             </div>
             <ul class="nav-list" role="list">
+                <li class="nav-item nav-item--compact" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-controls="mega-symptomes">
+                        Symptômes
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel mega-panel--compact" id="mega-symptomes">
+                        <div class="mega-grid-dmla">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/pathologies#hub-sym-title">Commencer par vos symptômes</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/urgences-ophtalmologiques"><span>Voile noir, rideau, baisse brutale de la vision&nbsp;: <span class="sans-coupure">le jour même</span></span></a></li>
+                                    <li><a href="/flashs-phosphenes-myodesopsies"><span>Éclairs, corps flottants récents&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/dmla#symptomes-et-signes-d-alerte"><span>Lignes déformées, tache centrale récentes&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe">Œil rouge ou douloureux</a></li>
+                                    <li><a href="/cataracte#les-symptomes-de-la-cataracte">Baisse progressive de la vision</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
                 <li class="nav-item nav-item--compact" data-megamenu>
                     <button class="nav-link" aria-expanded="false" aria-controls="mega-dmla">
                         DMLA
@@ -360,6 +380,13 @@
                 <li class="nav-item"><a href="/le-dr-majoulet" class="nav-link">À propos</a></li>
                 <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
             </ul>
+            <div class="confort confort--clair confort--menu" role="group" aria-label="Confort de lecture">
+                <span class="confort-nom" aria-hidden="true">Texte</span>
+                <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+                <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+                <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+                <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+            </div>
         </nav>
                 <a href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener" class="nav-cta desktop">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
         <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
@@ -378,6 +405,13 @@
         <nav class="breadcrumb-mini" aria-label="Fil d’Ariane"><a href="/">Accueil</a> &nbsp;›&nbsp; <a href="/pathologies">Pathologies</a> &nbsp;›&nbsp; Occlusion de l’artère centrale de la rétine (OACR)</nav>
         <h1>Occlusion de l’artère centrale de la rétine (OACR)</h1>
         <p class="tagline">Urgence vasculaire&nbsp;: AVC rétinien, fenêtre thérapeutique &lt; 4-6&nbsp;h</p>
+        <div class="confort" role="group" aria-label="Confort de lecture">
+            <span class="confort-nom" aria-hidden="true">Texte</span>
+            <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+            <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+            <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+            <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+        </div>
     </div>
 </header>
 
@@ -449,11 +483,11 @@
 
             <div class="schema-grille">
                 <figure class="schema schema-vignette">
-                    <svg class="schema-svg" viewBox="0 0 320 276" role="img" aria-labelledby="sch-cpl-fo-normal-t sch-cpl-fo-normal-d" xmlns="http://www.w3.org/2000/svg"><title id="sch-cpl-fo-normal-t">Fond d’œil normal</title><desc id="sch-cpl-fo-normal-d">La papille, d’où partent les artères (fines) et les veines (plus larges) ; au centre, la macula.</desc><defs><clipPath id="sch-cpl-fo-normal-c"><circle cx="160" cy="138" r="100"/></clipPath></defs><circle cx="160" cy="138" r="100" fill="#dbd3bf"/><g clip-path="url(#sch-cpl-fo-normal-c)"><circle cx="136" cy="140" r="19" fill="#BFB297"/><circle cx="136" cy="140" r="3" fill="#5c5039"/><circle cx="212" cy="132" r="13" fill="#F9F7F2" stroke="#283339" stroke-width="1.5"/><ellipse cx="213" cy="132" rx="5" ry="6.5" fill="#ffffff"/><g fill="none" stroke="#283339" stroke-linecap="round" stroke-linejoin="round"><path d="M208.0 126.0C204.0 100.0 190.0 84.0 166.0 82.0" stroke-width="3.0"/><path d="M166.0 82.0C140.0 80.0 100.0 86.0 64.0 106.0" stroke-width="3.0"/><path d="M150.0 80.0C148.0 64.0 140.0 50.0 126.0 38.0" stroke-width="3.0"/><path d="M104.0 85.0C94.0 72.0 84.0 62.0 70.0 54.0" stroke-width="3.0"/><path d="M132.0 81.0C130.0 94.0 126.0 102.0 118.0 108.0" stroke-width="3.0"/><path d="M208.0 138.0C204.0 166.0 188.0 184.0 162.0 186.0" stroke-width="3.0"/><path d="M162.0 186.0C134.0 188.0 98.0 182.0 64.0 164.0" stroke-width="3.0"/><path d="M152.0 187.0C150.0 204.0 142.0 218.0 128.0 230.0" stroke-width="3.0"/><path d="M104.0 183.0C94.0 196.0 84.0 206.0 70.0 214.0" stroke-width="3.0"/><path d="M132.0 187.0C130.0 176.0 126.0 170.0 118.0 166.0" stroke-width="3.0"/><path d="M214.0 125.0C222.0 104.0 232.0 84.0 246.0 60.0" stroke-width="3.0"/><path d="M226.0 96.0C238.0 92.0 250.0 86.0 258.0 80.0" stroke-width="3.0"/><path d="M214.0 139.0C222.0 162.0 232.0 184.0 244.0 210.0" stroke-width="3.0"/><path d="M219.0 133.0C234.0 134.0 248.0 136.0 262.0 140.0" stroke-width="3.0"/></g><g fill="none" stroke="#5c5039" stroke-width="1.9" stroke-linecap="round"><path d="M211.0 125.0C198.0 104.0 184.0 90.0 166.0 82.0"/><path d="M166.0 82.0C150.0 72.0 116.0 66.0 76.0 82.0"/><path d="M124.0 67.0C118.0 56.0 110.0 46.0 98.0 38.0"/><path d="M150.0 72.0C146.0 88.0 144.0 98.0 148.0 110.0"/><path d="M211.0 140.0C206.0 172.0 190.0 196.0 160.0 198.0"/><path d="M160.0 198.0C130.0 200.0 98.0 194.0 72.0 178.0"/><path d="M176.0 197.0C180.0 210.0 178.0 222.0 172.0 234.0"/><path d="M136.0 199.0C134.0 186.0 136.0 176.0 142.0 168.0"/><path d="M216.0 124.0C228.0 108.0 238.0 92.0 256.0 72.0"/><path d="M216.0 140.0C228.0 156.0 238.0 172.0 254.0 196.0"/><path d="M219.0 129.0C234.0 124.0 248.0 118.0 262.0 112.0"/></g></g><circle cx="160" cy="138" r="100" fill="none" stroke="#283339" stroke-width="2"/><path d="M224.2 21.4 L217.0 123.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="217.0" cy="123.0" r="3.2" fill="#283339"/><text x="310.0" y="28.0" text-anchor="end" font-size="19" font-weight="500" fill="#283339">Papille</text><path d="M84.4 21.4 L128.0 130.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="128.0" cy="130.0" r="3.2" fill="#283339"/><text x="10.0" y="28.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Macula</text><path d="M84.4 255.3 L92.5 188.2" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="92.5" cy="188.2" r="3.2" fill="#283339"/><text x="10.0" y="262.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Artère</text><path d="M247.0 255.3 L230.0 179.2" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="230.0" cy="179.2" r="3.2" fill="#283339"/><text x="310.0" y="262.0" text-anchor="end" font-size="19" font-weight="500" fill="#283339">Veine</text></svg>
+                    <svg class="schema-svg" viewBox="0 0 320 276" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="sch-cpl-fo-normal-c"><circle cx="160" cy="138" r="100"/></clipPath></defs><circle cx="160" cy="138" r="100" fill="#dbd3bf"/><g clip-path="url(#sch-cpl-fo-normal-c)"><circle cx="136" cy="140" r="19" fill="#BFB297"/><circle cx="136" cy="140" r="3" fill="#5c5039"/><circle cx="212" cy="132" r="13" fill="#F9F7F2" stroke="#283339" stroke-width="1.5"/><ellipse cx="213" cy="132" rx="5" ry="6.5" fill="#ffffff"/><g fill="none" stroke="#283339" stroke-linecap="round" stroke-linejoin="round"><path d="M208.0 126.0C204.0 100.0 190.0 84.0 166.0 82.0" stroke-width="3.0"/><path d="M166.0 82.0C140.0 80.0 100.0 86.0 64.0 106.0" stroke-width="3.0"/><path d="M150.0 80.0C148.0 64.0 140.0 50.0 126.0 38.0" stroke-width="3.0"/><path d="M104.0 85.0C94.0 72.0 84.0 62.0 70.0 54.0" stroke-width="3.0"/><path d="M132.0 81.0C130.0 94.0 126.0 102.0 118.0 108.0" stroke-width="3.0"/><path d="M208.0 138.0C204.0 166.0 188.0 184.0 162.0 186.0" stroke-width="3.0"/><path d="M162.0 186.0C134.0 188.0 98.0 182.0 64.0 164.0" stroke-width="3.0"/><path d="M152.0 187.0C150.0 204.0 142.0 218.0 128.0 230.0" stroke-width="3.0"/><path d="M104.0 183.0C94.0 196.0 84.0 206.0 70.0 214.0" stroke-width="3.0"/><path d="M132.0 187.0C130.0 176.0 126.0 170.0 118.0 166.0" stroke-width="3.0"/><path d="M214.0 125.0C222.0 104.0 232.0 84.0 246.0 60.0" stroke-width="3.0"/><path d="M226.0 96.0C238.0 92.0 250.0 86.0 258.0 80.0" stroke-width="3.0"/><path d="M214.0 139.0C222.0 162.0 232.0 184.0 244.0 210.0" stroke-width="3.0"/><path d="M219.0 133.0C234.0 134.0 248.0 136.0 262.0 140.0" stroke-width="3.0"/></g><g fill="none" stroke="#5c5039" stroke-width="1.9" stroke-linecap="round"><path d="M211.0 125.0C198.0 104.0 184.0 90.0 166.0 82.0"/><path d="M166.0 82.0C150.0 72.0 116.0 66.0 76.0 82.0"/><path d="M124.0 67.0C118.0 56.0 110.0 46.0 98.0 38.0"/><path d="M150.0 72.0C146.0 88.0 144.0 98.0 148.0 110.0"/><path d="M211.0 140.0C206.0 172.0 190.0 196.0 160.0 198.0"/><path d="M160.0 198.0C130.0 200.0 98.0 194.0 72.0 178.0"/><path d="M176.0 197.0C180.0 210.0 178.0 222.0 172.0 234.0"/><path d="M136.0 199.0C134.0 186.0 136.0 176.0 142.0 168.0"/><path d="M216.0 124.0C228.0 108.0 238.0 92.0 256.0 72.0"/><path d="M216.0 140.0C228.0 156.0 238.0 172.0 254.0 196.0"/><path d="M219.0 129.0C234.0 124.0 248.0 118.0 262.0 112.0"/></g></g><circle cx="160" cy="138" r="100" fill="none" stroke="#283339" stroke-width="2"/><path d="M224.2 21.4 L217.0 123.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="217.0" cy="123.0" r="3.2" fill="#283339"/><text x="310.0" y="28.0" text-anchor="end" font-size="19" font-weight="500" fill="#283339">Papille</text><path d="M84.4 21.4 L128.0 130.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="128.0" cy="130.0" r="3.2" fill="#283339"/><text x="10.0" y="28.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Macula</text><path d="M84.4 255.3 L92.5 188.2" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="92.5" cy="188.2" r="3.2" fill="#283339"/><text x="10.0" y="262.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Artère</text><path d="M247.0 255.3 L230.0 179.2" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="230.0" cy="179.2" r="3.2" fill="#283339"/><text x="310.0" y="262.0" text-anchor="end" font-size="19" font-weight="500" fill="#283339">Veine</text></svg>
                     <figcaption><strong>Fond d’œil normal.</strong> Pour comparaison : la papille, les artères (fines), les veines (plus larges) et la macula.</figcaption>
                 </figure>
                 <figure class="schema schema-vignette">
-                    <svg class="schema-svg" viewBox="0 0 320 276" role="img" aria-labelledby="sch-cpl-fo-oacr-t sch-cpl-fo-oacr-d" xmlns="http://www.w3.org/2000/svg"><title id="sch-cpl-fo-oacr-t">Occlusion de l’artère centrale</title><desc id="sch-cpl-fo-oacr-d">L’artère qui nourrit la rétine est bouchée : la rétine devient blanchâtre ; au centre, la tache rouge cerise. Les artères sont filiformes, parfois avec un embol visible.</desc><defs><clipPath id="sch-cpl-fo-oacr-c"><circle cx="160" cy="138" r="100"/></clipPath></defs><circle cx="160" cy="138" r="100" fill="#dbd3bf"/><g clip-path="url(#sch-cpl-fo-oacr-c)"><path d="M240.0 136.0 L242.1 149.0 L239.9 161.1 L232.7 171.8 L222.0 181.1 L210.1 189.7 L198.5 198.1 L187.2 206.2 L175.0 213.3 L161.2 218.2 L146.0 220.0 L130.8 218.2 L117.0 213.3 L104.8 206.2 L93.5 198.1 L81.9 189.7 L70.0 181.1 L59.3 171.8 L52.1 161.1 L49.9 149.0 L52.0 136.0 L56.4 123.0 L61.1 110.9 L65.2 100.2 L70.0 90.9 L77.2 82.3 L88.0 73.9 L101.8 65.8 L117.0 58.7 L131.8 53.8 L146.0 52.0 L160.2 53.8 L175.0 58.7 L190.2 65.8 L204.0 73.9 L214.8 82.3 L222.0 90.9 L226.8 100.2 L230.9 110.9 L235.6 123.0 Z" fill="#F9F7F2" stroke="#BFB297" stroke-width="1" stroke-dasharray="3 3"/><circle cx="136" cy="140" r="8" fill="#5c5039"/><circle cx="212" cy="132" r="13" fill="#F9F7F2" stroke="#283339" stroke-width="1.5"/><ellipse cx="213" cy="132" rx="5" ry="6.5" fill="#ffffff"/><g fill="none" stroke="#283339" stroke-linecap="round" stroke-linejoin="round"><path d="M208.0 126.0C204.0 100.0 190.0 84.0 166.0 82.0" stroke-width="3.0"/><path d="M166.0 82.0C140.0 80.0 100.0 86.0 64.0 106.0" stroke-width="3.0"/><path d="M150.0 80.0C148.0 64.0 140.0 50.0 126.0 38.0" stroke-width="3.0"/><path d="M104.0 85.0C94.0 72.0 84.0 62.0 70.0 54.0" stroke-width="3.0"/><path d="M132.0 81.0C130.0 94.0 126.0 102.0 118.0 108.0" stroke-width="3.0"/><path d="M208.0 138.0C204.0 166.0 188.0 184.0 162.0 186.0" stroke-width="3.0"/><path d="M162.0 186.0C134.0 188.0 98.0 182.0 64.0 164.0" stroke-width="3.0"/><path d="M152.0 187.0C150.0 204.0 142.0 218.0 128.0 230.0" stroke-width="3.0"/><path d="M104.0 183.0C94.0 196.0 84.0 206.0 70.0 214.0" stroke-width="3.0"/><path d="M132.0 187.0C130.0 176.0 126.0 170.0 118.0 166.0" stroke-width="3.0"/><path d="M214.0 125.0C222.0 104.0 232.0 84.0 246.0 60.0" stroke-width="3.0"/><path d="M226.0 96.0C238.0 92.0 250.0 86.0 258.0 80.0" stroke-width="3.0"/><path d="M214.0 139.0C222.0 162.0 232.0 184.0 244.0 210.0" stroke-width="3.0"/><path d="M219.0 133.0C234.0 134.0 248.0 136.0 262.0 140.0" stroke-width="3.0"/></g><g fill="none" stroke="#5c5039" stroke-width="1.0" stroke-linecap="round"><path d="M211.0 125.0C198.0 104.0 184.0 90.0 166.0 82.0"/><path d="M166.0 82.0C150.0 72.0 116.0 66.0 76.0 82.0"/><path d="M124.0 67.0C118.0 56.0 110.0 46.0 98.0 38.0"/><path d="M150.0 72.0C146.0 88.0 144.0 98.0 148.0 110.0"/><path d="M211.0 140.0C206.0 172.0 190.0 196.0 160.0 198.0"/><path d="M160.0 198.0C130.0 200.0 98.0 194.0 72.0 178.0"/><path d="M176.0 197.0C180.0 210.0 178.0 222.0 172.0 234.0"/><path d="M136.0 199.0C134.0 186.0 136.0 176.0 142.0 168.0"/><path d="M216.0 124.0C228.0 108.0 238.0 92.0 256.0 72.0"/><path d="M216.0 140.0C228.0 156.0 238.0 172.0 254.0 196.0"/><path d="M219.0 129.0C234.0 124.0 248.0 118.0 262.0 112.0"/></g><rect x="199.9" y="112.1" width="9" height="6" rx="1.5" fill="#ffffff" stroke="#283339" stroke-width="1.25"/></g><circle cx="160" cy="138" r="100" fill="none" stroke="#283339" stroke-width="2"/><path d="M247.0 21.4 L207.4 113.1" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="207.4" cy="113.1" r="3.2" fill="#283339"/><text x="310.0" y="28.0" text-anchor="end" font-size="19" font-weight="500" fill="#283339">Embol</text><path d="M96.0 56.2 L96.0 100.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="96.0" cy="100.0" r="3.2" fill="#283339"/><text x="10.0" y="26.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Rétine</text><text x="10.0" y="48.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">blanchâtre</text><path d="M130.0 221.2 L130.0 145.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="130.0" cy="145.0" r="3.2" fill="#283339"/><text x="10.0" y="240.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Tache</text><text x="10.0" y="262.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">rouge cerise</text><path d="M243.0 221.2 L243.0 179.4" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="243.0" cy="179.4" r="3.2" fill="#283339"/><text x="310.0" y="240.0" text-anchor="end" font-size="19" font-weight="500" fill="#283339">Artères</text><text x="310.0" y="262.4" text-anchor="end" font-size="19" font-weight="500" fill="#283339">filiformes</text></svg>
+                    <svg class="schema-svg" viewBox="0 0 320 276" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="sch-cpl-fo-oacr-c"><circle cx="160" cy="138" r="100"/></clipPath></defs><circle cx="160" cy="138" r="100" fill="#dbd3bf"/><g clip-path="url(#sch-cpl-fo-oacr-c)"><path d="M240.0 136.0 L242.1 149.0 L239.9 161.1 L232.7 171.8 L222.0 181.1 L210.1 189.7 L198.5 198.1 L187.2 206.2 L175.0 213.3 L161.2 218.2 L146.0 220.0 L130.8 218.2 L117.0 213.3 L104.8 206.2 L93.5 198.1 L81.9 189.7 L70.0 181.1 L59.3 171.8 L52.1 161.1 L49.9 149.0 L52.0 136.0 L56.4 123.0 L61.1 110.9 L65.2 100.2 L70.0 90.9 L77.2 82.3 L88.0 73.9 L101.8 65.8 L117.0 58.7 L131.8 53.8 L146.0 52.0 L160.2 53.8 L175.0 58.7 L190.2 65.8 L204.0 73.9 L214.8 82.3 L222.0 90.9 L226.8 100.2 L230.9 110.9 L235.6 123.0 Z" fill="#F9F7F2" stroke="#BFB297" stroke-width="1" stroke-dasharray="3 3"/><circle cx="136" cy="140" r="8" fill="#5c5039"/><circle cx="212" cy="132" r="13" fill="#F9F7F2" stroke="#283339" stroke-width="1.5"/><ellipse cx="213" cy="132" rx="5" ry="6.5" fill="#ffffff"/><g fill="none" stroke="#283339" stroke-linecap="round" stroke-linejoin="round"><path d="M208.0 126.0C204.0 100.0 190.0 84.0 166.0 82.0" stroke-width="3.0"/><path d="M166.0 82.0C140.0 80.0 100.0 86.0 64.0 106.0" stroke-width="3.0"/><path d="M150.0 80.0C148.0 64.0 140.0 50.0 126.0 38.0" stroke-width="3.0"/><path d="M104.0 85.0C94.0 72.0 84.0 62.0 70.0 54.0" stroke-width="3.0"/><path d="M132.0 81.0C130.0 94.0 126.0 102.0 118.0 108.0" stroke-width="3.0"/><path d="M208.0 138.0C204.0 166.0 188.0 184.0 162.0 186.0" stroke-width="3.0"/><path d="M162.0 186.0C134.0 188.0 98.0 182.0 64.0 164.0" stroke-width="3.0"/><path d="M152.0 187.0C150.0 204.0 142.0 218.0 128.0 230.0" stroke-width="3.0"/><path d="M104.0 183.0C94.0 196.0 84.0 206.0 70.0 214.0" stroke-width="3.0"/><path d="M132.0 187.0C130.0 176.0 126.0 170.0 118.0 166.0" stroke-width="3.0"/><path d="M214.0 125.0C222.0 104.0 232.0 84.0 246.0 60.0" stroke-width="3.0"/><path d="M226.0 96.0C238.0 92.0 250.0 86.0 258.0 80.0" stroke-width="3.0"/><path d="M214.0 139.0C222.0 162.0 232.0 184.0 244.0 210.0" stroke-width="3.0"/><path d="M219.0 133.0C234.0 134.0 248.0 136.0 262.0 140.0" stroke-width="3.0"/></g><g fill="none" stroke="#5c5039" stroke-width="1.0" stroke-linecap="round"><path d="M211.0 125.0C198.0 104.0 184.0 90.0 166.0 82.0"/><path d="M166.0 82.0C150.0 72.0 116.0 66.0 76.0 82.0"/><path d="M124.0 67.0C118.0 56.0 110.0 46.0 98.0 38.0"/><path d="M150.0 72.0C146.0 88.0 144.0 98.0 148.0 110.0"/><path d="M211.0 140.0C206.0 172.0 190.0 196.0 160.0 198.0"/><path d="M160.0 198.0C130.0 200.0 98.0 194.0 72.0 178.0"/><path d="M176.0 197.0C180.0 210.0 178.0 222.0 172.0 234.0"/><path d="M136.0 199.0C134.0 186.0 136.0 176.0 142.0 168.0"/><path d="M216.0 124.0C228.0 108.0 238.0 92.0 256.0 72.0"/><path d="M216.0 140.0C228.0 156.0 238.0 172.0 254.0 196.0"/><path d="M219.0 129.0C234.0 124.0 248.0 118.0 262.0 112.0"/></g><rect x="199.9" y="112.1" width="9" height="6" rx="1.5" fill="#ffffff" stroke="#283339" stroke-width="1.25"/></g><circle cx="160" cy="138" r="100" fill="none" stroke="#283339" stroke-width="2"/><path d="M247.0 21.4 L207.4 113.1" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="207.4" cy="113.1" r="3.2" fill="#283339"/><text x="310.0" y="28.0" text-anchor="end" font-size="19" font-weight="500" fill="#283339">Embol</text><path d="M96.0 56.2 L96.0 100.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="96.0" cy="100.0" r="3.2" fill="#283339"/><text x="10.0" y="26.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Rétine</text><text x="10.0" y="48.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">blanchâtre</text><path d="M130.0 221.2 L130.0 145.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="130.0" cy="145.0" r="3.2" fill="#283339"/><text x="10.0" y="240.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Tache</text><text x="10.0" y="262.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">rouge cerise</text><path d="M243.0 221.2 L243.0 179.4" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="243.0" cy="179.4" r="3.2" fill="#283339"/><text x="310.0" y="240.0" text-anchor="end" font-size="19" font-weight="500" fill="#283339">Artères</text><text x="310.0" y="262.4" text-anchor="end" font-size="19" font-weight="500" fill="#283339">filiformes</text></svg>
                     <figcaption><strong>Occlusion de l’artère centrale.</strong> Rétine blanchâtre et œdémateuse ; tache rouge cerise maculaire : la fovéola, dépourvue de couches internes, ne blanchit pas et garde sa couleur, qui tranche sur la rétine blanchie. Artères filiformes, avec parfois un embol visible.</figcaption>
                 </figure>
             </div>
@@ -545,7 +579,7 @@
             </ul>
     
 
-            <h2 id="questions-frequentes-des-patients">Questions fréquentes des patients</h2>
+            <h2 id="questions-frequentes-des-patients">Questions fréquentes</h2>
             <div class="qr-block">
                 <h3 class="q">Que veut dire « tache rouge cerise » ?</h3>
                 <p class="r">C’est l’aspect du fond d’œil dans l’occlusion de l’artère centrale de la rétine. Privée de sang, la rétine gonfle et blanchit. Au centre de la macula, elle est plus fine : elle ne blanchit pas et paraît rouge par contraste. Ce signe disparaît en un mois environ. Devant une perte brutale de la vision d’un œil, sans douleur : rendez-vous en urgence au cabinet aux heures d’ouverture, sinon directement à la Fondation Rothschild.</p>
@@ -553,28 +587,6 @@
             <div class="qr-block">
                 <h3 class="q">Qu’est-ce que l’artère cilio-rétinienne ?</h3>
                 <p class="r">C’est une petite artère qu’environ une personne sur trois possède. Elle irrigue une partie de la rétine, parfois le centre de la macula, et ne dépend pas de l’artère centrale. Si l’artère centrale se bouche, elle continue d’irriguer sa zone : une partie de la vision centrale peut être préservée. L’urgence reste la même.</p>
-            </div>
-
-            <div class="related-pathologies">
-                <h3>Pour aller plus loin</h3>
-                <div class="related-grid">
-                    <a href="/urgences-ophtalmologiques" class="related-link">Urgences ophtalmologiques</a>
-                    <a href="/baisse-brutale-vision" class="related-link">Baisse brutale de la vision</a>
-                    <a href="/occlusions-veineuses" class="related-link">Occlusions veineuses rétiniennes</a>
-                    <a href="/pathologies#retine-medicale" class="related-link">Pathologies de la rétine</a>
-                    <a href="/retinopathie-diabetique" class="related-link">Rétinopathie diabétique</a>
-                    <a href="/publications" class="related-link">Publications du Dr&nbsp;Majoulet</a>
-                </div>
-            </div>
-
-            <div class="cta-block">
-                <h3>Perte brutale de la vision d’un œil&nbsp;: urgence absolue</h3>
-                <p>N’attendez pas&nbsp;: <span data-si-ouvert>appelez le cabinet pour un rendez-vous en urgence, ou rendez-vous</span><span data-si-ferme hidden>rendez-vous</span> immédiatement aux urgences ophtalmologiques de la Fondation Rothschild. Le 15 est réservé aux signes neurologiques associés (faiblesse d’un membre, trouble de la parole). Le bilan et le suivi à distance de l’épisode se font au cabinet.</p>
-                <!-- CONTENU7-2026-09-07 -->
-                <div class="cta-actions">
-                    <a class="btn-ghost" href="/urgences-ophtalmologiques">Urgences ophtalmologiques</a>
-                    <a class="btn-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener"><span class="btn-label">Prendre rendez-vous<span class="btn-more"> sur Doctolib</span></span><span class="sr-only"> (nouvelle fenêtre)</span></a>
-                </div>
             </div>
 
             <div class="eeat-block">
@@ -590,6 +602,27 @@
     </p>
 </div>
 
+            <div class="cta-block">
+                <h3>Perte brutale de la vision d’un œil&nbsp;: urgence absolue</h3>
+                <p>N’attendez pas&nbsp;: <span data-si-ouvert>appelez le cabinet pour un rendez-vous en urgence, ou rendez-vous</span><span data-si-ferme hidden>rendez-vous</span> immédiatement aux urgences ophtalmologiques de la Fondation Rothschild. Le 15 est réservé aux signes neurologiques associés (faiblesse d’un membre, trouble de la parole). Le bilan et le suivi à distance de l’épisode se font au cabinet.</p>
+                <!-- CONTENU7-2026-09-07 -->
+                <div class="cta-actions">
+                    <a class="btn-ghost" href="/urgences-ophtalmologiques">Urgences ophtalmologiques</a>
+                    <a class="btn-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener"><span class="btn-label">Prendre rendez-vous<span class="btn-more"> sur Doctolib</span></span><span class="sr-only"> (nouvelle fenêtre)</span></a>
+                </div>
+            </div>
+
+            <div class="related-pathologies">
+                <h3>Pour aller plus loin</h3>
+                <div class="related-grid">
+                    <a href="/urgences-ophtalmologiques" class="related-link">Urgences ophtalmologiques</a>
+                    <a href="/baisse-brutale-vision" class="related-link">Baisse brutale de la vision</a>
+                    <a href="/occlusions-veineuses" class="related-link">Occlusions veineuses rétiniennes</a>
+                    <a href="/pathologies#retine-medicale" class="related-link">Pathologies de la rétine</a>
+                    <a href="/retinopathie-diabetique" class="related-link">Rétinopathie diabétique</a>
+                    <a href="/publications" class="related-link">Publications du Dr&nbsp;Majoulet</a>
+                </div>
+            </div>
         </article>
     </div>
 </main>
@@ -604,7 +637,7 @@
 
 
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261212a" defer></script>
 
 
 

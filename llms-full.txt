@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-12-07
+Dernière mise à jour : 2026-12-12
 
 ## Identité et coordonnées
 
@@ -51,6 +51,14 @@ Voile noir ou baisse brutale de la vision : appelez le jour même ([01 84 19 11 
 Voile noir, baisse brutale de la vision : le jour même — appelez le cabinet, hors horaires urgences hospitalières 24h/24. Éclairs, corps flottants récents : créneau sous 24-48 h.
 
 [Appeler le cabinet — 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
+
+#### Par symptômes
+
+- [Voile noir, rideau ou baisse brutale de la vision À examiner le jour même](https://docteurmajoulet.com/urgences-ophtalmologiques)
+- [Éclairs ou corps flottants récents Fond d’œil dilaté sous 24-48 h](https://docteurmajoulet.com/flashs-phosphenes-myodesopsies)
+- [Lignes déformées, tache centrale Si c’est récent, consultation sous 24-48 h](https://docteurmajoulet.com/dmla#symptomes-et-signes-d-alerte)
+- [Œil rouge ou douloureux Quel délai, selon les autres signes](https://docteurmajoulet.com/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe)
+- [Baisse progressive de la vision Cataracte, une cause fréquente](https://docteurmajoulet.com/cataracte#les-symptomes-de-la-cataracte)
 
 Consultation & chirurgie
 
@@ -728,7 +736,7 @@ L’apparition récente de flashs lumineux ou de nombreux corps flottants justif
 - [Glaucome (dont crise aiguë par fermeture d’angle)](https://docteurmajoulet.com/glaucome)
 - [Occlusions veineuses rétiniennes](https://docteurmajoulet.com/occlusions-veineuses)
 
-##### À propos de cette fiche
+##### Auteur et révision médicale
 
 Rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris.
 
@@ -1057,7 +1065,7 @@ Inflammations de la choroïde et de la rétine, infectieuses (toxoplasmose, herp
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 24 août 2026 · Dernière mise à jour : 5 décembre 2026.
+Dernière révision : 24 août 2026 · Dernière mise à jour : 12 décembre 2026.
 
 #### Une question sur votre vision ?
 
@@ -1244,7 +1252,7 @@ Lorsque la vision centrale est durablement altérée, une prise en charge **bass
 
 À lire aussi : [les conseils de l’Assurance Maladie pour vivre avec une DMLA](https://www.ameli.fr/assure/sante/themes/dmla/dmla-vivre-maladie).
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### À partir de quel âge faut-il dépister la DMLA ?
 
@@ -1278,7 +1286,7 @@ Oui. Une **déformation nouvelle des lignes droites** ou une tache centrale réc
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 4 décembre 2026.
+Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 12 décembre 2026.
 
 **Votre suivi rétinien à Boulogne-Billancourt**
 
@@ -2589,7 +2597,7 @@ La reprise de la conduite est rediscutée lors de la **consultation de contrôle
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Signes d’alerte et prévention des déchirures : [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 24 août 2026 · Dernière mise à jour : 3 décembre 2026.
+Signes d’alerte et prévention des déchirures : [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 24 août 2026 · Dernière mise à jour : 12 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -2773,7 +2781,7 @@ Un patient d’environ 70 ans voit les lignes se déformer et sa vision baisser 
 
 *Chaque œil est différent : la récupération dépend notamment de l’ancienneté de la membrane et de l’état de la rétine avant l’opération. Ce cas ne garantit pas le même résultat.*
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### Faut-il toujours opérer une membrane épirétinienne ?
 
@@ -2851,7 +2859,7 @@ Références indicatives pour le lecteur averti ; elles ne se substituent pas à
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne et la traction vitréomaculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 6 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne et la traction vitréomaculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 12 décembre 2026.
 
 **Un avis sur une intervention de la rétine**
 
@@ -3056,7 +3064,7 @@ Une patiente d’environ 65 ans voit baisser la vision de son œil droit, à 3/1
 
 *Chaque œil est différent : la récupération dépend notamment de la taille du trou et de son ancienneté. Ce cas ne garantit pas le même résultat.*
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### Combien de temps dure l’opération du trou maculaire, et comment se passe-t-elle ?
 
@@ -3137,7 +3145,7 @@ Références indicatives pour le lecteur averti ; elles ne se substituent pas à
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021). Trou lamellaire et pseudo-trou : [définition de consensus à l’OCT (2020)](https://doi.org/10.1136/bjophthalmol-2019-315432). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 3 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021). Trou lamellaire et pseudo-trou : [définition de consensus à l’OCT (2020)](https://doi.org/10.1136/bjophthalmol-2019-315432). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 12 décembre 2026.
 
 **Un avis sur une intervention de la rétine**
 
@@ -3244,7 +3252,7 @@ Voir les fiches dédiées [Vitrectomie 25G](https://docteurmajoulet.com/vitrecto
 
 En l’absence de complication, la résorption spontanée de l’hémorragie se fait progressivement sur **plusieurs semaines à plusieurs mois**. Elle est plus lente chez le patient âgé et en cas d’hémorragie dense ou organisée. Le pronostic visuel dépend essentiellement de la **cause sous-jacente** (rétine saine vs RD évoluée, présence ou non d’un décollement) et de la **rapidité du traitement étiologique**.
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### Une hémorragie du vitré se résorbe-t-elle spontanément ?
 
@@ -3342,7 +3350,7 @@ L’intervention se déroule le plus souvent en **ambulatoire**, sous anesthési
 
 La récupération visuelle est progressive sur quelques semaines, le temps que l’œil s’apaise et que la correction optique se stabilise. Le suivi comprend le contrôle de la pression intraoculaire, de la cornée et de la rétine. Une correction résiduelle par lunettes est fréquente ; l’astigmatisme induit reste limité avec les techniques modernes sans suture. Le pronostic dépend surtout de l’état de la rétine et de la cornée, et de l’ancienneté de la luxation — d’où l’intérêt d’une prise en charge sans délai excessif.
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### Un implant luxé peut-il se remettre en place tout seul ?
 
@@ -3470,7 +3478,7 @@ Lorsque les corps flottants sont anciens, non évolutifs et que l’examen du fo
 - La **vitrectomie pour corps flottants isolés** n’est réalisée que de manière exceptionnelle et au cas par cas, en cas de gêne fonctionnelle majeure, réfractaire, après bilan complet et information détaillée sur les risques (décollement de rétine post-opératoire, cataracte).
 - La **vitréolyse au laser YAG** n’est, elle aussi, réalisée que de manière exceptionnelle et au cas par cas ; ses preuves d’efficacité restent limitées.
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### Quand faut-il consulter en urgence pour des mouches volantes ?
 
@@ -3607,7 +3615,7 @@ Oui. La **migraine avec aura**, que l’on appelle aussi migraine ophtalmique, d
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023) ; aura migraineuse : [classification internationale des céphalées de l’International Headache Society (ICHD-3, 2018)](https://doi.org/10.1177/0333102417738202). / Dernière révision : 19 août 2026 · Dernière mise à jour : 4 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023) ; aura migraineuse : [classification internationale des céphalées de l’International Headache Society (ICHD-3, 2018)](https://doi.org/10.1177/0333102417738202). / Dernière révision : 19 août 2026 · Dernière mise à jour : 12 décembre 2026.
 
 ### Décollement postérieur du vitré
 
@@ -3745,7 +3753,7 @@ Oui, la myopie (surtout à partir de 6 dioptries) est un facteur de risque de d�
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 4 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 12 décembre 2026.
 
 ### Baisse brutale de la vision
 
@@ -3835,7 +3843,7 @@ La **baisse brutale de la vision** (BAV, pour baisse d’acuité visuelle) est u
 | BAV + douleur aux mouvements + sujet jeune | Névrite optique rétrobulbaire | < 24 h |
 | BAV transitoire (minutes) | Amaurose fugace, migraine | Bilan < 48 h |
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### Que veut dire BAV ?
 
@@ -4188,7 +4196,7 @@ Sur **178 752 chirurgies de la cataracte** réalisées entre 2000 et 2022, 49 en
 
 Hage A, Bastelica P, Majoulet A, et al. *Changes in rates of endophthalmitis after cataract surgery over the last 23 years.* J Fr Ophtalmol. 2025;48(2):104385 — [doi:10.1016/j.jfo.2024.104385](https://doi.org/10.1016/j.jfo.2024.104385) · [toutes nos publications](https://docteurmajoulet.com/publications)
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### Quand faut-il opérer une cataracte ?
 
@@ -4219,7 +4227,7 @@ C’est une **chirurgie très fréquente** : environ 640 000 opérations par an 
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 20 août 2026 · Dernière mise à jour : 1er décembre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 20 août 2026 · Dernière mise à jour : 12 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -4233,7 +4241,7 @@ Implants intraoculaires standards · Chirurgie de la cataracte
 
 Les **implants intraoculaires monofocaux** sont les lentilles artificielles placées dans l’œil lors de la [chirurgie de la cataracte](https://docteurmajoulet.com/chirurgie-cataracte), en remplacement du cristallin opacifié. Ils corrigent la vision nette à **une seule distance** — le plus souvent de loin — et constituent la **référence chirurgicale** depuis plus de trente ans. Ils sont intégralement pris en charge par l’Assurance Maladie (LPPR) et permettent, quand le reste de l’œil est sain, de retrouver le plus souvent une bonne vision de loin : dans le registre britannique, 8 yeux sur 10 voient au moins 5/10 sans lunettes, et 95 % avec lunettes.
 
-#### L’essentiel en 30 secondes
+#### En bref
 
 - **Principe** : un implant souple pliable (acrylique hydrophobe le plus souvent) remplace le cristallin, avec une puissance calculée sur mesure par biométrie optique.
 - **Vision** : nette à une seule distance (de loin le plus souvent) ; lunettes requises pour la lecture et l’ordinateur.
@@ -4322,13 +4330,13 @@ La chirurgie de la cataracte est une intervention courante et très encadrée ; 
 - American Academy of Ophthalmology. *Cataract in the Adult Eye — Preferred Practice Pattern*. 2021. [aaojournal.org](https://www.aaojournal.org/)
 - Pueringer SL, Hodge DO, Erie JC. *Risk of late intraocular lens dislocation after cataract surgery, 1980-2009: a population-based study*. Am J Ophthalmol. 2011;152(4):618-623. [doi:10.1016/j.ajo.2011.03.009](https://doi.org/10.1016/j.ajo.2011.03.009)
 
-#### Prendre rendez-vous
-
 ##### Auteur et révision médicale
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 21 novembre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 12 décembre 2026.
+
+#### Prendre rendez-vous
 
 ### Implants toriques
 
@@ -4340,7 +4348,7 @@ Correction de l’astigmatisme · Chirurgie de la cataracte
 
 Les **implants toriques** sont des lentilles intraoculaires pliables conçues pour corriger simultanément la [cataracte](https://docteurmajoulet.com/cataracte) et un **astigmatisme cornéen régulier**. Chez les patients astigmates opérés d’une cataracte, ils réduisent de façon marquée la dépendance aux lunettes pour la vision de loin. Leur efficacité repose sur deux conditions techniques impératives : un **calcul précis** (biométrie + topographie, formules Barrett Toric / Kane Toric / Abulafia-Koch) et un **alignement axial rigoureux** en peropératoire.
 
-#### L’essentiel en 30 secondes
+#### En bref
 
 - **Indication** : astigmatisme cornéen régulier ≥ 1,0 à 1,25 D lors d’une chirurgie de la cataracte.
 - **Objectif** : un astigmatisme résiduel inférieur à 0,50 D, obtenu chez environ 7 yeux sur 10 dans les essais randomisés.
@@ -4424,13 +4432,13 @@ Anesthésie locale avec sédation, hospitalisation ambulatoire, durée de l’in
 - Holland E, Lane S, Horn JD, et al. *The AcrySof Toric intraocular lens in subjects with cataracts and corneal astigmatism: a randomized, subject-masked, parallel-group, 1-year study*. Ophthalmology. 2010;117(11):2104-2111. [doi:10.1016/j.ophtha.2010.07.033](https://doi.org/10.1016/j.ophtha.2010.07.033)
 - American Academy of Ophthalmology. *Cataract in the Adult Eye — Preferred Practice Pattern*. 2021. [aao.org](https://www.aao.org/)
 
-#### Prendre rendez-vous
-
 ##### Auteur et révision médicale
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
 Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 28 octobre 2026.
+
+#### Prendre rendez-vous
 
 ### Implants multifocaux & EDOF
 
@@ -4442,7 +4450,7 @@ Indépendance aux lunettes · Chirurgie de la cataracte
 
 Les **implants multifocaux** et les implants **EDOF** (Extended Depth of Focus, à profondeur de champ étendue) sont des lentilles intraoculaires dites « premium » qui permettent, lors de la [chirurgie de la cataracte](https://docteurmajoulet.com/chirurgie-cataracte), de voir nettement à plusieurs distances — de loin, en vision intermédiaire et souvent de près : environ 8 patients sur 10 n’ont plus besoin de lunettes (méta-analyse de 2016, tous implants multifocaux confondus). Ils reposent sur un **compromis optique** : le partage de la lumière entre plusieurs foyers peut générer des halos nocturnes et une légère baisse du contraste, dont la tolérance varie d’une personne à l’autre. Une **sélection rigoureuse** des candidats est le facteur clé de satisfaction.
 
-#### L’essentiel en 30 secondes
+#### En bref
 
 - **Objectif** : corriger simultanément cataracte et [presbytie](https://docteurmajoulet.com/suivi-corrections-optiques#presbytie).
 - **Technologies** : bifocaux (historiques), **trifocaux** (PanOptix, AT LISA tri, FineVision), **EDOF** (Vivity, Symfony, IC-8), trifocaux-EDOF hybrides.
@@ -4538,13 +4546,13 @@ Identique à la chirurgie de la cataracte par phacoémulsification — voir la p
 - de Vries NE, Webers CA, Touwslager WR, et al. *Dissatisfaction after implantation of multifocal intraocular lenses*. J Cataract Refract Surg. 2011;37(5):859-865. [doi:10.1016/j.jcrs.2010.11.032](https://doi.org/10.1016/j.jcrs.2010.11.032)
 - American Academy of Ophthalmology. *Cataract in the Adult Eye — Preferred Practice Pattern*. 2021. [aao.org](https://www.aao.org/)
 
-#### Prendre rendez-vous
-
 ##### Auteur et révision médicale
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 21 novembre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 12 décembre 2026.
+
+#### Prendre rendez-vous
 
 ### Cataracte secondaire et laser YAG
 
@@ -4676,7 +4684,7 @@ Laser Argon · PPR · Barrage laser
 
 La **photocoagulation laser rétinienne** consiste à appliquer de fins impacts laser (diode 577 nm ou 532 nm le plus souvent) sur la rétine pour créer des **cicatrices chorio-rétiniennes contrôlées**. Elle a transformé le pronostic visuel des patients atteints de [rétinopathie diabétique proliférante](https://docteurmajoulet.com/retinopathie-diabetique) : l’essai historique DRS (Diabetic Retinopathy Study, 1981) a démontré une **réduction de 50 % du risque de cécité sévère** à 2 ans. Elle reste un pilier thérapeutique, désormais complétée dans certaines indications par les **injections intravitréennes d’anti-VEGF**. Le geste se réalise en consultation, sans hospitalisation, sous anesthésie topique par collyre.
 
-#### L’essentiel en 30 secondes
+#### En bref
 
 - **Principe** : coagulation thermique des zones rétiniennes ischémiques ou adhérentes à une déchirure, créant une cicatrice chorio-rétinienne.
 - **Indications principales** : rétinopathie diabétique proliférante, occlusions veineuses ischémiques, barrage sur déchirure rétinienne.
@@ -4876,7 +4884,7 @@ La chirurgie par **[vitrectomie postérieure 25G](https://docteurmajoulet.com/vi
 - **Décollement mixte (tractionnel et rhegmatogène)**.
 - **Œdème maculaire diabétique tractionnel** lié à une traction vitréomaculaire documentée à l’OCT.
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### À quelle fréquence faut-il faire surveiller ses yeux quand on est diabétique ?
 
@@ -4910,7 +4918,7 @@ Oui, partiellement. Un contrôle strict de la glycémie (HbA1c cible généralem
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) et des [recommandations EURETINA sur l’œdème maculaire diabétique (2017)](https://doi.org/10.1159/000458539). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 3 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) et des [recommandations EURETINA sur l’œdème maculaire diabétique (2017)](https://doi.org/10.1159/000458539). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 12 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -5017,7 +5025,7 @@ Prise en charge pluridisciplinaire : contrôle tensionnel strict, équilibration
 - **OVCR ischémique** : pronostic visuel réservé ; surveillance étroite pour prévenir le glaucome néovasculaire.
 - Durée de traitement : souvent plusieurs années. Dans une étude de suivi à 4 ans, environ la moitié des patients n’avaient plus besoin d’injection, la plupart après moins de 2 ans de traitement ; les autres en recevaient encore.
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### Quelle est la différence entre une OVCR et une OBVR ?
 
@@ -5136,7 +5144,7 @@ Le pronostic est **sombre** dans la grande majorité des cas : sans traitement, 
 - Corticothérapie au long cours si Horton confirmé.
 - Suivi ophtalmologique de l’œil adelphe (risque de bilatéralisation).
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### Que veut dire « tache rouge cerise » ?
 
@@ -5259,7 +5267,7 @@ Un mois après une opération de la cataracte, une patiente d’une soixantaine 
 
 *Chaque œil est différent : certains œdèmes régressent en quelques semaines, d’autres récidivent ou demandent un traitement plus long. Le contrôle par OCT reste indispensable.*
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### Quelles sont les causes d’un œdème maculaire cystoïde ?
 
@@ -5400,7 +5408,7 @@ Un patient de 33 ans, déjà atteint un an plus tôt, voit de nouveau trouble et
 - Les **récidives** sont fréquentes (30 à 50 % sur 10 ans), d’où l’importance de la prévention (arrêt des corticoïdes, gestion du stress).
 - Dans les formes chroniques, l’OCT-angiographie retrouve des **néovaisseaux** chez une part importante des patients (30 à 45 % dans certaines séries), souvent peu actifs ; ils justifient un suivi régulier.
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### La CRSC est-elle liée au stress ?
 
@@ -5655,7 +5663,7 @@ Un patient d’environ 74 ans, myope fort, voit depuis deux ou trois jours les l
 
 *Chaque œil est différent : certains néovaisseaux ne demandent qu’une ou deux injections, d’autres davantage. La surveillance reste indispensable.*
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### Les néovaisseaux du myope fort sont-ils les mêmes que ceux de la DMLA ?
 
@@ -5790,7 +5798,7 @@ Une patiente de plus de 90 ans, suivie pour un glaucome, trouve la vision de son
 
 *Chaque œil est différent : une rupture de la membrane de Bruch peut rester stable des années ou se compliquer de néovaisseaux. La surveillance reste indispensable.*
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### Une rupture de la membrane de Bruch peut-elle se réparer ?
 
@@ -6266,7 +6274,7 @@ Le glaucome est une maladie chronique : le traitement, quel qu’il soit, **ne g
 - **Champ visuel automatisé** au minimum annuel, tous les 4-6 mois si progression.
 - **Dépistage des apparentés du 1er degré** dès 40 ans (ou plus tôt selon les risques).
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### Le glaucome fait-il perdre la vue ?
 
@@ -6426,7 +6434,7 @@ Se frotter les yeux soulage une seconde la démangeaison mais entretient l’inf
 - Hage A, Knoeri J, Leveziel L, Majoulet A, et al. *EYERUBBICS: The Eye Rubbing Cycle Study.* J Clin Med. 2023;12(4):1529 — [doi:10.3390/jcm12041529](https://doi.org/10.3390/jcm12041529)
 - Hage A, Knoeri J, Leveziel L, Majoulet A, et al. *Du prurit oculaire au frottement des yeux : revue de la littérature.* J Fr Ophtalmol. 2023;46(2):173-184 — [doi:10.1016/j.jfo.2022.09.009](https://doi.org/10.1016/j.jfo.2022.09.009)
 
-#### Questions fréquentes des patients
+#### Questions fréquentes
 
 ##### La sécheresse oculaire peut-elle guérir ?
 
@@ -6713,11 +6721,11 @@ Non. Il s’agit d’une préparation magistrale hospitalière en France (pas de
 
 La décision dépend du type et de l’importance du trouble, de l’âge et des symptômes. Un œil myope léger (−0,50) à 10 ans ne justifie pas forcément des lunettes en permanence ; une hypermétropie modérée (+3) avec strabisme oui.
 
-##### À propos de cette page
+##### Auteur et révision médicale
 
-Rédigée et relue par le Dr Alexandre Majoulet, ophtalmologue exerçant à Boulogne-Billancourt. Sources : recommandations HAS, SFO, ANSM, littérature indexée sur PubMed.
+**Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière revue : 6 juillet 2026.
+Sources : recommandations HAS, SFO, ANSM, littérature indexée sur PubMed. / Dernière révision : 6 juillet 2026.
 
 ### Myopie
 

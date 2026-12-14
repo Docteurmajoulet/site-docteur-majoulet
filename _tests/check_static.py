@@ -23,7 +23,7 @@ Vérifie en quelques secondes ce qui casse silencieusement entre deux lots :
 Sortie : liste des erreurs (code 1) et des avertissements (code 0).
 """
 import argparse, base64, datetime, glob, hashlib, html, json, os, re, sys
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import faq_jsonld, schemaorg_vocab, llms_pages, llms_full   # TECH6H-2026-09-07, TECH9S-2026-09-12, TECH12AA-2026-09-12, TECH15AE-2026-09-14
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import cabinet, images_partage, faq_jsonld, schemaorg_vocab, llms_pages, llms_full   # TECH6H-2026-09-07, TECH9S-2026-09-12, TECH12AA-2026-09-12, TECH15AE-2026-09-14
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit, unquote
 import xml.etree.ElementTree as ET
@@ -251,7 +251,16 @@ def check(root):
         if 'name="viewport"' not in t: E(f'{name} : viewport absent')
         titles = re.findall(r'<title>(.*?)</title>', t, re.S)
         if len(titles) != 1: E(f'{name} : {len(titles)} <title>')
-        elif len(titles[0]) > 70: W(f'{name} : title de {len(titles[0])} caractères (> 70)')
+        else:
+            # ---- TECH69BC-2026-12-12 : un seul modèle de titre, « Sujet | Dr Alexandre Majoulet[, précision] » (une homonyme médecin est très
+            # visible à Paris : le prénom est toujours là), 70 caractères au plus ; le titre de partage est le même.
+            _ti = html.unescape(titles[0])
+            # quatre titres gardent les mots validés et cherchés par les patients (sigle et nom complet) : Google les affiche en entier, seul le nom est coupé
+            _max = 78 if name in ('occlusion-artere-centrale-retine.html', 'decollement-posterieur-vitre.html', 'luxation-cristallin-implant.html', 'flashs-phosphenes-myodesopsies.html') else 70
+            if len(_ti) > _max: E(f'{name} : title de {len(_ti)} caractères (> {_max}) — TECH69BC')
+            if _ti.count(' | ') != 1 or ' — ' in _ti or ' - ' in _ti or 'Dr Alexandre Majoulet' not in _ti: E(f'{name} : title « {_ti} » hors du modèle « Sujet | Dr Alexandre Majoulet » — TECH69BC')
+            for _k, _p in (('property', 'og:title'), ('name', 'twitter:title')):
+                if pg.meta(_k, _p) is not None and html.unescape(pg.meta(_k, _p)) != _ti: E(f'{name} : {_p} différent du title — TECH69BC')
         desc = pg.meta('name', 'description')
         if not desc: E(f'{name} : meta description absente')
         elif len(desc) > DESC_MAX: W(f'{name} : meta description de {len(desc)} caractères (> {DESC_MAX})')
@@ -531,6 +540,9 @@ def check(root):
     for k, v in _hon.items():
         if None in k[:3] or not k[3]:
             E(f'honoraires de la rétine incomplets {k} sur {sorted(set(v))} : montant combiné, date « Montants au … » et « facturés à part » attendus — TECH69AD')
+    # ---- TECH69BD-2026-12-12 : honoraires, dates des montants, horaires, téléphone et adresse du cabinet : une source, _tests/cabinet.json
+    # (le site n'a pas d'étape de build). Toute valeur différente, tout montant en euros non déclaré, est une erreur.
+    for _e in cabinet.controle(root)[0]: E(f'{_e} — TECH69BD (source : _tests/cabinet.json ; recopie : python3 _tests/cabinet.py --write)')
     # TECH69AB-2026-10-28 : chaque <article> porte un intertitre à son propre niveau, pas seulement dans des <section>
     # imbriquées (avertissement « Article lacks heading » du W3C, qui ne tourne qu'en CI : /en le 28/10).
     for name, pg in pages.items():
@@ -1208,13 +1220,90 @@ def check(root):
         # « préciser cabinet actuellement fermé »). Le numéro ne disparaît plus sans explication : la mention le remplace dans le bandeau
         # et dans le menu mobile de chaque page, et ouvre le bloc des urgences 24h/24 (nav.js, /urgences). Masquée par l'attribut hidden
         # tant que nav.js n'a pas constaté la fermeture : sans JavaScript, le numéro et les horaires restent seuls.
-        if "fort.textContent = 'Cabinet actuellement fermé.';" not in _nav2: E('nav.js : le bloc des urgences 24h/24 ne commence plus par « Cabinet actuellement fermé. » — TECH69AT')
+        # TECH69BA-2026-12-12 : la mention n'est plus écrite dans les pages (Google l'affichait dans ses résultats, à toute heure, et les
+        # robots qui n'exécutent pas JavaScript la lisaient comme un fait). nav.js la pose dans des éléments vides [data-mention-ferme],
+        # qui portent data-nosnippet dès le HTML (attribut valable sur div, span et section seulement) ou dont le parent le porte.
+        if "var CABINET_FERME = 'Cabinet actuellement fermé';" not in _nav2 or "fort.textContent = CABINET_FERME + '.';" not in _nav2: E('nav.js : le bloc des urgences 24h/24 ne commence plus par « Cabinet actuellement fermé. » — TECH69AT')
         # de 1000 à 1059 px, la mention du bandeau est masquée : plus longue que le numéro, elle renverrait le message d'urgence sur deux lignes
         if not re.search(r'@media \(min-width: 62\.5em\) and \(max-width: 66\.1875em\)\s*\{\s*\.topbar-info \[data-si-ferme\]\s*\{\s*display:\s*none !important;', css_txt): E('main.css : mention « Cabinet actuellement fermé » du bandeau non masquée de 1000 à 1059 px (message d’urgence sur deux lignes) — TECH69AT')
         for name, pg in pages.items():
-            if '</span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue' not in pg.txt: E(f'{name} : bandeau sans la mention « Cabinet actuellement fermé » à la place du numéro — TECH69AT')
-            if '<p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi' not in pg.txt: E(f'{name} : menu mobile sans la mention « Cabinet actuellement fermé » devant les horaires — TECH69AT')
+            if '</span><span data-si-ferme data-nosnippet data-mention-ferme="bandeau" hidden></span>37 rue' not in pg.txt: E(f'{name} : bandeau sans l’emplacement de la mention « Cabinet actuellement fermé » à la place du numéro — TECH69AT')
+            if '<p class="drawer-horaires"><span data-si-ferme data-nosnippet data-mention-ferme="menu" hidden></span><span data-si-ouvert>Cabinet ouvert</span> du lundi' not in pg.txt: E(f'{name} : menu mobile sans l’emplacement de la mention « Cabinet actuellement fermé » devant les horaires — TECH69AT')
+            if re.search(r'actuellement\s+ferm(?:é|&eacute;)', pg.txt): E(f'{name} : « actuellement fermé » écrit dans la page (Google et les assistants le citeraient à toute heure) — nav.js le pose, TECH69BA')
+            for _m in re.finditer(r'<(\w+)\b[^>]*\bdata-nosnippet\b', pg.txt):
+                if _m.group(1) not in ('div', 'span', 'section'): E(f'{name} : data-nosnippet sur <{_m.group(1)}> (ignoré par Google : div, span ou section seulement) — TECH69BA')
+            for _m in re.finditer(r'(<span data-nosnippet>)?<(\w+)([^>]*)\bdata-mention-ferme="([a-z]+)"([^>]*)>([^<]*)</', pg.txt):
+                if not _m.group(1) and 'data-nosnippet' not in _m.group(3) + _m.group(5): E(f'{name} : [data-mention-ferme="{_m.group(4)}"] sans data-nosnippet — TECH69BA')
+                if _m.group(6).strip(): E(f'{name} : [data-mention-ferme="{_m.group(4)}"] non vide dans le HTML — TECH69BA')
+                if not re.search(r'\b' + _m.group(4) + r': CABINET_FERME', _nav2): E(f'nav.js : texte de la mention « {_m.group(4)} » absent — TECH69BA')
             if re.search(r'Cabinet fermé\s*\.', re.sub(r'<script\b.*?</script>', '', pg.txt, flags=re.S)): E(f'{name} : « Cabinet fermé. » sans « actuellement » — TECH69AT')
+    # ---- TECH69BB-2026-12-12 : le texte d'un schéma n'est écrit qu'une fois dans la page. Le <title> et le <desc> du SVG répétaient la
+    # légende (Google les lisait à la suite, au milieu des étiquettes). Un schéma décrit par sa <figcaption> est décoratif (aria-hidden) ;
+    # si la légende ne dit pas tout, la description reste en attribut (role="img" + aria-label), jamais en texte.
+    for name, pg in pages.items():
+        for _m in re.finditer(r'<svg class="schema-svg"[^>]*>', pg.txt):
+            _bloc = pg.txt[_m.start():pg.txt.find('</svg>', _m.end()) + 6]
+            if re.search(r'<(?:title|desc)\b', _bloc): E(f'{name} : schéma avec <title> ou <desc> (texte en double avec la légende) — TECH69BB')
+            if 'aria-hidden="true"' in _m.group(0):
+                if not re.match(r'\s*<figcaption\b[^>]*>\s*\S', pg.txt[_m.start() + len(_bloc):]): E(f'{name} : schéma masqué aux lecteurs d’écran sans légende juste après — TECH69BB')
+            elif not re.search(r'role="img"[^>]*aria-label="[^"]{20,}"', _m.group(0)): E(f'{name} : schéma ni décoratif (aria-hidden) ni décrit (role="img" + aria-label) — TECH69BB')
+    # ---- TECH69BI-2026-12-12 : simulateurs (implants, vision). Chargés en différé par simulateurs/charger.js, sous la même CSP que le reste
+    # (aucun puits d'exécution, aucun <style>) ; même ?v= que nav.js ; flou calculé, jamais ctx.filter (ignoré par Safari : toutes les
+    # distances paraîtraient nettes) ; conduites à tenir conformes aux règles du site.
+    _SIM = {'cataracte': 'iol', 'implants-monofocaux': 'iol', 'implants-multifocaux': 'iol', 'dmla': 'dmla', 'membrane-epiretinienne': 'mer', 'trou-maculaire': 'trou_maculaire',
+            'decollement-posterieur-vitre': 'dpv', 'flashs-phosphenes-myodesopsies': 'dpv', 'decollement-retine': 'decollement', 'retinopathie-diabetique': 'diabete', 'pathologies': ''}
+    for name, pg in pages.items():
+        _vus = re.findall(r'<(iol-simulator|retinal-vision-simulator)(?: pathology="([a-z_]+)")?', pg.txt); _att = _SIM.get(name[:-5])
+        if _att is None:
+            if _vus or 'simulateurs/charger.js' in pg.txt: E(f'{name} : simulateur non prévu — TECH69BI')
+            continue
+        if len(_vus) != 1 or (_att == 'iol') != (_vus[0][0] == 'iol-simulator') or (_att != 'iol' and _vus[0][1] != _att): E(f'{name} : simulateur attendu « {_att or "toutes les maladies"} », trouvé {_vus} — TECH69BI')
+        _v = re.search(r'/nav\.js\?v=([^"]+)"', pg.txt)
+        if not _v or f'<script type="module" src="/simulateurs/charger.js?v={_v.group(1)}"></script>' not in pg.txt: E(f'{name} : charger.js absent ou d’une autre version que nav.js — TECH69BI')
+    for _f in ('charger.js', 'outils.js', 'implants.js', 'vision.js'):
+        if not exists('simulateurs/' + _f): E(f'simulateurs/{_f} absent — TECH69BI'); continue
+        _s = re.sub(r'/\*.*?\*/|(?<![:\w])//[^\n]*', '', open(os.path.join(root, 'simulateurs', _f), encoding='utf-8').read(), flags=re.S)
+        for _sink in (r'\.innerHTML', r'\.outerHTML', r'insertAdjacentHTML', r'\bsrcdoc\b', r'\beval\s*\(', r'new\s+Function', r'document\.write', r"createElement\('style'\)", r'\.filter\s*=', r'\.style\b'):
+            if re.search(_sink, _s): E(f'simulateurs/{_f} : « {_sink} » interdit (CSP, Trusted Types ou flou ignoré par Safari) — TECH69BI')
+        for _mot in ('24/7', 'meilleur', 'optimal', 'garanti', '€'):
+            if _mot in _s: E(f'simulateurs/{_f} : « {_mot} » (déontologie, ou montant hors de cabinet.json) — TECH69BI')
+    if exists('simulateurs/vision.js'):
+        _s = open(os.path.join(root, 'simulateurs/vision.js'), encoding='utf-8').read()
+        for _m, _d in (('dmla', '24-48 h'), ('mer', '24-48 h'), ('trou_maculaire', '24-48 h'), ('dpv', '24-48 h'), ('dpv', 'le jour même'), ('decollement', 'le jour même'), ('diabete', 'le jour même')):
+            _b = re.search(r'\n    ' + _m + r': \{(.*?)\n    \}', _s, re.S)
+            if not _b or _d not in re.search(r"conduite: '(.*?)',", _b.group(1)).group(1): E(f'simulateurs/vision.js : conduite à tenir « {_m} » sans « {_d} » — TECH69BI')
+    if not re.search(r'^/simulateurs/\*\n  Cache-Control: public, max-age=31536000, immutable', headers, re.M): E('_headers : cache de /simulateurs/* absent — TECH69BI')
+    # ---- TECH69BH-2026-12-12 : fin de fiche dans le même ordre partout (auteur et révision médicale, rendez-vous, pour aller plus loin) et
+    # mêmes intitulés, sur le modèle de /dmla et /episclerite. Contact, /le-dr-majoulet et les deux pages de lieu ne sont pas des fiches.
+    for name, pg in pages.items():
+        if 'class="pathology-content' not in pg.txt or name in ('contact.html', 'le-dr-majoulet.html', 'ophtalmologue-boulogne-billancourt.html', 'chirurgien-retine-paris.html'): continue
+        _art = pg.txt[pg.txt.find('class="pathology-content'):]
+        _pos = [_art.find(x) for x in ('class="eeat-block', 'class="cta-block', 'class="related-pathologies')]
+        if -1 not in _pos and _pos != sorted(_pos): E(f'{name} : fin de fiche dans un autre ordre que « auteur, rendez-vous, pour aller plus loin » — TECH69BH')
+        for _m in re.finditer(r'<h[23][^>]*>\s*(L’essentiel en 30(?:&nbsp;| )secondes|Questions fréquentes des patients|Pages liées|Pages associées|À propos de cette (?:page|fiche))\s*</h[23]>', _art):
+            E(f'{name} : intertitre « {html.unescape(_m.group(1))} » hors du gabarit commun — TECH69BH')
+    # ---- TECH69BE-2026-12-12 : les deux entrées par symptôme (menu de chaque page, accueil) commencent par les signes à examiner le jour même,
+    # « baisse brutale de la vision » comprise : sans elle, un patient n'y trouvait que la baisse progressive, et partait vers la cataracte.
+    for name, pg in pages.items():
+        _p = re.search(r'id="mega-symptomes">(.*?)</ul>', pg.txt, re.S)
+        _un = re.search(r'<li><a href="([^"]+)">(.*?)</a></li>', _p.group(1), re.S) if _p else None
+        if not _un or _un.group(1) != '/urgences-ophtalmologiques' or not all(x in _un.group(2) for x in ('Voile noir', 'baisse brutale de la vision', 'le jour même')): E(f'{name} : le menu « Symptômes » ne commence pas par « Voile noir, rideau, baisse brutale de la vision : le jour même » → /urgences-ophtalmologiques — TECH69BE')
+    _s = re.search(r'<section class="accueil-symptomes"[^>]*>(.*?)</section>', pages['index.html'].txt, re.S)
+    if not _s or not re.search(r'<li><a href="/urgences-ophtalmologiques"><span class="signe">[^<]*Voile noir[^<]*baisse brutale de la vision</span>', _s.group(1)): E('index.html : « Par symptômes » ne commence pas par « Voile noir, rideau ou baisse brutale de la vision » — TECH69BE')
+    # ---- TECH69BG-2026-12-12 : une image de partage par page (titre, accroche, schéma de la fiche, signature) ; l'accueil et /le-dr-majoulet
+    # gardent le portrait. Le nom du fichier suit le contenu : un schéma ou un titre modifié demande une nouvelle image.
+    for _e in images_partage.controle(root): E(f'{_e} — TECH69BG (python3 _tests/images_partage.py --write)')
+    for _f in glob.glob(os.path.join(root, 'img/partage/*.jpg')):
+        if _jpeg_size(_f) != (1200, 630): E(f'img/partage/{os.path.basename(_f)} : 1200 × 630 attendu — TECH69BG')
+    # ---- TECH69BF-2026-12-12 : confort de lecture (A, A+, A++, contraste) : une barre par page, quatre boutons, le choix relu par le script
+    # du <head> (trois classes admises) avant le premier affichage, et les classes correspondantes dans main.css.
+    for name, pg in pages.items():
+        _b = re.findall(r'<div class="confort(?: confort--clair)?(?: confort--menu)?" role="group" aria-label="[^"]+">(.*?)</div>', pg.txt, re.S)
+        if len(_b) != 2 or 'confort--menu' not in pg.txt or any(re.findall(r'data-texte="(\d)"', x) != ['1', '2', '3'] or 'data-contraste' not in x for x in _b): E(f'{name} : barre « Confort de lecture » absente ou incomplète — TECH69BF')
+        if "localStorage.getItem('confort')" not in pg.txt or '/^(texte-2|texte-3|contraste)$/' not in pg.txt: E(f'{name} : le script du <head> ne repose plus le confort de lecture (flash au chargement) — TECH69BF')
+    for _c in ('html.texte-2 {', 'html.texte-3 {', 'html.contraste {'):
+        if _c not in css_txt: E(f'main.css : règle « {_c.strip(" {")} » absente — TECH69BF')
+    if 'Confort de lecture' not in pages['confidentialite.html'].txt: E('confidentialite.html : le choix gardé dans le navigateur (confort de lecture) n’est plus mentionné — TECH69BF')
     # TECH69AR-2026-11-22 : sur téléphone, les tableaux des fiches s'empilent (table.empile) ; chaque cellule après la première porte
     # le nom de sa colonne (data-label), sans quoi la valeur s'afficherait sans son intitulé. Les paliers de /secheresse-oculaire gardent leur règle.
     for _n, _pg in pages.items():
