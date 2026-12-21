@@ -577,9 +577,10 @@
             var avant = bouton.getBoundingClientRect().top;
             poserConfort(choix);
             var decalage = bouton.getBoundingClientRect().top - avant;
-            if (nav && nav.contains(bouton)) { sizeDrawer(); nav.scrollTop += bouton.getBoundingClientRect().top - avant; }
-            else { window.scrollBy({ top: decalage, behavior: 'instant' }); }
+            /* le choix est enregistré avant de compenser le défilement : un navigateur qui refuserait « instant » ne doit pas le perdre */
             try { if (choix) { window.localStorage.setItem('confort', choix); } else { window.localStorage.removeItem('confort'); } } catch (err) { /* stockage refusé : le choix vaut pour la page */ }
+            if (nav && nav.contains(bouton)) { sizeDrawer(); nav.scrollTop += bouton.getBoundingClientRect().top - avant; }
+            else { try { window.scrollBy({ top: decalage, behavior: 'instant' }); } catch (err2) { window.scrollBy(0, decalage); } }
         });
     }
     var relireConfort = function () { var choix = lireConfort(); if (choix !== null) { poserConfort(choix); } };

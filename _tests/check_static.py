@@ -1224,6 +1224,7 @@ def check(root):
         # robots qui n'exécutent pas JavaScript la lisaient comme un fait). nav.js la pose dans des éléments vides [data-mention-ferme],
         # qui portent data-nosnippet dès le HTML (attribut valable sur div, span et section seulement) ou dont le parent le porte.
         if "var CABINET_FERME = 'Cabinet actuellement fermé';" not in _nav2 or "fort.textContent = CABINET_FERME + '.';" not in _nav2: E('nav.js : le bloc des urgences 24h/24 ne commence plus par « Cabinet actuellement fermé. » — TECH69AT')
+        if "bloc.setAttribute('data-nosnippet', '')" not in _nav2: E('nav.js : bloc des urgences 24h/24 créé sans data-nosnippet (Google citerait « Cabinet actuellement fermé » à toute heure) — TECH69BA')
         # de 1000 à 1059 px, la mention du bandeau est masquée : plus longue que le numéro, elle renverrait le message d'urgence sur deux lignes
         if not re.search(r'@media \(min-width: 62\.5em\) and \(max-width: 66\.1875em\)\s*\{\s*\.topbar-info \[data-si-ferme\]\s*\{\s*display:\s*none !important;', css_txt): E('main.css : mention « Cabinet actuellement fermé » du bandeau non masquée de 1000 à 1059 px (message d’urgence sur deux lignes) — TECH69AT')
         for name, pg in pages.items():

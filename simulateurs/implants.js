@@ -2,31 +2,33 @@
    Contraste et halos : audit du 12/12/2026. Flous de jour recalculés, pour ne pas noircir l’implant remboursé : tache de flou =
    pupille (3 mm) × défaut de mise au point (2,9 D à 35 cm, 1,4 D à 70 cm), rapportée à la taille des lettres dessinées ; l’écart-type
    du flou vaut le quart de la tache. Les textes suivent /implants-monofocaux et /implants-multifocaux
-   (halos : « sans différence nette » entre EDOF et trifocal, méta-analyse de 2023) ; à modifier en même temps que ces fiches. */
+   (halos : « sans différence nette » entre EDOF et trifocal, méta-analyse de 2023) ; à modifier en même temps que ces fiches.
+   Relecture du 14/12, appliquée le 21/12 : à distance égale de mise au point, même flou pour les deux réglages du monofocal
+   (écran 2,2 ; tableau de bord 2,8) ; la réserve sur la macula et le glaucome n’est écrite qu’une fois, sous l’image. */
 let o;
 
 const PROFILS = {
     'monofocal-loin': {
         nom: 'Monofocal', precision: 'réglé pour voir de loin',
         flou: { loin: 0, ecran: 2.2, pres: 3.2 }, nuit: { route: 0, bord: 2.8 }, contraste: 1, halo: null,
-        verdict: { loin: 'Nette', ecran: 'Floue : lunettes pour l’écran', pres: 'Floue : lunettes pour lire', nuit: 'Route nette, sans halo lié à l’implant ; tableau de bord flou' },
+        verdict: { loin: 'Nette', ecran: 'Floue : lunettes pour l’écran', pres: 'Floue : lunettes pour lire', nuit: 'Route nette ; tableau de bord flou' },
         note: 'Des lunettes restent nécessaires pour lire et pour l’écran. Cet implant est pris en charge par l’Assurance Maladie.'
     },
     edof: {
         nom: 'EDOF', precision: 'profondeur de champ étendue',
         flou: { loin: 0.2, ecran: 0.4, pres: 1.6 }, nuit: { route: 0.2, bord: 0.5 }, contraste: 0.97, halo: 'diffus',
         verdict: { loin: 'Nette', ecran: 'Nette', pres: 'Limitée : lunettes pour les petits caractères', nuit: 'Halos autour des lumières, contraste un peu réduit' },
-        note: 'De loin et sur écran, la vision est nette ; pour lire longtemps ou de petits caractères, des lunettes sont souvent utiles. Les halos la nuit sont fréquents, sans différence nette avec un trifocal. La macula et le nerf optique doivent être sains. Un surcoût non pris en charge par l’Assurance Maladie peut s’ajouter.'
+        note: 'Cet implant est conçu pour voir de loin et à distance d’écran sans lunettes ; pour lire longtemps ou de petits caractères, des lunettes sont souvent utiles. Des halos autour des lumières sont fréquents la nuit, sans différence nette avec un trifocal. Un surcoût non pris en charge par l’Assurance Maladie peut s’ajouter.'
     },
     trifocal: {
         nom: 'Trifocal', precision: 'un implant multifocal',
         flou: { loin: 0.35, ecran: 0.45, pres: 0.45 }, nuit: { route: 0.35, bord: 0.5 }, contraste: 0.92, halo: 'anneaux',
         verdict: { loin: 'Nette', ecran: 'Nette', pres: 'Nette, souvent sans lunettes', nuit: 'Halos autour des lumières, contraste un peu réduit' },
-        note: 'C’est l’implant qui permet le plus souvent de se passer de lunettes. En échange, des halos la nuit et un contraste un peu plus faible. La macula et le nerf optique doivent être sains. Un surcoût non pris en charge par l’Assurance Maladie peut s’ajouter.'
+        note: 'C’est l’implant qui permet le plus souvent de se passer de lunettes. En échange, des halos autour des lumières sont fréquents la nuit, et le contraste est un peu plus faible. Un surcoût non pris en charge par l’Assurance Maladie peut s’ajouter.'
     },
     'monofocal-pres': {
         nom: 'Monofocal', precision: 'réglé pour voir de près',
-        flou: { loin: 3.2, ecran: 1.7, pres: 0 }, nuit: { route: 5.5, bord: 1.6 }, contraste: 1, halo: 'myope',
+        flou: { loin: 3.2, ecran: 2.2, pres: 0 }, nuit: { route: 5.5, bord: 2.8 }, contraste: 1, halo: 'myope',
         verdict: { loin: 'Floue : lunettes pour conduire', ecran: 'Floue : lunettes souvent utiles', pres: 'Nette, sans lunettes', nuit: 'Floue sans lunettes : elles sont indispensables pour conduire' },
         note: 'Un choix possible, par exemple pour une personne myope qui a toujours lu sans lunettes. Il faut des lunettes pour conduire. Cet implant est pris en charge par l’Assurance Maladie.'
     }

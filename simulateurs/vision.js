@@ -12,19 +12,19 @@ const MALADIES = {
         nom: 'DMLA', depart: 55,
         stade: v => v < 35 ? 'Lignes légèrement déformées' : v < 70 ? 'Déformation et gêne au centre' : 'Tache au centre, côtés conservés',
         texte: 'Les lignes droites ondulent, puis une tache floue ou grise apparaît là où le regard se pose. La vision des côtés est conservée.',
-        conduite: 'Lignes déformées ou tache centrale depuis peu : consultation sous 24-48 h.', alerte: true
+        conduite: 'Lignes déformées ou tache centrale depuis peu : consultation sous 24-48 h.', alerte: true, lien: URGENCES
     },
     mer: {
         nom: 'Membrane épirétinienne', depart: 55,
         stade: v => v < 40 ? 'Lignes légèrement ondulées' : v < 75 ? 'Déformation gênante' : 'Déformation marquée',
         texte: 'Les lignes droites se déforment et la lecture devient moins précise. Il n’y a pas de tache noire au centre.',
-        conduite: 'Déformation récente : consultation sous 24-48 h.', alerte: true
+        conduite: 'Déformation récente : consultation sous 24-48 h.', alerte: true, lien: URGENCES
     },
     trou_maculaire: {
         nom: 'Trou maculaire', depart: 60,
         stade: v => v < 45 ? 'Lignes pincées vers le centre' : 'Petite tache au centre, lettres manquantes',
         texte: 'Les lignes semblent pincées vers le centre, et une petite zone manque là où le regard se pose : une lettre disparaît au milieu d’un mot.',
-        conduite: 'Déformation ou tache centrale récente : consultation sous 24-48 h, avec un OCT.', alerte: true
+        conduite: 'Déformation ou tache centrale récente : consultation sous 24-48 h, avec un OCT.', alerte: true, lien: URGENCES
     },
     dpv: {
         nom: 'Corps flottants et éclairs', depart: 10,
@@ -45,7 +45,7 @@ const MALADIES = {
         nom: 'Rétinopathie diabétique', depart: 50,
         stade: v => v < 30 ? 'Au début : aucun symptôme' : v < 70 ? 'Œdème de la macula : centre flou' : 'Saignement dans l’œil : taches sombres',
         texte: 'La maladie reste longtemps sans aucun symptôme. Plus tard, le centre devient flou (œdème de la macula), ou des taches sombres apparaissent (saignement dans le vitré).',
-        conduite: 'Diabète : un dépistage au moins une fois par an est proposé au cabinet, même sans gêne. Voile noir ou baisse brutale de la vision : le jour même.', alerte: false, lien: URGENCES
+        conduite: 'Taches sombres ou corps flottants apparus d’un coup : fond d’œil sous 24-48 h. Voile noir ou baisse brutale de la vision : le jour même. Sans aucune gêne : un dépistage au moins une fois par an est proposé au cabinet.', alerte: true, lien: URGENCES
     }
 };
 
