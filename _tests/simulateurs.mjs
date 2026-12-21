@@ -24,7 +24,12 @@ const nettete = page => page.evaluate(() => [...document.querySelectorAll('.sim 
 const empreinte = page => page.evaluate(() => { const c = [...document.querySelectorAll('.sim canvas')].find(c => c.offsetWidth); const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let h = 0; for (let i = 0; i < d.length; i += 41) { h = (h * 31 + d[i]) | 0; } return h; });
 const regler = async (page, v) => {
   const duo = page.locator('.sim-duo:not([hidden]) button');   // corps flottants : deux boutons, pas de curseur
-  if (await duo.count()) { await duo.nth(v >= 50 ? 1 : 0).click(); return; }
+  if (await duo.count()) {
+    await duo.nth(v >= 50 ? 1 : 0).click();
+    // « Avec des éclairs » : un éclair suit le clic (relecture du 21/12). L'image n'est comparée qu'une fois l'éclair fini.
+    await page.waitForFunction(() => !document.querySelector('retinal-vision-simulator').boucle);
+    return;
+  }
   await page.evaluate(v => { const r = document.querySelector('.sim input[type="range"]'); r.value = v; r.dispatchEvent(new Event('input')); return new Promise(f => requestAnimationFrame(() => requestAnimationFrame(f))); }, v);
 };
 
@@ -82,6 +87,27 @@ for (const nom of choisis) {
     assert.equal(await empreinte(page), repos, 'l’image bouge sans action du lecteur (WCAG 2.2.2)');
     assert.equal(await page.locator('.sim-cadre').evaluate(e => getComputedStyle(e).touchAction), 'pan-y pinch-zoom', 'le doigt ne fait plus défiler ou zoomer la page');
     await page.locator('.sim-segments button').nth(1).click(); assert.notEqual(await empreinte(page), repos);
+  });
+
+  // Relecture du 21/12 : « Avec des éclairs » annonçait des éclairs que l'image ne montrait pas tant que le regard ne bougeait pas.
+  // Un éclair suit le clic (action du lecteur), puis l'image redevient fixe. Le clic et la mesure se font dans la page, sans aller-retour.
+  await essai('éclair au clic, puis image fixe', 390, 'decollement-posterieur-vitre', async page => {
+    await ouvrir(page); const seuls = await empreinte(page);
+    const pendant = await page.evaluate(() => new Promise(fin => {
+      const s = document.querySelector('retinal-vision-simulator');
+      document.querySelectorAll('.sim-duo:not([hidden]) button')[1].click();
+      const voir = () => {
+        if (s.etat.eclair > 0.3) {
+          const c = [...document.querySelectorAll('.sim canvas')].find(c => c.offsetWidth); const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data;
+          let h = 0; for (let i = 0; i < d.length; i += 41) { h = (h * 31 + d[i]) | 0; } fin(h);
+        } else if (!s.boucle) { fin(null); } else { requestAnimationFrame(voir); }
+      };
+      requestAnimationFrame(voir);
+    }));
+    assert.ok(pendant !== null && pendant !== seuls, 'éclair annoncé mais invisible après le clic');
+    await page.waitForFunction(() => !document.querySelector('retinal-vision-simulator').boucle);
+    const repos = await empreinte(page); await page.waitForTimeout(900);
+    assert.equal(await empreinte(page), repos, 'l’image bouge sans action du lecteur (WCAG 2.2.2)');
   });
 
   await essai('diabète au début : image inchangée', 390, 'retinopathie-diabetique', async page => {
