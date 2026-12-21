@@ -205,7 +205,8 @@ class SimulateurImplants extends HTMLElement {
                 poser(v.net.bord, p.nuit.bord);
             } else { poser(v.net, p.flou[cle]); affadir(x, l, h, p.contraste); }
         }
-        this.note.textContent = o.fr(p.note);
+        const note = o.fr(p.note);
+        if (this.note.textContent !== note) { this.note.textContent = note; }   /* role=status : pas de relecture sans changement */
     }
 }
 

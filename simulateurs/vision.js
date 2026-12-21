@@ -2,7 +2,7 @@
    Valeurs de pathology : dmla, mer, trou_maculaire, dpv, decollement, diabete. Attribut facultatif scene="lecture".
    Les conduites à tenir et les délais sont ceux des fiches et de /urgences-ophtalmologiques : à modifier en même temps qu’elles.
    Rien ne bouge tout seul (WCAG 2.2.2) : l’image ne change que si le lecteur déplace le regard, et les éclairs, brefs et espacés,
-   ne suivent qu’un mouvement du regard ; aucun si l’appareil demande de réduire les animations. */
+   ne suivent qu’un mouvement du regard ou le choix « Avec des éclairs » (un seul, au clic) ; aucun si l’appareil demande de réduire les animations. */
 let o;
 const borne = (v, a, b) => Math.min(b, Math.max(a, v));
 const URGENCES = ['/urgences-ophtalmologiques', 'Que faire maintenant ?'];
@@ -119,14 +119,14 @@ class SimulateurVision extends HTMLElement {
         this.c = el('canvas', { role: 'img' });
         this.cadre = el('div', { class: 'sim-cadre', tabindex: 0, role: 'group', 'aria-label': 'Image : déplacez le regard avec le doigt, la souris ou les flèches du clavier' }, this.c);
         this.reglage = el('input', { type: 'range', min: 10, max: 100, step: 5, value: this.force, 'aria-label': 'Stade de la maladie', oninput: () => { this.force = Number(this.reglage.value); this.textes(); cancelAnimationFrame(this.attente); this.attente = requestAnimationFrame(() => this.calculer()); } });
-        this.duo = groupe('Éclairs', 'sim-pilules sim-duo', MALADIES.dpv.duo, '10', v => { this.force = Number(v); this.textes(); this.calculer(); });
+        this.duo = groupe('Éclairs', 'sim-pilules sim-duo', MALADIES.dpv.duo, '10', v => { this.force = Number(v); this.textes(); this.calculer(); if (this.force >= 50 && !this.normale && !this.calme.matches) { this.etat.dernier = performance.now(); this.etat.course = 0; this.animer(); } });
         this.stade = el('strong', { class: 'sim-stade', 'aria-hidden': 'true' });
         this.comparer = el('button', { type: 'button', class: 'sim-comparer', 'aria-pressed': false, onclick: () => { this.normale = !this.normale; this.comparer.setAttribute('aria-pressed', String(this.normale)); this.textes(); this.peindre(); } }, 'Voir la vision normale');
         this.texte = el('p', { class: 'sim-note' });
         this.conduite = el('p', { class: 'sim-conduite' });
         this.replaceChildren(el('div', { class: 'sim' },
             impose ? this.titre : choix,
-            groupe('Image', 'sim-segments', [['piece', 'Dans une pièce'], ['lecture', 'En lisant']], this.scene, v => { this.scene = v; this.placerRegard(); this.decor(); this.calculer(); }),
+            groupe('Image', 'sim-segments', [['piece', 'Dans une pièce'], ['lecture', 'En lisant']], this.scene, v => { this.scene = v; if (!this.l) { return; } this.placerRegard(); this.decor(); this.calculer(); }),
             this.cadre,
             el('p', { class: 'sim-aide' }, 'Touchez l’image, ou déplacez-y la souris, pour changer l’endroit que vous regardez.'),
             el('div', { class: 'sim-reglages' }, this.curseur = el('div', { class: 'sim-curseur' }, el('div', { class: 'sim-curseur-tete' }, el('span', {}, 'Stade'), this.stade), this.reglage, el('div', { class: 'sim-bornes', 'aria-hidden': 'true' }, el('span', {}, 'débutant'), el('span', {}, 'avancé'))), this.duo, this.comparer),
@@ -190,9 +190,10 @@ class SimulateurVision extends HTMLElement {
             e.course += Math.hypot(dx, dy);
             /* éclair : après un vrai mouvement du regard, jamais plus d’un toutes les 1,6 seconde */
             if (this.maladie === 'dpv' && this.force >= 50 && !this.normale && e.course > 90 && t - e.dernier > 1600) { e.dernier = t; e.course = 0; }
-            e.eclair = t - e.dernier < 420 ? Math.sin((t - e.dernier) / 420 * Math.PI) : 0;
+            const enCours = t - e.dernier < 420;   /* l’éclair vaut 0 à sa première image : la boucle se règle sur sa durée, pas sur sa valeur */
+            e.eclair = enCours ? Math.max(0, Math.sin((t - e.dernier) / 420 * Math.PI)) : 0;
             this.peindre();
-            const fini = Math.abs(e.cx - e.x) * this.l < 0.3 && Math.abs(e.cy - e.y) * this.h < 0.3 && Math.hypot(e.tx, e.ty) < 0.4 && !e.eclair;
+            const fini = Math.abs(e.cx - e.x) * this.l < 0.3 && Math.abs(e.cy - e.y) * this.h < 0.3 && Math.hypot(e.tx, e.ty) < 0.4 && !enCours;
             this.boucle = fini || !this.isConnected ? 0 : requestAnimationFrame(pas);
         };
         this.boucle = requestAnimationFrame(pas);

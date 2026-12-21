@@ -9015,6 +9015,7 @@ body.cabinet-ferme .sticky-rdv .sticky-tel {
     article.pathology-content .key-fact-number { flex: none; width: 6.5rem; margin: 0; font-size: 1.2rem; }
 }
 article.pathology-content .key-fact-label { font-size: 1rem; line-height: 1.5; }
+:is(html.texte-2, html.texte-3) article.pathology-content .key-fact-label { overflow-wrap: anywhere; hyphens: auto; }
 article.pathology-content .forme-box > :last-child { margin-bottom: 0; }
 article.pathology-content .eeat-block h3 { margin-top: 0; }
 article.pathology-content .eeat-block .meta { font-size: 0.9rem; font-style: normal; }
@@ -9358,7 +9359,7 @@ html.contraste {
     --alerte-texte: #4f2406;
     --alerte-bordure: #8a4510;
 }
-html.contraste :is(.topbar, .page-header, .hero, footer.site-footer) :is(p, li, span, nav, a:not([class*="btn"])) { color: #ffffff; }
+html.contraste :is(.topbar, .page-header, .hero, footer.site-footer) :is(p, li, span:not(.urgence-badge), nav, a:not([class*="btn"])) { color: #ffffff; }
 html.contraste .confort button { border-color: currentColor; }
 html.contraste .page-header .confort button[aria-pressed="true"],
 html.contraste .page-header .confort button[aria-pressed="true"] span { color: #10171b; }

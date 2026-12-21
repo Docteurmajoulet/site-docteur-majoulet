@@ -151,6 +151,7 @@
 .sim-cadre {
     border-radius: var(--radius-sm);
     cursor: crosshair;
+    touch-action: pan-y;              /* repli : Safari ignore la ligne suivante */
     touch-action: pan-y pinch-zoom;   /* le doigt déplace le regard de côté ; la page défile et se zoome toujours */
     user-select: none;
     -webkit-user-select: none;
