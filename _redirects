@@ -187,3 +187,5 @@ http://www.docteurmajoulet.com/*   https://docteurmajoulet.com/:splat     301!
 /.github/*         /404.html   404!
 # Mémoire du projet pour Claude Code (règles de travail, 04/12/2026) : versionnée, jamais servie.
 /CLAUDE.md         /404.html   404!
+# Hooks de sauvegarde automatique de Claude Code (21/12/2026) : versionnés, jamais servis.
+/.claude/*         /404.html   404!
