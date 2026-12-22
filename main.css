@@ -6124,6 +6124,13 @@ body.page-404 .p404 .related-pathologies {
 @media (min-width: 56.3125em) and (max-width: 74.9375em) {
 .tb-plus { display: none; }
 }
+/* --- 1 bis. Onglets du menu sur une seule ligne (22/12/2026) : hors body.v4 et v18, la liste
+   gardait le retrait de 24 px des <ul> et les onglets pouvaient se couper ; avec l'onglet
+   « Symptômes », « Autres pathologies » et « À propos » passaient sur deux lignes. --- */
+@media (min-width: 64.0625em) {
+nav.main-nav .nav-list { padding-left: 0; }
+nav.main-nav .nav-link { white-space: nowrap; }
+}
 /* --- 2. En-tête compact 1025-1248 px --- */
 @media (min-width: 64.0625em) and (max-width: 78em) {
 .site-logo { white-space: nowrap; }
@@ -9015,6 +9022,7 @@ body.cabinet-ferme .sticky-rdv .sticky-tel {
     article.pathology-content .key-fact-number { flex: none; width: 6.5rem; margin: 0; font-size: 1.2rem; }
 }
 article.pathology-content .key-fact-label { font-size: 1rem; line-height: 1.5; }
+:is(html.texte-2, html.texte-3) article.pathology-content .key-fact-label { overflow-wrap: anywhere; hyphens: auto; }
 article.pathology-content .forme-box > :last-child { margin-bottom: 0; }
 article.pathology-content .eeat-block h3 { margin-top: 0; }
 article.pathology-content .eeat-block .meta { font-size: 0.9rem; font-style: normal; }
@@ -9119,4 +9127,270 @@ article.pathology-content .volet-contenu { padding-bottom: 18px; }
     .volet-contenu[hidden] { display: block !important; }
     article.pathology-content .volet-titre .volet-bascule::after { display: none; }
     article.pathology-content .ma-pratique { margin-inline: 0; background: none; border: 1px solid #999; }
+}
+/* TECH69BE-2026-12-12 — menu : sixième entrée, « Symptômes » (audit du 12/12). De 1 025 à 1 199 px, les six entrées, le logo et
+   le bouton de rendez-vous ne tiennent qu’avec des marges réduites (débordement de 18 px à 1 026 px sinon). */
+@media (min-width: 64.0625em) and (max-width: 74.9375em) {
+    header.site-header nav.main-nav .nav-link {
+        padding-left: 5px;
+        padding-right: 5px;
+        gap: 4px;
+    }
+}
+@media (min-width: 64.0625em) and (max-width: 69.9375em) {
+    header.site-header nav.main-nav .nav-link {
+        padding-left: 3px;
+        padding-right: 3px;
+        gap: 3px;
+        letter-spacing: 0;
+    }
+}
+@media (min-width: 64.0625em) and (max-width: 67.4375em) {
+    header.site-header .header-inner,
+    .topbar .topbar-inner {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}
+/* Accueil, sous l’encadré d’urgence : cinq entrées par symptôme, en lignes (pas en cartes). Même bord gauche que le reste de la page. */
+.accueil-acces .accueil-symptomes {
+    margin: 36px 0 0;
+    padding: 0;
+}
+body.page-index.page-index .accueil-symptomes h2 {
+    margin: 0 0 6px;
+    padding: 0;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 0;
+    text-align: left;
+    text-transform: none;
+    color: var(--prusse);
+}
+body.page-index.page-index .accueil-symptomes h2::after {
+    content: none;
+}
+.accueil-symptomes ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.accueil-symptomes li {
+    border-top: 1px solid var(--border);
+}
+.accueil-symptomes li:last-child {
+    border-bottom: 1px solid var(--border);
+}
+.accueil-symptomes a {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 2px 16px;
+    min-height: 56px;
+    padding: 10px 0;
+    color: var(--text);
+    text-decoration: none;
+}
+.accueil-symptomes .signe {
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--prusse);
+}
+.accueil-symptomes .conduite {
+    grid-column: 1;
+    font-size: 0.96rem;
+    line-height: 1.5;
+    color: var(--text-light);
+}
+.accueil-symptomes .ico {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: 18px;
+    height: 18px;
+    color: var(--prusse);
+}
+.accueil-symptomes a:focus-visible .signe {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+@media (hover: hover) {
+    .accueil-symptomes a:hover .signe {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+}
+@media (min-width: 48em) {
+    .accueil-symptomes a {
+        grid-template-columns: minmax(0, 24rem) minmax(0, 1fr) auto;
+        min-height: 52px;
+    }
+    .accueil-symptomes .conduite {
+        grid-column: 2;
+    }
+    .accueil-symptomes .ico {
+        grid-column: 3;
+        grid-row: 1;
+    }
+}
+/* TECH69BF-2026-12-12 — confort de lecture (audit du 12/12) : barre discrète en haut des pages (A, A+, A++ et contraste renforcé).
+   nav.js pose html.texte-2, html.texte-3 et html.contraste ; le script du <head> les repose avant le premier affichage. */
+.confort {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 6px;
+    margin-top: 18px;
+    color: var(--blanc-naturel);
+}
+html:not(.js) .confort {
+    display: none;
+}
+.confort-nom {
+    margin-right: 4px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: inherit;
+}
+.confort button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 12px;
+    border: 1px solid rgba(249, 247, 242, 0.45);
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+}
+.confort button[data-texte="2"] {
+    font-size: 1rem;
+}
+.confort button[data-texte="3"] {
+    font-size: 1.1rem;
+}
+.confort button[data-contraste] {
+    margin-left: 8px;
+}
+.confort button[aria-pressed="true"] {
+    background: var(--blanc-naturel);
+    border-color: var(--blanc-naturel);
+    color: var(--prusse);
+}
+.confort button:focus-visible {
+    outline: 3px solid var(--sable-light);
+    outline-offset: 2px;
+}
+.confort--clair {
+    margin: 0 0 16px;
+    color: var(--prusse);
+}
+.confort--clair button {
+    border-color: var(--bleu-gris);
+}
+.confort--clair button[aria-pressed="true"] {
+    background: var(--prusse);
+    border-color: var(--prusse);
+    color: var(--blanc-naturel);
+}
+.confort--clair button:focus-visible {
+    outline-color: var(--prusse);
+}
+/* Dans le menu du téléphone et de la tablette : le réglage est à portée sur toute la page, sans remonter en haut */
+nav.main-nav .confort--menu {
+    margin: 18px 0 8px;
+    padding: 0 12px;
+}
+@media (min-width: 64.0625em) {
+    nav.main-nav .confort--menu {
+        display: none;
+    }
+}
+@media (forced-colors: active) { .confort button[aria-pressed="true"] { forced-color-adjust: none; background: Highlight; border-color: Highlight; color: HighlightText; } }
+@media print {
+    .confort {
+        display: none !important;
+    }
+}
+/* Tailles : tout le site est en rem ; seul le corps de page (body) était en px */
+html.texte-2 { font-size: 115%; }
+html.texte-3 { font-size: 130%; }
+html.texte-2 body,
+html.texte-3 body { font-size: 1rem; }
+/* Sur ordinateur, la ligne logo + menu + rendez-vous n’a pas de place à donner : elle garde sa taille ; les panneaux du menu, eux,
+   grandissent et défilent s’ils dépassent la fenêtre. Sur téléphone et tablette, tout grandit. */
+@media (min-width: 64.0625em) {
+    html.texte-2 { --confort: 1.15; }
+    html.texte-3 { --confort: 1.3; }
+    html:is(.texte-2, .texte-3) .site-logo { font-size: calc(0.92rem / var(--confort)); }
+    html:is(.texte-2, .texte-3) .site-logo .logo-city,
+    html:is(.texte-2, .texte-3) header.site-header .nav-cta { font-size: calc(0.8rem / var(--confort)); }
+    html:is(.texte-2, .texte-3) header.site-header nav.main-nav .nav-link { font-size: calc(0.9rem / var(--confort)); }
+    html:is(.texte-2, .texte-3) .tb-plus { display: none; }
+    html:is(.texte-2, .texte-3) nav.main-nav .mega-panel { max-height: calc(100vh - 140px); overflow-y: auto; }
+}
+@media (min-width: 64.0625em) and (max-width: 78em) { html:is(.texte-2, .texte-3) .site-logo { font-size: calc(0.8rem / var(--confort)); } }
+@media (min-width: 64.0625em) and (max-width: 69.9375em) { html:is(.texte-2, .texte-3) .site-logo, html:is(.texte-2, .texte-3) header.site-header .nav-cta { font-size: calc(0.76rem / var(--confort)); } }
+/* Barre fixe du téléphone : deux boutons côte à côte, déjà à la limite de la largeur */
+@media (max-width: 37.4375em) {
+    html.texte-2 .sticky-rdv a { font-size: calc(0.82rem / 1.15); }
+    html.texte-3 .sticky-rdv a { font-size: calc(0.82rem / 1.3); }
+}
+html.texte-3 .confort button[data-contraste] { margin-left: 0; }
+/* Contraste renforcé : fond blanc, texte presque noir, filets visibles. Les couleurs de la charte passent par ces variables. */
+html.contraste {
+    --text: #0d1215;
+    --text-light: #161e22;
+    --text-muted: #161e22;
+    --prusse: #10171b;
+    --prusse-light: #1b2429;
+    --prusse-dark: #05080a;
+    --bleu-gris: #4c5a62;
+    --bleu-gris-light: #e6ecef;
+    --sable-light: #f1e9d7;
+    --sable-fonce: #3a3221;
+    --sable-voile: #ffffff;
+    --accent-chir: #3a3221;
+    --blanc-naturel: #ffffff;
+    --border: #6f7a80;
+    --vert-fonce: #10171b;
+    --cuivre-rdv: #74301a;
+    --cuivre-rdv-deep: #561f0d;
+    --alerte-texte: #4f2406;
+    --alerte-bordure: #8a4510;
+}
+html.contraste :is(.topbar, .page-header, .hero, footer.site-footer) :is(p, li, span:not(.urgence-badge), nav, a:not([class*="btn"])) { color: #ffffff; }
+html.contraste .confort button { border-color: currentColor; }
+html.contraste .page-header .confort button[aria-pressed="true"],
+html.contraste .page-header .confort button[aria-pressed="true"] span { color: #10171b; }
+html.contraste header.site-header { background: #ffffff; }
+html.contraste .sticky-rdv { background: #ffffff; }
+/* TECH69BI-2026-12-12 — simulateurs (implants de cataracte, vision et maladies de la rétine). Ici, seulement leur place dans la page ;
+   leur dessin est dans simulateurs/simulateurs.css, chargé quand on s’en approche. */
+.simulation {
+    margin: 32px 0 36px;
+}
+iol-simulator,
+retinal-vision-simulator {
+    display: block;
+}
+/* /pathologies est plus large que la colonne des fiches : même longueur de ligne que partout (42 em au plus) */
+body.page-pathologies .simulation > p {
+    max-width: 42em;
+}
+html:not(.js) .simulation,
+.simulation[hidden] {
+    display: none;
+}
+@media print {
+    .simulation {
+        display: none;
+    }
 }

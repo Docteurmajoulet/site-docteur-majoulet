@@ -381,6 +381,7 @@
        l’accueil). Sur /urgences, le bloc écrit dans la page
        ([data-urgences-ferme], TECH69AM) joue ce rôle. Sans JavaScript ou sans Intl : le numéro reste affiché, à côté des
        horaires. Les numéros des hôpitaux sont ceux de /urgences-ophtalmologiques (check_static compare les deux). */
+    var CABINET_FERME = 'Cabinet actuellement fermé';
     var URGENCES_PARIS = [
         ['Quinze-Vingts (Paris 12', '+33140021680', '01 40 02 16 80', 'des Quinze-Vingts'],
         ['Fondation Rothschild (Paris 19', '+33148036884', '01 48 03 68 84', 'de la Fondation Rothschild'],
@@ -407,9 +408,10 @@
         var rothschild = mode === 'rothschild';
         var bloc = document.createElement('div');
         bloc.className = 'urgences-ferme';
+        bloc.setAttribute('data-nosnippet', '');   /* TECH69BA : posé à la création, avant l’insertion dans la page */
         var titre = document.createElement('p');
         var fort = document.createElement('strong');
-        fort.textContent = 'Cabinet actuellement fermé.';
+        fort.textContent = CABINET_FERME + '.';
         titre.appendChild(fort);
         titre.appendChild(document.createTextNode(rothschild ? ' Urgences ophtalmologiques 24h/24 :' : ' Urgences ophtalmologiques 24h/24 à Paris :'));
         bloc.appendChild(titre);
@@ -433,6 +435,16 @@
         if (!rothschild) { bloc.appendChild(consigneQuinze()); }
         return bloc;
     };
+    /* TECH69BA-2026-12-12 : « Cabinet actuellement fermé » n’est plus écrit dans les pages. Google l’affichait sous l’accueil, dans les
+       résultats, à toute heure. Le texte est posé ici, dans des éléments vides qui portent data-nosnippet dès le HTML (Google demande de
+       ne pas ajouter cet attribut après coup à un élément existant). */
+    var MENTIONS_FERME = {
+        bandeau: CABINET_FERME + ' · ',
+        menu: CABINET_FERME + '. Ouvert',
+        accueil: CABINET_FERME + '. Téléphone\u00a0: aux heures d’ouverture.',
+        urgences: CABINET_FERME + '.'
+    };
+    Array.prototype.forEach.call(document.querySelectorAll('[data-mention-ferme]'), function (el) { el.textContent = MENTIONS_FERME[el.getAttribute('data-mention-ferme')] || ''; });
     var etatCabinet = document.querySelector('[data-etat-cabinet]');
     var urgencesFerme = document.querySelector('[data-urgences-ferme]');
     var lblTel = stickyRdv ? stickyRdv.querySelector('.sticky-tel .lbl') : null;
@@ -536,6 +548,46 @@
     appliquerHoraires();
     window.setInterval(appliquerHoraires, 300000);
     document.addEventListener('visibilitychange', function () { if (!document.hidden) { appliquerHoraires(); } });
+
+    /* ---------- TECH69BF-2026-12-12 : confort de lecture (audit du 12/12) ----------
+       Trois tailles de texte (A, A+, A++ : 100, 115 et 130 %) et un contraste renforcé. Le choix est une suite de classes sur <html>,
+       gardée dans localStorage (« confort ») et reposée par le script du <head> avant le premier affichage : pas de flash. Revenir au
+       réglage d’origine efface la clé. Page revenue du cache (bfcache), préchargée ou autre onglet : le choix est relu. */
+    var racineDoc = document.documentElement;
+    var barresConfort = document.querySelectorAll('.confort');
+    var lireConfort = function () { try { return window.localStorage.getItem('confort') || ''; } catch (e) { return null; } };
+    var poserConfort = function (choix) {
+        var classes = choix.split(' ');
+        ['texte-2', 'texte-3', 'contraste'].forEach(function (c) { racineDoc.classList.toggle(c, classes.indexOf(c) !== -1); });
+        var taille = racineDoc.classList.contains('texte-3') ? '3' : racineDoc.classList.contains('texte-2') ? '2' : '1';
+        Array.prototype.forEach.call(barresConfort, function (barre) {
+            Array.prototype.forEach.call(barre.querySelectorAll('[data-texte]'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-texte') === taille)); });
+            barre.querySelector('[data-contraste]').setAttribute('aria-pressed', String(racineDoc.classList.contains('contraste')));
+        });
+    };
+    if (barresConfort.length) {
+        document.addEventListener('click', function (e) {
+            var bouton = e.target.closest ? e.target.closest('.confort button') : null;
+            if (!bouton) { return; }
+            var taille = bouton.getAttribute('data-texte');
+            var contraste = racineDoc.classList.contains('contraste');
+            if (!taille) { contraste = !contraste; taille = racineDoc.classList.contains('texte-3') ? '3' : racineDoc.classList.contains('texte-2') ? '2' : '1'; }
+            var choix = [taille === '1' ? '' : 'texte-' + taille, contraste ? 'contraste' : ''].filter(Boolean).join(' ');
+            /* la barre reste sous le doigt : agrandir le texte au-dessus d’elle la décalerait */
+            var avant = bouton.getBoundingClientRect().top;
+            poserConfort(choix);
+            var decalage = bouton.getBoundingClientRect().top - avant;
+            /* le choix est enregistré avant de compenser le défilement : un navigateur qui refuserait « instant » ne doit pas le perdre */
+            try { if (choix) { window.localStorage.setItem('confort', choix); } else { window.localStorage.removeItem('confort'); } } catch (err) { /* stockage refusé : le choix vaut pour la page */ }
+            if (nav && nav.contains(bouton)) { sizeDrawer(); nav.scrollTop += bouton.getBoundingClientRect().top - avant; }
+            else { try { window.scrollBy({ top: decalage, behavior: 'instant' }); } catch (err2) { window.scrollBy(0, decalage); } }
+        });
+    }
+    var relireConfort = function () { var choix = lireConfort(); if (choix !== null) { poserConfort(choix); } };
+    relireConfort();
+    window.addEventListener('pageshow', function (e) { if (e.persisted) { relireConfort(); } });
+    document.addEventListener('prerenderingchange', relireConfort);
+    window.addEventListener('storage', function (e) { if (e.key === 'confort' || e.key === null) { relireConfort(); } });
 
     /* ---------- TECH69W-2026-10-27 : frise du parcours opératoire, « Imprimer ce parcours » (CLAUDE.md §6, piste 4) ----------
        Le bouton reste masqué sans JavaScript. Au clic, html.imprimer-frise limite l’impression à la frise (main.css),

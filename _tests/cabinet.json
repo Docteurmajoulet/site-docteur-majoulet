@@ -1,0 +1,14 @@
+{
+  "_mode_emploi": "Source unique des données variables du cabinet. Changer une valeur ici, puis : python3 _tests/cabinet.py --write, et relancer les générateurs (faq_jsonld, llms_pages, llms_full, sitemap_dates). check_static.py refuse toute page qui s'en écarte. Les horaires personnels du Dr Majoulet (nœud Physician) sont différents et ne sont pas ici.",
+  "telephone": "01 84 19 11 66",
+  "adresse": { "rue": "37 rue d’Aguesseau", "code_postal": "92100", "ville": "Boulogne-Billancourt" },
+  "horaires": {
+    "lundi_jeudi": { "ouverture": 9, "fermeture": 20 },
+    "vendredi_samedi": { "ouverture": 9, "fermeture": 18 }
+  },
+  "honoraires": {
+    "consultation_reste_a_charge": { "de": 60, "a": 100, "date": "28 octobre 2026" },
+    "chirurgie_retine_depassement": { "seule": 600, "combinee": 1000, "date": "28 octobre 2026" },
+    "ipl_seance": { "montant": 150, "date": "28 octobre 2026" }
+  }
+}

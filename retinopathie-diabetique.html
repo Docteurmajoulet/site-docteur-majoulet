@@ -2,14 +2,14 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <script>document.documentElement.classList.add('js');document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
+    <script>document.documentElement.classList.add('js');try{(localStorage.getItem('confort')||'').split(' ').forEach(function(c){if(/^(texte-2|texte-3|contraste)$/.test(c)){document.documentElement.classList.add(c);}});}catch(x){}document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261222a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
-    <title>Rétinopathie diabétique | Dr Majoulet, rétinologue Boulogne</title>
+    <title>Rétinopathie diabétique | Dr Alexandre Majoulet, rétinologue</title>
     <meta name="description" content="Rétinopathie diabétique : dépistage et suivi, injections anti-VEGF, laser et vitrectomie. Dr Majoulet, rétinologue à Boulogne. Prenez rendez-vous au cabinet.">
     <meta name="author" content="Dr Alexandre Majoulet">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -22,21 +22,21 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-portrait.png">
     <link rel="manifest" href="/site.webmanifest">
 
-    <meta property="og:title" content="Rétinopathie diabétique | Dr Majoulet, rétinologue Boulogne">
+    <meta property="og:title" content="Rétinopathie diabétique | Dr Alexandre Majoulet, rétinologue">
     <meta property="og:description" content="Rétinopathie diabétique : dépistage, formes cliniques, œdème maculaire, traitement par anti-VEGF, laser et vitrectomie. Fiche patient rédigée par le Dr Alexandre Majoulet.">
     <meta property="og:type" content="article">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:url" content="https://docteurmajoulet.com/retinopathie-diabetique">
-    <meta property="og:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta property="og:image" content="https://docteurmajoulet.com/img/partage/retinopathie-diabetique-6483791d.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Dr Alexandre Majoulet — Chirurgien Ophtalmologue, Rétinologue, Boulogne-Billancourt">
+    <meta property="og:image:alt" content="Rétinopathie diabétique. Dépistage et suivi.">
     <meta property="og:site_name" content="Dr Alexandre Majoulet — Rétinologue">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Rétinopathie diabétique | Dr Majoulet, rétinologue Boulogne">
+    <meta name="twitter:title" content="Rétinopathie diabétique | Dr Alexandre Majoulet, rétinologue">
     <meta name="twitter:description" content="Rétinopathie diabétique : dépistage, formes cliniques, œdème maculaire, traitement par anti-VEGF, laser et vitrectomie. Fiche patient rédigée par le Dr Alexandre Majoulet.">
-    <meta name="twitter:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta name="twitter:image" content="https://docteurmajoulet.com/img/partage/retinopathie-diabetique-6483791d.jpg">
     <!-- Schema.org — MedicalCondition + MedicalWebPage -->
     <script type="application/ld+json">
     {
@@ -48,7 +48,7 @@
         "description": "Fiche d’information patient sur la rétinopathie diabétique : classification, dépistage et suivi, œdème maculaire diabétique, traitement par anti-VEGF, laser panrétinien et vitrectomie.",
         "inLanguage": "fr-FR",
         "datePublished": "2026-04-18",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-12",
         "lastReviewed": "2026-04-20",
         "reviewedBy": {
             "@type": [
@@ -230,7 +230,7 @@
                 "name": "Un bon équilibre du diabète peut-il faire régresser la rétinopathie ?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Oui, partiellement. Un contrôle strict de la glycémie (HbA1c cible généralement autour de 7 %), de la pression artérielle et du bilan lipidique ralentit la progression de la rétinopathie et peut améliorer les formes précoces. Attention cependant : une normalisation trop rapide de l’HbA1c peut transitoirement aggraver la rétinopathie — un suivi ophtalmologique rapproché est nécessaire pendant cette phase."
+                    "text": "Oui, partiellement. Un contrôle strict de la glycémie (HbA1c cible généralement autour de 7 %), de la pression artérielle et du bilan lipidique ralentit la progression de la rétinopathie et peut améliorer les formes précoces. Attention cependant : une normalisation trop rapide de l’HbA1c peut transitoirement aggraver la rétinopathie : un suivi ophtalmologique rapproché est nécessaire pendant cette phase."
                 }
             }
         ]
@@ -252,7 +252,7 @@
 <div class="menu-overlay" aria-hidden="true"></div>
 
 <!-- Topbar urgence -->
-<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
+<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &middot; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme data-nosnippet data-mention-ferme="bandeau" hidden></span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
 <header class="site-header">
     <div class="header-inner">
         <a href="/" class="site-logo" aria-label="Dr Majoulet — Rétinologue Boulogne-Billancourt — Accueil">
@@ -262,9 +262,29 @@
             <div class="drawer-actions">
                 <a class="drawer-tel" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a>
                 <a class="drawer-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
-                <p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
+                <p class="drawer-horaires"><span data-si-ferme data-nosnippet data-mention-ferme="menu" hidden></span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
             </div>
             <ul class="nav-list" role="list">
+                <li class="nav-item nav-item--compact" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-controls="mega-symptomes">
+                        Symptômes
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel mega-panel--compact" id="mega-symptomes">
+                        <div class="mega-grid-dmla">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/pathologies#hub-sym-title">Commencer par vos symptômes</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/urgences-ophtalmologiques"><span>Voile noir, rideau, baisse brutale de la vision&nbsp;: <span class="sans-coupure">le jour même</span></span></a></li>
+                                    <li><a href="/flashs-phosphenes-myodesopsies"><span>Éclairs, corps flottants récents&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/dmla#symptomes-et-signes-d-alerte"><span>Lignes déformées, tache centrale récentes&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe">Œil rouge ou douloureux</a></li>
+                                    <li><a href="/cataracte#les-symptomes-de-la-cataracte">Baisse progressive de la vision</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
                 <li class="nav-item nav-item--compact" data-megamenu>
                     <button class="nav-link" aria-expanded="false" aria-controls="mega-dmla">
                         DMLA
@@ -303,7 +323,7 @@
                                     <li><a href="/hemorragie-intravitreenne">Hémorragie intravitréenne</a></li>
                                     <li><a href="/luxation-cristallin-implant">Luxation du cristallin ou de l’implant</a></li>
                                 </ul>
-                                <div class="mega-subhead">Signes d’alerte — le jour même ou sous <span class="sans-coupure">24-48&nbsp;h</span></div>
+                                <div class="mega-subhead">Signes d’alerte&nbsp;: le jour même ou sous <span class="sans-coupure">24-48&nbsp;h</span></div>
                                 <ul class="mega-list" role="list">
                                     <li><a href="/dechirure-retine-corps-flottants">Déchirure de rétine, corps flottants</a></li>
                                     <li><a href="/flashs-phosphenes-myodesopsies">Flashs et phosphènes</a></li>
@@ -337,7 +357,7 @@
                                 </ul>
                             </div>
                             <div class="mega-col col-associes mega-col-associes">
-                                <p class="associes-line"><strong>Chez mes associés du Cabinet Ophtalife&nbsp;:</strong> chirurgie des paupières (ptose, ectropion, blépharoplastie, voies lacrymales) — <a href="https://drleoprudhomme.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Léo Prud’homme<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; chirurgie réfractive (LASIK, PKR, SMILE, ICL) — <a href="https://www.ophtahage.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Alexandre Hage<span class="sr-only"> (nouvelle fenêtre)</span></a></p>
+                                <p class="associes-line"><strong>Chez mes associés du Cabinet Ophtalife&nbsp;:</strong> chirurgie des paupières (ptose, ectropion, blépharoplastie, voies lacrymales)&nbsp;: <a href="https://drleoprudhomme.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Léo Prud’homme<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; chirurgie réfractive (LASIK, PKR, SMILE, ICL)&nbsp;: <a href="https://www.ophtahage.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Alexandre Hage<span class="sr-only"> (nouvelle fenêtre)</span></a></p>
                             </div>
                         </div>
                     </div>
@@ -404,6 +424,13 @@
                 <li class="nav-item"><a href="/le-dr-majoulet" class="nav-link">À propos</a></li>
                 <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
             </ul>
+            <div class="confort confort--clair confort--menu" role="group" aria-label="Confort de lecture">
+                <span class="confort-nom" aria-hidden="true">Texte</span>
+                <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+                <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+                <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+                <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+            </div>
         </nav>
                 <a href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener" class="nav-cta desktop">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
         <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
@@ -411,7 +438,7 @@
 </header>
 
 <nav class="sticky-rdv" aria-label="Appeler ou prendre rendez-vous">
-    <a class="sticky-tel" href="tel:+33184191166" aria-label="Appeler le cabinet — 01 84 19 11 66"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span class="lbl">Appeler</span></a>
+    <a class="sticky-tel" href="tel:+33184191166" aria-label="Appeler le cabinet : 01 84 19 11 66"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span class="lbl">Appeler</span></a>
     <a class="sticky-doctolib" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false&amp;visit_motive_category_ids%5B%5D=400139" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
 </nav>
 
@@ -425,6 +452,13 @@
         </nav>
         <h1>Rétinopathie diabétique</h1>
         <p class="tagline">Dépistage et suivi, traitement de l’œdème maculaire, laser et chirurgie</p>
+        <div class="confort" role="group" aria-label="Confort de lecture">
+            <span class="confort-nom" aria-hidden="true">Texte</span>
+            <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+            <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+            <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+            <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+        </div>
     </div>
 </header>
 
@@ -510,7 +544,7 @@
 
             <div class="schema-grille">
                 <figure class="schema schema-vignette">
-                    <svg class="schema-svg" viewBox="0 0 320 214" role="img" aria-labelledby="sch-med-omd-t sch-med-omd-d" xmlns="http://www.w3.org/2000/svg"><title id="sch-med-omd-t">Œdème maculaire diabétique</title><desc id="sch-med-omd-d">Épaississement de la macula par accumulation de liquide et d’exsudats, à partir de capillaires qui fuient.</desc><rect x="0" y="159" width="320" height="55" fill="#dbd3bf"/><ellipse cx="26" cy="186" rx="14" ry="6.8" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="76" cy="192" rx="16" ry="8.2" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="128" cy="183" rx="12" ry="5.4" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="186" cy="190" rx="15" ry="7.5" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="240" cy="184" rx="13" ry="6.1" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="292" cy="192" rx="16" ry="8.2" fill="#ffffff" stroke="#283339" stroke-width="1"/><path d="M0 159 H320" stroke="#283339" stroke-width="1.25"/><path d="M0 150 H320" fill="none" stroke="#283339" stroke-width="7"/><path d="M0 63.9 L0 63.9 L4 63.9 L8 63.8 L12 63.8 L16 63.7 L20 63.7 L24 63.6 L28 63.5 L32 63.4 L36 63.2 L40 63.0 L44 62.8 L48 62.6 L52 62.3 L56 62.0 L60 61.7 L64 61.3 L68 60.8 L72 60.3 L76 59.7 L80 59.1 L84 58.5 L88 57.8 L92 57.0 L96 56.2 L100 55.4 L104 54.6 L108 53.9 L112 53.3 L116 52.8 L120 52.6 L124 52.8 L128 53.4 L132 54.6 L136 56.2 L140 58.3 L144 60.7 L148 63.0 L152 64.9 L156 66.2 L160 66.7 L164 66.2 L168 64.9 L172 63.0 L176 60.7 L180 58.3 L184 56.2 L188 54.6 L192 53.4 L196 52.8 L200 52.6 L204 52.8 L208 53.3 L212 53.9 L216 54.6 L220 55.4 L224 56.2 L228 57.0 L232 57.8 L236 58.5 L240 59.1 L244 59.7 L248 60.3 L252 60.8 L256 61.3 L260 61.7 L264 62.0 L268 62.3 L272 62.6 L276 62.8 L280 63.0 L284 63.2 L288 63.4 L292 63.5 L296 63.6 L300 63.7 L304 63.7 L308 63.8 L312 63.8 L316 63.9 L320 63.9 L320 145.0 L316 145.0 L312 145.0 L308 145.0 L304 145.0 L300 145.0 L296 145.0 L292 145.0 L288 145.0 L284 145.0 L280 145.0 L276 145.0 L272 145.0 L268 145.0 L264 145.0 L260 145.0 L256 145.0 L252 145.0 L248 145.0 L244 145.0 L240 145.0 L236 145.0 L232 145.0 L228 145.0 L224 145.0 L220 145.0 L216 145.0 L212 145.0 L208 145.0 L204 145.0 L200 145.0 L196 145.0 L192 145.0 L188 145.0 L184 145.0 L180 145.0 L176 145.0 L172 145.0 L168 145.0 L164 145.0 L160 145.0 L156 145.0 L152 145.0 L148 145.0 L144 145.0 L140 145.0 L136 145.0 L132 145.0 L128 145.0 L124 145.0 L120 145.0 L116 145.0 L112 145.0 L108 145.0 L104 145.0 L100 145.0 L96 145.0 L92 145.0 L88 145.0 L84 145.0 L80 145.0 L76 145.0 L72 145.0 L68 145.0 L64 145.0 L60 145.0 L56 145.0 L52 145.0 L48 145.0 L44 145.0 L40 145.0 L36 145.0 L32 145.0 L28 145.0 L24 145.0 L20 145.0 L16 145.0 L12 145.0 L8 145.0 L4 145.0 L0 145.0 Z" fill="#BFB297"/><path d="M0 63.9 L0 63.9 L4 63.9 L8 63.8 L12 63.8 L16 63.7 L20 63.7 L24 63.6 L28 63.5 L32 63.4 L36 63.2 L40 63.0 L44 62.8 L48 62.6 L52 62.3 L56 62.0 L60 61.7 L64 61.3 L68 60.8 L72 60.3 L76 59.7 L80 59.1 L84 58.5 L88 57.8 L92 57.0 L96 56.2 L100 55.4 L104 54.6 L108 53.9 L112 53.3 L116 52.8 L120 52.6 L124 52.8 L128 53.4 L132 54.6 L136 56.2 L140 58.3 L144 60.7 L148 63.0 L152 64.9 L156 66.2 L160 66.7 L164 66.2 L168 64.9 L172 63.0 L176 60.7 L180 58.3 L184 56.2 L188 54.6 L192 53.4 L196 52.8 L200 52.6 L204 52.8 L208 53.3 L212 53.9 L216 54.6 L220 55.4 L224 56.2 L228 57.0 L232 57.8 L236 58.5 L240 59.1 L244 59.7 L248 60.3 L252 60.8 L256 61.3 L260 61.7 L264 62.0 L268 62.3 L272 62.6 L276 62.8 L280 63.0 L284 63.2 L288 63.4 L292 63.5 L296 63.6 L300 63.7 L304 63.7 L308 63.8 L312 63.8 L316 63.9 L320 63.9" fill="none" stroke="#283339" stroke-width="2"/><circle cx="64" cy="98" r="3.4" fill="#283339"/><circle cx="102" cy="92" r="3" fill="#283339"/><circle cx="214" cy="94" r="3.4" fill="#283339"/><circle cx="252" cy="100" r="3" fill="#283339"/><ellipse cx="84" cy="126" rx="9" ry="4.5" fill="#5c5039"/><ellipse cx="112" cy="130" rx="7" ry="4" fill="#5c5039"/><ellipse cx="204" cy="129" rx="8" ry="4.5" fill="#5c5039"/><ellipse cx="236" cy="124" rx="9" ry="4" fill="#5c5039"/><ellipse cx="142" cy="112" rx="9" ry="7" fill="#ffffff" stroke="#283339" stroke-width="1" stroke-dasharray="3 2.5"/><ellipse cx="178" cy="112" rx="9" ry="7" fill="#ffffff" stroke="#283339" stroke-width="1" stroke-dasharray="3 2.5"/><ellipse cx="160" cy="122" rx="8" ry="6" fill="#ffffff" stroke="#283339" stroke-width="1" stroke-dasharray="3 2.5"/><path d="M84.0 39.8 L84.0 126.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="84.0" cy="126.0" r="3.2" fill="#283339"/><text x="14.0" y="32.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Exsudats</text><path d="M214.0 39.8 L214.0 94.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="214.0" cy="94.0" r="3.2" fill="#283339"/><text x="306.0" y="32.0" text-anchor="end" font-size="19" font-weight="500" fill="#283339">Microanévrismes</text></svg>
+                    <svg class="schema-svg" viewBox="0 0 320 214" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="159" width="320" height="55" fill="#dbd3bf"/><ellipse cx="26" cy="186" rx="14" ry="6.8" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="76" cy="192" rx="16" ry="8.2" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="128" cy="183" rx="12" ry="5.4" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="186" cy="190" rx="15" ry="7.5" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="240" cy="184" rx="13" ry="6.1" fill="#ffffff" stroke="#283339" stroke-width="1"/><ellipse cx="292" cy="192" rx="16" ry="8.2" fill="#ffffff" stroke="#283339" stroke-width="1"/><path d="M0 159 H320" stroke="#283339" stroke-width="1.25"/><path d="M0 150 H320" fill="none" stroke="#283339" stroke-width="7"/><path d="M0 63.9 L0 63.9 L4 63.9 L8 63.8 L12 63.8 L16 63.7 L20 63.7 L24 63.6 L28 63.5 L32 63.4 L36 63.2 L40 63.0 L44 62.8 L48 62.6 L52 62.3 L56 62.0 L60 61.7 L64 61.3 L68 60.8 L72 60.3 L76 59.7 L80 59.1 L84 58.5 L88 57.8 L92 57.0 L96 56.2 L100 55.4 L104 54.6 L108 53.9 L112 53.3 L116 52.8 L120 52.6 L124 52.8 L128 53.4 L132 54.6 L136 56.2 L140 58.3 L144 60.7 L148 63.0 L152 64.9 L156 66.2 L160 66.7 L164 66.2 L168 64.9 L172 63.0 L176 60.7 L180 58.3 L184 56.2 L188 54.6 L192 53.4 L196 52.8 L200 52.6 L204 52.8 L208 53.3 L212 53.9 L216 54.6 L220 55.4 L224 56.2 L228 57.0 L232 57.8 L236 58.5 L240 59.1 L244 59.7 L248 60.3 L252 60.8 L256 61.3 L260 61.7 L264 62.0 L268 62.3 L272 62.6 L276 62.8 L280 63.0 L284 63.2 L288 63.4 L292 63.5 L296 63.6 L300 63.7 L304 63.7 L308 63.8 L312 63.8 L316 63.9 L320 63.9 L320 145.0 L316 145.0 L312 145.0 L308 145.0 L304 145.0 L300 145.0 L296 145.0 L292 145.0 L288 145.0 L284 145.0 L280 145.0 L276 145.0 L272 145.0 L268 145.0 L264 145.0 L260 145.0 L256 145.0 L252 145.0 L248 145.0 L244 145.0 L240 145.0 L236 145.0 L232 145.0 L228 145.0 L224 145.0 L220 145.0 L216 145.0 L212 145.0 L208 145.0 L204 145.0 L200 145.0 L196 145.0 L192 145.0 L188 145.0 L184 145.0 L180 145.0 L176 145.0 L172 145.0 L168 145.0 L164 145.0 L160 145.0 L156 145.0 L152 145.0 L148 145.0 L144 145.0 L140 145.0 L136 145.0 L132 145.0 L128 145.0 L124 145.0 L120 145.0 L116 145.0 L112 145.0 L108 145.0 L104 145.0 L100 145.0 L96 145.0 L92 145.0 L88 145.0 L84 145.0 L80 145.0 L76 145.0 L72 145.0 L68 145.0 L64 145.0 L60 145.0 L56 145.0 L52 145.0 L48 145.0 L44 145.0 L40 145.0 L36 145.0 L32 145.0 L28 145.0 L24 145.0 L20 145.0 L16 145.0 L12 145.0 L8 145.0 L4 145.0 L0 145.0 Z" fill="#BFB297"/><path d="M0 63.9 L0 63.9 L4 63.9 L8 63.8 L12 63.8 L16 63.7 L20 63.7 L24 63.6 L28 63.5 L32 63.4 L36 63.2 L40 63.0 L44 62.8 L48 62.6 L52 62.3 L56 62.0 L60 61.7 L64 61.3 L68 60.8 L72 60.3 L76 59.7 L80 59.1 L84 58.5 L88 57.8 L92 57.0 L96 56.2 L100 55.4 L104 54.6 L108 53.9 L112 53.3 L116 52.8 L120 52.6 L124 52.8 L128 53.4 L132 54.6 L136 56.2 L140 58.3 L144 60.7 L148 63.0 L152 64.9 L156 66.2 L160 66.7 L164 66.2 L168 64.9 L172 63.0 L176 60.7 L180 58.3 L184 56.2 L188 54.6 L192 53.4 L196 52.8 L200 52.6 L204 52.8 L208 53.3 L212 53.9 L216 54.6 L220 55.4 L224 56.2 L228 57.0 L232 57.8 L236 58.5 L240 59.1 L244 59.7 L248 60.3 L252 60.8 L256 61.3 L260 61.7 L264 62.0 L268 62.3 L272 62.6 L276 62.8 L280 63.0 L284 63.2 L288 63.4 L292 63.5 L296 63.6 L300 63.7 L304 63.7 L308 63.8 L312 63.8 L316 63.9 L320 63.9" fill="none" stroke="#283339" stroke-width="2"/><circle cx="64" cy="98" r="3.4" fill="#283339"/><circle cx="102" cy="92" r="3" fill="#283339"/><circle cx="214" cy="94" r="3.4" fill="#283339"/><circle cx="252" cy="100" r="3" fill="#283339"/><ellipse cx="84" cy="126" rx="9" ry="4.5" fill="#5c5039"/><ellipse cx="112" cy="130" rx="7" ry="4" fill="#5c5039"/><ellipse cx="204" cy="129" rx="8" ry="4.5" fill="#5c5039"/><ellipse cx="236" cy="124" rx="9" ry="4" fill="#5c5039"/><ellipse cx="142" cy="112" rx="9" ry="7" fill="#ffffff" stroke="#283339" stroke-width="1" stroke-dasharray="3 2.5"/><ellipse cx="178" cy="112" rx="9" ry="7" fill="#ffffff" stroke="#283339" stroke-width="1" stroke-dasharray="3 2.5"/><ellipse cx="160" cy="122" rx="8" ry="6" fill="#ffffff" stroke="#283339" stroke-width="1" stroke-dasharray="3 2.5"/><path d="M84.0 39.8 L84.0 126.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="84.0" cy="126.0" r="3.2" fill="#283339"/><text x="14.0" y="32.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Exsudats</text><path d="M214.0 39.8 L214.0 94.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="214.0" cy="94.0" r="3.2" fill="#283339"/><text x="306.0" y="32.0" text-anchor="end" font-size="19" font-weight="500" fill="#283339">Microanévrismes</text></svg>
                     <figcaption><strong>Œdème maculaire diabétique.</strong> Épaississement de la macula par accumulation de liquide et d’exsudats, à partir de capillaires qui fuient.</figcaption>
                 </figure>
             </div>
@@ -522,6 +556,12 @@
                 </picture>
                 <figcaption><strong>Coupe OCT d’un œdème maculaire diabétique.</strong> Au centre, la rétine est gonflée par du liquide&nbsp;: une grande poche noire et plusieurs plus petites.</figcaption>
             </figure>
+
+            <section class="simulation" aria-labelledby="simulation-titre">
+                <h3 id="simulation-titre">Simulation&nbsp;: la vision dans la rétinopathie diabétique</h3>
+                <p>Ces images montrent ce que décrivent les patients. Faites varier le stade, puis déplacez le regard sur l’image.</p>
+                <retinal-vision-simulator pathology="diabete"></retinal-vision-simulator>
+            </section>
 
             <h2 id="facteurs-de-risque-et-d-aggravation">Facteurs de risque et d’aggravation</h2>
             <ul>
@@ -607,7 +647,7 @@
                 <li><strong>Œdème maculaire diabétique tractionnel</strong> lié à une traction vitréomaculaire documentée à l’OCT.</li>
             </ul>
 
-            <h2 id="questions-frequentes-des-patients">Questions fréquentes des patients</h2>
+            <h2 id="questions-frequentes-des-patients">Questions fréquentes</h2>
 
             <div class="qr-block">
                 <h3 class="q">À quelle fréquence faut-il faire surveiller ses yeux quand on est diabétique&nbsp;?</h3>
@@ -674,7 +714,7 @@
                 de la pression artérielle et du bilan lipidique ralentit la progression de la rétinopathie
                 et peut améliorer les formes précoces.
                 <strong>Attention cependant&nbsp;:</strong> une normalisation trop rapide de l’HbA1c peut
-                <strong>transitoirement aggraver</strong> la rétinopathie —
+                <strong>transitoirement aggraver</strong> la rétinopathie&nbsp;:
                 un suivi ophtalmologique rapproché est nécessaire pendant cette phase.</p>
             </div>
 
@@ -688,7 +728,7 @@
     </p>
     <p class="meta">
         Rédigé à partir des <a href="https://doi.org/10.1016/j.ophtha.2024.12.020" target="_blank" rel="noopener">recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)<span class="sr-only"> (nouvelle fenêtre)</span></a> et des <a href="https://doi.org/10.1159/000458539" target="_blank" rel="noopener">recommandations EURETINA sur l’œdème maculaire diabétique (2017)<span class="sr-only"> (nouvelle fenêtre)</span></a>.<br>
-        Dernière révision&nbsp;: <time datetime="2026-04-20">20 avril 2026</time> · Dernière mise à jour&nbsp;: <time datetime="2026-12-03">3 décembre 2026</time>.
+        Dernière révision&nbsp;: <time datetime="2026-04-20">20 avril 2026</time> · Dernière mise à jour&nbsp;: <time datetime="2026-12-12">12 décembre 2026</time>.
     </p>
 </div>
 
@@ -732,7 +772,8 @@
     </div>
 </footer>
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261222a" defer></script>
+<script type="module" src="/simulateurs/charger.js?v=20261222a"></script>
 
 </body>
 </html>

@@ -2,14 +2,14 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <script>document.documentElement.classList.add('js');document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
+    <script>document.documentElement.classList.add('js');try{(localStorage.getItem('confort')||'').split(' ').forEach(function(c){if(/^(texte-2|texte-3|contraste)$/.test(c)){document.documentElement.classList.add(c);}});}catch(x){}document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261222a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
-    <title>Implants toriques | Dr Majoulet, ophtalmologue Boulogne</title>
+    <title>Implants toriques | Dr Alexandre Majoulet, ophtalmologue</title>
     <meta name="description" content="Implants toriques et cataracte : indications, bilan, résultats et limites. Consultation avec le Dr Majoulet à Boulogne-Billancourt. Rendez-vous.">
     <meta name="author" content="Dr Alexandre Majoulet">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -22,21 +22,21 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-portrait-16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-portrait.png">
     <link rel="manifest" href="/site.webmanifest">
-    <meta property="og:title" content="Implants toriques | Dr Majoulet, ophtalmologue Boulogne">
+    <meta property="og:title" content="Implants toriques | Dr Alexandre Majoulet, ophtalmologue">
     <meta property="og:description" content="Implants toriques et cataracte : indications, bilan, résultats et limites. Consultation avec le Dr Majoulet à Boulogne-Billancourt. Rendez-vous.">
     <meta property="og:type" content="article">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:url" content="https://docteurmajoulet.com/implants-toriques">
-    <meta property="og:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta property="og:image" content="https://docteurmajoulet.com/img/partage/implants-toriques-73dbb0b2.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Dr Alexandre Majoulet — Chirurgien Ophtalmologue, Rétinologue, Boulogne-Billancourt">
+    <meta property="og:image:alt" content="Implants toriques. Correction de l’astigmatisme.">
     <meta property="og:site_name" content="Dr Alexandre Majoulet — Rétinologue">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Implants toriques | Dr Majoulet, ophtalmologue Boulogne">
+    <meta name="twitter:title" content="Implants toriques | Dr Alexandre Majoulet, ophtalmologue">
     <meta name="twitter:description" content="Implants toriques et cataracte : indications, bilan, résultats et limites. Consultation avec le Dr Majoulet à Boulogne-Billancourt. Rendez-vous.">
-    <meta name="twitter:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta name="twitter:image" content="https://docteurmajoulet.com/img/partage/implants-toriques-73dbb0b2.jpg">
     <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -175,7 +175,7 @@
 <div class="menu-overlay" aria-hidden="true"></div>
 
 <!-- Topbar urgence -->
-<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
+<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &middot; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme data-nosnippet data-mention-ferme="bandeau" hidden></span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
 <header class="site-header">
     <div class="header-inner">
         <a href="/" class="site-logo" aria-label="Dr Majoulet — Rétinologue Boulogne-Billancourt — Accueil">
@@ -185,9 +185,29 @@
             <div class="drawer-actions">
                 <a class="drawer-tel" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a>
                 <a class="drawer-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
-                <p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
+                <p class="drawer-horaires"><span data-si-ferme data-nosnippet data-mention-ferme="menu" hidden></span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
             </div>
             <ul class="nav-list" role="list">
+                <li class="nav-item nav-item--compact" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-controls="mega-symptomes">
+                        Symptômes
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel mega-panel--compact" id="mega-symptomes">
+                        <div class="mega-grid-dmla">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/pathologies#hub-sym-title">Commencer par vos symptômes</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/urgences-ophtalmologiques"><span>Voile noir, rideau, baisse brutale de la vision&nbsp;: <span class="sans-coupure">le jour même</span></span></a></li>
+                                    <li><a href="/flashs-phosphenes-myodesopsies"><span>Éclairs, corps flottants récents&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/dmla#symptomes-et-signes-d-alerte"><span>Lignes déformées, tache centrale récentes&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe">Œil rouge ou douloureux</a></li>
+                                    <li><a href="/cataracte#les-symptomes-de-la-cataracte">Baisse progressive de la vision</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
                 <li class="nav-item nav-item--compact" data-megamenu>
                     <button class="nav-link" aria-expanded="false" aria-controls="mega-dmla">
                         DMLA
@@ -226,7 +246,7 @@
                                     <li><a href="/hemorragie-intravitreenne">Hémorragie intravitréenne</a></li>
                                     <li><a href="/luxation-cristallin-implant">Luxation du cristallin ou de l’implant</a></li>
                                 </ul>
-                                <div class="mega-subhead">Signes d’alerte — le jour même ou sous <span class="sans-coupure">24-48&nbsp;h</span></div>
+                                <div class="mega-subhead">Signes d’alerte&nbsp;: le jour même ou sous <span class="sans-coupure">24-48&nbsp;h</span></div>
                                 <ul class="mega-list" role="list">
                                     <li><a href="/dechirure-retine-corps-flottants">Déchirure de rétine, corps flottants</a></li>
                                     <li><a href="/flashs-phosphenes-myodesopsies">Flashs et phosphènes</a></li>
@@ -260,7 +280,7 @@
                                 </ul>
                             </div>
                             <div class="mega-col col-associes mega-col-associes">
-                                <p class="associes-line"><strong>Chez mes associés du Cabinet Ophtalife&nbsp;:</strong> chirurgie des paupières (ptose, ectropion, blépharoplastie, voies lacrymales) — <a href="https://drleoprudhomme.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Léo Prud’homme<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; chirurgie réfractive (LASIK, PKR, SMILE, ICL) — <a href="https://www.ophtahage.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Alexandre Hage<span class="sr-only"> (nouvelle fenêtre)</span></a></p>
+                                <p class="associes-line"><strong>Chez mes associés du Cabinet Ophtalife&nbsp;:</strong> chirurgie des paupières (ptose, ectropion, blépharoplastie, voies lacrymales)&nbsp;: <a href="https://drleoprudhomme.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Léo Prud’homme<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; chirurgie réfractive (LASIK, PKR, SMILE, ICL)&nbsp;: <a href="https://www.ophtahage.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Alexandre Hage<span class="sr-only"> (nouvelle fenêtre)</span></a></p>
                             </div>
                         </div>
                     </div>
@@ -327,6 +347,13 @@
                 <li class="nav-item"><a href="/le-dr-majoulet" class="nav-link">À propos</a></li>
                 <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
             </ul>
+            <div class="confort confort--clair confort--menu" role="group" aria-label="Confort de lecture">
+                <span class="confort-nom" aria-hidden="true">Texte</span>
+                <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+                <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+                <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+                <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+            </div>
         </nav>
                 <a href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener" class="nav-cta desktop">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
         <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
@@ -335,7 +362,7 @@
 
 
 <nav class="sticky-rdv" aria-label="Appeler ou prendre rendez-vous">
-    <a class="sticky-tel" href="tel:+33184191166" aria-label="Appeler le cabinet — 01 84 19 11 66"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span class="lbl">Appeler</span></a>
+    <a class="sticky-tel" href="tel:+33184191166" aria-label="Appeler le cabinet : 01 84 19 11 66"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span class="lbl">Appeler</span></a>
     <a class="sticky-doctolib" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false&amp;visit_motive_category_ids%5B%5D=400138" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
 </nav>
 
@@ -345,6 +372,13 @@
         <nav class="breadcrumb-mini" aria-label="Fil d’Ariane"><a href="/">Accueil</a> &nbsp;›&nbsp; <a href="/chirurgie-cataracte">Chirurgie de la cataracte</a> &nbsp;›&nbsp; Implants toriques</nav>
         <h1>Implants toriques</h1>
         <p class="tagline">Correction de l’astigmatisme · Chirurgie de la cataracte</p>
+        <div class="confort" role="group" aria-label="Confort de lecture">
+            <span class="confort-nom" aria-hidden="true">Texte</span>
+            <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+            <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+            <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+            <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+        </div>
     </div>
 </header>
 
@@ -368,7 +402,7 @@
 </nav>
 
 <aside class="key-facts">
-  <h2 class="h-sub">L’essentiel en 30 secondes</h2>
+  <h2 class="h-sub">En bref</h2>
   <ul>
     <li><strong>Indication</strong>&nbsp;: astigmatisme cornéen régulier ≥ 1,0 à 1,25&nbsp;D lors d’une chirurgie de la cataracte.</li>
     <li><strong>Objectif</strong>&nbsp;: un astigmatisme résiduel inférieur à 0,50&nbsp;D, obtenu chez environ 7 yeux sur 10 dans les essais randomisés.</li>
@@ -394,7 +428,7 @@
   <h2 id="bilan-preoperatoire-specifique">Bilan préopératoire spécifique</h2>
   <ul>
     <li><strong>Biométrie optique</strong> (IOLMaster 700, Lenstar, Argos) avec kératométrie sur plusieurs méridiens.</li>
-    <li><strong>Topographie cornéenne</strong> (Pentacam, Galilei, OPD-Scan) pour confirmer la régularité et évaluer l’astigmatisme postérieur — non négligeable (jusqu’à 0,3 à 0,5&nbsp;D, nomogramme d’Abulafia-Koch).</li>
+    <li><strong>Topographie cornéenne</strong> (Pentacam, Galilei, OPD-Scan) pour confirmer la régularité et évaluer l’astigmatisme postérieur, non négligeable (jusqu’à 0,3 à 0,5&nbsp;D, nomogramme d’Abulafia-Koch).</li>
     <li><strong>OCT maculaire</strong> systématique pour dépister toute pathologie maculaire qui contre-indiquerait un implant premium.</li>
     <li><strong>Calcul</strong> via les formules de dernière génération&nbsp;: <em>Barrett Toric Calculator</em>, <em>Kane Toric</em>, <em>Holladay 2 with Abulafia-Koch</em>. Ces formules intègrent l’astigmatisme cornéen postérieur et améliorent la prédiction de l’astigmatisme résiduel.</li>
     <li><strong>Marquage de l’axe de référence</strong>&nbsp;: classiquement manuel à 0°-180° à la lampe à fente patient assis, pour compenser la cyclotorsion en décubitus. Des systèmes de <strong>guidage peropératoire</strong> (Verion, Callisto Eye, ORA) affichent l’axe cible sur le microscope et sécurisent l’alignement.</li>
@@ -417,11 +451,11 @@
 
             <div class="schema-grille">
                 <figure class="schema schema-vignette">
-                    <svg class="schema-svg" viewBox="0 0 320 214" role="img" aria-labelledby="sch-cpl-torique-aligne-t sch-cpl-torique-aligne-d" xmlns="http://www.w3.org/2000/svg"><title id="sch-cpl-torique-aligne-t">Implant torique aligné</title><desc id="sch-cpl-torique-aligne-d">Les marques gravées sur l’optique indiquent l’axe du cylindre ; le chirurgien les aligne sur l’axe cible, repéré à partir des repères 0° et 180°.</desc><circle cx="104" cy="107" r="88" fill="#dbd3bf" stroke="#283339" stroke-width="2"/><circle cx="104" cy="107" r="58" fill="#ffffff" stroke="#283339" stroke-width="1.25"/><path d="M148.0 107.0 L149.1 109.2 L150.1 111.4 L151.0 113.8 L151.8 116.3 L152.4 118.8 L152.9 121.5 L153.2 124.2 L153.4 127.0 L153.4 129.8 L153.2 132.6" fill="none" stroke="#283339" stroke-width="2.25" stroke-linecap="round"/><path d="M152.9 135.5 L152.3 138.4 L151.6 141.3 L150.7 144.1 L149.6 147.0 L148.3 149.8 L146.9 152.6 L145.2 155.3 L143.4 157.9 L141.4 160.4 L139.2 162.8 L136.9 165.2 L134.4 167.3 L131.8 169.4 L129.0 171.3 L126.1 173.0 L123.0 174.5 L119.9 175.9 L116.7 177.1 L113.4 178.1 L110.0 178.9 L106.5 179.5 L103.0 179.9 L99.5 180.0 L96.0 180.0 L92.5 179.7 L89.0 179.2 L85.5 178.6 L82.1 177.6 L78.7 176.5" fill="none" stroke="#283339" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M60.0 107.0 L58.9 104.8 L57.9 102.6 L57.0 100.2 L56.2 97.7 L55.6 95.2 L55.1 92.5 L54.8 89.8 L54.6 87.0 L54.6 84.2 L54.8 81.4" fill="none" stroke="#283339" stroke-width="2.25" stroke-linecap="round"/><path d="M55.1 78.5 L55.7 75.6 L56.4 72.7 L57.3 69.9 L58.4 67.0 L59.7 64.2 L61.1 61.4 L62.8 58.7 L64.6 56.1 L66.6 53.6 L68.8 51.2 L71.1 48.8 L73.6 46.7 L76.2 44.6 L79.0 42.7 L81.9 41.0 L85.0 39.5 L88.1 38.1 L91.3 36.9 L94.6 35.9 L98.0 35.1 L101.5 34.5 L105.0 34.1 L108.5 34.0 L112.0 34.0 L115.5 34.3 L119.0 34.8 L122.5 35.4 L125.9 36.4 L129.3 37.5" fill="none" stroke="#283339" stroke-width="1.5" stroke-dasharray="4 4"/><circle cx="104" cy="107" r="46" fill="#F9F7F2" stroke="#283339" stroke-width="2"/><circle cx="132.1" cy="93.9" r="2.4" fill="#283339"/><circle cx="136.6" cy="91.8" r="2.4" fill="#283339"/><circle cx="141.2" cy="89.7" r="2.4" fill="#283339"/><circle cx="75.9" cy="120.1" r="2.4" fill="#283339"/><circle cx="71.4" cy="122.2" r="2.4" fill="#283339"/><circle cx="66.8" cy="124.3" r="2.4" fill="#283339"/><path d="M194.6 64.7 L13.4 149.3" stroke="#283339" stroke-width="1.5" stroke-dasharray="7 5"/><path d="M185.0 107.0 L201.0 107.0" stroke="#283339" stroke-width="4" stroke-linecap="round"/><path d="M23.0 107.0 L7.0 107.0" stroke="#283339" stroke-width="4" stroke-linecap="round"/><path d="M206.0 31.7 L191.0 66.4" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="191.0" cy="66.4" r="3.2" fill="#283339"/><text x="212.0" y="26.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Axe</text><text x="212.0" y="48.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">cible</text><path d="M206.0 93.7 L142.5 89.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="142.5" cy="89.0" r="3.2" fill="#283339"/><text x="212.0" y="88.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Marques</text><text x="212.0" y="110.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">gravées</text><path d="M206.0 177.7 L201.0 107.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="201.0" cy="107.0" r="3.2" fill="#283339"/><text x="212.0" y="172.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Repère</text><text x="212.0" y="194.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">0°</text></svg>
+                    <svg class="schema-svg" viewBox="0 0 320 214" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="104" cy="107" r="88" fill="#dbd3bf" stroke="#283339" stroke-width="2"/><circle cx="104" cy="107" r="58" fill="#ffffff" stroke="#283339" stroke-width="1.25"/><path d="M148.0 107.0 L149.1 109.2 L150.1 111.4 L151.0 113.8 L151.8 116.3 L152.4 118.8 L152.9 121.5 L153.2 124.2 L153.4 127.0 L153.4 129.8 L153.2 132.6" fill="none" stroke="#283339" stroke-width="2.25" stroke-linecap="round"/><path d="M152.9 135.5 L152.3 138.4 L151.6 141.3 L150.7 144.1 L149.6 147.0 L148.3 149.8 L146.9 152.6 L145.2 155.3 L143.4 157.9 L141.4 160.4 L139.2 162.8 L136.9 165.2 L134.4 167.3 L131.8 169.4 L129.0 171.3 L126.1 173.0 L123.0 174.5 L119.9 175.9 L116.7 177.1 L113.4 178.1 L110.0 178.9 L106.5 179.5 L103.0 179.9 L99.5 180.0 L96.0 180.0 L92.5 179.7 L89.0 179.2 L85.5 178.6 L82.1 177.6 L78.7 176.5" fill="none" stroke="#283339" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M60.0 107.0 L58.9 104.8 L57.9 102.6 L57.0 100.2 L56.2 97.7 L55.6 95.2 L55.1 92.5 L54.8 89.8 L54.6 87.0 L54.6 84.2 L54.8 81.4" fill="none" stroke="#283339" stroke-width="2.25" stroke-linecap="round"/><path d="M55.1 78.5 L55.7 75.6 L56.4 72.7 L57.3 69.9 L58.4 67.0 L59.7 64.2 L61.1 61.4 L62.8 58.7 L64.6 56.1 L66.6 53.6 L68.8 51.2 L71.1 48.8 L73.6 46.7 L76.2 44.6 L79.0 42.7 L81.9 41.0 L85.0 39.5 L88.1 38.1 L91.3 36.9 L94.6 35.9 L98.0 35.1 L101.5 34.5 L105.0 34.1 L108.5 34.0 L112.0 34.0 L115.5 34.3 L119.0 34.8 L122.5 35.4 L125.9 36.4 L129.3 37.5" fill="none" stroke="#283339" stroke-width="1.5" stroke-dasharray="4 4"/><circle cx="104" cy="107" r="46" fill="#F9F7F2" stroke="#283339" stroke-width="2"/><circle cx="132.1" cy="93.9" r="2.4" fill="#283339"/><circle cx="136.6" cy="91.8" r="2.4" fill="#283339"/><circle cx="141.2" cy="89.7" r="2.4" fill="#283339"/><circle cx="75.9" cy="120.1" r="2.4" fill="#283339"/><circle cx="71.4" cy="122.2" r="2.4" fill="#283339"/><circle cx="66.8" cy="124.3" r="2.4" fill="#283339"/><path d="M194.6 64.7 L13.4 149.3" stroke="#283339" stroke-width="1.5" stroke-dasharray="7 5"/><path d="M185.0 107.0 L201.0 107.0" stroke="#283339" stroke-width="4" stroke-linecap="round"/><path d="M23.0 107.0 L7.0 107.0" stroke="#283339" stroke-width="4" stroke-linecap="round"/><path d="M206.0 31.7 L191.0 66.4" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="191.0" cy="66.4" r="3.2" fill="#283339"/><text x="212.0" y="26.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Axe</text><text x="212.0" y="48.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">cible</text><path d="M206.0 93.7 L142.5 89.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="142.5" cy="89.0" r="3.2" fill="#283339"/><text x="212.0" y="88.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Marques</text><text x="212.0" y="110.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">gravées</text><path d="M206.0 177.7 L201.0 107.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="201.0" cy="107.0" r="3.2" fill="#283339"/><text x="212.0" y="172.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Repère</text><text x="212.0" y="194.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">0°</text></svg>
                     <figcaption><strong>Alignement peropératoire.</strong> Les marques gravées sur l’optique indiquent l’axe du cylindre ; une fois l’implant injecté, le chirurgien le fait tourner délicatement pour aligner ces marques sur l’axe cible, repéré à partir de l’axe de référence 0°-180°.</figcaption>
                 </figure>
                 <figure class="schema schema-vignette">
-                    <svg class="schema-svg" viewBox="0 0 320 214" role="img" aria-labelledby="sch-cpl-torique-decale-t sch-cpl-torique-decale-d" xmlns="http://www.w3.org/2000/svg"><title id="sch-cpl-torique-decale-t">Implant torique décalé de 10°</title><desc id="sch-cpl-torique-decale-d">Les marques ne sont plus sur l’axe cible : chaque degré de désalignement fait perdre environ 3,3 % de la correction, soit un tiers pour 10°.</desc><circle cx="104" cy="107" r="88" fill="#dbd3bf" stroke="#283339" stroke-width="2"/><circle cx="104" cy="107" r="58" fill="#ffffff" stroke="#283339" stroke-width="1.25"/><path d="M147.3 99.4 L148.8 101.3 L150.2 103.4 L151.5 105.5 L152.7 107.8 L153.7 110.3 L154.7 112.8 L155.5 115.4 L156.1 118.1 L156.6 120.8 L156.9 123.7" fill="none" stroke="#283339" stroke-width="2.25" stroke-linecap="round"/><path d="M157.1 126.6 L157.0 129.5 L156.8 132.5 L156.4 135.5 L155.9 138.5 L155.1 141.5 L154.1 144.4 L153.0 147.4 L151.6 150.3 L150.1 153.1 L148.4 155.9 L146.5 158.6 L144.4 161.1 L142.2 163.6 L139.8 165.9 L137.2 168.1 L134.5 170.2 L131.6 172.1 L128.7 173.8 L125.6 175.4 L122.4 176.8 L119.1 177.9 L115.7 178.9 L112.3 179.7 L108.8 180.3 L105.3 180.6 L101.7 180.8 L98.2 180.7 L94.7 180.4 L91.2 179.9" fill="none" stroke="#283339" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M60.7 114.6 L59.2 112.7 L57.8 110.6 L56.5 108.5 L55.3 106.2 L54.3 103.7 L53.3 101.2 L52.5 98.6 L51.9 95.9 L51.4 93.2 L51.1 90.3" fill="none" stroke="#283339" stroke-width="2.25" stroke-linecap="round"/><path d="M50.9 87.4 L51.0 84.5 L51.2 81.5 L51.6 78.5 L52.1 75.5 L52.9 72.5 L53.9 69.6 L55.0 66.6 L56.4 63.7 L57.9 60.9 L59.6 58.1 L61.5 55.4 L63.6 52.9 L65.8 50.4 L68.2 48.1 L70.8 45.9 L73.5 43.8 L76.4 41.9 L79.3 40.2 L82.4 38.6 L85.6 37.2 L88.9 36.1 L92.3 35.1 L95.7 34.3 L99.2 33.7 L102.7 33.4 L106.3 33.2 L109.8 33.3 L113.3 33.6 L116.8 34.1" fill="none" stroke="#283339" stroke-width="1.5" stroke-dasharray="4 4"/><circle cx="104" cy="107" r="46" fill="#F9F7F2" stroke="#283339" stroke-width="2"/><circle cx="129.4" cy="89.2" r="2.4" fill="#283339"/><circle cx="133.5" cy="86.4" r="2.4" fill="#283339"/><circle cx="137.6" cy="83.5" r="2.4" fill="#283339"/><circle cx="78.6" cy="124.8" r="2.4" fill="#283339"/><circle cx="74.5" cy="127.6" r="2.4" fill="#283339"/><circle cx="70.4" cy="130.5" r="2.4" fill="#283339"/><path d="M194.6 64.7 L13.4 149.3" stroke="#283339" stroke-width="1.5" stroke-dasharray="7 5"/><path d="M185.0 107.0 L201.0 107.0" stroke="#283339" stroke-width="4" stroke-linecap="round"/><path d="M23.0 107.0 L7.0 107.0" stroke="#283339" stroke-width="4" stroke-linecap="round"/><path d="M206.0 31.7 L191.0 66.4" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="191.0" cy="66.4" r="3.2" fill="#283339"/><text x="212.0" y="26.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Axe</text><text x="212.0" y="48.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">cible</text><path d="M161.3 66.8 L46.7 147.2" stroke="#283339" stroke-width="1.5"/><path d="M163.8 79.1 L163.2 77.8 L162.5 76.5 L161.9 75.3 L161.2 74.0 L160.4 72.8 L159.7 71.5 L158.9 70.3 L158.1 69.1" fill="none" stroke="#283339" stroke-width="2.5"/><path d="M206.0 93.7 L162.0 73.5" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="162.0" cy="73.5" r="3.2" fill="#283339"/><text x="212.0" y="88.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Décalage</text><text x="212.0" y="110.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">de 10°</text><path d="M206.0 177.7 L201.0 107.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="201.0" cy="107.0" r="3.2" fill="#283339"/><text x="212.0" y="172.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Repère</text><text x="212.0" y="194.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">0°</text></svg>
+                    <svg class="schema-svg" viewBox="0 0 320 214" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="104" cy="107" r="88" fill="#dbd3bf" stroke="#283339" stroke-width="2"/><circle cx="104" cy="107" r="58" fill="#ffffff" stroke="#283339" stroke-width="1.25"/><path d="M147.3 99.4 L148.8 101.3 L150.2 103.4 L151.5 105.5 L152.7 107.8 L153.7 110.3 L154.7 112.8 L155.5 115.4 L156.1 118.1 L156.6 120.8 L156.9 123.7" fill="none" stroke="#283339" stroke-width="2.25" stroke-linecap="round"/><path d="M157.1 126.6 L157.0 129.5 L156.8 132.5 L156.4 135.5 L155.9 138.5 L155.1 141.5 L154.1 144.4 L153.0 147.4 L151.6 150.3 L150.1 153.1 L148.4 155.9 L146.5 158.6 L144.4 161.1 L142.2 163.6 L139.8 165.9 L137.2 168.1 L134.5 170.2 L131.6 172.1 L128.7 173.8 L125.6 175.4 L122.4 176.8 L119.1 177.9 L115.7 178.9 L112.3 179.7 L108.8 180.3 L105.3 180.6 L101.7 180.8 L98.2 180.7 L94.7 180.4 L91.2 179.9" fill="none" stroke="#283339" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M60.7 114.6 L59.2 112.7 L57.8 110.6 L56.5 108.5 L55.3 106.2 L54.3 103.7 L53.3 101.2 L52.5 98.6 L51.9 95.9 L51.4 93.2 L51.1 90.3" fill="none" stroke="#283339" stroke-width="2.25" stroke-linecap="round"/><path d="M50.9 87.4 L51.0 84.5 L51.2 81.5 L51.6 78.5 L52.1 75.5 L52.9 72.5 L53.9 69.6 L55.0 66.6 L56.4 63.7 L57.9 60.9 L59.6 58.1 L61.5 55.4 L63.6 52.9 L65.8 50.4 L68.2 48.1 L70.8 45.9 L73.5 43.8 L76.4 41.9 L79.3 40.2 L82.4 38.6 L85.6 37.2 L88.9 36.1 L92.3 35.1 L95.7 34.3 L99.2 33.7 L102.7 33.4 L106.3 33.2 L109.8 33.3 L113.3 33.6 L116.8 34.1" fill="none" stroke="#283339" stroke-width="1.5" stroke-dasharray="4 4"/><circle cx="104" cy="107" r="46" fill="#F9F7F2" stroke="#283339" stroke-width="2"/><circle cx="129.4" cy="89.2" r="2.4" fill="#283339"/><circle cx="133.5" cy="86.4" r="2.4" fill="#283339"/><circle cx="137.6" cy="83.5" r="2.4" fill="#283339"/><circle cx="78.6" cy="124.8" r="2.4" fill="#283339"/><circle cx="74.5" cy="127.6" r="2.4" fill="#283339"/><circle cx="70.4" cy="130.5" r="2.4" fill="#283339"/><path d="M194.6 64.7 L13.4 149.3" stroke="#283339" stroke-width="1.5" stroke-dasharray="7 5"/><path d="M185.0 107.0 L201.0 107.0" stroke="#283339" stroke-width="4" stroke-linecap="round"/><path d="M23.0 107.0 L7.0 107.0" stroke="#283339" stroke-width="4" stroke-linecap="round"/><path d="M206.0 31.7 L191.0 66.4" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="191.0" cy="66.4" r="3.2" fill="#283339"/><text x="212.0" y="26.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Axe</text><text x="212.0" y="48.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">cible</text><path d="M161.3 66.8 L46.7 147.2" stroke="#283339" stroke-width="1.5"/><path d="M163.8 79.1 L163.2 77.8 L162.5 76.5 L161.9 75.3 L161.2 74.0 L160.4 72.8 L159.7 71.5 L158.9 70.3 L158.1 69.1" fill="none" stroke="#283339" stroke-width="2.5"/><path d="M206.0 93.7 L162.0 73.5" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="162.0" cy="73.5" r="3.2" fill="#283339"/><text x="212.0" y="88.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Décalage</text><text x="212.0" y="110.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">de 10°</text><path d="M206.0 177.7 L201.0 107.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="201.0" cy="107.0" r="3.2" fill="#283339"/><text x="212.0" y="172.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Repère</text><text x="212.0" y="194.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">0°</text></svg>
                     <figcaption><strong>Implant décalé de 10°.</strong> Chaque degré de désalignement fait perdre environ 3,3 % de la correction : 10° en font perdre 33 %, 30° l’annulent.</figcaption>
                 </figure>
             </div>
@@ -434,7 +468,7 @@
     <li>Collyres antibiotique + anti-inflammatoire pendant 1&nbsp;mois.</li>
     <li>Coque oculaire nocturne 5 à 7 nuits.</li>
     <li>Contrôles une semaine, puis un mois après l’opération. Mesure de l’axe de l’implant et de l’astigmatisme résiduel.</li>
-    <li>Éviter les traumatismes oculaires et les frottements les premiers jours — une rotation significative survient, si elle doit survenir, dans les 2 premières semaines.</li>
+    <li>Éviter les traumatismes oculaires et les frottements les premiers jours&nbsp;: une rotation significative survient, si elle doit survenir, dans les 2 premières semaines.</li>
     <li>Stabilité réfractive définitive à 4-6&nbsp;semaines.</li>
   </ul>
 </section>
@@ -455,7 +489,7 @@
     <li><strong>Rotation postopératoire</strong>&nbsp;: principale complication spécifique. Moins de 2&nbsp;% des implants doivent être repositionnés&nbsp;; ce geste simple est fait en général après la première semaine, dans le premier mois.</li>
     <li><strong>Erreur d’axe peropératoire</strong>&nbsp;: prévenue par le marquage manuel à la lampe à fente et/ou le guidage numérique.</li>
     <li><strong>Sur ou sous-correction</strong>&nbsp;: rare avec les formules modernes&nbsp;; une petite correction résiduelle peut être traitée par retouche laser cornéenne.</li>
-    <li>Les autres complications (œdème maculaire, endophtalmie, opacification capsulaire postérieure) sont les mêmes que dans la chirurgie de la cataracte standard — voir la page <a href="/chirurgie-cataracte">chirurgie de la cataracte</a>.</li>
+    <li>Les autres complications (œdème maculaire, endophtalmie, opacification capsulaire postérieure) sont les mêmes que dans la chirurgie de la cataracte standard&nbsp;; voir la page <a href="/chirurgie-cataracte">chirurgie de la cataracte</a>.</li>
   </ul>
 </section>
 
@@ -465,7 +499,7 @@
     <li><strong>Incisions cornéennes relaxantes (LRI)</strong> réalisées en même temps que la phacoémulsification&nbsp;: utiles pour les astigmatismes modérés (0,75 à 1,5&nbsp;D). Moins prédictibles que l’implant torique au-delà.</li>
     <li><strong>Retouche laser cornéenne</strong> (LASIK, PKR) après implantation monofocale standard&nbsp;: possible, mais ajoute un acte.</li>
     <li><strong>Implants monofocaux standards + lunettes</strong>&nbsp;: option sans surcoût pour l’implant, parfaitement acceptable.</li>
-    <li><strong>Implants toriques multifocaux / EDOF</strong>&nbsp;: pour les astigmates souhaitant une indépendance à toutes les distances — voir <a href="/implants-multifocaux">implants multifocaux</a>.</li>
+    <li><strong>Implants toriques multifocaux / EDOF</strong>&nbsp;: pour les astigmates souhaitant une indépendance à toutes les distances&nbsp;; voir <a href="/implants-multifocaux">implants multifocaux</a>.</li>
   </ul>
 </section>
 
@@ -477,37 +511,9 @@
     <li>Lake JC, Victor G, Clare G, et al. <em lang="en">Toric intraocular lens versus limbal relaxing incisions for corneal astigmatism after phacoemulsification</em>. Cochrane Database Syst Rev. 2019;12(12):CD012801. <a href="https://doi.org/10.1002/14651858.CD012801.pub2" target="_blank" rel="noopener">doi:10.1002/14651858.CD012801.pub2<span class="sr-only"> (nouvelle fenêtre)</span></a></li>
     <li>Kane JX, Connell B. <em lang="en">A Comparison of the Accuracy of 6 Modern Toric Intraocular Lens Formulas</em>. Ophthalmology. 2020;127(11):1472-1486. <a href="https://doi.org/10.1016/j.ophtha.2020.04.039" target="_blank" rel="noopener">doi:10.1016/j.ophtha.2020.04.039<span class="sr-only"> (nouvelle fenêtre)</span></a></li>
     <li>Holland E, Lane S, Horn JD, et al. <em lang="en">The AcrySof Toric intraocular lens in subjects with cataracts and corneal astigmatism: a randomized, subject-masked, parallel-group, 1-year study</em>. Ophthalmology. 2010;117(11):2104-2111. <a href="https://doi.org/10.1016/j.ophtha.2010.07.033" target="_blank" rel="noopener">doi:10.1016/j.ophtha.2010.07.033<span class="sr-only"> (nouvelle fenêtre)</span></a></li>
-    <li>American Academy of Ophthalmology. <em lang="en">Cataract in the Adult Eye — Preferred Practice Pattern</em>. 2021. <a href="https://www.aao.org/" target="_blank" rel="noopener">aao.org<span class="sr-only"> (nouvelle fenêtre)</span></a></li>
+    <li>American Academy of Ophthalmology. <em lang="en">Cataract in the Adult Eye: Preferred Practice Pattern</em>. 2021. <a href="https://www.aao.org/" target="_blank" rel="noopener">aao.org<span class="sr-only"> (nouvelle fenêtre)</span></a></li>
   </ul>
 </section>
-
-<section class="page-section">
-  <h2 id="prendre-rendez-vous">Prendre rendez-vous</h2>
-            <div class="cta-block">
-                <p>La correction de l’astigmatisme par l’implant se décide en consultation, après biométrie et mesure précise de la cornée.</p>
-                <div class="cta-actions">
-                    <a class="btn-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false&amp;visit_motive_category_ids%5B%5D=400138" target="_blank" rel="noopener"><span class="btn-label">Prendre rendez-vous<span class="btn-more"> sur Doctolib</span></span><span class="sr-only"> (nouvelle fenêtre)</span></a>
-                </div>
-                <p class="cta-alt cta-links"><a href="/chirurgie-cataracte">Votre parcours cataracte à Boulogne</a> <a href="/ophtalmologue-boulogne-billancourt#honoraires">Honoraires et remboursement</a></p>
-                <p class="cta-alt" data-tel-cabinet>Ou par téléphone, aux horaires du cabinet&nbsp;: <a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a></p>
-            </div>
-</section>
-
-
-            <div class="related-pathologies">
-                <h3>Pour aller plus loin</h3>
-                <div class="related-grid">
-                    <a href="/cataracte" class="related-link">Cataracte</a>
-                    <a href="/suivi-corrections-optiques#astigmatisme" class="related-link">Astigmatisme</a>
-                    <a href="/chirurgie-cataracte" class="related-link">Chirurgie de la cataracte</a>
-                    <a href="/implants-monofocaux" class="related-link">Implants monofocaux</a>
-                    <a href="/implants-multifocaux" class="related-link">Implants multifocaux / EDOF</a>
-                    <a href="/suivi-corrections-optiques#bilan" class="related-link">Bilan ophtalmologique</a>
-                </div>
-            </div>
-
-
-
             <div class="eeat-block">
     <h3>Auteur et révision médicale</h3>
     <p>
@@ -521,6 +527,30 @@
     </p>
 </div>
 
+
+<section class="page-section">
+  <h2 id="prendre-rendez-vous">Prendre rendez-vous</h2>
+            <div class="cta-block">
+                <p>La correction de l’astigmatisme par l’implant se décide en consultation, après biométrie et mesure précise de la cornée.</p>
+                <div class="cta-actions">
+                    <a class="btn-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false&amp;visit_motive_category_ids%5B%5D=400138" target="_blank" rel="noopener"><span class="btn-label">Prendre rendez-vous<span class="btn-more"> sur Doctolib</span></span><span class="sr-only"> (nouvelle fenêtre)</span></a>
+                </div>
+                <p class="cta-alt cta-links"><a href="/chirurgie-cataracte">Votre parcours cataracte à Boulogne</a> <a href="/ophtalmologue-boulogne-billancourt#honoraires">Honoraires et remboursement</a></p>
+                <p class="cta-alt" data-tel-cabinet>Ou par téléphone, aux horaires du cabinet&nbsp;: <a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a></p>
+            </div>
+</section>
+
+            <div class="related-pathologies">
+                <h3>Pour aller plus loin</h3>
+                <div class="related-grid">
+                    <a href="/cataracte" class="related-link">Cataracte</a>
+                    <a href="/suivi-corrections-optiques#astigmatisme" class="related-link">Astigmatisme</a>
+                    <a href="/chirurgie-cataracte" class="related-link">Chirurgie de la cataracte</a>
+                    <a href="/implants-monofocaux" class="related-link">Implants monofocaux</a>
+                    <a href="/implants-multifocaux" class="related-link">Implants multifocaux / EDOF</a>
+                    <a href="/suivi-corrections-optiques#bilan" class="related-link">Bilan ophtalmologique</a>
+                </div>
+            </div>
         </article>
     </div>
 </main>
@@ -535,7 +565,7 @@
 
 
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261222a" defer></script>
 
 </body>
 </html>

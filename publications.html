@@ -2,14 +2,14 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <script>document.documentElement.classList.add('js');document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
+    <script>document.documentElement.classList.add('js');try{(localStorage.getItem('confort')||'').split(' ').forEach(function(c){if(/^(texte-2|texte-3|contraste)$/.test(c)){document.documentElement.classList.add(c);}});}catch(x){}document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261222a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
-    <title>Publications scientifiques | Dr Majoulet, Boulogne</title>
+    <title>Publications scientifiques | Dr Alexandre Majoulet, ophtalmologue</title>
     <meta name="description" content="Publications scientifiques PubMed et presse grand public du Dr Majoulet, chirurgien ophtalmologue rétinologue (Quinze-Vingts, Cabinet Ophtalife Boulogne).">
     <meta name="author" content="Dr Alexandre Majoulet">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -23,19 +23,19 @@
     <link rel="manifest" href="/site.webmanifest">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Publications scientifiques | Dr Majoulet, Boulogne">
+    <meta property="og:title" content="Publications scientifiques | Dr Alexandre Majoulet, ophtalmologue">
     <meta property="og:description" content="Bibliographie PubMed, presse et communications scientifiques du Dr Alexandre Majoulet, chirurgien ophtalmologue rétinologue.">
     <meta property="og:type" content="profile">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:url" content="https://docteurmajoulet.com/publications">
-    <meta property="og:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta property="og:image" content="https://docteurmajoulet.com/img/partage/publications-b8920e11.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Dr Alexandre Majoulet — Chirurgien Ophtalmologue, Rétinologue, Boulogne-Billancourt">
+    <meta property="og:image:alt" content="Publications scientifiques. Recherche et enseignement.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Publications scientifiques | Dr Majoulet, Boulogne">
+    <meta name="twitter:title" content="Publications scientifiques | Dr Alexandre Majoulet, ophtalmologue">
     <meta name="twitter:description" content="Bibliographie PubMed, presse et communications scientifiques du Dr Alexandre Majoulet, chirurgien ophtalmologue rétinologue.">
-    <meta name="twitter:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta name="twitter:image" content="https://docteurmajoulet.com/img/partage/publications-b8920e11.jpg">
     <meta property="og:site_name" content="Dr Alexandre Majoulet — Rétinologue">
 
     <!-- Schema.org — ProfilePage + ScholarlyArticle list -->
@@ -48,7 +48,7 @@
         "inLanguage": "fr-FR",
         "name": "Publications scientifiques — Dr Alexandre Majoulet",
         "description": "Bibliographie scientifique indexée PubMed, mentions presse et communications du Dr Alexandre Majoulet.",
-        "dateModified": "2026-04-22",
+        "dateModified": "2026-04-22T15:54:15Z",
         "mainEntity": {
             "@type": [
                 "Physician",
@@ -329,7 +329,7 @@
 <div class="menu-overlay" aria-hidden="true"></div>
 
 <!-- Topbar urgence -->
-<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
+<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &middot; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme data-nosnippet data-mention-ferme="bandeau" hidden></span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
 <header class="site-header">
     <div class="header-inner">
         <a href="/" class="site-logo" aria-label="Dr Majoulet — Rétinologue Boulogne-Billancourt — Accueil">
@@ -339,9 +339,29 @@
             <div class="drawer-actions">
                 <a class="drawer-tel" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a>
                 <a class="drawer-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
-                <p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
+                <p class="drawer-horaires"><span data-si-ferme data-nosnippet data-mention-ferme="menu" hidden></span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
             </div>
             <ul class="nav-list" role="list">
+                <li class="nav-item nav-item--compact" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-controls="mega-symptomes">
+                        Symptômes
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel mega-panel--compact" id="mega-symptomes">
+                        <div class="mega-grid-dmla">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/pathologies#hub-sym-title">Commencer par vos symptômes</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/urgences-ophtalmologiques"><span>Voile noir, rideau, baisse brutale de la vision&nbsp;: <span class="sans-coupure">le jour même</span></span></a></li>
+                                    <li><a href="/flashs-phosphenes-myodesopsies"><span>Éclairs, corps flottants récents&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/dmla#symptomes-et-signes-d-alerte"><span>Lignes déformées, tache centrale récentes&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe">Œil rouge ou douloureux</a></li>
+                                    <li><a href="/cataracte#les-symptomes-de-la-cataracte">Baisse progressive de la vision</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
                 <li class="nav-item nav-item--compact" data-megamenu>
                     <button class="nav-link" aria-expanded="false" aria-controls="mega-dmla">
                         DMLA
@@ -380,7 +400,7 @@
                                     <li><a href="/hemorragie-intravitreenne">Hémorragie intravitréenne</a></li>
                                     <li><a href="/luxation-cristallin-implant">Luxation du cristallin ou de l’implant</a></li>
                                 </ul>
-                                <div class="mega-subhead">Signes d’alerte — le jour même ou sous <span class="sans-coupure">24-48&nbsp;h</span></div>
+                                <div class="mega-subhead">Signes d’alerte&nbsp;: le jour même ou sous <span class="sans-coupure">24-48&nbsp;h</span></div>
                                 <ul class="mega-list" role="list">
                                     <li><a href="/dechirure-retine-corps-flottants">Déchirure de rétine, corps flottants</a></li>
                                     <li><a href="/flashs-phosphenes-myodesopsies">Flashs et phosphènes</a></li>
@@ -414,7 +434,7 @@
                                 </ul>
                             </div>
                             <div class="mega-col col-associes mega-col-associes">
-                                <p class="associes-line"><strong>Chez mes associés du Cabinet Ophtalife&nbsp;:</strong> chirurgie des paupières (ptose, ectropion, blépharoplastie, voies lacrymales) — <a href="https://drleoprudhomme.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Léo Prud’homme<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; chirurgie réfractive (LASIK, PKR, SMILE, ICL) — <a href="https://www.ophtahage.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Alexandre Hage<span class="sr-only"> (nouvelle fenêtre)</span></a></p>
+                                <p class="associes-line"><strong>Chez mes associés du Cabinet Ophtalife&nbsp;:</strong> chirurgie des paupières (ptose, ectropion, blépharoplastie, voies lacrymales)&nbsp;: <a href="https://drleoprudhomme.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Léo Prud’homme<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; chirurgie réfractive (LASIK, PKR, SMILE, ICL)&nbsp;: <a href="https://www.ophtahage.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Alexandre Hage<span class="sr-only"> (nouvelle fenêtre)</span></a></p>
                             </div>
                         </div>
                     </div>
@@ -481,6 +501,13 @@
                 <li class="nav-item"><a href="/le-dr-majoulet" class="nav-link">À propos</a></li>
                 <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
             </ul>
+            <div class="confort confort--clair confort--menu" role="group" aria-label="Confort de lecture">
+                <span class="confort-nom" aria-hidden="true">Texte</span>
+                <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+                <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+                <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+                <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+            </div>
         </nav>
                 <a href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener" class="nav-cta desktop">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
         <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
@@ -488,7 +515,7 @@
 </header>
 
 <nav class="sticky-rdv" aria-label="Appeler ou prendre rendez-vous">
-    <a class="sticky-tel" href="tel:+33184191166" aria-label="Appeler le cabinet — 01 84 19 11 66"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span class="lbl">Appeler</span></a>
+    <a class="sticky-tel" href="tel:+33184191166" aria-label="Appeler le cabinet : 01 84 19 11 66"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span class="lbl">Appeler</span></a>
     <a class="sticky-doctolib" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
 </nav>
 
@@ -500,6 +527,13 @@
         <div class="header-meta" role="group" aria-label="Identifiants chercheurs">
             <a href="https://orcid.org/0000-0003-1116-1937" target="_blank" rel="noopener">ORCID&nbsp;: 0000-0003-1116-1937<span class="sr-only"> (profil ORCID du Dr&nbsp;Majoulet, nouvelle fenêtre)</span></a>
             <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Majoulet+A" target="_blank" rel="noopener" aria-label="Profil PubMed du Dr Majoulet (nouvelle fenêtre)">Profil PubMed</a>
+        </div>
+        <div class="confort" role="group" aria-label="Confort de lecture">
+            <span class="confort-nom" aria-hidden="true">Texte</span>
+            <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+            <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+            <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+            <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
         </div>
     </div>
 </header>
@@ -620,7 +654,7 @@ dans l’apparition et la progression du kératocône et dans l’entretien de l
                 Hage A, Knoeri J, Leveziel L, <strong>Majoulet A</strong>, Buffault J, Labbé A, Baudouin C.
             </p>
             <p class="pub-journal">
-                <em>Journal Français d’Ophtalmologie</em>, février 2023&nbsp;; 46(2):173-184. — Article de revue en français.
+                <em>Journal Français d’Ophtalmologie</em>, février 2023&nbsp;; 46(2):173-184. Article de revue en français.
             </p>
             <p class="pub-summary">
                 <strong>Revue de la littérature</strong> reliant le <strong>prurit oculaire</strong> au <strong>frottement des yeux</strong>
@@ -696,7 +730,7 @@ dans l’apparition et la progression du kératocône et dans l’entretien de l
         <article class="press-card">
             <div class="press-source">Marie Claire</div>
             <h3 class="press-title">Peut-on attraper des coups de soleil sur les yeux&nbsp;?</h3>
-            <p class="press-date">Par Ariane De Wilde — 30 juin 2024</p>
+            <p class="press-date">Par Ariane De Wilde, 30 juin 2024</p>
             <p class="press-summary">
                 Interview grand public sur la <strong>photokératite</strong> («&nbsp;coup de soleil&nbsp;» cornéen lié aux UVA/UVB), ses symptômes,
                 les populations à risque (enfants, personnes aux yeux clairs) et les principes de prise en charge
@@ -722,9 +756,9 @@ dans l’apparition et la progression du kératocône et dans l’entretien de l
         <h2 id="enseignement">Enseignement et communications</h2>
 
         <article class="press-card">
-            <div class="press-source">15-20 Institute — CHNO des Quinze-Vingts</div>
+            <div class="press-source">15-20 Institute, CHNO des Quinze-Vingts</div>
             <h3 class="press-title">Freination de la myopie&nbsp;: les outils disponibles</h3>
-            <p class="press-date">Conférencier — Plateforme de formation médicale du 15-20 Institute</p>
+            <p class="press-date">Conférencier, Plateforme de formation médicale du 15-20 Institute</p>
             <p class="press-summary">
                 Intervention pédagogique sur les stratégies actuelles de <strong>freination de la myopie évolutive</strong>
                 (collyres d’atropine faible dose, orthokératologie, verres de défocalisation, lentilles multifocales),
@@ -773,7 +807,7 @@ dans l’apparition et la progression du kératocône et dans l’entretien de l
     </div>
 </footer>
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261222a" defer></script>
 
 </body>
 </html>

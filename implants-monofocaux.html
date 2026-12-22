@@ -2,14 +2,14 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <script>document.documentElement.classList.add('js');document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
+    <script>document.documentElement.classList.add('js');try{(localStorage.getItem('confort')||'').split(' ').forEach(function(c){if(/^(texte-2|texte-3|contraste)$/.test(c)){document.documentElement.classList.add(c);}});}catch(x){}document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261222a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
-    <title>Implants monofocaux | Dr Majoulet, ophtalmologue Boulogne</title>
+    <title>Implants monofocaux | Dr Alexandre Majoulet, ophtalmologue</title>
     <meta name="description" content="Implants monofocaux pour la cataracte : principe, bilan, récupération et limites. Consultation avec le Dr Majoulet à Boulogne-Billancourt. Rendez-vous.">
     <meta name="author" content="Dr Alexandre Majoulet">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -22,21 +22,21 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-portrait-16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-portrait.png">
     <link rel="manifest" href="/site.webmanifest">
-    <meta property="og:title" content="Implants monofocaux | Dr Majoulet, ophtalmologue Boulogne">
+    <meta property="og:title" content="Implants monofocaux | Dr Alexandre Majoulet, ophtalmologue">
     <meta property="og:description" content="Implants monofocaux pour la cataracte : principe, bilan, récupération et limites. Consultation avec le Dr Majoulet à Boulogne-Billancourt. Rendez-vous.">
     <meta property="og:type" content="article">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:url" content="https://docteurmajoulet.com/implants-monofocaux">
-    <meta property="og:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta property="og:image" content="https://docteurmajoulet.com/img/partage/implants-monofocaux-677477c4.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Dr Alexandre Majoulet — Chirurgien Ophtalmologue, Rétinologue, Boulogne-Billancourt">
+    <meta property="og:image:alt" content="Implants monofocaux. Chirurgie de la cataracte.">
     <meta property="og:site_name" content="Dr Alexandre Majoulet — Rétinologue">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Implants monofocaux | Dr Majoulet, ophtalmologue Boulogne">
+    <meta name="twitter:title" content="Implants monofocaux | Dr Alexandre Majoulet, ophtalmologue">
     <meta name="twitter:description" content="Implants monofocaux pour la cataracte : principe, bilan, récupération et limites. Consultation avec le Dr Majoulet à Boulogne-Billancourt. Rendez-vous.">
-    <meta name="twitter:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta name="twitter:image" content="https://docteurmajoulet.com/img/partage/implants-monofocaux-677477c4.jpg">
     <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -47,7 +47,7 @@
     "description": "Implants intraoculaires monofocaux : solution standard, sans surcoût pour l’implant, pour la chirurgie de la cataracte. Correction d’une seule distance (loin le plus souvent), lunettes de près nécessaires. Biométrie optique, choix de la puissance, résultats visuels et limites. Dr Alexandre Majoulet, Boulogne-Billancourt.",
     "inLanguage": "fr-FR",
     "datePublished": "2026-04-19",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "lastReviewed": "2026-04-22",
     "reviewedBy": {
         "@type": [
@@ -175,7 +175,7 @@
 <div class="menu-overlay" aria-hidden="true"></div>
 
 <!-- Topbar urgence -->
-<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
+<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &middot; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme data-nosnippet data-mention-ferme="bandeau" hidden></span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
 <header class="site-header">
     <div class="header-inner">
         <a href="/" class="site-logo" aria-label="Dr Majoulet — Rétinologue Boulogne-Billancourt — Accueil">
@@ -185,9 +185,29 @@
             <div class="drawer-actions">
                 <a class="drawer-tel" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a>
                 <a class="drawer-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
-                <p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
+                <p class="drawer-horaires"><span data-si-ferme data-nosnippet data-mention-ferme="menu" hidden></span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
             </div>
             <ul class="nav-list" role="list">
+                <li class="nav-item nav-item--compact" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-controls="mega-symptomes">
+                        Symptômes
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel mega-panel--compact" id="mega-symptomes">
+                        <div class="mega-grid-dmla">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/pathologies#hub-sym-title">Commencer par vos symptômes</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/urgences-ophtalmologiques"><span>Voile noir, rideau, baisse brutale de la vision&nbsp;: <span class="sans-coupure">le jour même</span></span></a></li>
+                                    <li><a href="/flashs-phosphenes-myodesopsies"><span>Éclairs, corps flottants récents&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/dmla#symptomes-et-signes-d-alerte"><span>Lignes déformées, tache centrale récentes&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe">Œil rouge ou douloureux</a></li>
+                                    <li><a href="/cataracte#les-symptomes-de-la-cataracte">Baisse progressive de la vision</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
                 <li class="nav-item nav-item--compact" data-megamenu>
                     <button class="nav-link" aria-expanded="false" aria-controls="mega-dmla">
                         DMLA
@@ -226,7 +246,7 @@
                                     <li><a href="/hemorragie-intravitreenne">Hémorragie intravitréenne</a></li>
                                     <li><a href="/luxation-cristallin-implant">Luxation du cristallin ou de l’implant</a></li>
                                 </ul>
-                                <div class="mega-subhead">Signes d’alerte — le jour même ou sous <span class="sans-coupure">24-48&nbsp;h</span></div>
+                                <div class="mega-subhead">Signes d’alerte&nbsp;: le jour même ou sous <span class="sans-coupure">24-48&nbsp;h</span></div>
                                 <ul class="mega-list" role="list">
                                     <li><a href="/dechirure-retine-corps-flottants">Déchirure de rétine, corps flottants</a></li>
                                     <li><a href="/flashs-phosphenes-myodesopsies">Flashs et phosphènes</a></li>
@@ -260,7 +280,7 @@
                                 </ul>
                             </div>
                             <div class="mega-col col-associes mega-col-associes">
-                                <p class="associes-line"><strong>Chez mes associés du Cabinet Ophtalife&nbsp;:</strong> chirurgie des paupières (ptose, ectropion, blépharoplastie, voies lacrymales) — <a href="https://drleoprudhomme.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Léo Prud’homme<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; chirurgie réfractive (LASIK, PKR, SMILE, ICL) — <a href="https://www.ophtahage.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Alexandre Hage<span class="sr-only"> (nouvelle fenêtre)</span></a></p>
+                                <p class="associes-line"><strong>Chez mes associés du Cabinet Ophtalife&nbsp;:</strong> chirurgie des paupières (ptose, ectropion, blépharoplastie, voies lacrymales)&nbsp;: <a href="https://drleoprudhomme.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Léo Prud’homme<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; chirurgie réfractive (LASIK, PKR, SMILE, ICL)&nbsp;: <a href="https://www.ophtahage.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Alexandre Hage<span class="sr-only"> (nouvelle fenêtre)</span></a></p>
                             </div>
                         </div>
                     </div>
@@ -327,6 +347,13 @@
                 <li class="nav-item"><a href="/le-dr-majoulet" class="nav-link">À propos</a></li>
                 <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
             </ul>
+            <div class="confort confort--clair confort--menu" role="group" aria-label="Confort de lecture">
+                <span class="confort-nom" aria-hidden="true">Texte</span>
+                <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+                <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+                <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+                <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+            </div>
         </nav>
                 <a href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener" class="nav-cta desktop">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
         <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
@@ -335,7 +362,7 @@
 
 
 <nav class="sticky-rdv" aria-label="Appeler ou prendre rendez-vous">
-    <a class="sticky-tel" href="tel:+33184191166" aria-label="Appeler le cabinet — 01 84 19 11 66"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span class="lbl">Appeler</span></a>
+    <a class="sticky-tel" href="tel:+33184191166" aria-label="Appeler le cabinet : 01 84 19 11 66"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span class="lbl">Appeler</span></a>
     <a class="sticky-doctolib" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false&amp;visit_motive_category_ids%5B%5D=400138" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
 </nav>
 
@@ -345,6 +372,13 @@
         <nav class="breadcrumb-mini" aria-label="Fil d’Ariane"><a href="/">Accueil</a> &nbsp;›&nbsp; <a href="/chirurgie-cataracte">Chirurgie de la cataracte</a> &nbsp;›&nbsp; Implants monofocaux</nav>
         <h1>Implants monofocaux</h1>
         <p class="tagline">Implants intraoculaires standards · Chirurgie de la cataracte</p>
+        <div class="confort" role="group" aria-label="Confort de lecture">
+            <span class="confort-nom" aria-hidden="true">Texte</span>
+            <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+            <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+            <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+            <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+        </div>
     </div>
 </header>
 
@@ -352,7 +386,7 @@
         <article class="pathology-content">
 
 <div class="page-section">
-  <p>Les <strong>implants intraoculaires monofocaux</strong> sont les lentilles artificielles placées dans l’œil lors de la <a href="/chirurgie-cataracte">chirurgie de la cataracte</a>, en remplacement du cristallin opacifié. Ils corrigent la vision nette à <strong>une seule distance</strong> — le plus souvent de loin — et constituent la <strong>référence chirurgicale</strong> depuis plus de trente ans. Ils sont intégralement pris en charge par l’Assurance Maladie (LPPR) et permettent, quand le reste de l’œil est sain, de retrouver le plus souvent une bonne vision de loin&nbsp;: dans le registre britannique, 8 yeux sur 10 voient au moins 5/10 sans lunettes, et 95&nbsp;% avec lunettes.</p>
+  <p>Les <strong>implants intraoculaires monofocaux</strong> sont les lentilles artificielles placées dans l’œil lors de la <a href="/chirurgie-cataracte">chirurgie de la cataracte</a>, en remplacement du cristallin opacifié. Ils corrigent la vision nette à <strong>une seule distance</strong>, le plus souvent de loin, et constituent la <strong>référence chirurgicale</strong> depuis plus de trente ans. Ils sont intégralement pris en charge par l’Assurance Maladie (LPPR) et permettent, quand le reste de l’œil est sain, de retrouver le plus souvent une bonne vision de loin&nbsp;: dans le registre britannique, 8 yeux sur 10 voient au moins 5/10 sans lunettes, et 95&nbsp;% avec lunettes.</p>
 </div>
 
 <nav class="toc" aria-labelledby="toc-title">
@@ -368,13 +402,13 @@
 </nav>
 
 <aside class="key-facts">
-  <h2 class="h-sub">L’essentiel en 30 secondes</h2>
+  <h2 class="h-sub">En bref</h2>
   <ul>
     <li><strong>Principe</strong>&nbsp;: un implant souple pliable (acrylique hydrophobe le plus souvent) remplace le cristallin, avec une puissance calculée sur mesure par biométrie optique.</li>
     <li><strong>Vision</strong>&nbsp;: nette à une seule distance (de loin le plus souvent)&nbsp;; lunettes requises pour la lecture et l’ordinateur.</li>
     <li><strong>Qualité d’image</strong>&nbsp;: contraste préservé, pas de halos ni de dédoublement nocturne.</li>
     <li><strong>Remboursement</strong>&nbsp;: l’implant monofocal est pris en charge par l’Assurance Maladie, sans surcoût, contrairement à certains implants toriques ou multifocaux dits premium. Les honoraires du chirurgien (secteur&nbsp;2) sont présentés dans <a href="/ophtalmologue-boulogne-billancourt#honoraires">honoraires et remboursement</a>.</li>
-    <li><strong>Durée de vie</strong>&nbsp;: définitive — l’implant ne se change pas.</li>
+    <li><strong>Durée de vie</strong>&nbsp;: définitive&nbsp;; l’implant ne se change pas.</li>
   </ul>
 </aside>
 
@@ -383,8 +417,8 @@
   <p>L’implant monofocal est proposé à la <strong>grande majorité des patients</strong> opérés d’une <a href="/cataracte">cataracte</a>. Il convient particulièrement lorsque&nbsp;:</p>
   <ul>
     <li>Vous acceptez de porter des lunettes de près après l’intervention.</li>
-    <li>Votre astigmatisme cornéen est faible (&lt; 1,0&nbsp;D) — au-delà, un <a href="/implants-toriques">implant torique</a> apporte un bénéfice démontré.</li>
-    <li>Vous présentez une pathologie rétinienne, un glaucome, un antécédent d’uvéite ou une cornée irrégulière — ces situations contre-indiquent les implants multifocaux, qui diminuent la sensibilité aux contrastes.</li>
+    <li>Votre astigmatisme cornéen est faible (&lt; 1,0&nbsp;D)&nbsp;; au-delà, un <a href="/implants-toriques">implant torique</a> apporte un bénéfice démontré.</li>
+    <li>Vous présentez une pathologie rétinienne, un glaucome, un antécédent d’uvéite ou une cornée irrégulière&nbsp;: ces situations contre-indiquent les implants multifocaux, qui diminuent la sensibilité aux contrastes.</li>
     <li>Vous exercez une activité professionnelle ou sportive exigeant une <strong>qualité de vision optimale</strong> en conditions de faible luminosité ou de conduite nocturne.</li>
     <li>Vous ne souhaitez pas de <strong>surcoût pour l’implant</strong>.</li>
   </ul>
@@ -409,7 +443,7 @@
   <p>L’implant comporte une <strong>optique centrale</strong> (6,0&nbsp;mm de diamètre habituellement) et des <strong>haptiques</strong> qui assurent sa stabilité dans le sac capsulaire. Sa puissance, exprimée en dioptries (typiquement entre +5 et +30&nbsp;D), est choisie individuellement pour atteindre la réfraction cible convenue avec le patient.</p>
   <div class="schema-grille">
       <figure class="schema schema-vignette">
-          <svg class="schema-svg" viewBox="0 0 320 214" role="img" aria-labelledby="sch-ant-implant-t sch-ant-implant-d" xmlns="http://www.w3.org/2000/svg"><title id="sch-ant-implant-t">Implant</title><desc id="sch-ant-implant-d">Un implant souple et permanent remplace le cristallin opacifié, dans le sac capsulaire.</desc><path d="M50.9 32.2 L52.2 29.9 L53.5 27.6 L54.9 25.4 L56.3 23.1 L57.7 20.9 L59.2 18.7 L60.7 16.5 L62.3 14.4 L63.9 12.3 L65.5 10.2 L67.2 8.1 L68.9 6.1 L70.6 4.1 L72.4 2.1 L74.2 0.1 L76.0 -1.8 L77.9 -3.7 L79.8 -5.5 L81.7 -7.3 L83.6 -9.1 L85.6 -10.9 L87.6 -12.6 L89.7 -14.3 L91.8 -15.9 L99.8 -5.7 L97.9 -4.2 L96.2 -2.8 L94.4 -1.3 L92.6 0.3 L90.9 1.8 L89.2 3.4 L87.5 5.0 L85.9 6.7 L84.3 8.4 L82.7 10.1 L81.1 11.8 L79.6 13.5 L78.1 15.3 L76.6 17.1 L75.2 18.9 L73.7 20.8 L72.3 22.6 L71.0 24.5 L69.7 26.4 L68.4 28.4 L67.1 30.3 L65.9 32.3 L64.7 34.3 L63.5 36.3 Z" fill="#ffffff" stroke="#283339" stroke-width="2" stroke-linejoin="round"/><path d="M50.9 181.8 L52.2 184.1 L53.5 186.4 L54.9 188.6 L56.3 190.9 L57.7 193.1 L59.2 195.3 L60.7 197.5 L62.3 199.6 L63.9 201.7 L65.5 203.8 L67.2 205.9 L68.9 207.9 L70.6 209.9 L72.4 211.9 L74.2 213.9 L76.0 215.8 L77.9 217.7 L79.8 219.5 L81.7 221.3 L83.6 223.1 L85.6 224.9 L87.6 226.6 L89.7 228.3 L91.8 229.9 L99.8 219.7 L97.9 218.2 L96.2 216.8 L94.4 215.3 L92.6 213.7 L90.9 212.2 L89.2 210.6 L87.5 209.0 L85.9 207.3 L84.3 205.6 L82.7 203.9 L81.1 202.2 L79.6 200.5 L78.1 198.7 L76.6 196.9 L75.2 195.1 L73.7 193.2 L72.3 191.4 L71.0 189.5 L69.7 187.6 L68.4 185.6 L67.1 183.7 L65.9 181.7 L64.7 179.7 L63.5 177.7 Z" fill="#ffffff" stroke="#283339" stroke-width="2" stroke-linejoin="round"/><path d="M50.9 32.2 L47.8 35.2 L44.9 38.2 L42.1 41.3 L39.5 44.6 L37.0 47.9 L34.6 51.4 L32.4 55.0 L30.3 58.6 L28.4 62.4 L26.6 66.2 L25.0 70.0 L23.5 74.0 L22.2 78.0 L21.1 82.0 L20.2 86.1 L19.4 90.3 L18.8 94.4 L18.3 98.6 L18.1 102.8 L18.0 107.0 L18.1 111.2 L18.3 115.4 L18.8 119.6 L19.4 123.7 L20.2 127.9 L21.1 132.0 L22.2 136.0 L23.5 140.0 L25.0 144.0 L26.6 147.8 L28.4 151.6 L30.3 155.4 L32.4 159.0 L34.6 162.6 L37.0 166.1 L39.5 169.4 L42.1 172.7 L44.9 175.8 L47.8 178.8 L50.9 181.8 L58.6 178.2 L55.6 175.5 L52.7 172.7 L49.9 169.7 L47.3 166.7 L44.8 163.5 L42.4 160.2 L40.2 156.8 L38.1 153.4 L36.2 149.8 L34.4 146.2 L32.8 142.5 L31.3 138.7 L30.0 134.9 L28.9 131.0 L28.0 127.1 L27.2 123.1 L26.6 119.1 L26.1 115.1 L25.9 111.0 L25.8 107.0 L25.9 103.0 L26.1 98.9 L26.6 94.9 L27.2 90.9 L28.0 86.9 L28.9 83.0 L30.0 79.1 L31.3 75.3 L32.8 71.5 L34.4 67.8 L36.2 64.2 L38.1 60.6 L40.2 57.2 L42.4 53.8 L44.8 50.5 L47.3 47.3 L49.9 44.3 L52.7 41.3 L55.6 38.5 L58.6 35.8 Z" fill="#ffffff" stroke="#283339" stroke-width="2" stroke-linejoin="round"/><path d="M63.3 36.6 Q74.0 50.0 89.0 40.0 Q97.0 24.0 82.4 10.4 Z" fill="#dbd3bf" stroke="#283339" stroke-width="1"/><path d="M88.0 41.0 L90.0 50.0" stroke="#283339" stroke-width="0.7"/><path d="M90.0 41.0 L94.0 50.0" stroke="#283339" stroke-width="0.7"/><path d="M92.0 41.0 L98.0 50.0" stroke="#283339" stroke-width="0.7"/><path d="M63.3 177.4 Q74.0 164.0 89.0 174.0 Q97.0 190.0 82.4 203.6 Z" fill="#dbd3bf" stroke="#283339" stroke-width="1"/><path d="M88.0 173.0 L90.0 164.0" stroke="#283339" stroke-width="0.7"/><path d="M90.0 173.0 L94.0 164.0" stroke="#283339" stroke-width="0.7"/><path d="M92.0 173.0 L98.0 164.0" stroke="#283339" stroke-width="0.7"/><path d="M60.0 43.0 L65.0 64.0 L59.0 87.0 L64.0 87.0 L70.0 64.0 L66.0 45.0 Z" fill="#283339" stroke="#283339" stroke-width="1" stroke-linejoin="round"/><path d="M60.0 171.0 L65.0 150.0 L59.0 127.0 L64.0 127.0 L70.0 150.0 L66.0 169.0 Z" fill="#283339" stroke="#283339" stroke-width="1" stroke-linejoin="round"/><path d="M96.0 50.5 L97.6 50.7 L99.1 51.4 L100.7 52.4 L102.2 53.9 L103.6 55.8 L105.0 58.1 L106.3 60.7 L107.6 63.7 L108.7 67.0 L109.8 70.7 L110.7 74.6 L111.6 78.8 L112.3 83.1 L112.9 87.7 L113.4 92.4 L113.7 97.2 L113.9 102.1 L114.0 107.0 L113.9 111.9 L113.7 116.8 L113.4 121.6 L112.9 126.3 L112.3 130.9 L111.6 135.2 L110.7 139.4 L109.8 143.3 L108.7 147.0 L107.6 150.3 L106.3 153.3 L105.0 155.9 L103.6 158.2 L102.2 160.1 L100.7 161.6 L99.1 162.6 L97.6 163.3 L96.0 163.5" fill="none" stroke="#283339" stroke-width="1.5" stroke-linejoin="round"/><path d="M96.0 50.5 L94.6 50.7 L93.2 51.4 L91.8 52.4 L90.5 53.9 L89.2 55.8 L87.9 58.1 L86.7 60.7 L85.6 63.7 L84.5 67.0 L83.6 70.7 L82.7 74.6 L82.0 78.8" fill="none" stroke="#283339" stroke-width="1.5" stroke-linejoin="round"/><path d="M96.0 163.5 L94.6 163.3 L93.2 162.6 L91.8 161.6 L90.5 160.1 L89.2 158.2 L87.9 155.9 L86.7 153.3 L85.6 150.3 L84.5 147.0 L83.6 143.3 L82.7 139.4 L82.0 135.2" fill="none" stroke="#283339" stroke-width="1.5" stroke-linejoin="round"/><ellipse cx="97" cy="107" rx="8" ry="34" fill="#F9F7F2" stroke="#283339" stroke-width="2"/><path d="M97 74.0 C103 65.0 106 57.0 95 53.0" fill="none" stroke="#283339" stroke-width="2.5" stroke-linecap="round"/><path d="M97 140.0 C103 149.0 106 157.0 95 161.0" fill="none" stroke="#283339" stroke-width="2.5" stroke-linecap="round"/><path d="M170.0 33.4 L99.0 89.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="99.0" cy="89.0" r="3.2" fill="#283339"/><text x="176.0" y="40.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Implant</text><path d="M170.0 171.7 L114.0 137.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="114.0" cy="137.0" r="3.2" fill="#283339"/><text x="176.0" y="166.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Sac</text><text x="176.0" y="188.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">capsulaire</text></svg>
+          <svg class="schema-svg" viewBox="0 0 320 214" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M50.9 32.2 L52.2 29.9 L53.5 27.6 L54.9 25.4 L56.3 23.1 L57.7 20.9 L59.2 18.7 L60.7 16.5 L62.3 14.4 L63.9 12.3 L65.5 10.2 L67.2 8.1 L68.9 6.1 L70.6 4.1 L72.4 2.1 L74.2 0.1 L76.0 -1.8 L77.9 -3.7 L79.8 -5.5 L81.7 -7.3 L83.6 -9.1 L85.6 -10.9 L87.6 -12.6 L89.7 -14.3 L91.8 -15.9 L99.8 -5.7 L97.9 -4.2 L96.2 -2.8 L94.4 -1.3 L92.6 0.3 L90.9 1.8 L89.2 3.4 L87.5 5.0 L85.9 6.7 L84.3 8.4 L82.7 10.1 L81.1 11.8 L79.6 13.5 L78.1 15.3 L76.6 17.1 L75.2 18.9 L73.7 20.8 L72.3 22.6 L71.0 24.5 L69.7 26.4 L68.4 28.4 L67.1 30.3 L65.9 32.3 L64.7 34.3 L63.5 36.3 Z" fill="#ffffff" stroke="#283339" stroke-width="2" stroke-linejoin="round"/><path d="M50.9 181.8 L52.2 184.1 L53.5 186.4 L54.9 188.6 L56.3 190.9 L57.7 193.1 L59.2 195.3 L60.7 197.5 L62.3 199.6 L63.9 201.7 L65.5 203.8 L67.2 205.9 L68.9 207.9 L70.6 209.9 L72.4 211.9 L74.2 213.9 L76.0 215.8 L77.9 217.7 L79.8 219.5 L81.7 221.3 L83.6 223.1 L85.6 224.9 L87.6 226.6 L89.7 228.3 L91.8 229.9 L99.8 219.7 L97.9 218.2 L96.2 216.8 L94.4 215.3 L92.6 213.7 L90.9 212.2 L89.2 210.6 L87.5 209.0 L85.9 207.3 L84.3 205.6 L82.7 203.9 L81.1 202.2 L79.6 200.5 L78.1 198.7 L76.6 196.9 L75.2 195.1 L73.7 193.2 L72.3 191.4 L71.0 189.5 L69.7 187.6 L68.4 185.6 L67.1 183.7 L65.9 181.7 L64.7 179.7 L63.5 177.7 Z" fill="#ffffff" stroke="#283339" stroke-width="2" stroke-linejoin="round"/><path d="M50.9 32.2 L47.8 35.2 L44.9 38.2 L42.1 41.3 L39.5 44.6 L37.0 47.9 L34.6 51.4 L32.4 55.0 L30.3 58.6 L28.4 62.4 L26.6 66.2 L25.0 70.0 L23.5 74.0 L22.2 78.0 L21.1 82.0 L20.2 86.1 L19.4 90.3 L18.8 94.4 L18.3 98.6 L18.1 102.8 L18.0 107.0 L18.1 111.2 L18.3 115.4 L18.8 119.6 L19.4 123.7 L20.2 127.9 L21.1 132.0 L22.2 136.0 L23.5 140.0 L25.0 144.0 L26.6 147.8 L28.4 151.6 L30.3 155.4 L32.4 159.0 L34.6 162.6 L37.0 166.1 L39.5 169.4 L42.1 172.7 L44.9 175.8 L47.8 178.8 L50.9 181.8 L58.6 178.2 L55.6 175.5 L52.7 172.7 L49.9 169.7 L47.3 166.7 L44.8 163.5 L42.4 160.2 L40.2 156.8 L38.1 153.4 L36.2 149.8 L34.4 146.2 L32.8 142.5 L31.3 138.7 L30.0 134.9 L28.9 131.0 L28.0 127.1 L27.2 123.1 L26.6 119.1 L26.1 115.1 L25.9 111.0 L25.8 107.0 L25.9 103.0 L26.1 98.9 L26.6 94.9 L27.2 90.9 L28.0 86.9 L28.9 83.0 L30.0 79.1 L31.3 75.3 L32.8 71.5 L34.4 67.8 L36.2 64.2 L38.1 60.6 L40.2 57.2 L42.4 53.8 L44.8 50.5 L47.3 47.3 L49.9 44.3 L52.7 41.3 L55.6 38.5 L58.6 35.8 Z" fill="#ffffff" stroke="#283339" stroke-width="2" stroke-linejoin="round"/><path d="M63.3 36.6 Q74.0 50.0 89.0 40.0 Q97.0 24.0 82.4 10.4 Z" fill="#dbd3bf" stroke="#283339" stroke-width="1"/><path d="M88.0 41.0 L90.0 50.0" stroke="#283339" stroke-width="0.7"/><path d="M90.0 41.0 L94.0 50.0" stroke="#283339" stroke-width="0.7"/><path d="M92.0 41.0 L98.0 50.0" stroke="#283339" stroke-width="0.7"/><path d="M63.3 177.4 Q74.0 164.0 89.0 174.0 Q97.0 190.0 82.4 203.6 Z" fill="#dbd3bf" stroke="#283339" stroke-width="1"/><path d="M88.0 173.0 L90.0 164.0" stroke="#283339" stroke-width="0.7"/><path d="M90.0 173.0 L94.0 164.0" stroke="#283339" stroke-width="0.7"/><path d="M92.0 173.0 L98.0 164.0" stroke="#283339" stroke-width="0.7"/><path d="M60.0 43.0 L65.0 64.0 L59.0 87.0 L64.0 87.0 L70.0 64.0 L66.0 45.0 Z" fill="#283339" stroke="#283339" stroke-width="1" stroke-linejoin="round"/><path d="M60.0 171.0 L65.0 150.0 L59.0 127.0 L64.0 127.0 L70.0 150.0 L66.0 169.0 Z" fill="#283339" stroke="#283339" stroke-width="1" stroke-linejoin="round"/><path d="M96.0 50.5 L97.6 50.7 L99.1 51.4 L100.7 52.4 L102.2 53.9 L103.6 55.8 L105.0 58.1 L106.3 60.7 L107.6 63.7 L108.7 67.0 L109.8 70.7 L110.7 74.6 L111.6 78.8 L112.3 83.1 L112.9 87.7 L113.4 92.4 L113.7 97.2 L113.9 102.1 L114.0 107.0 L113.9 111.9 L113.7 116.8 L113.4 121.6 L112.9 126.3 L112.3 130.9 L111.6 135.2 L110.7 139.4 L109.8 143.3 L108.7 147.0 L107.6 150.3 L106.3 153.3 L105.0 155.9 L103.6 158.2 L102.2 160.1 L100.7 161.6 L99.1 162.6 L97.6 163.3 L96.0 163.5" fill="none" stroke="#283339" stroke-width="1.5" stroke-linejoin="round"/><path d="M96.0 50.5 L94.6 50.7 L93.2 51.4 L91.8 52.4 L90.5 53.9 L89.2 55.8 L87.9 58.1 L86.7 60.7 L85.6 63.7 L84.5 67.0 L83.6 70.7 L82.7 74.6 L82.0 78.8" fill="none" stroke="#283339" stroke-width="1.5" stroke-linejoin="round"/><path d="M96.0 163.5 L94.6 163.3 L93.2 162.6 L91.8 161.6 L90.5 160.1 L89.2 158.2 L87.9 155.9 L86.7 153.3 L85.6 150.3 L84.5 147.0 L83.6 143.3 L82.7 139.4 L82.0 135.2" fill="none" stroke="#283339" stroke-width="1.5" stroke-linejoin="round"/><ellipse cx="97" cy="107" rx="8" ry="34" fill="#F9F7F2" stroke="#283339" stroke-width="2"/><path d="M97 74.0 C103 65.0 106 57.0 95 53.0" fill="none" stroke="#283339" stroke-width="2.5" stroke-linecap="round"/><path d="M97 140.0 C103 149.0 106 157.0 95 161.0" fill="none" stroke="#283339" stroke-width="2.5" stroke-linecap="round"/><path d="M170.0 33.4 L99.0 89.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="99.0" cy="89.0" r="3.2" fill="#283339"/><text x="176.0" y="40.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Implant</text><path d="M170.0 171.7 L114.0 137.0" stroke="#283339" stroke-width="1.25" fill="none"/><circle cx="114.0" cy="137.0" r="3.2" fill="#283339"/><text x="176.0" y="166.0" text-anchor="start" font-size="19" font-weight="500" fill="#283339">Sac</text><text x="176.0" y="188.4" text-anchor="start" font-size="19" font-weight="500" fill="#283339">capsulaire</text></svg>
           <figcaption><strong>Implant.</strong> Un implant souple et permanent remplace le cristallin opacifié, dans le sac capsulaire.</figcaption>
       </figure>
   </div>
@@ -455,11 +489,17 @@
   <ul>
     <li><strong>Opacification capsulaire postérieure</strong> («&nbsp;cataracte secondaire&nbsp;»)&nbsp;: 10 à 20&nbsp;% à 5&nbsp;ans, traitée en une séance par <a href="/cataracte-secondaire-laser-yag">laser YAG</a>.</li>
     <li><strong>Œdème maculaire postopératoire</strong> (syndrome d’Irvine-Gass)&nbsp;: &lt; 2&nbsp;% des cas, régressif sous collyres.</li>
-    <li><strong>Endophtalmie</strong> (infection intraoculaire)&nbsp;: de l’ordre de 2 à 3 cas pour 10&nbsp;000 opérations, et 0,007&nbsp;% sur la dernière décennie au CHNO des Quinze-Vingts — prévenue par antibiotique intracamérulaire (céfuroxime).</li>
+    <li><strong>Endophtalmie</strong> (infection intraoculaire)&nbsp;: de l’ordre de 2 à 3 cas pour 10&nbsp;000 opérations, et 0,007&nbsp;% sur la dernière décennie au CHNO des Quinze-Vingts, prévenue par antibiotique intracamérulaire (céfuroxime).</li>
     <li><strong>Décentrement ou <a href="/luxation-cristallin-implant">luxation tardive de l’implant</a></strong>&nbsp;: rare (environ 1 à 2&nbsp;% à 25&nbsp;ans), plus fréquent en cas de pseudo-exfoliation.</li>
     <li><strong>Erreur biométrique résiduelle</strong>&nbsp;: rare avec les formules modernes&nbsp;; peut conduire à une petite correction par lunettes, lentilles ou, dans de rares cas, un geste de retouche (échange d’implant, LASIK de retouche).</li>
   </ul>
 </section>
+
+            <section class="simulation" aria-labelledby="simulation-titre">
+                <h2 id="simulation-titre">Simulation&nbsp;: la vision avec chaque implant</h2>
+                <p>La même scène, vue sans lunettes après l’opération de la cataracte. Choisissez un implant, et comparez de loin, sur écran, de près et la nuit.</p>
+                <iol-simulator></iol-simulator>
+            </section>
 
 <section class="page-section">
   <h2 id="alternatives-aux-implants-monofocaux">Alternatives aux implants monofocaux</h2>
@@ -475,10 +515,23 @@
   <ul>
     <li>Melles RB, Holladay JT, Chang WJ. <em lang="en">Accuracy of Intraocular Lens Calculation Formulas</em>. Ophthalmology. 2018;125(2):169-178. <a href="https://doi.org/10.1016/j.ophtha.2017.08.027" target="_blank" rel="noopener">doi:10.1016/j.ophtha.2017.08.027<span class="sr-only"> (nouvelle fenêtre)</span></a></li>
     <li>Kane JX, Chang DF. <em lang="en">Intraocular Lens Power Formulas, Biometry, and Intraoperative Aberrometry: A Review</em>. Ophthalmology. 2021;128(11):e94-e114. <a href="https://doi.org/10.1016/j.ophtha.2020.08.010" target="_blank" rel="noopener">doi:10.1016/j.ophtha.2020.08.010<span class="sr-only"> (nouvelle fenêtre)</span></a></li>
-    <li>American Academy of Ophthalmology. <em lang="en">Cataract in the Adult Eye — Preferred Practice Pattern</em>. 2021. <a href="https://www.aaojournal.org/" target="_blank" rel="noopener">aaojournal.org<span class="sr-only"> (nouvelle fenêtre)</span></a></li>
+    <li>American Academy of Ophthalmology. <em lang="en">Cataract in the Adult Eye: Preferred Practice Pattern</em>. 2021. <a href="https://www.aaojournal.org/" target="_blank" rel="noopener">aaojournal.org<span class="sr-only"> (nouvelle fenêtre)</span></a></li>
     <li>Pueringer SL, Hodge DO, Erie JC. <em lang="en">Risk of late intraocular lens dislocation after cataract surgery, 1980-2009: a population-based study</em>. Am J Ophthalmol. 2011;152(4):618-623. <a href="https://doi.org/10.1016/j.ajo.2011.03.009" target="_blank" rel="noopener">doi:10.1016/j.ajo.2011.03.009<span class="sr-only"> (nouvelle fenêtre)</span></a></li>
   </ul>
 </section>
+            <div class="eeat-block">
+    <h3>Auteur et révision médicale</h3>
+    <p>
+        <strong><a href="/le-dr-majoulet">Dr&nbsp;Alexandre Majoulet</a></strong>, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt).<br>
+        Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris.<br>
+        Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). <strong>FEBO</strong> (<span lang="en">Fellow of the European Board of Ophthalmology</span>) depuis 2022.
+    </p>
+    <p class="meta">
+        Rédigé à partir des <a href="https://doi.org/10.1097/j.jcrs.0000000000002012" target="_blank" rel="noopener">recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)<span class="sr-only"> (nouvelle fenêtre)</span></a>.<br>
+        Dernière révision&nbsp;: <time datetime="2026-04-22">22 avril 2026</time> · Dernière mise à jour&nbsp;: <time datetime="2026-12-12">12 décembre 2026</time>.
+    </p>
+</div>
+
 
 <section class="page-section">
   <h2 id="prendre-rendez-vous">Prendre rendez-vous</h2>
@@ -492,7 +545,6 @@
             </div>
 </section>
 
-
             <div class="related-pathologies">
                 <h3>Pour aller plus loin</h3>
                 <div class="related-grid">
@@ -504,22 +556,6 @@
                     <a href="/suivi-corrections-optiques#bilan" class="related-link">Bilan ophtalmologique</a>
                 </div>
             </div>
-
-
-
-            <div class="eeat-block">
-    <h3>Auteur et révision médicale</h3>
-    <p>
-        <strong><a href="/le-dr-majoulet">Dr&nbsp;Alexandre Majoulet</a></strong>, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt).<br>
-        Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris.<br>
-        Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). <strong>FEBO</strong> (<span lang="en">Fellow of the European Board of Ophthalmology</span>) depuis 2022.
-    </p>
-    <p class="meta">
-        Rédigé à partir des <a href="https://doi.org/10.1097/j.jcrs.0000000000002012" target="_blank" rel="noopener">recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)<span class="sr-only"> (nouvelle fenêtre)</span></a>.<br>
-        Dernière révision&nbsp;: <time datetime="2026-04-22">22 avril 2026</time> · Dernière mise à jour&nbsp;: <time datetime="2026-11-21">21 novembre 2026</time>.
-    </p>
-</div>
-
         </article>
     </div>
 </main>
@@ -534,7 +570,8 @@
 
 
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261222a" defer></script>
+<script type="module" src="/simulateurs/charger.js?v=20261222a"></script>
 
 </body>
 </html>

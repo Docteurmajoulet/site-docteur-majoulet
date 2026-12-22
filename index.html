@@ -2,11 +2,11 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <script>document.documentElement.classList.add('js');document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
+    <script>document.documentElement.classList.add('js');try{(localStorage.getItem('confort')||'').split(' ').forEach(function(c){if(/^(texte-2|texte-3|contraste)$/.test(c)){document.documentElement.classList.add(c);}});}catch(x){}document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261222a">
     <!-- Preload LCP hero portrait — AVIF seul (Chromium/Safari 16.4+ chargeaient les deux formats ; le WebP reste le repli du <picture>) -->
     <link rel="preload" as="image" type="image/avif" media="(max-width: 860px)"
           href="/img/dr-majoulet-hero3-800.avif"
@@ -20,7 +20,7 @@
           fetchpriority="high">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
-    <title>Dr Alexandre Majoulet — Ophtalmologue & Rétinologue Boulogne</title>
+    <title>Dr Alexandre Majoulet | Ophtalmologue, rétinologue à Boulogne</title>
     <meta name="description" content="Chirurgien ophtalmologue spécialisé en rétine à Boulogne-Billancourt : DMLA, décollement de rétine, cataracte. OCT et injections au Cabinet Ophtalife.">
     <meta name="author" content="Dr Alexandre Majoulet">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -37,7 +37,7 @@
     <link rel="manifest" href="/site.webmanifest">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Dr Alexandre Majoulet — Ophtalmologue & Rétinologue Boulogne">
+    <meta property="og:title" content="Dr Alexandre Majoulet | Ophtalmologue, rétinologue à Boulogne">
     <meta property="og:description" content="Chirurgien ophtalmologue spécialisé en rétine, DMLA et cataracte. Co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt. Ancien assistant des Quinze-Vingts.">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="fr_FR">
@@ -51,7 +51,7 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Dr Alexandre Majoulet — Chirurgien Ophtalmologue & Rétinologue">
+    <meta name="twitter:title" content="Dr Alexandre Majoulet | Ophtalmologue, rétinologue à Boulogne">
     <meta name="twitter:description" content="Chirurgien ophtalmologue spécialisé en rétine, DMLA et cataracte. Cabinet Ophtalife, Boulogne-Billancourt.">
     <meta name="twitter:image" content="https://docteurmajoulet.com/og-image.jpg">
 
@@ -259,7 +259,7 @@
         "description": "Site du Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue. Consultations libérales au Cabinet Ophtalife à Boulogne-Billancourt et chirurgie à la Clinique Jouvenet, Paris 16e.",
         "inLanguage": "fr-FR",
         "datePublished": "2024-09-01",
-        "dateModified": "2026-12-01", "lastReviewed": "2026-09-01",
+        "dateModified": "2026-12-12", "lastReviewed": "2026-09-01",
         "reviewedBy": {
             "@type": "Physician",
             "@id": "https://docteurmajoulet.com/#physician",
@@ -292,7 +292,7 @@
 
 <!-- ===== NAVIGATION ===== -->
 <!-- Topbar urgence -->
-<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
+<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &middot; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme data-nosnippet data-mention-ferme="bandeau" hidden></span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
 <header class="site-header">
     <div class="header-inner">
         <a href="/" class="site-logo" aria-label="Dr Majoulet — Rétinologue Boulogne-Billancourt — Accueil">
@@ -302,9 +302,29 @@
             <div class="drawer-actions">
                 <a class="drawer-tel" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a>
                 <a class="drawer-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
-                <p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
+                <p class="drawer-horaires"><span data-si-ferme data-nosnippet data-mention-ferme="menu" hidden></span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
             </div>
             <ul class="nav-list" role="list">
+                <li class="nav-item nav-item--compact" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-controls="mega-symptomes">
+                        Symptômes
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel mega-panel--compact" id="mega-symptomes">
+                        <div class="mega-grid-dmla">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/pathologies#hub-sym-title">Commencer par vos symptômes</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/urgences-ophtalmologiques"><span>Voile noir, rideau, baisse brutale de la vision&nbsp;: <span class="sans-coupure">le jour même</span></span></a></li>
+                                    <li><a href="/flashs-phosphenes-myodesopsies"><span>Éclairs, corps flottants récents&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/dmla#symptomes-et-signes-d-alerte"><span>Lignes déformées, tache centrale récentes&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe">Œil rouge ou douloureux</a></li>
+                                    <li><a href="/cataracte#les-symptomes-de-la-cataracte">Baisse progressive de la vision</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
                 <li class="nav-item nav-item--compact" data-megamenu>
                     <button class="nav-link" aria-expanded="false" aria-controls="mega-dmla">
                         DMLA
@@ -343,7 +363,7 @@
                                     <li><a href="/hemorragie-intravitreenne">Hémorragie intravitréenne</a></li>
                                     <li><a href="/luxation-cristallin-implant">Luxation du cristallin ou de l’implant</a></li>
                                 </ul>
-                                <div class="mega-subhead">Signes d’alerte — le jour même ou sous <span class="sans-coupure">24-48&nbsp;h</span></div>
+                                <div class="mega-subhead">Signes d’alerte&nbsp;: le jour même ou sous <span class="sans-coupure">24-48&nbsp;h</span></div>
                                 <ul class="mega-list" role="list">
                                     <li><a href="/dechirure-retine-corps-flottants">Déchirure de rétine, corps flottants</a></li>
                                     <li><a href="/flashs-phosphenes-myodesopsies">Flashs et phosphènes</a></li>
@@ -377,7 +397,7 @@
                                 </ul>
                             </div>
                             <div class="mega-col col-associes mega-col-associes">
-                                <p class="associes-line"><strong>Chez mes associés du Cabinet Ophtalife&nbsp;:</strong> chirurgie des paupières (ptose, ectropion, blépharoplastie, voies lacrymales) — <a href="https://drleoprudhomme.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Léo Prud’homme<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; chirurgie réfractive (LASIK, PKR, SMILE, ICL) — <a href="https://www.ophtahage.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Alexandre Hage<span class="sr-only"> (nouvelle fenêtre)</span></a></p>
+                                <p class="associes-line"><strong>Chez mes associés du Cabinet Ophtalife&nbsp;:</strong> chirurgie des paupières (ptose, ectropion, blépharoplastie, voies lacrymales)&nbsp;: <a href="https://drleoprudhomme.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Léo Prud’homme<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; chirurgie réfractive (LASIK, PKR, SMILE, ICL)&nbsp;: <a href="https://www.ophtahage.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Alexandre Hage<span class="sr-only"> (nouvelle fenêtre)</span></a></p>
                             </div>
                         </div>
                     </div>
@@ -444,6 +464,13 @@
                 <li class="nav-item"><a href="/le-dr-majoulet" class="nav-link">À propos</a></li>
                 <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
             </ul>
+            <div class="confort confort--clair confort--menu" role="group" aria-label="Confort de lecture">
+                <span class="confort-nom" aria-hidden="true">Texte</span>
+                <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+                <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+                <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+                <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+            </div>
         </nav>
                 <a href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener" class="nav-cta desktop">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
         <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
@@ -451,7 +478,7 @@
 </header>
 
 <nav class="sticky-rdv" aria-label="Appeler ou prendre rendez-vous">
-    <a class="sticky-tel" href="tel:+33184191166" aria-label="Appeler le cabinet — 01 84 19 11 66"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span class="lbl">Appeler</span></a>
+    <a class="sticky-tel" href="tel:+33184191166" aria-label="Appeler le cabinet : 01 84 19 11 66"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span class="lbl">Appeler</span></a>
     <a class="sticky-doctolib" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
 </nav>
 
@@ -468,7 +495,7 @@
                     Je vous accueille au <a href="/ophtalmologue-boulogne-billancourt">cabinet de Boulogne-Billancourt</a> pour des <strong>consultations spécialisées rétine et cataracte</strong> comme pour le suivi ophtalmologique habituel&nbsp;: <strong>OCT maculaire</strong> (imagerie fine de la rétine) <strong>sur place le jour même</strong>, <strong>injections intravitréennes en salle dédiée</strong>.
                 </p>
                 <p class="hero-text">
-                    Mes chirurgies — rétine et cataracte — sont réalisées à la <strong>Clinique Jouvenet</strong>, à Paris 16.
+                    J’opère la rétine et la cataracte à la <a href="/chirurgien-retine-paris"><strong>Clinique Jouvenet</strong>, à Paris 16</a>.
                 </p>
                 <p class="hero-text">
                     Co-fondateur du Cabinet Ophtalife, <strong>Praticien Contractuel à l’hôpital des Quinze-Vingts</strong> (CHNO, service du Pr&nbsp;Baudouin), ancien interne et assistant des Hôpitaux de Paris, certifié FEBO (Board européen) et titulaire du DIU de chirurgie vitréo-rétinienne.
@@ -505,26 +532,43 @@
 <!-- ACCUEIL-2026-11-21 : deux entrées en cartes simples (celles de /pathologies) et l’encadré d’alerte des fiches, avec ses deux boutons -->
 <section class="accueil-acces" aria-label="Accès rapide">
     <div class="container">
+        <div class="confort confort--clair" role="group" aria-label="Confort de lecture">
+            <span class="confort-nom" aria-hidden="true">Texte</span>
+            <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+            <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+            <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+            <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+        </div>
         <div class="accueil-entrees">
             <a class="accueil-entree" href="/ophtalmologue-boulogne-billancourt">
                 <div class="accueil-entree-titre tc-title">Consultation classique &amp; spécialisée rétine</div>
-                <div class="accueil-entree-texte tc-text">Suivi ophtalmologique complet et consultations rétine — OCT sur place le jour même</div>
+                <div class="accueil-entree-texte tc-text">Suivi ophtalmologique complet et consultations rétine, OCT sur place le jour même</div>
                 <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h13M13 7l5 5-5 5"/></svg>
             </a>
             <a class="accueil-entree" href="/chirurgie-retine">
                 <div class="accueil-entree-titre tc-title">Chirurgie rétine &amp; cataracte</div>
-                <div class="accueil-entree-texte tc-text">Vitrectomie, décollement, membrane, trou maculaire&nbsp;; cataracte — Clinique Jouvenet (Paris 16)</div>
+                <div class="accueil-entree-texte tc-text">Vitrectomie, décollement, membrane, trou maculaire&nbsp;; cataracte. Clinique Jouvenet (Paris 16)</div>
                 <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h13M13 7l5 5-5 5"/></svg>
             </a>
         </div>
         <div class="alert-urgence accueil-urgence" data-ferme="urgences">
             <p class="accueil-urgence-titre tc-title"><strong>Urgence rétinienne</strong></p>
-            <p class="accueil-urgence-texte tc-text">Voile noir, baisse brutale de la vision&nbsp;: le jour même — appelez le cabinet, hors horaires urgences hospitalières 24h/24. Éclairs, corps flottants récents&nbsp;: créneau sous 24-48&nbsp;h.</p>
+            <p class="accueil-urgence-texte tc-text">Voile noir, baisse brutale de la vision&nbsp;: le jour même. Appelez le cabinet&nbsp;; hors horaires, urgences hospitalières 24h/24. Éclairs, corps flottants récents&nbsp;: créneau sous 24-48&nbsp;h.</p>
             <p class="alert-actions">
-                <a class="btn-alert-tel" href="tel:+33184191166"><svg class="ico" width="18" height="18" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Appeler le cabinet<span class="num"> — 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</span></a>
+                <a class="btn-alert-tel" href="tel:+33184191166"><svg class="ico" width="18" height="18" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Appeler le cabinet<span class="num">&nbsp;: 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</span></a>
                 <a class="btn-alert-rdv" href="/urgences-ophtalmologiques">Urgences&nbsp;: conduite à tenir</a>
             </p>
         </div>
+        <section class="accueil-symptomes" aria-labelledby="par-symptomes">
+            <h2 id="par-symptomes">Par symptômes</h2>
+            <ul role="list">
+                <li><a href="/urgences-ophtalmologiques"><span class="signe">Voile noir, rideau ou baisse brutale de la vision</span> <span class="conduite">À examiner le jour même</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+                <li><a href="/flashs-phosphenes-myodesopsies"><span class="signe">Éclairs ou corps flottants récents</span> <span class="conduite">Fond d’œil dilaté sous <span class="sans-coupure">24-48&nbsp;h</span></span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+                <li><a href="/dmla#symptomes-et-signes-d-alerte"><span class="signe">Lignes déformées, tache centrale</span> <span class="conduite">Si c’est récent, consultation sous <span class="sans-coupure">24-48&nbsp;h</span></span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+                <li><a href="/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe"><span class="signe">Œil rouge ou douloureux</span> <span class="conduite">Quel délai, selon les autres signes</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+                <li><a href="/cataracte#les-symptomes-de-la-cataracte"><span class="signe">Baisse progressive de la vision</span> <span class="conduite">Cataracte, une cause fréquente</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+            </ul>
+        </section>
     </div>
 </section>
 
@@ -654,11 +698,11 @@
                 <ul class="parcours-list" role="list">
                     <li>
                         <span class="pc-when">Depuis 2024</span>
-                        <span class="pc-body"><span class="pc-what">Praticien contractuel — CHNO des Quinze-Vingts</span><span class="pc-where">Service du Pr&nbsp;Baudouin</span></span>
+                        <span class="pc-body"><span class="pc-what">Praticien contractuel, CHNO des Quinze-Vingts</span><span class="pc-where">Service du Pr&nbsp;Baudouin</span></span>
                     </li>
                     <li>
                         <span class="pc-when">Depuis 2024</span>
-                        <span class="pc-body"><span class="pc-what">Co-fondateur — Cabinet Ophtalife</span><span class="pc-where">Boulogne-Billancourt · chirurgie à la Clinique Jouvenet (Paris 16<sup>e</sup>)</span></span>
+                        <span class="pc-body"><span class="pc-what">Co-fondateur, Cabinet Ophtalife</span><span class="pc-where">Boulogne-Billancourt · chirurgie à la Clinique Jouvenet (Paris 16<sup>e</sup>)</span></span>
                     </li>
                     <li>
                         <span class="pc-when">2022 – 2024</span>
@@ -681,7 +725,7 @@
                     </li>
                     <li>
                         <span class="pc-when">2022</span>
-                        <span class="pc-body"><span class="pc-what">FEBO — <span lang="en">Fellow of the European Board of Ophthalmology</span></span><span class="pc-where">Certification européenne</span></span>
+                        <span class="pc-body"><span class="pc-what">FEBO, <span lang="en">Fellow of the European Board of Ophthalmology</span></span><span class="pc-where">Certification européenne</span></span>
                     </li>
                     <li>
                         <span class="pc-when">2021</span>
@@ -702,7 +746,7 @@
         <div class="accueil-tete accueil-tete--sombre">
             <p class="accueil-surtitre">Le cabinet</p>
             <h2>Informations pratiques</h2>
-            <p class="accueil-chapo">Cabinet Ophtalife — Boulogne-Billancourt</p>
+            <p class="accueil-chapo">Cabinet Ophtalife, Boulogne-Billancourt</p>
         </div>
         <div class="contact-v12">
             <div class="contact-card-v12">
@@ -717,8 +761,8 @@
                     <div class="cv12-row">
                         <dt><svg class="cv12-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16M8 17l-2 4M16 17l2 4"/><circle cx="8.5" cy="14" r="0.6"/><circle cx="15.5" cy="14" r="0.6"/></svg>Accès</dt>
                         <dd>
-                            <p>Métro Boulogne — Jean Jaurès (ligne 10)<br>Métro Marcel Sembat (ligne 9)</p>
-                            <a class="cv12-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=37+rue+d%27Aguesseau%2C+92100+Boulogne-Billancourt&amp;travelmode=transit" target="_blank" rel="noopener">Transports en commun — Google Maps<span class="sr-only"> (nouvelle fenêtre)</span></a>
+                            <p>Métro Boulogne-Jean Jaurès (ligne 10)<br>Métro Marcel Sembat (ligne 9)</p>
+                            <a class="cv12-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=37+rue+d%27Aguesseau%2C+92100+Boulogne-Billancourt&amp;travelmode=transit" target="_blank" rel="noopener">Transports en commun sur Google Maps<span class="sr-only"> (nouvelle fenêtre)</span></a>
                         </dd>
                     </div>
                     <div class="cv12-row">
@@ -738,13 +782,13 @@
                             <a class="cv12-mail" href="mailto:secretariat@ophtalife.com">secretariat@ophtalife.com</a>
                             <p class="cv12-muted">Courriel réservé aux démarches administratives.</p>
                             <p class="cv12-muted" data-si-ouvert>Joignable aux horaires d’ouverture du cabinet</p>
-                            <p class="cv12-muted" data-si-ferme hidden>Cabinet actuellement fermé. Téléphone&nbsp;: aux heures d’ouverture.</p>
+                            <p class="cv12-muted" data-si-ferme hidden><span data-nosnippet data-mention-ferme="accueil"></span></p>
                         </dd>
                     </div>
                     <div class="cv12-row">
                         <dt><svg class="cv12-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>Honoraires</dt>
                         <dd>
-                            <p>Secteur 2 — Conventionné</p>
+                            <p>Secteur 2 conventionné</p>
                             <p class="cv12-muted">Prise en charge Sécurité sociale + mutuelle</p>
                             <a class="cv12-link" href="/ophtalmologue-boulogne-billancourt#honoraires">Honoraires et remboursement <svg class="cv12-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h13M13 7l5 5-5 5"/></svg></a>
                         </dd>
@@ -766,7 +810,7 @@
                     <svg class="map-facade-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21.5s7-6.4 7-12a7 7 0 1 0-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9.5" r="2.6"/></svg>
                     <p class="map-facade-title">Carte Google Maps</p>
                     <p class="map-facade-note">La carte interactive s’affiche à votre demande&nbsp;: en cliquant, votre adresse IP est transmise à Google (voir la <a href="/confidentialite">politique de confidentialité</a>).</p>
-                    <button type="button" class="map-facade-btn" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2625.783862425899!2d2.2342016765179338!3d48.84326127133013!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b6a604d735d6a27%3A0x685518e8d398108f!2sDr%20Alexandre%20Majoulet%20-%20Chirurgien%20Ophtalmologue%20Boulogne%20-%20R%C3%A9tine%20et%20Cataracte%20-%20DMLA%2C%20OCT%20et%20IVT!5e0!3m2!1sfr!2sfr!4v1776693265985!5m2!1sfr!2sfr" data-map-title="Carte Google Maps — Dr Alexandre Majoulet, 37 Rue d’Aguesseau, Boulogne-Billancourt">Afficher la carte</button>
+                    <button type="button" class="map-facade-btn" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2625.783862425899!2d2.2342016765179338!3d48.84326127133013!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b6a604d735d6a27%3A0x685518e8d398108f!2sDr%20Alexandre%20Majoulet%20-%20Chirurgien%20Ophtalmologue%20Boulogne%20-%20R%C3%A9tine%20et%20Cataracte%20-%20DMLA%2C%20OCT%20et%20IVT!5e0!3m2!1sfr!2sfr!4v1776693265985!5m2!1sfr!2sfr" data-map-title="Carte Google Maps, Dr Alexandre Majoulet, 37 Rue d’Aguesseau, Boulogne-Billancourt">Afficher la carte</button>
                 </div>
                 <p class="cv12-map-note"><span id="map-status" role="status"></span><a href="https://www.google.com/maps/place/?q=place_id:ChIJJ2pdc01gamsRjxCY0-gYVWg" target="_blank" rel="noopener">Ouvrir dans Google Maps <svg class="cv12-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h13M13 7l5 5-5 5"/></svg><span class="sr-only"> (nouvelle fenêtre)</span></a></p>
             </div>
@@ -781,11 +825,11 @@
     <div class="container">
         <p>&copy; 2026 Dr&nbsp;Alexandre Majoulet, chirurgien ophtalmologue – rétinologue &middot; <a href="https://www.ophtalife.fr" target="_blank" rel="noopener">Cabinet Ophtalife<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; 37 rue d’Aguesseau, 92100 Boulogne-Billancourt</p>
         <p class="footer-links"><a href="/ophtalmologue-boulogne-billancourt">Ophtalmologue à Boulogne-Billancourt</a> &middot; <a href="/chirurgien-retine-paris">Chirurgien de la rétine à Paris</a> &middot; <a href="/pathologies">Toutes les pathologies</a> &middot; <a href="/urgences-ophtalmologiques">Urgences ophtalmologiques</a> &middot; <a href="/publications">Publications</a> &middot; <a href="/mentions-legales">Mentions légales</a> &middot; <a href="/confidentialite">Confidentialité</a> &middot; <a href="/en" hreflang="en" lang="en">In English</a><span data-tel-cabinet> &middot; <a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a></span></p>
-        <p class="footer-meta">Dernière mise à jour&nbsp;: <time datetime="2026-12-01">1<sup>er</sup> décembre 2026</time></p>
+        <p class="footer-meta">Dernière mise à jour&nbsp;: <time datetime="2026-12-12">12 décembre 2026</time></p>
     </div>
 </footer>
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261222a" defer></script>
 
 
 </body>

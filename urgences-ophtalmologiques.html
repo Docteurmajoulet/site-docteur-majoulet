@@ -2,14 +2,14 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <script>document.documentElement.classList.add('js');document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
+    <script>document.documentElement.classList.add('js');try{(localStorage.getItem('confort')||'').split(' ').forEach(function(c){if(/^(texte-2|texte-3|contraste)$/.test(c)){document.documentElement.classList.add(c);}});}catch(x){}document.addEventListener('error',function(e){var s=e.target;if(s.tagName==='SCRIPT'&&(s.getAttribute('src')||'').split('?')[0]==='/nav.js'){document.documentElement.classList.remove('js');}},true);</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261203a">
+    <link rel="stylesheet" href="/main.css?v=20261222a">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/montserrat-wght-3.woff2">
-    <title>Urgence ophtalmologique à Boulogne-Billancourt | Dr Majoulet</title>
+    <title>Urgence ophtalmologique à Boulogne-Billancourt | Dr Alexandre Majoulet</title>
     <meta name="description" content="Voile noir, baisse brutale de la vision, éclairs : où aller maintenant. Le cabinet de Boulogne le jour même, sinon les urgences 24h/24 à Paris.">
     <meta name="author" content="Dr Alexandre Majoulet">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -22,21 +22,21 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-portrait.png">
     <link rel="manifest" href="/site.webmanifest">
 
-    <meta property="og:title" content="Urgence ophtalmologique à Boulogne-Billancourt | Dr Majoulet">
+    <meta property="og:title" content="Urgence ophtalmologique à Boulogne-Billancourt | Dr Alexandre Majoulet">
     <meta property="og:description" content="Voile noir, baisse brutale de la vision, éclairs : où aller maintenant. Le cabinet de Boulogne le jour même, sinon les urgences 24h/24 à Paris.">
     <meta property="og:type" content="article">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:url" content="https://docteurmajoulet.com/urgences-ophtalmologiques">
-    <meta property="og:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta property="og:image" content="https://docteurmajoulet.com/img/partage/urgences-ophtalmologiques-64e2ac7f.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Dr Alexandre Majoulet — Chirurgien Ophtalmologue, Rétinologue, Boulogne-Billancourt">
+    <meta property="og:image:alt" content="Urgences ophtalmologiques. Qui appeler, quand, où.">
     <meta property="og:site_name" content="Dr Alexandre Majoulet — Rétinologue">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Urgence ophtalmologique à Boulogne-Billancourt | Dr Majoulet">
+    <meta name="twitter:title" content="Urgence ophtalmologique à Boulogne-Billancourt | Dr Alexandre Majoulet">
     <meta name="twitter:description" content="Baisse brutale de la vision, flashs lumineux, œil rouge douloureux, traumatisme oculaire : comment reconnaître une urgence ophtalmologique et à qui s’adresser. Dr Alexandre Majoulet, ophtalmologue à Boulogne-Billancourt.">
-    <meta name="twitter:image" content="https://docteurmajoulet.com/og-image.jpg">
+    <meta name="twitter:image" content="https://docteurmajoulet.com/img/partage/urgences-ophtalmologiques-64e2ac7f.jpg">
     <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -187,7 +187,7 @@
                 "name": "Où aller en urgence ophtalmologique en Île-de-France ?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Les trois services publics d’urgence ophtalmologique 24h/24 de référence en Île-de-France sont : le Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (28 rue de Charenton, Paris 12e), la Fondation Ophtalmologique Adolphe de Rothschild (29 rue Manin, Paris 19e) et l’Ophtalmopôle de l’Hôpital Cochin — AP-HP (27 rue du Faubourg Saint-Jacques, Paris 14e). Appelez le 15 en cas de traumatisme oculaire grave, de projection chimique ou de baisse brutale de la vision des deux yeux ou accompagnée de signes neurologiques ; pour un voile noir (suspicion de décollement de rétine), appelez le cabinet aux heures d’ouverture, sinon rendez-vous directement dans l’un de ces services, ouverts 24h/24."
+                    "text": "Les trois services publics d’urgence ophtalmologique 24h/24 de référence en Île-de-France sont : le Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (28 rue de Charenton, Paris 12e), la Fondation Ophtalmologique Adolphe de Rothschild (29 rue Manin, Paris 19e) et l’Ophtalmopôle de l’Hôpital Cochin, AP-HP (27 rue du Faubourg Saint-Jacques, Paris 14e). Appelez le 15 en cas de traumatisme oculaire grave, de projection chimique ou de baisse brutale de la vision des deux yeux ou accompagnée de signes neurologiques ; pour un voile noir (suspicion de décollement de rétine), appelez le cabinet aux heures d’ouverture, sinon rendez-vous directement dans l’un de ces services, ouverts 24h/24."
                 }
             },
             {
@@ -195,7 +195,7 @@
                 "name": "Le cabinet du Dr Majoulet prend-il des urgences ?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Le cabinet Ophtalife de Boulogne-Billancourt traite les urgences ambulatoires aux heures d’ouverture — du lundi au jeudi 9 h-20 h · vendredi et samedi 9 h-18 h — (œil rouge, corps étranger superficiel, flashs/corps flottants récents, bilan post-traumatique léger). Une suspicion de décollement de rétine ou d’OACR y est vue en urgence aux heures d’ouverture ; pour l’OACR, on peut aussi aller directement à la Fondation Rothschild. La nuit, le dimanche, ou pour une plaie pénétrante, l’orientation se fait vers un service d’urgences ophtalmologiques 24h/24."
+                    "text": "Le cabinet Ophtalife de Boulogne-Billancourt traite les urgences ambulatoires aux heures d’ouverture, du lundi au jeudi 9 h-20 h · vendredi et samedi 9 h-18 h (œil rouge, corps étranger superficiel, flashs/corps flottants récents, bilan post-traumatique léger). Une suspicion de décollement de rétine ou d’OACR y est vue en urgence aux heures d’ouverture ; pour l’OACR, on peut aussi aller directement à la Fondation Rothschild. La nuit, le dimanche, ou pour une plaie pénétrante, l’orientation se fait vers un service d’urgences ophtalmologiques 24h/24."
                 }
             },
             {
@@ -235,7 +235,7 @@
 <div class="menu-overlay" aria-hidden="true"></div>
 
 <!-- Topbar urgence -->
-<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &mdash; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme hidden>Cabinet actuellement ferm&eacute; &middot; </span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
+<div class="topbar" role="region" aria-label="Urgences et coordonnées du cabinet"><div class="topbar-inner"><a class="topbar-urgence" href="/urgences-ophtalmologiques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.4"/></svg> <span>Urgence r&eacute;tinienne&nbsp;: le jour m&ecirc;me ou sous <span class="sans-coupure">24-48&nbsp;h</span></span><span class="tb-plus"> &middot; conduite &agrave; tenir</span></a><span class="topbar-info"><span data-tel-cabinet><a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a> &middot; </span><span data-si-ferme data-nosnippet data-mention-ferme="bandeau" hidden></span>37 rue d’Aguesseau, Boulogne-Billancourt &middot; Secteur 2 conventionn&eacute;</span></div></div>
 <header class="site-header">
     <div class="header-inner">
         <a href="/" class="site-logo" aria-label="Dr Majoulet — Rétinologue Boulogne-Billancourt — Accueil">
@@ -245,9 +245,29 @@
             <div class="drawer-actions">
                 <a class="drawer-tel" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a>
                 <a class="drawer-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
-                <p class="drawer-horaires"><span data-si-ferme hidden>Cabinet actuellement fermé. Ouvert</span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
+                <p class="drawer-horaires"><span data-si-ferme data-nosnippet data-mention-ferme="menu" hidden></span><span data-si-ouvert>Cabinet ouvert</span> du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h</p>
             </div>
             <ul class="nav-list" role="list">
+                <li class="nav-item nav-item--compact" data-megamenu>
+                    <button class="nav-link" aria-expanded="false" aria-controls="mega-symptomes">
+                        Symptômes
+                        <svg class="caret" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 4 L5 7 L8 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="mega-panel mega-panel--compact" id="mega-symptomes">
+                        <div class="mega-grid-dmla">
+                            <div class="mega-col">
+                                <p class="mega-title"><a href="/pathologies#hub-sym-title">Commencer par vos symptômes</a></p>
+                                <ul class="mega-list" role="list">
+                                    <li><a href="/urgences-ophtalmologiques"><span>Voile noir, rideau, baisse brutale de la vision&nbsp;: <span class="sans-coupure">le jour même</span></span></a></li>
+                                    <li><a href="/flashs-phosphenes-myodesopsies"><span>Éclairs, corps flottants récents&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/dmla#symptomes-et-signes-d-alerte"><span>Lignes déformées, tache centrale récentes&nbsp;: <span class="sans-coupure">sous 24-48&nbsp;h</span></span></a></li>
+                                    <li><a href="/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe">Œil rouge ou douloureux</a></li>
+                                    <li><a href="/cataracte#les-symptomes-de-la-cataracte">Baisse progressive de la vision</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
                 <li class="nav-item nav-item--compact" data-megamenu>
                     <button class="nav-link" aria-expanded="false" aria-controls="mega-dmla">
                         DMLA
@@ -286,7 +306,7 @@
                                     <li><a href="/hemorragie-intravitreenne">Hémorragie intravitréenne</a></li>
                                     <li><a href="/luxation-cristallin-implant">Luxation du cristallin ou de l’implant</a></li>
                                 </ul>
-                                <div class="mega-subhead">Signes d’alerte — le jour même ou sous <span class="sans-coupure">24-48&nbsp;h</span></div>
+                                <div class="mega-subhead">Signes d’alerte&nbsp;: le jour même ou sous <span class="sans-coupure">24-48&nbsp;h</span></div>
                                 <ul class="mega-list" role="list">
                                     <li><a href="/dechirure-retine-corps-flottants">Déchirure de rétine, corps flottants</a></li>
                                     <li><a href="/flashs-phosphenes-myodesopsies">Flashs et phosphènes</a></li>
@@ -320,7 +340,7 @@
                                 </ul>
                             </div>
                             <div class="mega-col col-associes mega-col-associes">
-                                <p class="associes-line"><strong>Chez mes associés du Cabinet Ophtalife&nbsp;:</strong> chirurgie des paupières (ptose, ectropion, blépharoplastie, voies lacrymales) — <a href="https://drleoprudhomme.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Léo Prud’homme<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; chirurgie réfractive (LASIK, PKR, SMILE, ICL) — <a href="https://www.ophtahage.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Alexandre Hage<span class="sr-only"> (nouvelle fenêtre)</span></a></p>
+                                <p class="associes-line"><strong>Chez mes associés du Cabinet Ophtalife&nbsp;:</strong> chirurgie des paupières (ptose, ectropion, blépharoplastie, voies lacrymales)&nbsp;: <a href="https://drleoprudhomme.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Léo Prud’homme<span class="sr-only"> (nouvelle fenêtre)</span></a> &middot; chirurgie réfractive (LASIK, PKR, SMILE, ICL)&nbsp;: <a href="https://www.ophtahage.com/" target="_blank" rel="noopener" class="external">Dr&nbsp;Alexandre Hage<span class="sr-only"> (nouvelle fenêtre)</span></a></p>
                             </div>
                         </div>
                     </div>
@@ -387,6 +407,13 @@
                 <li class="nav-item"><a href="/le-dr-majoulet" class="nav-link">À propos</a></li>
                 <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
             </ul>
+            <div class="confort confort--clair confort--menu" role="group" aria-label="Confort de lecture">
+                <span class="confort-nom" aria-hidden="true">Texte</span>
+                <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+                <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+                <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+                <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+            </div>
         </nav>
                 <a href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false" target="_blank" rel="noopener" class="nav-cta desktop">Prendre rendez-vous<span class="sr-only"> (nouvelle fenêtre)</span></a>
         <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
@@ -395,7 +422,7 @@
 
 
 <nav class="sticky-rdv" aria-label="Appeler le cabinet ou trouver les urgences">
-    <a class="sticky-tel" href="tel:+33184191166" aria-label="Appeler le cabinet — 01 84 19 11 66"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span class="lbl">Appeler</span></a>
+    <a class="sticky-tel" href="tel:+33184191166" aria-label="Appeler le cabinet : 01 84 19 11 66"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span class="lbl">Appeler</span></a>
     <a class="sticky-urgences" href="#ou-consulter-en-urgence-en-ile-de-france">Urgences 24h/24</a>
 </nav>
 
@@ -404,7 +431,14 @@
     <div class="container">
         <nav class="breadcrumb-mini" aria-label="Fil d’Ariane"><a href="/">Accueil</a> &nbsp;›&nbsp; <a href="/pathologies">Pathologies</a> &nbsp;›&nbsp; Urgences ophtalmologiques</nav>
         <h1>Urgences ophtalmologiques</h1>
-        <p class="tagline">Savoir reconnaître les signes d’alerte — qui appeler, quand, où</p>
+        <p class="tagline">Savoir reconnaître les signes d’alerte&nbsp;: qui appeler, quand, où</p>
+        <div class="confort" role="group" aria-label="Confort de lecture">
+            <span class="confort-nom" aria-hidden="true">Texte</span>
+            <button type="button" data-texte="1" aria-pressed="true" aria-label="A, taille normale">A</button>
+            <button type="button" data-texte="2" aria-pressed="false" aria-label="A+, texte agrandi">A+</button>
+            <button type="button" data-texte="3" aria-pressed="false" aria-label="A++, texte très agrandi">A++</button>
+            <button type="button" data-contraste aria-pressed="false">Contraste<span class="sr-only"> renforcé</span></button>
+        </div>
     </div>
 </header>
 
@@ -413,10 +447,10 @@
 
             <section class="maintenant" aria-labelledby="que-faire-maintenant">
                 <h2 id="que-faire-maintenant">Que faire maintenant&nbsp;?</h2>
-                <p class="etat-cabinet" data-tel-cabinet><a class="btn-etat-cabinet" href="tel:+33184191166"><span class="etat-pastille" data-etat-cabinet hidden></span> Appeler le cabinet — 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a></p>
+                <p class="etat-cabinet" data-tel-cabinet><a class="btn-etat-cabinet" href="tel:+33184191166"><span class="etat-pastille" data-etat-cabinet hidden></span> Appeler le cabinet&nbsp;: 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a></p>
                 <p class="etat-consigne">En l’absence de réponse, allez aux urgences 24h/24 ci-dessous.</p>
                 <div data-urgences-ferme hidden>
-                    <p><strong>Cabinet actuellement fermé.</strong> Voile noir ou baisse brutale de la vision&nbsp;: urgences 24h/24</p>
+                    <p><span data-nosnippet><strong data-mention-ferme="urgences"></strong></span> Voile noir ou baisse brutale de la vision&nbsp;: urgences 24h/24</p>
                     <ul class="maintenant-tels">
                         <li><span>Quinze-Vingts (Paris 12<sup>e</sup>)</span> <a href="tel:+33140021680">01&nbsp;40&nbsp;02&nbsp;16&nbsp;80</a></li>
                         <li><span>Fondation Rothschild (Paris 19<sup>e</sup>)</span> <a href="tel:+33148036884">01&nbsp;48&nbsp;03&nbsp;68&nbsp;84</a></li>
@@ -517,16 +551,16 @@
             <div class="forme-box">
                 <h3>Services publics d’urgence ophtalmologique 24h/24 en Île-de-France</h3>
                 <ul>
-                    <li><strong>Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts</strong> — 28 rue de Charenton, Paris 12<sup>e</sup> · <a href="tel:+33140021680">01&nbsp;40&nbsp;02&nbsp;16&nbsp;80</a>. Référence nationale, tout motif ophtalmologique, 24h/24.</li>
-                    <li><strong>Hôpital Fondation Adolphe de Rothschild</strong> — 29 rue Manin, Paris 19<sup>e</sup> (entrée 27 rue Manin de 19&nbsp;h à 7&nbsp;h, week-ends et jours fériés) · <a href="tel:+33148036884">01&nbsp;48&nbsp;03&nbsp;68&nbsp;84</a>. Urgences ophtalmologiques et neuro-ophtalmologiques, 24h/24.</li>
-                    <li><strong>OphtalmoPôle de Paris — Hôpital Cochin (AP-HP)</strong> — 27 rue du Faubourg-Saint-Jacques, Paris 14<sup>e</sup> (entrée des urgences 8 rue Méchain) · <a href="tel:+33158412300">01&nbsp;58&nbsp;41&nbsp;23&nbsp;00</a>. Urgences ophtalmologiques, 24h/24.</li>
+                    <li><strong>Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts</strong>, 28 rue de Charenton, Paris 12<sup>e</sup> · <a href="tel:+33140021680">01&nbsp;40&nbsp;02&nbsp;16&nbsp;80</a>. Référence nationale, tout motif ophtalmologique, 24h/24.</li>
+                    <li><strong>Hôpital Fondation Adolphe de Rothschild</strong>, 29 rue Manin, Paris 19<sup>e</sup> (entrée 27 rue Manin de 19&nbsp;h à 7&nbsp;h, week-ends et jours fériés) · <a href="tel:+33148036884">01&nbsp;48&nbsp;03&nbsp;68&nbsp;84</a>. Urgences ophtalmologiques et neuro-ophtalmologiques, 24h/24.</li>
+                    <li><strong>OphtalmoPôle de Paris, Hôpital Cochin (AP-HP)</strong>, 27 rue du Faubourg-Saint-Jacques, Paris 14<sup>e</sup> (entrée des urgences 8 rue Méchain) · <a href="tel:+33158412300">01&nbsp;58&nbsp;41&nbsp;23&nbsp;00</a>. Urgences ophtalmologiques, 24h/24.</li>
                 </ul>
             </div>
 
             <div class="forme-box">
                 <h3>Urgences au cabinet Ophtalife (Boulogne-Billancourt)</h3>
                 <p>
-                    Le cabinet prend les <strong>urgences ambulatoires aux heures d’ouverture</strong> — du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h<span data-tel-cabinet>, au <a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a></span> —
+                    Le cabinet prend les <strong>urgences ambulatoires aux heures d’ouverture</strong>, du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h<span data-tel-cabinet>, au <a href="tel:+33184191166">01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</a></span>
                     (œil rouge, corps étranger superficiel, contrôle post-chirurgical, flashs
                     et corps flottants récents nécessitant un fond d’œil dilaté,
                     bilan post-traumatique sans plaie pénétrante).
@@ -623,12 +657,12 @@
 
             <div class="qr-block">
                 <h3 class="q">Où aller en urgence ophtalmologique en Île-de-France&nbsp;?</h3>
-                <p class="r">Les trois services publics d’urgence ophtalmologique 24h/24 de référence en Île-de-France sont&nbsp;: le Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (28 rue de Charenton, Paris 12<sup>e</sup>), la Fondation Ophtalmologique Adolphe de Rothschild (29 rue Manin, Paris 19<sup>e</sup>) et l’Ophtalmopôle de l’Hôpital Cochin — AP-HP (27 rue du Faubourg Saint-Jacques, Paris 14<sup>e</sup>). Appelez le <strong>15</strong> en cas de traumatisme oculaire grave, de projection chimique ou de baisse brutale de la vision des deux yeux ou accompagnée de signes neurologiques&nbsp;; pour un voile noir (suspicion de décollement de rétine), appelez le cabinet aux heures d’ouverture, sinon rendez-vous directement dans l’un de ces services, ouverts 24h/24.</p>
+                <p class="r">Les trois services publics d’urgence ophtalmologique 24h/24 de référence en Île-de-France sont&nbsp;: le Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (28 rue de Charenton, Paris 12<sup>e</sup>), la Fondation Ophtalmologique Adolphe de Rothschild (29 rue Manin, Paris 19<sup>e</sup>) et l’Ophtalmopôle de l’Hôpital Cochin, AP-HP (27 rue du Faubourg Saint-Jacques, Paris 14<sup>e</sup>). Appelez le <strong>15</strong> en cas de traumatisme oculaire grave, de projection chimique ou de baisse brutale de la vision des deux yeux ou accompagnée de signes neurologiques&nbsp;; pour un voile noir (suspicion de décollement de rétine), appelez le cabinet aux heures d’ouverture, sinon rendez-vous directement dans l’un de ces services, ouverts 24h/24.</p>
             </div>
 
             <div class="qr-block">
                 <h3 class="q">Le cabinet du Dr&nbsp;Majoulet prend-il des urgences&nbsp;?</h3>
-                <p class="r">Le cabinet Ophtalife de Boulogne-Billancourt traite les urgences ambulatoires aux heures d’ouverture — du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h — (œil rouge, corps étranger superficiel, flashs/corps flottants récents, bilan post-traumatique léger). Une suspicion de décollement de rétine ou d’OACR y est vue en urgence aux heures d’ouverture&nbsp;; pour l’OACR, on peut aussi aller directement à la Fondation Rothschild. La nuit, le dimanche, ou pour une plaie pénétrante, l’orientation se fait vers un service d’urgences ophtalmologiques 24h/24.</p>
+                <p class="r">Le cabinet Ophtalife de Boulogne-Billancourt traite les urgences ambulatoires aux heures d’ouverture, du lundi au jeudi 9&nbsp;h-20&nbsp;h · vendredi&nbsp;et&nbsp;samedi 9&nbsp;h-18&nbsp;h (œil rouge, corps étranger superficiel, flashs/corps flottants récents, bilan post-traumatique léger). Une suspicion de décollement de rétine ou d’OACR y est vue en urgence aux heures d’ouverture&nbsp;; pour l’OACR, on peut aussi aller directement à la Fondation Rothschild. La nuit, le dimanche, ou pour une plaie pénétrante, l’orientation se fait vers un service d’urgences ophtalmologiques 24h/24.</p>
             </div>
 
             <div class="qr-block">
@@ -644,7 +678,7 @@
             <h2 id="pathologies-d-urgence-abordees-sur-le-site">Pathologies d’urgence abordées sur le site</h2>
             <ul>
                 <li><a href="/occlusion-artere-centrale-retine">Occlusion de l’artère centrale de la rétine (OACR)</a></li>
-                <li><a href="/baisse-brutale-vision">Baisse brutale de la vision — démarche diagnostique</a></li>
+                <li><a href="/baisse-brutale-vision">Baisse brutale de la vision&nbsp;: démarche diagnostique</a></li>
                 <li><a href="/flashs-phosphenes-myodesopsies">Flashs, phosphènes, corps flottants</a></li>
                 <li><a href="/decollement-retine">Décollement de rétine</a></li>
                 <li><a href="/dechirure-retine-corps-flottants">Déchirure rétinienne et corps flottants</a></li>
@@ -652,6 +686,22 @@
                 <li><a href="/occlusions-veineuses">Occlusions veineuses rétiniennes</a></li>
             </ul>
     
+
+            <div class="eeat-block">
+                <h3>Auteur et révision médicale</h3>
+                <p>Rédigée et relue par le <strong>Dr&nbsp;Alexandre Majoulet</strong>, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris.</p>
+                <p class="meta">Dernière révision&nbsp;: <time datetime="2026-04-19">19 avril 2026</time> · Dernière mise à jour&nbsp;: <time datetime="2026-12-05">5 décembre 2026</time> · Sources&nbsp;: recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.</p>
+            </div>
+
+            <div class="cta-block">
+                <h3>Urgence rétinienne&nbsp;: créneau sous 24-48&nbsp;h</h3>
+                <p>Aux heures d’ouverture, appelez le cabinet ou réservez un créneau urgence en ligne. Traumatisme, projection chimique, perte de vision des deux yeux&nbsp;: appelez le 15.</p>
+                <div class="cta-actions">
+                    <a class="btn-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false&amp;vmids%5B%5D=13767008" target="_blank" rel="noopener"><span class="btn-label">Créneau urgence<span class="btn-more"> sur Doctolib</span></span><span class="sr-only"> (nouvelle fenêtre)</span></a>
+                    <a class="btn-ghost" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Appeler<span class="lbl-more">le cabinet</span><span class="num">&nbsp;: 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</span></a>
+                </div>
+                <p class="cta-alt cta-links"><a href="/ophtalmologue-boulogne-billancourt#le-cabinet-adresse-acces-equipement">Consulter à Boulogne-Billancourt&nbsp;: adresse, accès, horaires</a></p>
+            </div>
 
             <div class="related-pathologies">
                 <h3>Pour aller plus loin</h3>
@@ -664,23 +714,6 @@
                     <a href="/glaucome" class="related-link">Glaucome (dont crise aiguë)</a>
                 </div>
             </div>
-
-            <div class="cta-block">
-                <h3>Urgence rétinienne&nbsp;: créneau sous 24-48&nbsp;h</h3>
-                <p>Aux heures d’ouverture, appelez le cabinet ou réservez un créneau urgence en ligne. Traumatisme, projection chimique, perte de vision des deux yeux&nbsp;: appelez le 15.</p>
-                <div class="cta-actions">
-                    <a class="btn-rdv" href="https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&amp;source=profile&amp;speciality_ids%5B%5D=4&amp;telehealth=false&amp;vmids%5B%5D=13767008" target="_blank" rel="noopener"><span class="btn-label">Créneau urgence<span class="btn-more"> sur Doctolib</span></span><span class="sr-only"> (nouvelle fenêtre)</span></a>
-                    <a class="btn-ghost" href="tel:+33184191166"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Appeler<span class="lbl-more">le cabinet</span><span class="num">— 01&nbsp;84&nbsp;19&nbsp;11&nbsp;66</span></a>
-                </div>
-                <p class="cta-alt cta-links"><a href="/ophtalmologue-boulogne-billancourt#le-cabinet-adresse-acces-equipement">Consulter à Boulogne-Billancourt&nbsp;: adresse, accès, horaires</a></p>
-            </div>
-
-            <div class="eeat-block">
-                <h3>À propos de cette fiche</h3>
-                <p>Rédigée et relue par le <strong>Dr&nbsp;Alexandre Majoulet</strong>, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris.</p>
-                <p class="meta">Dernière révision&nbsp;: <time datetime="2026-04-19">19 avril 2026</time> · Dernière mise à jour&nbsp;: <time datetime="2026-12-05">5 décembre 2026</time> · Sources&nbsp;: recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.</p>
-            </div>
-
         </article>
     </div>
 </main>
@@ -695,7 +728,7 @@
 
 
 
-<script src="/nav.js?v=20261201b" defer></script>
+<script src="/nav.js?v=20261222a" defer></script>
 
 
 

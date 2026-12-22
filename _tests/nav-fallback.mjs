@@ -42,8 +42,8 @@ try {
           await page.goto(server.origin + (slug === 'index' ? '/' : '/' + slug), { waitUntil: 'networkidle' });
           const fallback = mode === 'nav-bloque' || mode === 'nav-404';
           if (mode !== 'normal') assert.ok(intercepted > 0, 'une ressource a réellement été bloquée');
-          const trigger = page.locator('[data-megamenu] > .nav-link').first();
-          const link = page.locator('[data-megamenu] .mega-panel a').first();
+          const trigger = page.locator('[data-megamenu] > .nav-link[aria-controls="mega-dmla"]')   /* TECH69BE : « Symptômes » est devenue la première entrée */;
+          const link = page.locator('#mega-dmla a').first();
           if (fallback && width === 375) {
             assert.equal(await page.locator('.mobile-toggle').isVisible(), false, 'aucun bouton de menu inactif');
             assert.equal(await page.locator('nav.main-nav').isVisible(), true, 'menu de secours visible');
