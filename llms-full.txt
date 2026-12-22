@@ -3761,7 +3761,7 @@ Rédigé à partir des [recommandations de l’American Academy of Ophthalmology
 
 - URL : https://docteurmajoulet.com/baisse-brutale-vision
 - Description : Baisse brutale de la vision (BAV, baisse d’acuité visuelle) : causes (OACR, OVCR, décollement de rétine, névrite) et niveaux d’urgence. Dr Majoulet, Boulogne.
-- Relu le : 2026-08-19
+- Relu le : 2026-12-22
 
 Que faire tout de suite, où aller, et quelles sont les causes possibles
 
@@ -3788,7 +3788,7 @@ Ce tableau aide à savoir où aller et sous quel délai. Il ne remplace pas l’
 | Baisse de la vision avec faiblesse d’un bras ou d’une jambe, trouble de la parole ou visage asymétrique | Accident vasculaire cérébral (AVC) | **Appelez le 15** |
 | Vision perdue d’un coup des deux yeux, ou moitié droite ou gauche de la vision qui manque aux deux yeux | AVC de la zone du cerveau qui traite la vision, plus rarement une maladie des artères ou une intoxication | **Appelez le 15** |
 | Un œil ne voit presque plus, d’un coup, sans douleur | Artère de la rétine bouchée | **Chaque heure compte** : en urgence au cabinet aux heures d’ouverture, ou directement à la Fondation Rothschild |
-| Œil rouge et très douloureux, parfois avec des nausées | Crise aiguë de glaucome, inflammation ou infection de l’œil | **Tout de suite**, aux urgences ophtalmologiques 24h/24 |
+| Œil rouge et très douloureux, parfois avec des nausées | Crise aiguë de glaucome, inflammation ou infection de l’œil | **Sous 6 h** : au cabinet aux heures d’ouverture, sinon aux urgences ophtalmologiques 24h/24 |
 | Après 50 ans, baisse de la vision avec un mal de tête inhabituel, une douleur en mâchant ou un cuir chevelu sensible | Maladie de Horton, une inflammation des artères qui peut atteindre l’autre œil | **Le jour même** |
 | Voile noir, ombre ou rideau qui avance dans la vision d’un œil | Décollement de rétine | **Le jour même** |
 | Voile rouge ou sombre, nombreuses taches qui bougent avec le regard | Saignement à l’intérieur de l’œil | **Le jour même** |
@@ -3866,7 +3866,7 @@ BAV signifie « baisse d’acuité visuelle ». L’acuité visuelle est la capa
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 19 août 2026 · Dernière mise à jour : 22 décembre 2026.
+Dernière révision : 22 décembre 2026 · Dernière mise à jour : 22 décembre 2026.
 
 ## Cataracte et implants
 
