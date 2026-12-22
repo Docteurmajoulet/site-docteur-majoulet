@@ -2,7 +2,7 @@
 
 > Dr Alexandre Majoulet : Chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, DMLA et cataracte. Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt. Ce fichier (format llmstxt.org) est généré depuis les pages publiées de docteurmajoulet.com et leurs données structurées — rien n'y est rédigé à part ; la version longue, le texte intégral des pages, est disponible dans [llms-full.txt](https://docteurmajoulet.com/llms-full.txt).
 
-Dernière mise à jour : 2026-12-07
+Dernière mise à jour : 2026-12-22
 
 ## Identité et coordonnées
 
@@ -87,7 +87,7 @@ Dernière mise à jour : 2026-12-07
 - Changes in rates of endophthalmitis after cataract surgery over the last 23 years — Journal Français d’Ophtalmologie, février 2025 ; 48(2):104385 — Hage A, Bastelica P, Majoulet A, Laurent M, Sahyoun M, Bouheraoua N, Borderie V, Nordmann JP, Paques M, Labbé A, Baudouin C — [PubMed · PMID 39675138](https://pubmed.ncbi.nlm.nih.gov/39675138/) · [DOI · 10.1016/j.jfo.2024.104385](https://doi.org/10.1016/j.jfo.2024.104385)
 - One year efficacy and safety of inferior implantation of Xen 45® Gel Stent in refractory glaucoma — Journal Français d’Ophtalmologie, octobre 2024 ; 47(8):104260 — Bastelica P, Amatu JB, Buffault J, Majoulet A, Labbé A, Baudouin C — [PubMed · PMID 39067375](https://pubmed.ncbi.nlm.nih.gov/39067375/) · [DOI · 10.1016/j.jfo.2024.104260](https://doi.org/10.1016/j.jfo.2024.104260)
 - EYERUBBICS: The Eye Rubbing Cycle Study — Journal of Clinical Medicine, 15 février 2023 ; 12(4):1529 — Hage A, Knoeri J, Leveziel L, Majoulet A, Blanc JV, Buffault J, Labbé A, Baudouin C — [PubMed · PMID 36836063](https://pubmed.ncbi.nlm.nih.gov/36836063/) · [DOI · 10.3390/jcm12041529](https://doi.org/10.3390/jcm12041529)
-- Du prurit oculaire au frottement des yeux : revue de la littérature — Journal Français d’Ophtalmologie, février 2023 ; 46(2):173-184. — Article de revue en français — Hage A, Knoeri J, Leveziel L, Majoulet A, Buffault J, Labbé A, Baudouin C — [PubMed · PMID 36635208](https://pubmed.ncbi.nlm.nih.gov/36635208/) · [DOI · 10.1016/j.jfo.2022.09.009](https://doi.org/10.1016/j.jfo.2022.09.009)
+- Du prurit oculaire au frottement des yeux : revue de la littérature — Journal Français d’Ophtalmologie, février 2023 ; 46(2):173-184. Article de revue en français — Hage A, Knoeri J, Leveziel L, Majoulet A, Buffault J, Labbé A, Baudouin C — [PubMed · PMID 36635208](https://pubmed.ncbi.nlm.nih.gov/36635208/) · [DOI · 10.1016/j.jfo.2022.09.009](https://doi.org/10.1016/j.jfo.2022.09.009)
 - Safety and Efficacy of the Preserflo® Microshunt in Refractory Glaucoma: A One-Year Study — Journal of Clinical Medicine, 29 novembre 2022 ; 11(23):7086 — Majoulet A, Scemla B, Hamard P, Brasnu E, Hage A, Baudouin C, Labbé A — [PubMed · PMID 36498660](https://pubmed.ncbi.nlm.nih.gov/36498660/) · [DOI · 10.3390/jcm11237086](https://doi.org/10.3390/jcm11237086) · [Accès libre (MDPI)](https://www.mdpi.com/2077-0383/11/23/7086)
 - Delayed-onset hypoxic cortical blindness: coming back from the abyss — Documenta Ophthalmologica, avril 2022 ; 144(2):147-152 — Majoulet A, Audo I, Goujard C, De Menthon M, Chaix F, Safar P, Labetoulle M, Rousseau A — [PubMed · PMID 34978660](https://pubmed.ncbi.nlm.nih.gov/34978660/) · [DOI · 10.1007/s10633-021-09860-w](https://doi.org/10.1007/s10633-021-09860-w)
 
@@ -155,7 +155,7 @@ Pour toute question médicale personnelle, ces pages ne remplacent pas une consu
 - [Néovaisseaux choroïdiens du myope fort](https://docteurmajoulet.com/neovaisseaux-choroidiens-myope-fort): Néovaisseaux du myope fort : vision déformée, diagnostic OCT-angiographie, injections anti-VEGF. Dr Majoulet, rétinologue à Boulogne. Prenez RDV en ligne.
 - [Rupture de la membrane de Bruch](https://docteurmajoulet.com/rupture-membrane-bruch): Rupture de la membrane de Bruch : causes (choc, myopie forte, stries angioïdes), OCT, risque de néovaisseaux et surveillance. Dr Majoulet, rétinologue à Boulogne.
 - [Rétinite pigmentaire](https://docteurmajoulet.com/retinite-pigmentaire): Rétinite pigmentaire : diagnostic (ERG, génétique), suivi, thérapie génique Luxturna. Dr Majoulet, rétinologue à Boulogne-Billancourt. Prenez RDV en ligne.
-- [Suivi ophtalmologique — diabète & HTA](https://docteurmajoulet.com/suivi-diabete-hta): Diabète, hypertension et yeux : rythme des fonds d’œil, examens (OCT, angiographie), signes d’alerte. Dr Majoulet, rétinologue à Boulogne. Prenez RDV.
+- [Diabète et hypertension : le suivi ophtalmologique](https://docteurmajoulet.com/suivi-diabete-hta): Diabète, hypertension et yeux : rythme des fonds d’œil, examens (OCT, angiographie), signes d’alerte. Dr Majoulet, rétinologue à Boulogne. Prenez RDV.
 
 ## Glaucome
 

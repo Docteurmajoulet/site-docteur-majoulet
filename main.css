@@ -6124,6 +6124,13 @@ body.page-404 .p404 .related-pathologies {
 @media (min-width: 56.3125em) and (max-width: 74.9375em) {
 .tb-plus { display: none; }
 }
+/* --- 1 bis. Onglets du menu sur une seule ligne (22/12/2026) : hors body.v4 et v18, la liste
+   gardait le retrait de 24 px des <ul> et les onglets pouvaient se couper ; avec l'onglet
+   « Symptômes », « Autres pathologies » et « À propos » passaient sur deux lignes. --- */
+@media (min-width: 64.0625em) {
+nav.main-nav .nav-list { padding-left: 0; }
+nav.main-nav .nav-link { white-space: nowrap; }
+}
 /* --- 2. En-tête compact 1025-1248 px --- */
 @media (min-width: 64.0625em) and (max-width: 78em) {
 .site-logo { white-space: nowrap; }
