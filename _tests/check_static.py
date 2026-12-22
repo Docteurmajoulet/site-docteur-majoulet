@@ -27,7 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import cabinet, 
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit, unquote
 import xml.etree.ElementTree as ET
-from page_dates import check_visible_dates
+from page_dates import check_visible_dates, check_profile_modified, iso_day
 import sitemap_images   # SEO-IMG-2026-12-06
 
 DOMAIN = 'https://docteurmajoulet.com'
@@ -378,16 +378,26 @@ def check(root):
             _ty = nd.get('@type'); _ty = _ty if isinstance(_ty, list) else [_ty]
             if 'Physician' in _ty and nd.get('@id') != DOMAIN + '/#physician': E(f'{name} : nœud Physician sans @id {DOMAIN}/#physician')
             if nd.get('@type') == 'MedicalClinic' and nd.get('@id') != DOMAIN + '/#cabinet': E(f'{name} : nœud MedicalClinic sans @id {DOMAIN}/#cabinet')
-        pages_nodes = [nd for nd in nodes if isinstance(nd.get('@type'), str) and nd['@type'].endswith('Page') and ('lastReviewed' in nd or 'dateModified' in nd)]
+            for err in check_profile_modified(nd): E(f'{name} : {err}')
+        pages_nodes = [nd for nd in nodes if any(isinstance(ty, str) and ty.endswith('Page')
+                       for ty in (nd.get('@type') if isinstance(nd.get('@type'), list) else [nd.get('@type')]))
+                       and ('lastReviewed' in nd or 'dateModified' in nd)]
         for nd in pages_nodes:
             lr, dm = nd.get('lastReviewed'), nd.get('dateModified')
             if lr and not dm: E(f'{name} : JSON-LD lastReviewed sans dateModified')
-            if lr and dm and dm < lr: E(f'{name} : dateModified {dm} antérieur à lastReviewed {lr}')
+            try:
+                dm_day = iso_day(dm) if dm else None
+                lr_day = iso_day(lr) if lr else None
+            except ValueError:
+                E(f'{name} : dateModified ou lastReviewed invalide')
+                continue
+            if lr_day and dm_day and dm_day < lr_day: E(f'{name} : dateModified {dm} antérieur à lastReviewed {lr}')
             for err in check_visible_dates(t, nd): E(f'{name} : {err}')
             lm = re.search(r'<loc>\s*' + re.escape(pg.pretty_url()) + r'\s*</loc>\s*<lastmod>([^<]+)</lastmod>', sitemap)
             # TECH16AL-2026-09-14 : lastmod = dateModified (une seule date par page ; « postérieur ou égal » depuis le tour 4 laissait
             # 31 pages avec une date de sitemap sans rapport avec la date affichée)
-            if dm and lm and lm.group(1).strip() != dm: E(f'{name} : lastmod du sitemap {lm.group(1).strip()} ≠ dateModified {dm} (python3 _tests/sitemap_dates.py --write)')
+            # Les ProfilePage portent aussi l'heure ; le sitemap et le texte conservent le même jour.
+            if dm_day and lm and lm.group(1).strip() != dm_day: E(f'{name} : lastmod du sitemap {lm.group(1).strip()} ≠ dateModified {dm} (python3 _tests/sitemap_dates.py --write)')
         # --- règles éditoriales
         body = text_only(t)
         for m in re.finditer(r'baisse brutale', body, re.I):
