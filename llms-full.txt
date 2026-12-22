@@ -1822,7 +1822,7 @@ Anti-VEGF en protocole *PRN* (1 à 3 injections dans la majorité des cas). Un t
 - **Brolucizumab (Beovu®)** : molécule de petite taille, efficacité importante mais signal de sécurité (uvéites, vascularites rétiniennes occlusives).
 - **Bevacizumab (Avastin®)** : utilisation hors AMM en ophtalmologie, molécule de référence internationale mais non remboursée en France dans cette indication.
 
-En pratique au cabinet, les molécules utilisées sont l’**aflibercept (Eylea, Eylea 8 mg)**, le **ranibizumab (Lucentis ou biosimilaire)** et le **faricimab (Vabysmo)**, toutes **remboursées** dans leurs indications. Le choix est individualisé et rediscuté au fil du suivi selon la réponse à l’OCT.
+En pratique au cabinet, les molécules utilisées sont l’**aflibercept (Eylea ou biosimilaire, Eylea 8 mg)**, le **ranibizumab (Lucentis ou biosimilaire)** et le **faricimab (Vabysmo)**, toutes **remboursées** dans leurs indications. Le choix est individualisé et rediscuté au fil du suivi selon la réponse à l’OCT.
 
 ##### Corticoïdes intravitréens
 
@@ -3761,91 +3761,102 @@ Rédigé à partir des [recommandations de l’American Academy of Ophthalmology
 
 - URL : https://docteurmajoulet.com/baisse-brutale-vision
 - Description : Baisse brutale de la vision (BAV, baisse d’acuité visuelle) : causes (OACR, OVCR, décollement de rétine, névrite) et niveaux d’urgence. Dr Majoulet, Boulogne.
-- Relu le : 2026-08-19
+- Relu le : 2026-12-22
 
-Ce qu’il faut faire tout de suite, et comment le médecin trouve la cause
+Que faire tout de suite, où aller, et quelles sont les causes possibles
 
-**Une baisse brutale de la vision est une urgence : consultez le jour même.** Aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, rendez-vous sans attendre aux urgences ophtalmologiques (Quinze-Vingts, Rothschild, Cochin ; hors Île-de-France, le CHU de votre région). Perte de vision totale, brutale et indolore d’un œil : c’est peut-être une occlusion de l’artère de la rétine, **chaque heure compte** : appelez le cabinet pour un rendez-vous en urgence ou rendez-vous à la Fondation Rothschild (Paris 19e). Signes neurologiques associés (faiblesse, trouble de la parole, visage asymétrique) : appelez le 15. / La suite de cette page décrit la démarche du médecin : vous n’avez pas besoin de la lire pour agir.
+**Une baisse brutale de la vision est une urgence : consultez le jour même.** Aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, rendez-vous sans attendre aux urgences ophtalmologiques (Quinze-Vingts, Rothschild, Cochin ; hors Île-de-France, le CHU de votre région).
 
-La **baisse brutale de la vision** (BAV, pour baisse d’acuité visuelle) est un motif fréquent de consultation urgente. Le diagnostic repose sur l’analyse précise du symptôme (unilatéral ou bilatéral, complet ou partiel, douloureux ou non, durable ou transitoire) et sur un examen ophtalmologique complet.
+Un œil a perdu d’un coup presque toute sa vision, sans douleur ? Une artère de la rétine est peut-être bouchée, et **chaque heure compte**. Appelez le cabinet pour un rendez-vous en urgence ou rendez-vous à la Fondation Rothschild (Paris 19e).
 
-- **< 24 h** — Délai maximal pour la plupart des causes
-- **15** — En cas de signes neurologiques associés
-- **Fond d’œil** — Examen de référence, pupilles dilatées
+Faiblesse d’un bras ou d’une jambe, trouble de la parole, visage asymétrique, ou vision perdue des deux yeux : **appelez le 15**.
 
-#### Analyse du symptôme
+La suite de cette page explique les causes et l’examen : vous n’avez pas besoin de la lire pour agir.
 
-| Caractéristique | Orientations |
-|---|---|
-| Unilatérale vs bilatérale | Bilatérale aiguë : évoquer AVC occipital, toxique, métabolique, NOIA bilatérale (Horton) |
-| Transitoire (minutes) ou durable | Transitoire : amaurose fugace, migraine, hypotension orthostatique |
-| Indolore ou douloureuse | Douloureuse + rouge : glaucome aigu, uvéite, kératite ; douloureuse aux mouvements : névrite optique |
-| Voile, rideau | Évoquer décollement de rétine |
-| Métamorphopsies (lignes tordues) | Atteinte maculaire : DMLA exsudative, membrane, trou maculaire |
-| Scotome central | Atteinte maculaire ou du nerf optique |
-| Hémianopsie | Lésion rétro-chiasmatique (AVC occipital) |
+Une **baisse brutale de la vision** s’installe en quelques secondes à quelques jours. Elle touche un œil ou les deux, toute la vision ou une partie seulement, avec ou sans douleur. Ces détails orientent le médecin ; l’examen de l’œil, pupilles dilatées, permet ensuite de rechercher la cause.
 
-#### Étiologies par mécanisme
+- **Le jour même** — Même si la vision est revenue
+- **15** — Paralysie, trouble de la parole ou vision perdue des deux yeux
+- **Fond d’œil** — L’examen de référence, pupilles dilatées
 
-##### Causes vasculaires (BAV indolore, profonde)
+#### Que faire selon vos signes
 
-- [OACR](https://docteurmajoulet.com/occlusion-artere-centrale-retine) : urgence absolue, rétine blanche, tache rouge cerise.
-- [OVCR](https://docteurmajoulet.com/occlusions-veineuses) : hémorragies disséminées, œdème maculaire fréquent.
-- **NOIA antérieure** (neuropathie optique ischémique antérieure) : œdème papillaire pâle, déficit altitudinal. Recherche de Horton si > 50 ans.
-- **AVC occipital** : hémianopsie, signes neurologiques, IRM en urgence.
-- **Amaurose fugace** : BAV transitoire ; bilan embolique impératif.
+Ce tableau aide à savoir où aller et sous quel délai. Il ne remplace pas l’examen : plusieurs maladies donnent les mêmes signes. En cas de doute, consultez le jour même.
 
-##### Causes rétiniennes
-
-- [Décollement de rétine](https://docteurmajoulet.com/decollement-retine) : voile ascendant ou descendant, flashs préalables.
-- [DMLA exsudative](https://docteurmajoulet.com/dmla) : métamorphopsies d’installation rapide, scotome central.
-- **Hémorragie maculaire** : tache noire centrale (DMLA, macroanévrisme, Valsalva).
-- **Hémorragie intravitréenne** : voile rouge ou noir diffus (RD proliférante, déchirure rétinienne, OVCR).
-- [Trou maculaire](https://docteurmajoulet.com/trou-maculaire) : scotome central progressif.
-- [Choriorétinopathie séreuse centrale](https://docteurmajoulet.com/chorioretinopathie-sereuse-centrale) : BAV modérée, vision « déformée ».
-
-##### Causes inflammatoires et infectieuses
-
-- [Uvéite](https://docteurmajoulet.com/pathologies#uveites) : œil rouge, douleur, photophobie, tyndall.
-- **Névrite optique rétrobulbaire** : BAV centrale, douleur aux mouvements, DPAR. Évoquer une sclérose en plaques chez un sujet jeune.
-- **Endophtalmie** (contexte post-opératoire ou post-traumatique) : urgence vitréo-rétinienne.
-
-##### Causes traumatiques ou physiques
-
-- Traumatisme contusif ou pénétrant (hémorragie, déchirure, plaie).
-- Photokératite (soudure à l’arc, neige).
-- Déchirure de la capsule après chirurgie ou laser.
-
-##### Causes tumorales ou compressives
-
-- Tumeur intra-oculaire (mélanome choroïdien, métastase).
-- Compression du nerf optique (tumeur chiasmatique ou orbitaire).
-- Hypertension intracrânienne.
-
-#### Démarche diagnostique au cabinet
-
-1. **Interrogatoire** précis (heure de début, caractère du symptôme, signes associés, antécédents cardiovasculaires, âge).
-2. **Acuité visuelle** de chaque œil (avec et sans correction), grille d’Amsler.
-3. **Examen à la lampe à fente** (segment antérieur, tyndall, cornée, chambre antérieure).
-4. **Réflexes pupillaires** (recherche de DPAR, déficit pupillaire afférent relatif, en faveur d’une atteinte du nerf optique).
-5. **Pression intra-oculaire** (glaucome aigu).
-6. **Fond d’œil dilaté** (macula, périphérie, papille).
-7. **OCT maculaire** (œdème, hémorragie, trou, membrane).
-8. Selon orientation : **angiographie fluorescéine, OCT-angiographie, champ visuel, IRM cérébrale, bilan biologique**.
-
-#### Tableau d’orientation en urgence
-
-| Tableau | Orientation probable | Délai |
+| Ce que vous ressentez | Cause possible | Que faire |
 |---|---|---|
-| BAV brutale + signes neurologiques | AVC : appel 15 | Immédiat |
-| BAV brutale + céphalée + > 50 ans | Horton : urgence (biologie, biopsie) | < 24 h |
-| BAV brutale indolore isolée | OACR, OVCR, NOIA, DMLA exsudative | < 6 h |
-| BAV avec voile ou rideau | Décollement de rétine | < 24 h |
-| BAV + œil rouge douloureux | Glaucome aigu, uvéite, kératite | < 6 h |
-| BAV + douleur aux mouvements + sujet jeune | Névrite optique rétrobulbaire | < 24 h |
-| BAV transitoire (minutes) | Amaurose fugace, migraine | Bilan < 48 h |
+| Baisse de la vision avec faiblesse d’un bras ou d’une jambe, trouble de la parole ou visage asymétrique | Accident vasculaire cérébral (AVC) | **Appelez le 15** |
+| Vision perdue d’un coup des deux yeux, ou moitié droite ou gauche de la vision qui manque aux deux yeux | AVC de la zone du cerveau qui traite la vision, plus rarement une maladie des artères ou une intoxication | **Appelez le 15** |
+| Un œil ne voit presque plus, d’un coup, sans douleur | Artère de la rétine bouchée | **Chaque heure compte** : en urgence au cabinet aux heures d’ouverture, ou directement à la Fondation Rothschild |
+| Œil rouge et très douloureux, parfois avec des nausées | Crise aiguë de glaucome, inflammation ou infection de l’œil | **Sous 6 h** : au cabinet aux heures d’ouverture, sinon aux urgences ophtalmologiques 24h/24 |
+| Après 50 ans, baisse de la vision avec un mal de tête inhabituel, une douleur en mâchant ou un cuir chevelu sensible | Maladie de Horton, une inflammation des artères qui peut atteindre l’autre œil | **Le jour même** |
+| Voile noir, ombre ou rideau qui avance dans la vision d’un œil | Décollement de rétine | **Le jour même** |
+| Voile rouge ou sombre, nombreuses taches qui bougent avec le regard | Saignement à l’intérieur de l’œil | **Le jour même** |
+| Vision floue d’un œil, qui fait mal quand il bouge, surtout chez l’adulte jeune | Inflammation du nerf optique (névrite optique) | **Le jour même** |
+| Vision d’un œil perdue quelques minutes, puis revenue | Petit caillot dans une artère, qui peut annoncer un AVC | **Le jour même**, même si tout est rentré dans l’ordre |
+| Lignes droites déformées ou tache au centre de la vision, depuis peu | Maladie de la macula, le centre de la rétine (DMLA humide par exemple) | **Sous 24-48 h**, le jour même si la vision a baissé brutalement |
+
+#### Avant de partir
+
+- Cachez un œil, puis l’autre, pour savoir si un seul œil est atteint.
+- Notez l’heure de début, et si la baisse est totale, partielle ou passagère.
+- Prenez votre ordonnance, vos lunettes et vos derniers comptes rendus.
+- Ne conduisez pas. Les pupilles seront dilatées pour l’examen, et la vision de près reste floue 3 à 4 heures.
+
+Si l’une de ces étapes vous retarde, partez sans la faire.
+
+#### Les causes possibles
+
+##### Une artère ou une veine bouchée
+
+- [Occlusion de l’artère centrale de la rétine](https://docteurmajoulet.com/occlusion-artere-centrale-retine) (OACR) : la rétine ne reçoit plus de sang. La vision d’un œil chute en quelques secondes, sans douleur. C’est l’équivalent d’un AVC dans l’œil.
+- [Occlusion d’une veine de la rétine](https://docteurmajoulet.com/occlusions-veineuses) (OVCR quand la veine centrale est bouchée) : le sang ne s’évacue plus bien. La rétine saigne et gonfle, et un œil voit flou, sans douleur.
+- **Perte passagère de la vision d’un œil** (amaurose fugace) : un petit caillot a pu boucher une artère pendant quelques minutes. Il faut examiner sans tarder les artères du cou et le cœur, car un AVC peut suivre.
+- **AVC de la zone visuelle du cerveau** : la moitié droite ou la moitié gauche de la vision manque, aux deux yeux. Appelez le 15.
+
+##### La rétine ou l’intérieur de l’œil
+
+- [Décollement de rétine](https://docteurmajoulet.com/decollement-retine) : un voile apparaît sur un côté et gagne du terrain. Des éclairs ou des corps flottants l’ont parfois précédé.
+- [Hémorragie intravitréenne](https://docteurmajoulet.com/hemorragie-intravitreenne) : du sang se répand dans le gel qui remplit l’œil (le vitré). Elle peut venir d’un diabète, d’une déchirure de la rétine ou d’une veine bouchée.
+- [DMLA humide](https://docteurmajoulet.com/dmla-humide) : des vaisseaux anormaux se forment sous la macula, puis saignent ou laissent passer du liquide. Les lignes droites ondulent et une tache gêne au centre.
+- **Hémorragie de la macula** : une tache sombre apparaît au centre. Elle complique une DMLA, la dilatation d’une artère de la rétine (macroanévrisme) ou un effort violent, comme une quinte de toux.
+- [Choriorétinopathie séreuse centrale](https://docteurmajoulet.com/chorioretinopathie-sereuse-centrale) : du liquide s’accumule sous la macula, le plus souvent entre 25 et 50 ans. La vision baisse modérément et paraît déformée.
+- [Trou maculaire](https://docteurmajoulet.com/trou-maculaire) : la baisse est en général progressive. Elle peut sembler brutale le jour où l’on cache l’autre œil par hasard.
+
+##### Le nerf optique
+
+- **Neuropathie optique ischémique** (NOIA) : le nerf optique manque de sang. Souvent, la moitié haute ou basse de la vision d’un œil disparaît. Après 50 ans, une prise de sang recherche en urgence une maladie de Horton.
+- **Névrite optique** : le nerf optique est enflammé. La vision baisse surtout au centre et l’œil fait mal quand il bouge. Chez l’adulte jeune, elle peut révéler une sclérose en plaques.
+
+##### Un œil rouge et douloureux
+
+- [Crise aiguë de glaucome](https://docteurmajoulet.com/glaucome) : la pression dans l’œil monte d’un coup.
+- [Uvéite](https://docteurmajoulet.com/pathologies#uveites) : l’intérieur de l’œil est enflammé et la lumière gêne.
+- **Kératite** : la cornée est enflammée ou infectée, par exemple chez un porteur de lentilles.
+- **Infection de l’intérieur de l’œil** (endophtalmie), après une opération, une injection ou une plaie : contactez immédiatement votre ophtalmologue ou allez aux urgences ophtalmologiques.
+
+##### Un accident
+
+- Un coup ou une plaie de l’œil peut provoquer un saignement ou déchirer la rétine. Les [gestes de premier secours](https://docteurmajoulet.com/urgences-ophtalmologiques#gestes-de-premier-secours) sont sur la page des urgences.
+- La soudure à l’arc et la réverbération sur la neige brûlent la surface de la cornée. La douleur apparaît quelques heures plus tard.
+
+Plus rarement, la cause est une tumeur de l’œil, une compression du nerf optique ou une pression trop élevée dans le crâne (hypertension intracrânienne).
+
+#### Comment se passe l’examen
+
+1. **Quelques questions** : l’heure de début, un œil ou les deux, la douleur, votre âge, vos traitements, un diabète, une hypertension ou une maladie du cœur.
+2. **La mesure de la vision** de chaque œil, avec et sans lunettes. Un quadrillage, la [grille d’Amsler](https://docteurmajoulet.com/grille-amsler), montre si les lignes sont déformées.
+3. **La réaction des pupilles** à la lumière, qui renseigne sur le nerf optique.
+4. **L’examen de l’avant de l’œil** au microscope et la mesure de la pression.
+5. **Le fond d’œil**, après dilatation des pupilles, pour voir la rétine et le nerf optique.
+6. **L’OCT**, une image en coupe de la macula, sans douleur.
+7. Selon ce que montre l’examen, une angiographie, un champ visuel, une prise de sang ou une IRM du cerveau.
 
 #### Questions fréquentes
+
+##### Ma vision est revenue toute seule : faut-il quand même consulter ?
+
+Oui, le jour même. Quand la vision d’un œil disparaît quelques minutes puis revient, une artère a pu se boucher puis se rouvrir. Le risque est qu’un AVC suive : la cause se cherche tout de suite, dans les artères du cou et le cœur. La migraine donne plutôt une ligne brisée qui scintille et s’étend, visible des deux yeux. S’il s’y ajoute une faiblesse d’un membre, un trouble de la parole ou un visage asymétrique, appelez le 15.
 
 ##### Que veut dire BAV ?
 
@@ -3855,7 +3866,7 @@ BAV signifie « baisse d’acuité visuelle ». L’acuité visuelle est la capa
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 19 août 2026 · Dernière mise à jour : 1er décembre 2026.
+Dernière révision : 22 décembre 2026 · Dernière mise à jour : 22 décembre 2026.
 
 ## Cataracte et implants
 
