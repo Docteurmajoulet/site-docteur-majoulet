@@ -19,6 +19,10 @@ _tests/shots/
 _tests/reports/
 _tests/.npm-cache/
 
-# Claude Code (local) : config de session, skills copiés, notes privées — jamais poussés
-.claude/
+# Claude Code (local) : config de session, skills copiés, notes privées — jamais poussés.
+# Exception (21/12/2026) : les hooks de sauvegarde automatique, versionnés pour que chaque session
+# cloud les reçoive (.claude/settings.json et .claude/hooks/). Ni servis (_redirects) ni secrets.
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
 CLAUDE.local.md
