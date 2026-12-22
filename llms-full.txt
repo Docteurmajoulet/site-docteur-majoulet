@@ -643,7 +643,7 @@ Une **urgence ophtalmologique** se définit par un risque de **perte visuelle ir
 | Baisse brutale et indolore de la vision d’un œil | Le jour même : aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, urgences ophtalmologiques 24h/24. Si une occlusion de l’artère centrale de la rétine (OACR) est suspectée : rendez-vous en urgence au cabinet ou directement à la Fondation Rothschild. Causes possibles : OACR, neuropathie optique ischémique (NOIA), occlusion veineuse, DMLA exsudative, hémorragie. |
 | Voile noir ou rideau fixe dans le champ visuel | Le jour même : aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, urgences ophtalmologiques 24h/24 (suspicion de décollement de rétine). |
 | Flashs lumineux ou corps flottants récents, sans voile noir ni baisse brutale de la vision | Consultation ophtalmologique dans les 24-48 h (fond d’œil dilaté) |
-| Œil rouge, douloureux, baisse de vision + nausées | Urgence hospitalière (glaucome aigu par fermeture d’angle) |
+| Œil rouge, douloureux, baisse de vision + nausées | Sous 6 h : aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, urgences ophtalmologiques 24h/24 (suspicion de glaucome aigu par fermeture de l’angle). |
 | Traumatisme oculaire avec plaie pénétrante | Protection coque, à jeun, urgence chirurgicale |
 | Projection de produit chimique | Rinçage abondant > 15 min au sérum physiologique, puis urgence |
 | Corps étranger intra-oculaire suspecté | Urgence hospitalière (imagerie + chirurgie si confirmé) |
@@ -670,7 +670,7 @@ Une **urgence ophtalmologique** se définit par un risque de **perte visuelle ir
 
 Le cabinet prend les **urgences ambulatoires aux heures d’ouverture**, du lundi au jeudi 9 h-20 h · vendredi et samedi 9 h-18 h, au [01 84 19 11 66](tel:+33184191166) (œil rouge, corps étranger superficiel, contrôle post-chirurgical, flashs et corps flottants récents nécessitant un fond d’œil dilaté, bilan post-traumatique sans plaie pénétrante).
 
-Une suspicion de décollement de rétine ou d’occlusion de l’artère centrale de la rétine (OACR) est vue en urgence au cabinet aux heures d’ouverture. Une plaie pénétrante ou un glaucome aigu relèvent directement d’un service d’urgences ophtalmologiques 24h/24.
+Une suspicion de décollement de rétine, d’occlusion de l’artère centrale de la rétine (OACR) ou de glaucome aigu est vue en urgence au cabinet aux heures d’ouverture. Une plaie pénétrante relève directement d’un service d’urgences ophtalmologiques 24h/24.
 
 #### Gestes de premier secours
 
@@ -693,7 +693,7 @@ Ne pas frotter. Rincer au sérum physiologique ou à l’eau claire. Si gêne pe
 | Appel du [15](tel:15) immédiat | Signe neurologique associé, céphalée en coup de tonnerre, plaie pénétrante, projection chimique grave |
 | Immédiatement | Suspicion d’endophtalmie après une opération ou une injection : contacter immédiatement l’ophtalmologue ou se rendre aux urgences ophtalmologiques. |
 | < 4-6 h | Suspicion d’OACR (fenêtre thérapeutique) |
-| < 6 h | Glaucome aigu, plaie oculaire, brûlure chimique |
+| < 6 h | Glaucome aigu (le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques 24h/24), plaie oculaire, brûlure chimique |
 | Le jour même | Voile noir ou rideau (décollement de rétine débutant) : le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques 24h/24 |
 | < 24 h | Occlusion veineuse (OVCR), uvéite aiguë avec douleur, kératite sévère |
 | 24-48 h | Flashs ou corps flottants récents, sans voile noir ni baisse brutale de la vision (fond d’œil dilaté) |
@@ -718,7 +718,7 @@ Les trois services publics d’urgence ophtalmologique 24h/24 de référence en 
 
 ##### Le cabinet du Dr Majoulet prend-il des urgences ?
 
-Le cabinet Ophtalife de Boulogne-Billancourt traite les urgences ambulatoires aux heures d’ouverture, du lundi au jeudi 9 h-20 h · vendredi et samedi 9 h-18 h (œil rouge, corps étranger superficiel, flashs/corps flottants récents, bilan post-traumatique léger). Une suspicion de décollement de rétine ou d’OACR y est vue en urgence aux heures d’ouverture ; pour l’OACR, on peut aussi aller directement à la Fondation Rothschild. La nuit, le dimanche, ou pour une plaie pénétrante, l’orientation se fait vers un service d’urgences ophtalmologiques 24h/24.
+Le cabinet Ophtalife de Boulogne-Billancourt traite les urgences ambulatoires aux heures d’ouverture, du lundi au jeudi 9 h-20 h · vendredi et samedi 9 h-18 h (œil rouge, corps étranger superficiel, flashs/corps flottants récents, bilan post-traumatique léger). Une suspicion de décollement de rétine, d’OACR ou de glaucome aigu y est vue en urgence aux heures d’ouverture ; pour l’OACR, on peut aussi aller directement à la Fondation Rothschild. La nuit, le dimanche, ou pour une plaie pénétrante, l’orientation se fait vers un service d’urgences ophtalmologiques 24h/24.
 
 ##### Peut-on faire une téléconsultation d’urgence en ophtalmologie ?
 
@@ -742,7 +742,7 @@ L’apparition récente de flashs lumineux ou de nombreux corps flottants justif
 
 Rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris.
 
-Dernière révision : 19 avril 2026 · Dernière mise à jour : 5 décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
+Dernière révision : 19 avril 2026 · Dernière mise à jour : 22 décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
 
 ### Publications scientifiques
 
@@ -6109,7 +6109,7 @@ Diagnostic, collyres, laser et chirurgie du glaucome
 
 Le **glaucome** est une **neuropathie optique chronique progressive** caractérisée par une destruction lente et irréversible des fibres du nerf optique, responsable d’une altération du champ visuel. Il reste la **première cause de cécité irréversible dans le monde**. La **pression intraoculaire (PIO)** élevée en est le principal facteur de risque modifiable ; elle n’est pas toujours élevée, mais sa diminution reste à ce jour le **seul traitement ayant fait la preuve scientifique** de ralentir la progression.
 
-**Crise aiguë de fermeture de l’angle : urgence absolue.** Œil rouge et douloureux, baisse brutale de la vision, halos lumineux, nausées et vomissements, céphalées. La PIO peut dépasser 60 mmHg et menacer rapidement la vision. Appelez le **15** ou rendez-vous aux [urgences du CHNO des Quinze-Vingts](https://www.15-20.fr/offre-de-soins/urgences-ophtalmologiques/) ([01 40 02 16 80](tel:+33140021680)).
+**Crise aiguë de fermeture de l’angle : urgence absolue.** Œil rouge et douloureux, baisse brutale de la vision, halos lumineux, nausées et vomissements, céphalées. La PIO peut dépasser 60 mmHg et menacer rapidement la vision : il faut être examiné **sous 6 h**. Aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, rendez-vous aux [urgences du CHNO des Quinze-Vingts](https://www.15-20.fr/offre-de-soins/urgences-ophtalmologiques/) ([01 40 02 16 80](tel:+33140021680)).
 
 #### Symptômes : pourquoi le dépistage est essentiel
 
@@ -6331,7 +6331,7 @@ Majoulet A, Scemla B, Hamard P, et al. *Safety and Efficacy of the Preserflo Mic
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de la Société européenne du glaucome (EGS, 6e édition, 2025)](https://doi.org/10.1136/bjophthalmol-2025-egsguidelines). / Dernière révision : 20 août 2026 · Dernière mise à jour : 28 octobre 2026.
+Rédigé à partir des [recommandations de la Société européenne du glaucome (EGS, 6e édition, 2025)](https://doi.org/10.1136/bjophthalmol-2025-egsguidelines). / Dernière révision : 20 août 2026 · Dernière mise à jour : 22 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -6567,7 +6567,7 @@ Un homme d’une trentaine d’années consulte pour un œil droit rouge depuis 
 | Sclérite | Douleur profonde et intense qui réveille la nuit, teinte violacée, œil douloureux au toucher | < 24 h |
 | Uvéite antérieure (iritis) | Rougeur en couronne autour de la cornée, douleur, lumière insupportable, vision trouble | < 24 h |
 | Kératite, abcès de cornée | Douleur vive, larmoiement, lumière insupportable, souvent chez le porteur de lentilles | Le jour même |
-| Glaucome aigu | Œil rouge et très douloureux, vision brouillée, halos, maux de tête, nausées | Urgence hospitalière |
+| Glaucome aigu | Œil rouge et très douloureux, vision brouillée, halos, maux de tête, nausées | < 6 h : le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques 24h/24 |
 
 #### D’où vient-elle ? Causes et bilan
 
@@ -6636,7 +6636,7 @@ Pas pendant la poussée : retirez-les jusqu’à la guérison et la fin du colly
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [classification de Watson et Hayreh (1976)](https://doi.org/10.1136/bjo.60.3.163), de la [mise au point sur les sclérites et épisclérites de La Revue de médecine interne (2014)](https://doi.org/10.1016/j.revmed.2014.02.004), de trois séries de patients ([1999](https://doi.org/10.1016/S0161-6420(99)90157-4), [2012](https://doi.org/10.1016/j.ophtha.2011.07.013) et [2013](https://doi.org/10.1097/ICO.0b013e3182a407c3)) et d’un [essai randomisé sur le traitement par collyre (2005)](https://doi.org/10.1038/sj.eye.6701632). / Dernière révision : 5 décembre 2026 · Dernière mise à jour : 5 décembre 2026.
+Rédigé à partir de la [classification de Watson et Hayreh (1976)](https://doi.org/10.1136/bjo.60.3.163), de la [mise au point sur les sclérites et épisclérites de La Revue de médecine interne (2014)](https://doi.org/10.1016/j.revmed.2014.02.004), de trois séries de patients ([1999](https://doi.org/10.1016/S0161-6420(99)90157-4), [2012](https://doi.org/10.1016/j.ophtha.2011.07.013) et [2013](https://doi.org/10.1097/ICO.0b013e3182a407c3)) et d’un [essai randomisé sur le traitement par collyre (2005)](https://doi.org/10.1038/sj.eye.6701632). / Dernière révision : 5 décembre 2026 · Dernière mise à jour : 22 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
