@@ -2343,7 +2343,7 @@ La durée du positionnement dépend de la pathologie et du tamponnement : 48 heu
 
 - **Collyres antibio-corticoïdes** pendant 1 mois.
 - **Contrôles** : J7, M1, M3 au minimum.
-- **Éviter de se frotter l’œil**, piscine et sport de contact pendant 3-4 semaines.
+- **Éviter de se frotter l’œil**, piscine et sport de contact pendant 1 mois.
 - **Reprise du travail** : selon la profession et la technique opératoire ; un arrêt de travail adapté est remis le jour de l’intervention.
 - **Récupération visuelle** : progressive, souvent plusieurs mois (selon la pathologie initiale et l’état de la macula).
 
@@ -3110,7 +3110,7 @@ Le taux de fermeture anatomique est de **90 à 95 %** pour les trous de petite e
 
 ##### Quand vais-je pouvoir reprendre une vie normale ?
 
-La reprise d’activité est progressive. Éviction des efforts violents et de la natation **2 à 4 semaines**. Conduite automobile : pas avant le contrôle de J7, où le Dr Majoulet vous dit si votre vision répond aux exigences légales ; en général 2 à 4 semaines après l’opération. **Les voyages en avion et en altitude sont contre-indiqués tant que la bulle de gaz est présente.** Les délais de résorption sont indicatifs ; les consignes de votre chirurgien priment pour organiser votre retour.
+La reprise d’activité est progressive. Éviction des efforts violents et de la natation **pendant 1 mois**. Conduite automobile : pas avant le contrôle de J7, où le Dr Majoulet vous dit si votre vision répond aux exigences légales ; en général 2 à 4 semaines après l’opération. **Les voyages en avion et en altitude sont contre-indiqués tant que la bulle de gaz est présente.** Les délais de résorption sont indicatifs ; les consignes de votre chirurgien priment pour organiser votre retour.
 
 ##### Vais-je avoir une cataracte après l’opération ?
 
@@ -4187,7 +4187,7 @@ Elle est exceptionnelle pour la cataracte. L’opération se fait sous anesthés
 
 ##### Combien de temps d’arrêt de travail ?
 
-Une semaine, si nécessaire. Éviction de la piscine, du jardinage et des efforts intenses pendant 2 à 4 semaines.
+Une semaine, si nécessaire. Éviction de la piscine, du jardinage et des efforts intenses pendant 1 mois.
 
 ##### Quand peut-on reprendre la voiture après une opération de la cataracte ?
 
@@ -4350,7 +4350,7 @@ Les étapes sont :
 - **Récupération visuelle rapide** : 24 à 72 heures dans la majorité des cas.
 - **Collyres antibio-corticoïdes** pendant 1 mois.
 - **Protection oculaire** à domicile les premiers jours (coque la nuit).
-- Éviter de se frotter l’œil, la natation et la piscine pendant 2 à 3 semaines.
+- Éviter de se frotter l’œil, la natation et la piscine pendant 1 mois.
 - Arrêt de travail d’une semaine, si nécessaire.
 - **Conduite** : après le contrôle d’une semaine, si la vision le permet.
 - **Avion** : pas de contre-indication si l’opération s’est bien déroulée.
