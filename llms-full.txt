@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-12-22
+Dernière mise à jour : 2026-12-25
 
 ## Identité et coordonnées
 
@@ -559,6 +559,10 @@ L’adresse, les horaires et l’accès complet sont sur la page [Ophtalmologue 
 
 Les opérations sont décrites sur la page [Chirurgie de la rétine](https://docteurmajoulet.com/chirurgie-retine). Les [injections intravitréennes](https://docteurmajoulet.com/injection-intravitreenne) se font au cabinet.
 
+#### DMLA et injections, à côté de Paris 16e
+
+Les injections dans l’œil ([injections intravitréennes](https://docteurmajoulet.com/injection-intravitreenne)) se font au Cabinet Ophtalife, à Boulogne-Billancourt, dans une salle dédiée. Elles traitent la [DMLA humide](https://docteurmajoulet.com/dmla-humide), l’œdème maculaire du diabète et les occlusions veineuses de la rétine. L’injection est indolore, sous anesthésie locale. Prévoyez 30 à 45 minutes sur place. Le cabinet est à une station de métro de la Porte de Saint-Cloud (ligne 9) et de la Porte d’Auteuil (ligne 10).
+
 #### Le parcours
 
 1. **Consultation au cabinet**, avec OCT et fond d’œil dilaté. La vision de près reste floue 3 à 4 heures : venez accompagné ou en transport.
@@ -594,7 +598,7 @@ Habituellement dans la semaine. Pour des éclairs ou des corps flottants récent
 
 Page rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife.
 
-Dernière mise à jour : 7 décembre 2026.
+Dernière mise à jour : 25 décembre 2026.
 
 ### Urgences ophtalmologiques
 
@@ -958,7 +962,7 @@ Chirurgie vitréo-rétinienne (vitrectomie, indentation, pelage de membrane) et 
 
 ###### [Luxation du cristallin ou de l’implant](https://docteurmajoulet.com/luxation-cristallin-implant)
 
-[Cristallin ou implant déplacé : vitrectomie puis implant fixé à l’iris (Artisan) ou à la sclère (Carlevale).](https://docteurmajoulet.com/luxation-cristallin-implant)
+[Cristallin ou implant déplacé : vitrectomie puis implant fixé à l’iris ou à la sclère.](https://docteurmajoulet.com/luxation-cristallin-implant)
 
 [Lire la fiche](https://docteurmajoulet.com/luxation-cristallin-implant)
 
@@ -1067,7 +1071,7 @@ Inflammations de la choroïde et de la rétine, infectieuses (toxoplasmose, herp
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 24 août 2026 · Dernière mise à jour : 12 décembre 2026.
+Dernière révision : 24 août 2026 · Dernière mise à jour : 25 décembre 2026.
 
 #### Une question sur votre vision ?
 
@@ -2029,7 +2033,7 @@ Chaque indication chirurgicale fait l’objet d’une **consultation préopérat
 
 ##### [Luxation du cristallin ou d’un implant](https://docteurmajoulet.com/luxation-cristallin-implant)
 
-[Vitrectomie avec extraction de la lentille luxée, puis fixation d’un implant à l’iris (type Artisan) ou à la sclère sans suture (type Carlevale).](https://docteurmajoulet.com/luxation-cristallin-implant)
+[Vitrectomie avec extraction de la lentille luxée, puis fixation d’un implant à l’iris ou à la sclère sans suture.](https://docteurmajoulet.com/luxation-cristallin-implant)
 
 [En savoir plus](https://docteurmajoulet.com/luxation-cristallin-implant)
 
@@ -2203,7 +2207,7 @@ Sa durée dépend du métier exercé et de la technique chirurgicale (tamponneme
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 1er septembre 2026 · Dernière mise à jour : 22 décembre 2026.
+Dernière révision : 1er septembre 2026 · Dernière mise à jour : 25 décembre 2026.
 
 ### Vitrectomie
 
@@ -3339,12 +3343,12 @@ Une [vitrectomie](https://docteurmajoulet.com/vitrectomie) par micro-incisions (
 
 Lorsque l’implant existant est intact et réutilisable, il peut parfois être repositionné et fixé. Dans les autres cas, un nouvel implant est mis en place. Deux techniques sont privilégiées dans ma pratique, choisies selon l’anatomie de l’œil, l’état de l’iris et de la cornée :
 
-- l’**implant fixé à l’iris (type Artisan)**, positionné à la face postérieure de l’iris (fixation rétropupillaire) ;
-- l’**implant à fixation sclérale sans suture (type Carlevale)**, dont les appuis s’ancrent directement dans la paroi de l’œil.
+- l’**implant fixé à l’iris**, positionné à la face postérieure de l’iris (fixation rétropupillaire) ;
+- l’**implant à fixation sclérale sans suture**, dont les appuis s’ancrent directement dans la paroi de l’œil.
 
-**Implant fixé à l’iris (type Artisan).** Il est positionné à la face postérieure de l’iris (fixation rétropupillaire).
+**Implant fixé à l’iris.** Il est positionné à la face postérieure de l’iris (fixation rétropupillaire).
 
-**Implant à fixation sclérale (type Carlevale).** Sans suture, ses appuis s’ancrent directement dans la paroi de l’œil.
+**Implant à fixation sclérale.** Sans suture, ses appuis s’ancrent directement dans la paroi de l’œil.
 
 L’intervention se déroule le plus souvent en **ambulatoire**, sous anesthésie locorégionale, à la **Clinique Jouvenet (Paris 16)**, comme l’ensemble de mes chirurgies vitréo-rétiniennes.
 
@@ -3360,7 +3364,7 @@ Non. Une lentille luxée ne se repositionne pas spontanément ; seul un geste ch
 
 ##### Peut-on conserver le même implant ?
 
-Parfois. Lorsque l’implant est intact et que son support le permet, il peut être repositionné et fixé. Dans les autres cas, il est remplacé par un implant adapté à la nouvelle situation anatomique : implant fixé à l’iris (type Artisan) ou à fixation sclérale (type Carlevale), avec un résultat visuel attendu comparable.
+Parfois. Lorsque l’implant est intact et que son support le permet, il peut être repositionné et fixé. Dans les autres cas, il est remplacé par un implant adapté à la nouvelle situation anatomique : implant fixé à l’iris ou à fixation sclérale, avec un résultat visuel attendu comparable.
 
 ##### Est-ce une opération risquée ?
 
@@ -3378,7 +3382,7 @@ La luxation ne touche le plus souvent qu’un œil. En cas de fragilité zonulai
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 19 août 2026 · Dernière mise à jour : 1er décembre 2026.
+Dernière révision : 19 août 2026 · Dernière mise à jour : 25 décembre 2026.
 
 ## Signes d’alerte — le jour même ou sous 24-48 h
 
@@ -4133,7 +4137,7 @@ Corrige un **astigmatisme cornéen** significatif (≥ 1 dioptrie environ) pour 
 
 ##### Implant EDOF (Extended Depth of Focus)
 
-Étend la profondeur de champ et offre une **vision continue de loin et intermédiaire** (écran, tableau de bord). Une correction d’appoint reste souvent utile pour la lecture fine. Halos et éblouissements nocturnes plus limités que les multifocaux diffractifs.
+Étend la profondeur de champ et offre une **vision continue de loin et intermédiaire** (écran, tableau de bord). Une correction d’appoint reste souvent utile pour la lecture fine. Des halos autour des lumières sont possibles la nuit, comme avec un implant multifocal.
 
 ##### Implant multifocal (bifocal ou trifocal)
 
@@ -4240,7 +4244,7 @@ C’est une **chirurgie très fréquente** : environ 640 000 opérations par an 
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 20 août 2026 · Dernière mise à jour : 12 décembre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 20 août 2026 · Dernière mise à jour : 25 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -4258,7 +4262,7 @@ Les **implants intraoculaires monofocaux** sont les lentilles artificielles plac
 
 - **Principe** : un implant souple pliable (acrylique hydrophobe le plus souvent) remplace le cristallin, avec une puissance calculée sur mesure par biométrie optique.
 - **Vision** : nette à une seule distance (de loin le plus souvent) ; lunettes requises pour la lecture et l’ordinateur.
-- **Qualité d’image** : contraste préservé, pas de halos ni de dédoublement nocturne.
+- **Qualité d’image** : contraste préservé ; les halos la nuit sont plus rares qu’avec un implant multifocal.
 - **Remboursement** : l’implant monofocal est pris en charge par l’Assurance Maladie, sans surcoût, contrairement à certains implants toriques ou multifocaux dits premium. Les honoraires du chirurgien (secteur 2) sont présentés dans [honoraires et remboursement](https://docteurmajoulet.com/ophtalmologue-boulogne-billancourt#honoraires).
 - **Durée de vie** : définitive ; l’implant ne se change pas.
 
@@ -4276,7 +4280,7 @@ L’implant monofocal est proposé à la **grande majorité des patients** opér
 
 #### Bilan préopératoire : la biométrie, pièce maîtresse
 
-La puissance de l’implant est calculée par **biométrie optique sans contact** (IOLMaster 700, Lenstar, Argos). Cet examen mesure :
+La puissance de l’implant est calculée par **biométrie optique sans contact**. Cet examen mesure :
 
 - La **longueur axiale** de l’œil (résolution 0,01 mm).
 - La **courbure cornéenne** (kératométrie) sur plusieurs axes.
@@ -4317,7 +4321,7 @@ L’intervention est indolore. Le deuxième œil est opéré habituellement 1 à
 
 - Acuité de loin d’au moins 5/10 sans lunettes chez 8 yeux sur 10, et avec lunettes chez 95 % des yeux sans autre maladie (registre britannique, 180 114 yeux).
 - Réfraction visée atteinte à 0,50 dioptrie près chez environ 3 yeux sur 4, et à 1 dioptrie près chez 9 sur 10 (registre européen, 282 811 opérations) ; les formules Barrett et Kane font partie des plus précises.
-- Récupération complète du contraste et des couleurs, sans halos ni dysphotopsies significatives.
+- Récupération complète du contraste et des couleurs ; halos plus rares la nuit qu’avec un implant multifocal.
 - Lunettes de lecture (+2,00 à +3,00 D) nécessaires pour le travail de près à partir de 35 cm.
 
 #### Complications possibles
@@ -4347,7 +4351,7 @@ La chirurgie de la cataracte est une intervention courante et très encadrée ; 
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 12 décembre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 25 décembre 2026.
 
 #### Prendre rendez-vous
 
@@ -4382,11 +4386,11 @@ Les **contre-indications relatives** comprennent : pathologie rétinienne altér
 
 #### Bilan préopératoire spécifique
 
-- **Biométrie optique** (IOLMaster 700, Lenstar, Argos) avec kératométrie sur plusieurs méridiens.
-- **Topographie cornéenne** (Pentacam, Galilei, OPD-Scan) pour confirmer la régularité et évaluer l’astigmatisme postérieur, non négligeable (jusqu’à 0,3 à 0,5 D, nomogramme d’Abulafia-Koch).
+- **Biométrie optique** avec kératométrie sur plusieurs méridiens.
+- **Topographie cornéenne** pour confirmer la régularité et évaluer l’astigmatisme postérieur, non négligeable (jusqu’à 0,3 à 0,5 D, nomogramme d’Abulafia-Koch).
 - **OCT maculaire** systématique pour dépister toute pathologie maculaire qui contre-indiquerait un implant premium.
 - **Calcul** via les formules de dernière génération : *Barrett Toric Calculator*, *Kane Toric*, *Holladay 2 with Abulafia-Koch*. Ces formules intègrent l’astigmatisme cornéen postérieur et améliorent la prédiction de l’astigmatisme résiduel.
-- **Marquage de l’axe de référence** : classiquement manuel à 0°-180° à la lampe à fente patient assis, pour compenser la cyclotorsion en décubitus. Des systèmes de **guidage peropératoire** (Verion, Callisto Eye, ORA) affichent l’axe cible sur le microscope et sécurisent l’alignement.
+- **Marquage de l’axe de référence** : classiquement manuel à 0°-180° à la lampe à fente patient assis, pour compenser la cyclotorsion en décubitus. Des systèmes de **guidage peropératoire** affichent l’axe cible sur le microscope et sécurisent l’alignement.
 
 #### Principe et choix de l’implant
 
@@ -4449,7 +4453,7 @@ Anesthésie locale avec sédation, hospitalisation ambulatoire, durée de l’in
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 28 octobre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 25 décembre 2026.
 
 #### Prendre rendez-vous
 
@@ -4466,7 +4470,7 @@ Les **implants multifocaux** et les implants **EDOF** (Extended Depth of Focus, 
 #### En bref
 
 - **Objectif** : corriger simultanément cataracte et [presbytie](https://docteurmajoulet.com/suivi-corrections-optiques#presbytie).
-- **Technologies** : bifocaux (historiques), **trifocaux** (PanOptix, AT LISA tri, FineVision), **EDOF** (Vivity, Symfony, IC-8), trifocaux-EDOF hybrides.
+- **Technologies** : bifocaux (historiques), **trifocaux**, **EDOF**, trifocaux-EDOF hybrides.
 - **Résultats** : environ 8 patients sur 10 sans lunettes (tous implants multifocaux) ; avec un EDOF, la vision de près est moins bonne qu’avec un trifocal.
 - **Compromis** : halos nocturnes et glare possibles, sensibilité aux contrastes légèrement diminuée.
 - **Remboursement** : pour certains implants dits premium, un surcoût non pris en charge par l’Assurance Maladie peut s’ajouter ; il est discuté en consultation.
@@ -4492,15 +4496,15 @@ Les contre-indications (absolues ou relatives) sont aussi importantes à connaî
 - Sécheresse oculaire sévère non contrôlée (altère la qualité optique et amplifie les dysphotopsies).
 - Kératocône, astigmatisme irrégulier, cornée post-chirurgie réfractive (LASIK, PKR) nécessitant des formules de calcul spécifiques.
 - Dystrophie endothéliale avancée (Fuchs).
-- Professions ou loisirs exigeant une vision nocturne irréprochable : chauffeur de nuit, pilote, chirurgien intervenant de nuit. Pour ces profils, un **implant EDOF** modéré est préférable au trifocal.
+- Métiers ou loisirs qui demandent une très bonne vision de nuit : chauffeur de nuit, pilote, chirurgien intervenant de nuit. Pour ces profils, un **implant EDOF** modéré est préférable au trifocal.
 - Personnalité perfectionniste ou anxieuse, facteur majeur d’insatisfaction.
 
 #### Les grandes familles d’implants
 
-- **Bifocaux diffractifs (ReSTOR, Tecnis Multifocal)** : 2 foyers (loin + près). Bons résultats de lecture mais halos plus marqués ; vision intermédiaire parfois médiocre. Moins utilisés depuis l’arrivée des trifocaux.
-- **Trifocaux (AcrySof IQ PanOptix, AT LISA tri, FineVision)** : 3 foyers (loin, intermédiaire ~60-80 cm, près ~40 cm). Permettent la lecture et le travail sur écran. Halos possibles, dont la tolérance varie d’une personne à l’autre. Référence actuelle pour l’indépendance totale aux lunettes.
-- **EDOF (Tecnis Symfony, AcrySof IQ Vivity, IC-8 Apthera)** : profondeur de champ continue, de loin à intermédiaire. Halos sans différence nette avec les trifocaux (méta-analyse de 2023) ; vision de près souvent limitée (lunettes fines possibles pour la lecture prolongée).
-- **Trifocaux-EDOF hybrides** (PanOptix Pro, Synergy) : à mi-chemin entre trifocaux et EDOF.
+- **Bifocaux diffractifs** : 2 foyers (loin + près). Bons résultats de lecture mais halos plus marqués ; vision intermédiaire parfois médiocre. Moins utilisés depuis l’arrivée des trifocaux.
+- **Trifocaux** : 3 foyers (loin, intermédiaire ~60-80 cm, près ~40 cm). Permettent la lecture et le travail sur écran. Halos possibles, dont la tolérance varie d’une personne à l’autre. La plupart des patients se passent de lunettes, mais pas tous.
+- **EDOF** : profondeur de champ continue, de loin à intermédiaire. Halos sans différence nette avec les trifocaux (méta-analyse de 2023) ; vision de près souvent limitée (lunettes fines possibles pour la lecture prolongée).
+- **Trifocaux-EDOF hybrides** : à mi-chemin entre trifocaux et EDOF.
 - **Versions toriques** disponibles pour la plupart de ces modèles si astigmatisme cornéen ≥ 1,0 D.
 
 **Monofocal.** Vision nette à une seule distance, de loin le plus souvent ; lunettes requises pour la lecture et l’ordinateur.
@@ -4513,8 +4517,8 @@ Les contre-indications (absolues ou relatives) sont aussi importantes à connaî
 
 #### Bilan préopératoire
 
-- **Biométrie optique** (IOLMaster 700, Lenstar, Argos) avec formules de dernière génération (Barrett Universal II, Kane, Hill-RBF).
-- **Topographie cornéenne** (Pentacam, Galilei) pour exclure un astigmatisme irrégulier et mesurer l’astigmatisme postérieur.
+- **Biométrie optique** avec formules de dernière génération (Barrett Universal II, Kane, Hill-RBF).
+- **Topographie cornéenne** pour exclure un astigmatisme irrégulier et mesurer l’astigmatisme postérieur.
 - **OCT maculaire** systématique, examen *non négociable* avant tout implant multifocal.
 - **Pupillométrie** (diamètre photopique/mésopique) : utile pour prédire la tolérance aux halos.
 - **Aberrométrie** et analyse de la qualité optique en cas de doute.
@@ -4542,7 +4546,7 @@ Identique à la chirurgie de la cataracte par phacoémulsification ; voir la pag
 
 #### Alternatives
 
-- **[Implants monofocaux](https://docteurmajoulet.com/implants-monofocaux)** avec lunettes de près : solution remboursée, contraste préservé, pas de dysphotopsies.
+- **[Implants monofocaux](https://docteurmajoulet.com/implants-monofocaux)** avec lunettes de près : solution remboursée, contraste préservé, halos plus rares la nuit.
 - **Monovision** avec monofocaux : un œil en emmétropie, l’autre à -1,25 à -1,75 D. Bonne option chez les patients déjà habitués aux lentilles en monovision.
 - **[Implants toriques](https://docteurmajoulet.com/implants-toriques)** simples : pour astigmatisme sans exigence de presbytie.
 - **Implants EDOF seuls** : une option pour les patients qui acceptent des lunettes de lecture fine.
@@ -4563,7 +4567,7 @@ Identique à la chirurgie de la cataracte par phacoémulsification ; voir la pag
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 12 décembre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 25 décembre 2026.
 
 #### Prendre rendez-vous
 
@@ -4701,7 +4705,7 @@ La **photocoagulation laser rétinienne** consiste à appliquer de fins impacts 
 
 - **Principe** : coagulation thermique des zones rétiniennes ischémiques ou adhérentes à une déchirure, créant une cicatrice chorio-rétinienne.
 - **Indications principales** : rétinopathie diabétique proliférante, occlusions veineuses ischémiques, barrage sur déchirure rétinienne.
-- **Lasers modernes** : pattern (PASCAL, Navilas), traitement plus rapide, moins douloureux ; micropulse sub-seuil (577 nm) pour l’œdème maculaire.
+- **Lasers modernes** : pattern, traitement plus rapide, moins douloureux ; micropulse sub-seuil (577 nm) pour l’œdème maculaire.
 - **Durée** : 10 à 30 minutes par séance en ambulatoire.
 - **Efficacité** : régression des néovaisseaux dans 60-80 % des cas après PPR complète ; adhérence chorio-rétinienne durable après barrage sur déchirure.
 
@@ -4733,7 +4737,7 @@ La **photocoagulation laser rétinienne** consiste à appliquer de fins impacts 
 - Installation à la lampe à fente ou au laser indirect ; pose d’un **verre de contact** (Goldmann, Mainster) pour visualiser la rétine et concentrer le faisceau.
 - Application des impacts selon un **protocole précis** : pour la PPR, impacts de 200-500 µm, séparés d’un diamètre d’impact, couvrant la rétine périphérique en respectant une zone centrale de 2-3 diamètres papillaires autour de la macula et en restant en dehors des arcades vasculaires temporales.
 - Séances de 500 à 800 impacts chacune, espacées de 1 à 2 semaines, total de 1500 à 2500 impacts pour une PPR complète.
-- Les lasers **pattern (PASCAL)** permettent de délivrer 5 à 25 impacts simultanés, divisant le temps de traitement par trois.
+- Les lasers **pattern** permettent de délivrer 5 à 25 impacts simultanés, divisant le temps de traitement par trois.
 - Pour un barrage sur déchirure : 2 à 3 rangs de 100 à 200 impacts autour de la lésion, en une seule séance de 15-30 minutes.
 
 #### Suites immédiates
@@ -4791,7 +4795,7 @@ Pour un bilan de rétinopathie diabétique, une suspicion de déchirure rétinie
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Principales indications : [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) ; [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré et les déchirures de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 3 décembre 2026.
+Principales indications : [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) ; [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré et les déchirures de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 25 décembre 2026.
 
 ## Rétine médicale
 
@@ -6920,13 +6924,13 @@ Chez l’enfant, l’hypermétropie physiologique diminue progressivement avec l
 
 ##### Je suis hypermétrope et j’ai la cataracte : puis-je bénéficier d’un implant qui corrige mon hypermétropie ?
 
-Oui. La chirurgie de la cataracte est l’occasion de corriger durablement l’hypermétropie grâce à un implant intraoculaire calculé sur mesure (biométrie optique IOLMaster). Selon vos attentes et votre mode de vie, on peut proposer un implant monofocal (vision de loin uniquement), un implant torique (si astigmatisme associé), ou un implant multifocal / EDOF pour retrouver également la vision de près sans lunettes. Voir la fiche sur la [cataracte](https://docteurmajoulet.com/cataracte).
+Oui. La chirurgie de la cataracte est l’occasion de corriger durablement l’hypermétropie grâce à un implant intraoculaire calculé sur mesure (biométrie optique). Selon vos attentes et votre mode de vie, on peut proposer un implant monofocal (vision de loin uniquement), un implant torique (si astigmatisme associé), ou un implant multifocal / EDOF pour retrouver également la vision de près sans lunettes. Voir la fiche sur la [cataracte](https://docteurmajoulet.com/cataracte).
 
 ##### Auteur et révision médicale
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur les troubles de la réfraction (2023)](https://doi.org/10.1016/j.ophtha.2022.10.031) et, pour le risque de fermeture de l’angle, des [recommandations de la Société européenne du glaucome (2025)](https://doi.org/10.1136/bjophthalmol-2025-egsguidelines). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 27 octobre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur les troubles de la réfraction (2023)](https://doi.org/10.1016/j.ophtha.2022.10.031) et, pour le risque de fermeture de l’angle, des [recommandations de la Société européenne du glaucome (2025)](https://doi.org/10.1136/bjophthalmol-2025-egsguidelines). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 25 décembre 2026.
 
 ## Enfant
 
