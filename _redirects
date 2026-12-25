@@ -80,6 +80,7 @@ http://www.docteurmajoulet.com/*   https://docteurmajoulet.com/:splat     301!
 # Batch 4 (2026-04-19) : 8 fiches « Urgences ophtalmologiques + Pédiatrie / dépistage » :
 /urgences-ophtalmologiques.html       /urgences-ophtalmologiques       301!
 /occlusion-artere-centrale-retine.html /occlusion-artere-centrale-retine 301!
+/apres-operation.html            /apres-operation            301!
 /baisse-brutale-vision.html           /baisse-brutale-vision           301!
 /flashs-phosphenes-myodesopsies.html  /flashs-phosphenes-myodesopsies  301!
 /amblyopie.html                       /amblyopie                       301!

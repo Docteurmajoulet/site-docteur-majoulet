@@ -1,12 +1,13 @@
 // TECH69BI-2026-12-12 : les deux simulateurs, sous la CSP réelle, en HTTPS local.
-//   node simulateurs.mjs [chromium] [firefox] [webkit]     (chromium par défaut)
+//   node simulateurs.mjs [chromium] [firefox] [webkit] [/page …]     (chromium et toutes les pages par défaut)
 // Vérifie surtout ce qui échouerait en silence : un flou qui ne s'applique pas (toutes les distances paraîtraient nettes).
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import * as moteurs from 'playwright';
 import { startHttpsServer } from './https.mjs';
 
-const choisis = process.argv.slice(2).length ? process.argv.slice(2) : ['chromium'];
+const demandes = process.argv.slice(2), seules = demandes.filter(a => a.startsWith('/')).map(a => a.slice(1));
+const choisis = demandes.some(a => !a.startsWith('/')) ? demandes.filter(a => !a.startsWith('/')) : ['chromium'];
 const axe = readFileSync(new URL('./node_modules/axe-core/axe.min.js', import.meta.url), 'utf8');
 const IMPLANTS = ['cataracte', 'implants-monofocaux', 'implants-multifocaux'];
 const VISION = { dmla: 'dmla', 'membrane-epiretinienne': 'mer', 'trou-maculaire': 'trou_maculaire', 'decollement-posterieur-vitre': 'dpv',
@@ -36,6 +37,7 @@ const regler = async (page, v) => {
 for (const nom of choisis) {
   const navigateur = await moteurs[nom].launch();
   const essai = async (titre, largeur, slug, fn, { toleree, ...options } = {}) => {
+    if (seules.length && !seules.includes(slug)) return;
     total++;
     const contexte = await navigateur.newContext({ viewport: { width: largeur, height: 900 }, ignoreHTTPSErrors: true, locale: 'fr-FR', ...options });
     contexte.setDefaultTimeout(12000);
@@ -110,6 +112,30 @@ for (const nom of choisis) {
     assert.equal(await empreinte(page), repos, 'l’image bouge sans action du lecteur (WCAG 2.2.2)');
   });
 
+  // TECH70B-2026-12-26 : la bulle de gaz. Dans l'œil, le gaz est toujours en haut du dessin, quelle que soit la position de la tête ; dans la
+  // vue du patient (tête droite), il est en bas. Tant qu'il reste du gaz, l'interdit de l'avion et du protoxyde d'azote est affiché.
+  for (const largeur of [390, 1366]) await essai('bulle de gaz', largeur, 'apres-operation', async (page, demandes) => {
+    assert.ok(!demandes.some(d => /bulle\.js|vision\.js/.test(d)), 'simulateur chargé avant que le patient s’en approche');
+    await ouvrir(page);
+    const point = (rang, x, y) => page.evaluate(([rang, x, y]) => { const c = document.querySelectorAll('.sim canvas')[rang]; return [...c.getContext('2d').getImageData(Math.round(c.width * x), Math.round(c.height * y), 1, 1).data].slice(0, 3); }, [rang, x, y]);
+    const blanc = c => c.every(v => v > 245), conduite = () => page.locator('.sim-conduite').textContent();
+    for (const [rang, haut, bas] of [[0, 0.2, 0.78], [1, 0.16, 0.64]]) {
+      await page.locator('.sim-segments button').nth(rang).click(); await regler(page, 50);
+      assert.ok(blanc(await point(0, 0.42, haut)), `gaz absent en haut de l’œil (position ${rang})`);
+      assert.ok(!blanc(await point(0, 0.42, bas)), `gaz en bas de l’œil (position ${rang})`);
+    }
+    await page.locator('.sim-segments button').nth(0).click();
+    await regler(page, 0); const debut = (await nettete(page))[1]; await regler(page, 50); const milieu = (await nettete(page))[1]; await regler(page, 100); const fin = (await nettete(page))[1];
+    assert.ok(milieu > debut * 1.3 && fin > milieu * 1.2, `la vue ne redevient pas nette (${[debut, milieu, fin].map(v => v.toFixed(2)).join(' / ')})`);
+    assert.match(await conduite(), /examen que la bulle a disparu.*3.mois après l’opération/); await regler(page, 95); assert.match(await conduite(), /ni avion, ni montagne, ni protoxyde.*3.mois/);
+    const repos = await empreinte(page); await page.waitForTimeout(500); assert.equal(await empreinte(page), repos, 'l’image bouge sans action du lecteur (WCAG 2.2.2)');
+    const noms = await page.locator('.sim canvas').evaluateAll(c => c.map(x => x.getAttribute('aria-label') || '')); assert.ok(noms.every(n => n.length > 30), 'toile sans description');
+    await page.locator('.sim-segments button').nth(1).click(); assert.match(await page.locator('.sim-stade').textContent(), /au milieu/, 'titre de la mauvaise position');
+    // la carte : « Imprimer la carte » n'imprime qu'elle
+    await page.evaluate(() => { window.print = () => { window.imprime = document.documentElement.className; }; });
+    await page.locator('.carte-gaz-bloc button').click(); await page.waitForFunction(() => /imprimer-frise/.test(window.imprime || ''));
+  });
+
   await essai('diabète au début : image inchangée', 390, 'retinopathie-diabetique', async page => {
     await ouvrir(page); await regler(page, 10); const debut = await empreinte(page);
     await page.locator('.sim-comparer').click(); assert.equal(await empreinte(page), debut);
@@ -125,7 +151,7 @@ for (const nom of choisis) {
     await page.locator('.simulation').scrollIntoViewIfNeeded(); await page.waitForFunction(() => document.querySelector('.simulation').hidden);
   }, { toleree: /ERR_FAILED|NetworkError|Failed to load|Load failed|blocked/ });
 
-  for (const [slug, reglage] of [['dmla', ''], ['cataracte', ''], ['dmla', 'texte-3 contraste'], ['cataracte', 'texte-3 contraste'], ['pathologies', 'contraste']]) for (const largeur of [360, 1366]) await essai(`axe ${reglage}`, largeur, slug, async page => {
+  for (const [slug, reglage] of [['dmla', ''], ['cataracte', ''], ['dmla', 'texte-3 contraste'], ['cataracte', 'texte-3 contraste'], ['pathologies', 'contraste'], ['apres-operation', ''], ['apres-operation', 'texte-3 contraste']]) for (const largeur of [360, 1366]) await essai(`axe ${reglage}`, largeur, slug, async page => {
     if (reglage) { await page.evaluate(r => localStorage.setItem('confort', r), reglage); await page.reload(); await page.evaluate(() => document.fonts.ready); }
     await ouvrir(page);
     if (nom !== 'chromium') return;

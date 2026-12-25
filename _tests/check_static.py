@@ -1214,7 +1214,8 @@ def check(root):
     _FERME69AP = {'baisse-brutale-vision': 'urgences', 'dechirure-retine-corps-flottants': 'urgences', 'decollement-posterieur-vitre': 'urgences',
                   'decollement-retine': 'urgences', 'flashs-phosphenes-myodesopsies': 'urgences', '404': 'urgences', 'pathologies': 'urgences',
                   'cataracte': 'urgences', 'myopie-forte': 'urgences', 'luxation-cristallin-implant': 'urgences', 'chirurgie-retine': 'urgences',
-                  'neovaisseaux-choroidiens-myope-fort': 'urgences', 'rupture-membrane-bruch': 'urgences', 'secheresse-oculaire': 'urgences', 'index': 'urgences',
+                  'neovaisseaux-choroidiens-myope-fort': 'urgences', 'rupture-membrane-bruch': 'urgences', 'secheresse-oculaire': 'urgences', 'index': 'urgences', 'apres-operation': 'urgences', 'vitrectomie': 'urgences',
+                  'trou-maculaire': 'urgences', 'membrane-epiretinienne': 'urgences', 'chirurgie-cataracte': 'urgences', 'implants-monofocaux': 'urgences', 'implants-toriques': 'urgences', 'implants-multifocaux': 'urgences',
                   'occlusion-artere-centrale-retine': 'rothschild'}
     for name, pg in pages.items():
         _vus = re.findall(r'<(?:div|section) class="alert-urgence[^"]*" data-ferme="([a-z]+)"', pg.txt)
@@ -1258,20 +1259,45 @@ def check(root):
             if 'aria-hidden="true"' in _m.group(0):
                 if not re.match(r'\s*<figcaption\b[^>]*>\s*\S', pg.txt[_m.start() + len(_bloc):]): E(f'{name} : schéma masqué aux lecteurs d’écran sans légende juste après — TECH69BB')
             elif not re.search(r'role="img"[^>]*aria-label="[^"]{20,}"', _m.group(0)): E(f'{name} : schéma ni décoratif (aria-hidden) ni décrit (role="img" + aria-label) — TECH69BB')
+    # ---- TECH70A-2026-12-26 : après une opération, la même consigne sur toutes les fiches de chirurgie. Neuf fiches ne donnaient aucun
+    # signe d'alerte ; chacune porte la phrase ci-dessous, mot pour mot, et renvoie à /apres-operation. Le protoxyde d'azote est contre-indiqué
+    # tant qu'il reste du gaz ET au moins 3 mois après l'opération (résumé des caractéristiques du produit, ANSM) : jamais l'un sans l'autre.
+    _SIGNES70A = ("<strong>Après l’opération, faites-vous examiner immédiatement</strong> si vous avez une douleur forte, qui augmente ou que le paracétamol "
+                  "ne calme pas, une baisse brutale de la vision ou une vision moins bonne que le lendemain de l’opération, une rougeur qui apparaît ou qui "
+                  "augmente, du pus, un voile noir, des éclairs ou de nouvelles mouches volantes.")
+    for _slug in ('vitrectomie', 'trou-maculaire', 'decollement-retine', 'membrane-epiretinienne', 'chirurgie-retine', 'chirurgie-cataracte', 'cataracte',
+                  'luxation-cristallin-implant', 'implants-monofocaux', 'implants-toriques', 'implants-multifocaux'):
+        _t = pages[_slug + '.html'].txt if _slug + '.html' in pages else ''
+        if _t.count(_SIGNES70A) != 1: E(f'{_slug} : signes d’alerte après l’opération absents ou modifiés (même phrase sur toutes les fiches) — TECH70A')
+        elif not re.search(r'href="(?:tel:\+33184191166|/urgences-ophtalmologiques)"', _t[_t.index(_SIGNES70A):][:2600]): E(f'{_slug} : signes d’alerte sans dire où aller (cabinet, urgences) — TECH70A')
+        if not re.search(r'<(?:article|main)\b.*href="/apres-operation[#"]', _t, re.S): E(f'{_slug} : plus de lien vers /apres-operation dans la fiche — TECH70A')
+    # chaque consigne sur le protoxyde d'azote (fiches, carte, simulateur) donne les deux conditions
+    _sources70A = [(n, re.sub(r'<script\b.*?</script>', '', pg.txt, flags=re.S)) for n, pg in pages.items()]
+    if exists('simulateurs/bulle.js'): _sources70A.append(('simulateurs/bulle.js', open(os.path.join(root, 'simulateurs/bulle.js'), encoding='utf-8').read()))
+    for name, _corps in _sources70A:
+        _lu = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', _corps).replace('&nbsp;', ' '))
+        for _m in re.finditer(r'(?:(?:[Pp]as de|ni) protoxyde d’azote|protoxyde d’azote(?: \([^)]*\))? est contre-indiqué)', _lu):
+            if 'au moins 3 mois' not in _lu[_m.start():_m.end() + 150]: E(f'{name} : consigne sur le protoxyde d’azote sans « au moins 3 mois » — TECH70A')
+            if not re.search(r'gaz|bulle', _lu[max(0, _m.start() - 230):_m.end() + 150]): E(f'{name} : consigne sur le protoxyde d’azote sans « tant qu’il reste du gaz » — TECH70A')
+    if 'apres-operation.html' in pages:
+        _t = pages['apres-operation.html'].txt
+        for _x in ('class="carte-gaz"', 'data-imprimer-frise', 'tant qu’il reste du gaz, et au moins 3&nbsp;mois après l’opération</strong> <span lang="en">No nitrous oxide (N₂O, “gas and air”) while gas remains, and for at least 3&nbsp;months', 'id="normal-ou-pas"', 'id="reprendre-vos-activites"', 'id="la-bulle-de-gaz"'):
+            if _x not in _t: E(f'apres-operation : « {_x} » absent (carte à imprimer, tableaux, bulle de gaz) — TECH70A')
+        if re.search(r'<(?:input|form|textarea)\b', _t): E('apres-operation : champ de saisie dans la page (la carte se remplit à la main : aucune donnée de santé collectée) — TECH70A')
     # ---- TECH69BI-2026-12-12 : simulateurs (implants, vision). Chargés en différé par simulateurs/charger.js, sous la même CSP que le reste
     # (aucun puits d'exécution, aucun <style>) ; même ?v= que nav.js ; flou calculé, jamais ctx.filter (ignoré par Safari : toutes les
     # distances paraîtraient nettes) ; conduites à tenir conformes aux règles du site.
     _SIM = {'cataracte': 'iol', 'implants-monofocaux': 'iol', 'implants-multifocaux': 'iol', 'dmla': 'dmla', 'membrane-epiretinienne': 'mer', 'trou-maculaire': 'trou_maculaire',
-            'decollement-posterieur-vitre': 'dpv', 'flashs-phosphenes-myodesopsies': 'dpv', 'decollement-retine': 'decollement', 'retinopathie-diabetique': 'diabete', 'pathologies': ''}
+            'decollement-posterieur-vitre': 'dpv', 'flashs-phosphenes-myodesopsies': 'dpv', 'decollement-retine': 'decollement', 'retinopathie-diabetique': 'diabete', 'pathologies': '', 'apres-operation': 'bulle'}
     for name, pg in pages.items():
-        _vus = re.findall(r'<(iol-simulator|retinal-vision-simulator)(?: pathology="([a-z_]+)")?', pg.txt); _att = _SIM.get(name[:-5])
+        _vus = re.findall(r'<(iol-simulator|retinal-vision-simulator|gas-bubble-simulator)(?: pathology="([a-z_]+)")?', pg.txt); _att = _SIM.get(name[:-5])
         if _att is None:
             if _vus or 'simulateurs/charger.js' in pg.txt: E(f'{name} : simulateur non prévu — TECH69BI')
             continue
-        if len(_vus) != 1 or (_att == 'iol') != (_vus[0][0] == 'iol-simulator') or (_att != 'iol' and _vus[0][1] != _att): E(f'{name} : simulateur attendu « {_att or "toutes les maladies"} », trouvé {_vus} — TECH69BI')
+        if len(_vus) != 1 or (_att == 'iol') != (_vus[0][0] == 'iol-simulator') or (_att == 'bulle') != (_vus[0][0] == 'gas-bubble-simulator') or (_att not in ('iol', 'bulle') and _vus[0][1] != _att): E(f'{name} : simulateur attendu « {_att or "toutes les maladies"} », trouvé {_vus} — TECH69BI')
         _v = re.search(r'/nav\.js\?v=([^"]+)"', pg.txt)
         if not _v or f'<script type="module" src="/simulateurs/charger.js?v={_v.group(1)}"></script>' not in pg.txt: E(f'{name} : charger.js absent ou d’une autre version que nav.js — TECH69BI')
-    for _f in ('charger.js', 'outils.js', 'implants.js', 'vision.js'):
+    for _f in ('charger.js', 'outils.js', 'implants.js', 'vision.js', 'bulle.js'):
         if not exists('simulateurs/' + _f): E(f'simulateurs/{_f} absent — TECH69BI'); continue
         _s = re.sub(r'/\*.*?\*/|(?<![:\w])//[^\n]*', '', open(os.path.join(root, 'simulateurs', _f), encoding='utf-8').read(), flags=re.S)
         for _sink in (r'\.innerHTML', r'\.outerHTML', r'insertAdjacentHTML', r'\bsrcdoc\b', r'\beval\s*\(', r'new\s+Function', r'document\.write', r"createElement\('style'\)", r'\.filter\s*=', r'\.style\b'):

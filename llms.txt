@@ -2,7 +2,7 @@
 
 > Dr Alexandre Majoulet : Chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, DMLA et cataracte. Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt. Ce fichier (format llmstxt.org) est généré depuis les pages publiées de docteurmajoulet.com et leurs données structurées — rien n'y est rédigé à part ; la version longue, le texte intégral des pages, est disponible dans [llms-full.txt](https://docteurmajoulet.com/llms-full.txt).
 
-Dernière mise à jour : 2026-12-22
+Dernière mise à jour : 2026-12-25
 
 ## Identité et coordonnées
 
@@ -123,6 +123,7 @@ Pour toute question médicale personnelle, ces pages ne remplacent pas une consu
 - [Trou maculaire](https://docteurmajoulet.com/trou-maculaire): Trou maculaire : diagnostic OCT, opération et récupération. Consultation avec le Dr Majoulet à Boulogne-Billancourt, chirurgie à Jouvenet, Paris 16.
 - [Hémorragie intravitréenne](https://docteurmajoulet.com/hemorragie-intravitreenne): Hémorragie intravitréenne : causes, échographie en mode B, vitrectomie si nécessaire. Dr Majoulet, chirurgien rétinologue à Boulogne-Billancourt. Prenez RDV.
 - [Luxation du cristallin ou d’un implant intraoculaire](https://docteurmajoulet.com/luxation-cristallin-implant): Luxation ou subluxation du cristallin ou d’un implant : symptômes, urgence et chirurgie de repositionnement. Consultation rapide à Boulogne (92).
+- [Après l’opération de l’œil](https://docteurmajoulet.com/apres-operation): Œil rouge, vision floue, bulle de gaz : ce qui est normal après une vitrectomie ou une cataracte, ce qui doit alerter, et quand reprendre vos activités.
 
 ## Signes d’alerte — le jour même ou sous 24-48 h
 

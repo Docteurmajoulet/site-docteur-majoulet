@@ -28,7 +28,7 @@ const AXE_SRC = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const args = Object.fromEntries(process.argv.slice(2).map((a, i, arr) => a.startsWith('--') ? [a.slice(2), arr[i + 1]] : []).filter(x => x.length));
 const WIDTHS = (args.widths || '320,390,768,1366').split(',').map(Number);
 const AXE_WIDTHS = (args['axe-widths'] || '390,1366').split(',').map(Number);
-const PORT = 8791;
+const PORT = Number(process.env.PORT_ESSAI) || 8791;   // autre port : plusieurs lots de pages à la fois (--pages)
 const slugs = args.pages ? args.pages.split(',') : pages();
 
 const stop = await startServer(PORT);

@@ -368,3 +368,9 @@ export function definir(outils) {
     o = outils;
     customElements.define('retinal-vision-simulator', SimulateurVision);
 }
+
+/** Les deux décors, prêtés au simulateur de la bulle de gaz (bulle.js). */
+export const dessins = {
+    piece: (outils, x, l, h) => { o = outils; piece(x, l, h); },
+    lecture: (outils, x, l, h) => { o = outils; lecture(x, l, h); }
+};

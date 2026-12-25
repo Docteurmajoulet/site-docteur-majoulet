@@ -12,6 +12,7 @@
   },
   "sans_motif": ["baisse-brutale-vision", "occlusion-artere-centrale-retine"],
   "pages": {
+    "apres-operation": [400138, 400139],
     "dmla": [400139],
     "dmla-seche": [400139],
     "dmla-humide": [400139],

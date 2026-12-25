@@ -21,6 +21,7 @@ MODELE = 'v1'   # à changer quand le dessin change (images_partage.mjs) : toute
 # page : (titre, accroche, numéro du schéma de la page ou None)
 CARTES = {
     'amblyopie': ('Amblyopie', 'Dépistage et traitement chez l’enfant', None),
+    'apres-operation': ('Après l’opération', 'Ce qui est normal, ce qui doit alerter', None),
     'baisse-brutale-vision': ('Baisse brutale de la vision', 'Ce qu’il faut faire tout de suite', None),
     'cataracte-secondaire-laser-yag': ('Cataracte secondaire', 'Capsulotomie au laser YAG', 1),
     'cataracte': ('Cataracte', 'Symptômes, bilan et choix de l’implant', 1),

@@ -9378,7 +9378,8 @@ html.contraste .sticky-rdv { background: #ffffff; }
     margin: 32px 0 36px;
 }
 iol-simulator,
-retinal-vision-simulator {
+retinal-vision-simulator,
+gas-bubble-simulator {
     display: block;
 }
 /* /pathologies est plus large que la colonne des fiches : même longueur de ligne que partout (42 em au plus) */
@@ -9393,4 +9394,113 @@ html:not(.js) .simulation,
     .simulation {
         display: none;
     }
+}
+/* TECH70A-2026-12-26 — Tableaux des fiches sans la variante v5 (/apres-operation, /episclerite) : même dessin que les autres,
+   au-delà de la largeur où ils s’empilent (TECH69AR). */
+@media (min-width: 43.76em) {
+    body:not(.v5) article.pathology-content table.empile {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 0.9rem;
+    }
+    body:not(.v5) article.pathology-content table.empile th,
+    body:not(.v5) article.pathology-content table.empile td {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--border);
+        text-align: left;
+        vertical-align: top;
+        color: var(--text-light);
+    }
+    body:not(.v5) article.pathology-content table.empile th {
+        background: var(--blanc-naturel);
+        color: var(--prusse);
+        font-weight: 600;
+        font-size: 0.82rem;
+    }
+    body:not(.v5) article.pathology-content table.empile td:first-child { font-weight: 600; color: var(--prusse); }
+}
+/* TECH70A-2026-12-26 — /apres-operation : la carte « gaz dans l’œil », à imprimer, à remplir à la main et à garder sur soi.
+   Elle est dans une section .frise : le bouton « Imprimer la carte » n’imprime qu’elle (nav.js TECH69W). Rien n’est saisi en ligne. */
+.carte-gaz {
+    max-width: 30rem;
+    margin: 20px 0;
+    padding: 18px 20px;
+    border: 2px solid var(--prusse);
+    border-radius: 10px;
+    background: var(--blanc);
+    color: var(--prusse);
+}
+.carte-gaz p,
+.carte-gaz ul,
+.carte-gaz li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 1rem;
+    line-height: 1.45;
+}
+.carte-gaz .carte-gaz-titre {
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+.carte-gaz .carte-gaz-titre span {
+    display: block;
+    font-size: 1rem;
+    font-weight: 500;
+}
+.carte-gaz .carte-gaz-regles {
+    margin: 12px 0;
+    padding: 12px 0;
+    border-block: 1px solid var(--bleu-gris);
+}
+.carte-gaz .carte-gaz-regles li + li { margin-top: 8px; }
+.carte-gaz-regles span { display: block; }
+.carte-gaz .carte-gaz-champs li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px;
+    min-height: 34px;
+}
+.carte-gaz .carte-gaz-champs li:not(.carte-gaz-cases)::after {   /* ligne à remplir à la main */
+    content: "";
+    flex: 1 1 5rem;
+    margin-left: 6px;
+    border-bottom: 1px solid currentColor;
+}
+.carte-gaz .carte-gaz-champs .carte-gaz-cases {
+    flex-wrap: wrap;
+    gap: 4px 14px;
+}
+.carte-gaz-case { white-space: nowrap; }
+.carte-gaz-case::before {   /* case à cocher à la main */
+    content: "";
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    margin-right: 5px;
+    border: 1.5px solid currentColor;
+    vertical-align: -1px;
+}
+.carte-gaz .carte-gaz-pied {
+    margin-top: 10px;
+    font-weight: 600;
+}
+@media print {
+    .carte-gaz {
+        max-width: none;
+        width: 9cm;
+        padding: 8pt 10pt;
+        border: 2pt solid #000;
+        break-inside: avoid;
+    }
+    /* la règle d’impression du site met tout à 12 pt en !important (TECH14G) : la carte doit tenir dans un portefeuille, pliée */
+    main .carte-gaz p,
+    main .carte-gaz li { font-size: 9pt !important; line-height: 1.35 !important; margin: 0 !important; }
+    main .carte-gaz ul { margin-block: 5pt !important; }
+    main .carte-gaz .carte-gaz-titre { font-size: 13pt !important; }
+    main .carte-gaz .carte-gaz-champs li { min-height: 20pt; align-items: flex-end; }
+    html.imprimer-frise .carte-gaz-intro { display: none; }
 }

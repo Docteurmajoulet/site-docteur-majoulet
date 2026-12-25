@@ -288,3 +288,17 @@ body.page-pathologies .sim :is(p, .sim-pilules, .sim-segments, .sim-reglages) {
     }
 }
 @media (forced-colors: active) { .sim button[aria-pressed="true"] { forced-color-adjust: none; background: Highlight; border-color: Highlight; color: HighlightText; } .sim button[aria-pressed="true"] .sim-precision { color: HighlightText; } }
+/* TECH70B-2026-12-26 — bulle de gaz : l’œil en coupe et ce que voit le patient, côte à côte dès que la place le permet. */
+.sim-bulle {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 16px 20px;
+}
+.sim-bulle-oeil {
+    flex: 1 1 200px;
+    max-width: 250px;
+}
+.sim-bulle-vue {
+    flex: 2 1 300px;
+}

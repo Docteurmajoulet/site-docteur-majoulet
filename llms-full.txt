@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-12-25
+Dernière mise à jour : 2026-12-26
 
 ## Identité et coordonnées
 
@@ -695,7 +695,7 @@ Ne pas frotter. Rincer au sérum physiologique ou à l’eau claire. Si gêne pe
 | Délai | Situations |
 |---|---|
 | Appel du [15](tel:15) immédiat | Signe neurologique associé, céphalée en coup de tonnerre, plaie pénétrante, projection chimique grave |
-| Immédiatement | Suspicion d’endophtalmie après une opération ou une injection : contacter immédiatement l’ophtalmologue ou se rendre aux urgences ophtalmologiques. |
+| Immédiatement | Suspicion d’endophtalmie (infection de l’œil) [après une opération](https://docteurmajoulet.com/apres-operation) ou une injection : contacter immédiatement l’ophtalmologue ou se rendre aux urgences ophtalmologiques. |
 | < 4-6 h | Suspicion d’OACR (fenêtre thérapeutique) |
 | < 6 h | Glaucome aigu (le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques 24h/24), plaie oculaire, brûlure chimique |
 | Le jour même | Voile noir ou rideau (décollement de rétine débutant) : le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques 24h/24 |
@@ -746,7 +746,7 @@ L’apparition récente de flashs lumineux ou de nombreux corps flottants justif
 
 Rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris.
 
-Dernière révision : 19 avril 2026 · Dernière mise à jour : 22 décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
+Dernière révision : 19 avril 2026 · Dernière mise à jour : 26 décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
 
 ### Publications scientifiques
 
@@ -2143,6 +2143,10 @@ Contrôle avec OCT.
 
 Ces repères ne remplacent pas les consignes personnalisées remises à la sortie. Dr Alexandre Majoulet, Cabinet Ophtalife, 37 rue d’Aguesseau, 92100 Boulogne-Billancourt, 01 84 19 11 66.
 
+**Après l’opération, faites-vous examiner immédiatement** si vous avez une douleur forte, qui augmente ou que le paracétamol ne calme pas, une baisse brutale de la vision ou une vision moins bonne que le lendemain de l’opération, une rougeur qui apparaît ou qui augmente, du pus, un voile noir, des éclairs ou de nouvelles mouches volantes. Aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)). En dehors, ou sans réponse, allez aux [urgences ophtalmologiques 24h/24](https://docteurmajoulet.com/urgences-ophtalmologiques).
+
+Ce qui est normal, ce qui ne l’est pas, quand reprendre vos activités : voir [après l’opération de l’œil](https://docteurmajoulet.com/apres-operation).
+
 #### Expertise du Dr Majoulet
 
 ##### Pratique chirurgicale vitréorétinienne
@@ -2177,7 +2181,7 @@ Oui, c’est fréquent chez le patient phaque de plus de 50 ans. La vitrectomie 
 
 ##### Peut-on reprendre l’avion après une vitrectomie sous gaz ?
 
-**Oui, une fois que le gaz a complètement disparu de l’œil.** Tant qu’une bulle de gaz est présente dans l’œil, les voyages en avion et en altitude sont contre-indiqués. Le gaz n’est pas retiré par une nouvelle opération : il passe peu à peu dans le sang, et l’œil le remplace par le liquide qu’il fabrique en permanence. La bulle rapetisse jour après jour, puis disparaît : en 7 à 10 jours pour l’air, en 2 semaines environ pour le SF6, en 4 à 5 semaines pour le C2F6. Signalez sa présence à tout soignant avant une anesthésie ou un traitement de la douleur : le protoxyde d’azote (N₂O) est contre-indiqué. Les délais de résorption sont indicatifs ; les consignes de votre chirurgien priment pour organiser votre retour.
+**Oui, une fois que le gaz a complètement disparu de l’œil.** Tant qu’une bulle de gaz est présente dans l’œil, les voyages en avion et en altitude sont contre-indiqués. Le gaz n’est pas retiré par une nouvelle opération : il passe peu à peu dans le sang, et l’œil le remplace par le liquide qu’il fabrique en permanence. La bulle rapetisse jour après jour, puis disparaît : en 7 à 10 jours pour l’air, en 2 semaines environ pour le SF6, en 4 à 5 semaines pour le C2F6. Signalez sa présence à tout soignant avant une anesthésie ou un traitement de la douleur : le protoxyde d’azote (N₂O) est contre-indiqué tant qu’il reste du gaz, et au moins 3 mois après l’opération. Les délais de résorption sont indicatifs ; les consignes de votre chirurgien priment pour organiser votre retour.
 
 ##### Faut-il arrêter les anticoagulants ou antiagrégants avant l’intervention ?
 
@@ -2207,7 +2211,7 @@ Sa durée dépend du métier exercé et de la technique chirurgicale (tamponneme
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 1er septembre 2026 · Dernière mise à jour : 25 décembre 2026.
+Dernière révision : 1er septembre 2026 · Dernière mise à jour : 26 décembre 2026.
 
 ### Vitrectomie
 
@@ -2313,7 +2317,7 @@ Tamponnement **long**, mélangé à de l’air à une concentration non expansiv
 
 Tamponnement **prolongé** (plusieurs mois à années, puis retrait chirurgical). Indiqué dans les décollements complexes, les formes récidivantes, les vitréorétinopathies prolifératives, la rétinopathie diabétique avec décollement tractionnel, les enfants.
 
-Tant qu’une bulle de gaz est présente dans l’œil, **les voyages en avion et en altitude sont contre-indiqués**. Signalez sa présence à tout soignant avant une anesthésie ou un traitement de la douleur : **le protoxyde d’azote (N₂O) est contre-indiqué**. Les délais de résorption sont indicatifs ; les consignes de votre chirurgien priment pour organiser votre retour.
+Tant qu’une bulle de gaz est présente dans l’œil, **les voyages en avion et en altitude sont contre-indiqués**. Signalez sa présence à tout soignant avant une anesthésie ou un traitement de la douleur : **le protoxyde d’azote (N₂O) est contre-indiqué** tant qu’il reste du gaz, et au moins 3 mois après l’opération. Les délais de résorption sont indicatifs ; les consignes de votre chirurgien priment pour organiser votre retour.
 
 **Les premiers jours.** La bulle de gaz remplit l’œil : la vision de l’œil opéré est très floue.
 
@@ -2342,6 +2346,10 @@ La durée du positionnement dépend de la pathologie et du tamponnement : 48 heu
 - **Éviter de se frotter l’œil**, piscine et sport de contact pendant 3-4 semaines.
 - **Reprise du travail** : selon la profession et la technique opératoire ; un arrêt de travail adapté est remis le jour de l’intervention.
 - **Récupération visuelle** : progressive, souvent plusieurs mois (selon la pathologie initiale et l’état de la macula).
+
+**Après l’opération, faites-vous examiner immédiatement** si vous avez une douleur forte, qui augmente ou que le paracétamol ne calme pas, une baisse brutale de la vision ou une vision moins bonne que le lendemain de l’opération, une rougeur qui apparaît ou qui augmente, du pus, un voile noir, des éclairs ou de nouvelles mouches volantes.
+
+[Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Après l’opération : les suites](https://docteurmajoulet.com/apres-operation)
 
 #### Risques et complications
 
@@ -2429,7 +2437,7 @@ Les références ci-dessus sont citées à titre indicatif pour le lecteur avert
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Indications maculaires : [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021) ; [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 22 décembre 2026.
+Indications maculaires : [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021) ; [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 décembre 2026.
 
 **Un avis sur une intervention de la rétine**
 
@@ -2564,7 +2572,11 @@ Le **pronostic anatomique** (remise à plat de la rétine) est d’environ 95 % 
 - L’**atteinte ou non de la macula** (« macula on » vs « macula off »)
 - La présence éventuelle d’une **prolifération vitréo-rétinienne (PVR)**, cicatrisation anormale qui contracte la rétine
 
-Si un gaz est utilisé, la vision reste floue tant que la bulle n’est pas résorbée (1 à 8 semaines selon le type). Tant qu’une bulle de gaz est présente dans l’œil, les voyages en avion et en altitude sont contre-indiqués. Signalez sa présence à tout soignant avant une anesthésie ou un traitement de la douleur : le protoxyde d’azote (N₂O) est contre-indiqué. Les délais de résorption sont indicatifs ; les consignes de votre chirurgien priment pour organiser votre retour.
+Si un gaz est utilisé, la vision reste floue tant que la bulle n’est pas résorbée (1 à 8 semaines selon le type). Tant qu’une bulle de gaz est présente dans l’œil, les voyages en avion et en altitude sont contre-indiqués. Signalez sa présence à tout soignant avant une anesthésie ou un traitement de la douleur : le protoxyde d’azote (N₂O) est contre-indiqué tant qu’il reste du gaz, et au moins 3 mois après l’opération. Les délais de résorption sont indicatifs ; les consignes de votre chirurgien priment pour organiser votre retour.
+
+**Après l’opération, faites-vous examiner immédiatement** si vous avez une douleur forte, qui augmente ou que le paracétamol ne calme pas, une baisse brutale de la vision ou une vision moins bonne que le lendemain de l’opération, une rougeur qui apparaît ou qui augmente, du pus, un voile noir, des éclairs ou de nouvelles mouches volantes. Aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)). En dehors, ou sans réponse, allez aux [urgences ophtalmologiques 24h/24](https://docteurmajoulet.com/urgences-ophtalmologiques).
+
+Ce qui est normal, ce qui ne l’est pas, quand reprendre vos activités : voir [après l’opération de l’œil](https://docteurmajoulet.com/apres-operation).
 
 #### Questions fréquentes
 
@@ -2603,7 +2615,7 @@ La reprise de la conduite est rediscutée lors de la **consultation de contrôle
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Signes d’alerte et prévention des déchirures : [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 24 août 2026 · Dernière mise à jour : 12 décembre 2026.
+Signes d’alerte et prévention des déchirures : [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 24 août 2026 · Dernière mise à jour : 26 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -2769,6 +2781,10 @@ Examen et OCT. La récupération est progressive, sur 3 à 6 mois, et peut se po
 
 Ces repères ne remplacent pas les consignes personnalisées remises à la sortie. Dr Alexandre Majoulet, Cabinet Ophtalife, 37 rue d’Aguesseau, 92100 Boulogne-Billancourt, 01 84 19 11 66.
 
+**Après l’opération, faites-vous examiner immédiatement** si vous avez une douleur forte, qui augmente ou que le paracétamol ne calme pas, une baisse brutale de la vision ou une vision moins bonne que le lendemain de l’opération, une rougeur qui apparaît ou qui augmente, du pus, un voile noir, des éclairs ou de nouvelles mouches volantes.
+
+[Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Après l’opération : les suites](https://docteurmajoulet.com/apres-operation)
+
 #### Résultats et récupération
 
 - **Acuité visuelle** : le but de la chirurgie est de stopper la dégradation de la vision ; le gain est en moyenne de 1 à 2 dixièmes.
@@ -2865,7 +2881,7 @@ Références indicatives pour le lecteur averti ; elles ne se substituent pas à
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne et la traction vitréomaculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 12 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la membrane épirétinienne et la traction vitréomaculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.019). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 26 décembre 2026.
 
 **Un avis sur une intervention de la rétine**
 
@@ -3002,7 +3018,7 @@ Vitrectomie, pelage de la membrane limitante interne et bulle de gaz, le plus so
 
 Un maximum de temps pendant 48 heures, et sur le ventre la nuit. Collyres pendant 1 mois.
 
-Tant que la bulle est là, la vision de l’œil opéré est très floue, l’avion et l’altitude sont contre-indiqués, et le gaz doit être signalé à tout soignant (pas de protoxyde d’azote). Elle se résorbe en 2 semaines environ pour le SF6, en 4 à 5 semaines pour le C2F6.
+Tant que la bulle est là, la vision de l’œil opéré est très floue, l’avion et l’altitude sont contre-indiqués, et le gaz doit être signalé à tout soignant (pas de protoxyde d’azote pendant au moins 3 mois). Elle se résorbe en 2 semaines environ pour le SF6, en 4 à 5 semaines pour le C2F6.
 
 4.
 
@@ -3032,8 +3048,12 @@ Durant toute la période où la bulle de gaz est présente :
 
 - **Les voyages en avion et en altitude sont contre-indiqués** (risque d’expansion de la bulle et d’élévation massive de la pression intraoculaire).
 - La vision de l’œil opéré est très floue et remplie par la bulle visible comme une « ligne d’eau » qui descend progressivement.
-- Signalez la présence de gaz dans l’œil à tout soignant avant une anesthésie ou un traitement de la douleur : **le protoxyde d’azote (N₂O) est contre-indiqué**.
+- Signalez la présence de gaz dans l’œil à tout soignant avant une anesthésie ou un traitement de la douleur : **le protoxyde d’azote (N₂O) est contre-indiqué** tant qu’il reste du gaz, et au moins 3 mois après l’opération.
 - Un collyre antibiotique et anti-inflammatoire est prescrit pendant 1 mois.
+
+**Après l’opération, faites-vous examiner immédiatement** si vous avez une douleur forte, qui augmente ou que le paracétamol ne calme pas, une baisse brutale de la vision ou une vision moins bonne que le lendemain de l’opération, une rougeur qui apparaît ou qui augmente, du pus, un voile noir, des éclairs ou de nouvelles mouches volantes.
+
+[Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Après l’opération : les suites](https://docteurmajoulet.com/apres-operation)
 
 **Œil rempli de gaz, tête droite.** La bulle de gaz remonte à la partie supérieure de l’œil ; sa limite se voit comme une « ligne d’eau » qui descend à mesure que le gaz se résorbe.
 
@@ -3151,7 +3171,7 @@ Références indicatives pour le lecteur averti ; elles ne se substituent pas à
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021). Trou lamellaire et pseudo-trou : [définition de consensus à l’OCT (2020)](https://doi.org/10.1136/bjophthalmol-2019-315432). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 22 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le trou maculaire (2025)](https://doi.org/10.1016/j.ophtha.2024.12.021). Trou lamellaire et pseudo-trou : [définition de consensus à l’OCT (2020)](https://doi.org/10.1136/bjophthalmol-2019-315432). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 26 décembre 2026.
 
 **Un avis sur une intervention de la rétine**
 
@@ -3356,6 +3376,10 @@ L’intervention se déroule le plus souvent en **ambulatoire**, sous anesthési
 
 La récupération visuelle est progressive sur quelques semaines, le temps que l’œil s’apaise et que la correction optique se stabilise. Le suivi comprend le contrôle de la pression intraoculaire, de la cornée et de la rétine. Une correction résiduelle par lunettes est fréquente ; l’astigmatisme induit reste limité avec les techniques modernes sans suture. Le pronostic dépend surtout de l’état de la rétine et de la cornée, et de l’ancienneté de la luxation, d’où l’intérêt d’une prise en charge sans délai excessif.
 
+**Après l’opération, faites-vous examiner immédiatement** si vous avez une douleur forte, qui augmente ou que le paracétamol ne calme pas, une baisse brutale de la vision ou une vision moins bonne que le lendemain de l’opération, une rougeur qui apparaît ou qui augmente, du pus, un voile noir, des éclairs ou de nouvelles mouches volantes. Aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)). En dehors, ou sans réponse, allez aux [urgences ophtalmologiques 24h/24](https://docteurmajoulet.com/urgences-ophtalmologiques).
+
+Ce qui est normal, ce qui ne l’est pas, quand reprendre vos activités : voir [après l’opération de l’œil](https://docteurmajoulet.com/apres-operation).
+
 #### Questions fréquentes
 
 ##### Un implant luxé peut-il se remettre en place tout seul ?
@@ -3382,7 +3406,140 @@ La luxation ne touche le plus souvent qu’un œil. En cas de fragilité zonulai
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 19 août 2026 · Dernière mise à jour : 25 décembre 2026.
+Dernière révision : 19 août 2026 · Dernière mise à jour : 26 décembre 2026.
+
+### Après l’opération de l’œil
+
+- URL : https://docteurmajoulet.com/apres-operation
+- Description : Œil rouge, vision floue, bulle de gaz : ce qui est normal après une vitrectomie ou une cataracte, ce qui doit alerter, et quand reprendre vos activités.
+
+Rétine et cataracte : ce qui est normal, ce qui doit vous faire consulter, et quand reprendre vos activités
+
+**Après une opération de l’œil, faites-vous examiner immédiatement si vous avez :**
+
+- une douleur forte, qui augmente ou que le paracétamol ne calme pas ;
+- une baisse brutale de la vision, ou une vision moins bonne que le lendemain de l’opération ;
+- une rougeur qui apparaît ou qui augmente ;
+- du pus ou des sécrétions épaisses ;
+- un voile noir, un rideau, des éclairs ou de nouvelles mouches volantes ;
+- des nausées ou des vomissements avec une douleur de l’œil, ou qui durent plus de 24 heures.
+
+Ces signes peuvent annoncer une infection, une pression trop forte dans l’œil ou un décollement de rétine, qui se traitent en urgence. Aux heures d’ouverture, appelez le cabinet. En dehors, ou sans réponse, allez sans attendre aux [urgences ophtalmologiques](https://docteurmajoulet.com/urgences-ophtalmologiques), ouvertes 24h/24 : Quinze-Vingts (Paris 12e), Fondation Rothschild (Paris 19e) ou Cochin (Paris 14e). Prenez les documents remis à votre sortie.
+
+[Appeler le cabinet : 01 84 19 11 66](tel:+33184191166)
+
+Cette page rassemble les repères utiles après une [vitrectomie](https://docteurmajoulet.com/vitrectomie), une autre [opération de la rétine](https://docteurmajoulet.com/chirurgie-retine) ou une [opération de la cataracte](https://docteurmajoulet.com/chirurgie-cataracte). Les consignes écrites remises à votre sortie passent avant.
+
+#### Ce qui est normal, ce qui ne l’est pas
+
+Les premiers jours, un œil opéré est souvent rouge, il pleure et il gratte. Après une opération de la rétine, cela peut durer une semaine. Cette gêne doit diminuer de jour en jour.
+
+| Ce que vous ressentez | Le plus souvent normal | À faire examiner immédiatement |
+|---|---|---|
+| Rougeur | Œil rouge les premiers jours, puis de moins en moins | Rougeur qui apparaît ou qui augmente |
+| Gêne, douleur | Sensation de sable, démangeaisons, larmoiement | Douleur forte, qui augmente ou que le paracétamol ne calme pas |
+| Vision | Floue les premiers jours. Avec du gaz, très floue, mais l’œil perçoit la lumière | Baisse brutale de la vision, ou vision moins bonne que le lendemain de l’opération. Avec du gaz : vision qui s’assombrit, lumière mal perçue |
+| Paupière | Après une opération de la rétine, un peu gonflée la première semaine | De plus en plus gonflée |
+| Sécrétions | Des larmes | Du pus, des sécrétions épaisses |
+| Dans le champ de vision | Avec du gaz : une ligne qui bouge avec la tête, puis une ou plusieurs petites bulles rondes, en bas | Voile noir, rideau, éclairs ou nouvelles mouches volantes |
+| Nausées | Possibles le jour de l’opération | Nausées ou vomissements avec une douleur de l’œil, ou qui durent plus de 24 heures |
+
+#### Quand reprendre vos activités
+
+Dans tous les cas, évitez de frotter l’œil opéré. Vous ne savez pas si de l’air ou du gaz a été laissé dans votre œil ? Demandez-le au cabinet. En attendant la réponse, faites comme s’il y en avait.
+
+| Activité | Cataracte | Rétine, sans gaz | Rétine, avec air ou gaz |
+|---|---|---|---|
+| Collyres | Pendant 1 mois | Pendant 1 mois | Pendant 1 mois |
+| Position | Selon les consignes de sortie | Pas de position particulière | Trou maculaire : 48 heures, face vers le bas le jour, sur le ventre la nuit. Décollement de rétine : position indiquée à la sortie, en général 48 heures. Ne dormez pas sur le dos sans l’accord du chirurgien |
+| Protection la nuit | Coque, les premiers jours | Selon les consignes de sortie | Selon les consignes de sortie |
+| Conduire | Après le contrôle d’une semaine, si votre vision le permet | Après le contrôle d’une semaine, si votre vision le permet | Pas avant le contrôle d’une semaine, où l’on en reparle. Trou maculaire : en général 2 à 4 semaines |
+| Travailler | Arrêt d’une semaine, si nécessaire | Selon votre métier : l’arrêt est remis le jour de l’opération | Selon votre métier : l’arrêt est remis le jour de l’opération |
+| Sport et efforts | Sport doux après 1 semaine, le reste après 1 mois | Après 1 mois | Après 1 mois. Décollement de rétine : 4 à 6 semaines, sauna compris |
+| Piscine | Après 1 mois | Après 1 mois | Après 1 mois |
+| Avion, montagne | Possible si tout s’est bien passé | Possible | **Interdit** tant qu’il reste du gaz |
+| Nouvelles lunettes | Vers la 4e semaine | À voir lors des contrôles | À voir lors des contrôles |
+
+#### La bulle de gaz, du premier au dernier jour
+
+Après certaines opérations de la rétine, le chirurgien laisse une bulle d’air ou de gaz dans l’œil. Elle appuie sur la rétine le temps de la cicatrisation, puis disparaît toute seule. L’œil la remplace par son propre liquide.
+
+Le gaz est plus léger que le liquide : il flotte en haut de l’œil. Vous le voyez pourtant en bas, car l’image est renversée sur la rétine.
+
+Face vers le bas, la bulle vient se placer contre la macula, le centre de la rétine. C’est la raison de cette position après l’opération d’un [trou maculaire](https://docteurmajoulet.com/trou-maculaire). Pour un [décollement de rétine](https://docteurmajoulet.com/decollement-retine), la position dépend de l’emplacement des déchirures.
+
+##### Combien de temps la bulle reste-t-elle ?
+
+- **Air :** 7 à 10 jours.
+- **SF6 :** 2 semaines environ.
+- **C2F6 :** 4 à 5 semaines.
+- **C3F8, rarement utilisé :** jusqu’à 8 semaines.
+
+Ces durées varient d’un œil à l’autre.
+
+Si le chirurgien a laissé de l’huile de silicone à la place du gaz, elle ne disparaît pas seule : une autre opération la retire. Demandez-lui quelles consignes suivre.
+
+##### Ce qui est interdit tant qu’il reste du gaz
+
+**L’avion, la montagne et la plongée sous-marine.** En altitude, quand la pression de l’air baisse, la bulle gonfle et la pression monte dans l’œil. Elle peut bloquer la circulation du sang dans la rétine.
+
+**Le protoxyde d’azote.** Ce gaz sert contre la douleur (sous le nom de MEOPA) aux urgences, au SAMU ou chez certains dentistes, et parfois pendant une anesthésie générale. Il regonfle la bulle, et des patients ont perdu la vue de cette façon. Il est contre-indiqué tant qu’il reste du gaz, et au moins 3 mois après l’opération.
+
+#### La carte à garder sur vous
+
+En cas d’urgence, les soignants doivent savoir que votre œil contient du gaz, même si vous ne pouvez pas le leur dire. Imprimez cette carte, remplissez-la à la main et gardez-la au moins 3 mois, pliée, avec votre carte Vitale. Elle est aussi en anglais.
+
+Gaz dans l’œil Gas in the eye
+
+- **Pas de protoxyde d’azote (N₂O, MEOPA) tant qu’il reste du gaz, et au moins 3 mois après l’opération** No nitrous oxide (N₂O, “gas and air”) while gas remains, and for at least 3 months after surgery
+- **Ni avion ni altitude tant qu’il reste du gaz** No flying or high altitude while gas remains
+- **Risque : perte définitive de la vision** Risk: permanent loss of vision
+- Nom / Name
+- Opéré le / Surgery date
+- Œil / Eye : droit / right gauche / left
+- Gaz / Gas : air SF6 C2F6 C3F8
+
+Dr Alexandre Majoulet, Cabinet Ophtalife, Boulogne-Billancourt, 01 84 19 11 66
+
+#### Questions fréquentes
+
+##### Combien de temps voit-on flou après une vitrectomie ?
+
+Avec du gaz, la vision reste très floue tant que la bulle est présente : 7 à 10 jours pour l’air, 2 semaines environ pour le SF6, 4 à 5 semaines pour le C2F6. Sans gaz, elle revient peu à peu dans les jours qui suivent. Dans les deux cas, elle continue de progresser pendant plusieurs semaines à plusieurs mois.
+
+##### Je vois une ligne qui bouge : est-ce un nouveau décollement ?
+
+Si vous avez du gaz dans l’œil, c’est le plus souvent le bord de la bulle. Cette ligne reste horizontale, bouge quand vous bougez la tête et descend au fil des jours. Au-dessus d’elle, la vision doit rester claire. Une ombre ou un voile qui apparaît au-dessus de la ligne, ou qui part d’un côté et s’étend, peut annoncer un décollement : faites-vous examiner immédiatement.
+
+##### Quand la bulle a-t-elle complètement disparu ?
+
+Quand vous ne voyez plus de bulle, même petite, en bas de votre vision, quelle que soit la position de la tête. Avant de prendre l’avion, faites-le confirmer par un examen.
+
+##### J’ai du gaz dans l’œil et je dois être endormi pour autre chose : que dire ?
+
+Prévenez l’anesthésiste, le dentiste ou les secours qu’il y a du gaz dans votre œil, et montrez votre carte. Le protoxyde d’azote est contre-indiqué tant qu’il reste une bulle, et au moins 3 mois après l’opération.
+
+##### Quand ont lieu les contrôles ?
+
+Après une opération de la rétine : une semaine, un mois et trois mois après. Après une cataracte : une semaine, puis un mois après. La pupille est souvent dilatée ce jour-là, et la conduite déconseillée pendant 3 à 4 heures : venez accompagné si possible.
+
+#### Sources et références
+
+- Société française d’ophtalmologie. [Fiche d’information n° 12a, Vitrectomie](https://www.sfo-online.fr/sites/www.sfo-online.fr/files/medias/documents/12a_Vitrectomie_0.pdf), révisée en mars 2024.
+- Société française d’ophtalmologie et SAFIR. [Fiche d’information n° 1, Opération de la cataracte](https://www.sfo-online.fr/sites/www.sfo-online.fr/files/medias/documents/1%20Cataracte%20Fiche%20SFO%201.pdf), janvier 2026.
+- Centre hospitalier de l’Université de Montréal. [Prendre soin de mon œil après une opération de la rétine](https://www.chumontreal.qc.ca/sites/default/files/2020-11/62-3-prendre-soin-de-mon-oeil-apres-une-operation-de-la-retine.pdf), révisée en mai 2024.
+- Gloucestershire Hospitals NHS. [Vitrectomy surgery](https://gloshospitals.nhs.uk/documents/23283/Vitrectomy_surgery_GHPI0649_02_25.pdf), février 2025.
+- ANSM. [Résumé des caractéristiques d’un médicament à base de protoxyde d’azote (MEOPA)](https://agence-prd.ansm.sante.fr/php/ecodex/rcp/R0396387.htm), rubriques 4.3 et 4.5, mis à jour le 22 novembre 2022.
+- Hart RH, et al. Loss of vision caused by expansion of intraocular perfluoropropane gas during nitrous oxide anesthesia. Am J Ophthalmol. 2002;134:761-3. [DOI](https://doi.org/10.1016/s0002-9394(02)01654-9)
+- Dieckert JP, et al. Air travel and intraocular gas. Ophthalmology. 1986;93:642-5. [DOI](https://doi.org/10.1016/s0161-6420(86)33687-x)
+
+##### Auteur et révision médicale
+
+**[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
+
+Rédigé à partir des fiches d’information de la [Société française d’ophtalmologie sur la vitrectomie (2024)](https://www.sfo-online.fr/sites/www.sfo-online.fr/files/medias/documents/12a_Vitrectomie_0.pdf) et sur [l’opération de la cataracte (2026)](https://www.sfo-online.fr/sites/www.sfo-online.fr/files/medias/documents/1%20Cataracte%20Fiche%20SFO%201.pdf). / Dernière mise à jour : 26 décembre 2026.
+
+*Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
 ## Signes d’alerte — le jour même ou sous 24-48 h
 
@@ -3998,6 +4155,10 @@ Contrôle un mois après l’opération.
 
 Ces repères ne remplacent pas les consignes personnalisées remises à la sortie. Dr Alexandre Majoulet, Cabinet Ophtalife, 37 rue d’Aguesseau, 92100 Boulogne-Billancourt, 01 84 19 11 66.
 
+**Après l’opération, faites-vous examiner immédiatement** si vous avez une douleur forte, qui augmente ou que le paracétamol ne calme pas, une baisse brutale de la vision ou une vision moins bonne que le lendemain de l’opération, une rougeur qui apparaît ou qui augmente, du pus, un voile noir, des éclairs ou de nouvelles mouches volantes.
+
+[Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Après l’opération : les suites](https://docteurmajoulet.com/apres-operation)
+
 **Phacoémulsification.** La pupille est dilatée ; le cristallin est fragmenté par ultrasons à travers une petite incision de la cornée, puis aspiré.
 
 **Implant.** Un implant souple et permanent remplace le cristallin opacifié, dans le sac capsulaire.
@@ -4048,7 +4209,7 @@ L’implant est prévu pour toute la vie et ne demande aucun entretien. Il peut 
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 20 août 2026 · Dernière mise à jour : 1er décembre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 20 août 2026 · Dernière mise à jour : 26 décembre 2026.
 
 ### Cataracte
 
@@ -4182,7 +4343,7 @@ Les étapes sont :
 
 #### Suites opératoires et récupération
 
-**Signes devant faire reconsulter en urgence :** douleur oculaire intense, **baisse brutale de la vision**, rougeur importante avec photophobie marquée, apparition de mouches volantes, voile noir ou éclairs lumineux. Ces signes peuvent évoquer une **endophtalmie** (infection intraoculaire, rare mais grave) ou un **décollement de rétine**.
+**Après l’opération, faites-vous examiner immédiatement** si vous avez une douleur forte, qui augmente ou que le paracétamol ne calme pas, une baisse brutale de la vision ou une vision moins bonne que le lendemain de l’opération, une rougeur qui apparaît ou qui augmente, du pus, un voile noir, des éclairs ou de nouvelles mouches volantes. Autre signe : une forte gêne à la lumière (photophobie) avec un œil rouge. Ces signes peuvent évoquer une **endophtalmie** (infection intraoculaire, rare mais grave) ou un **décollement de rétine**.
 
 [Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
 
@@ -4194,6 +4355,7 @@ Les étapes sont :
 - **Conduite** : après le contrôle d’une semaine, si la vision le permet.
 - **Avion** : pas de contre-indication si l’opération s’est bien déroulée.
 - Contrôles habituels une semaine, puis un mois après l’opération. Prescription définitive des lunettes vers la 4e semaine.
+- Autres activités (dormir, sport, travail) : voir [quand reprendre vos activités](https://docteurmajoulet.com/apres-operation#reprendre-vos-activites).
 - Deuxième œil habituellement opéré à 1 à 4 semaines d’intervalle.
 
 #### Risques et complications
@@ -4244,7 +4406,7 @@ C’est une **chirurgie très fréquente** : environ 640 000 opérations par an 
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 20 août 2026 · Dernière mise à jour : 25 décembre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 20 août 2026 · Dernière mise à jour : 26 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -4317,6 +4479,10 @@ L’intervention est indolore. Le deuxième œil est opéré habituellement 1 à
 - **Activités** : arrêt de travail d’une semaine, si nécessaire ; conduite après le contrôle d’une semaine, si la vision le permet ; sport sans impact à partir de 1 semaine, piscine et sports de contact à partir de 1 mois.
 - **Lunettes définitives** : prescrites après stabilisation, en général vers la 4e semaine.
 
+**Après l’opération, faites-vous examiner immédiatement** si vous avez une douleur forte, qui augmente ou que le paracétamol ne calme pas, une baisse brutale de la vision ou une vision moins bonne que le lendemain de l’opération, une rougeur qui apparaît ou qui augmente, du pus, un voile noir, des éclairs ou de nouvelles mouches volantes.
+
+[Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Après l’opération : les suites](https://docteurmajoulet.com/apres-operation)
+
 #### Résultats attendus
 
 - Acuité de loin d’au moins 5/10 sans lunettes chez 8 yeux sur 10, et avec lunettes chez 95 % des yeux sans autre maladie (registre britannique, 180 114 yeux).
@@ -4351,7 +4517,7 @@ La chirurgie de la cataracte est une intervention courante et très encadrée ; 
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 25 décembre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 26 décembre 2026.
 
 #### Prendre rendez-vous
 
@@ -4419,6 +4585,10 @@ Anesthésie locale avec sédation, hospitalisation ambulatoire, durée de l’in
 - Éviter les traumatismes oculaires et les frottements les premiers jours : une rotation significative survient, si elle doit survenir, dans les 2 premières semaines.
 - Stabilité réfractive définitive à 4-6 semaines.
 
+**Après l’opération, faites-vous examiner immédiatement** si vous avez une douleur forte, qui augmente ou que le paracétamol ne calme pas, une baisse brutale de la vision ou une vision moins bonne que le lendemain de l’opération, une rougeur qui apparaît ou qui augmente, du pus, un voile noir, des éclairs ou de nouvelles mouches volantes.
+
+[Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Après l’opération : les suites](https://docteurmajoulet.com/apres-operation)
+
 #### Résultats attendus
 
 - Astigmatisme résiduel inférieur à 0,50 D chez environ 7 yeux sur 10 (méta-analyse Cochrane, 2019).
@@ -4453,7 +4623,7 @@ Anesthésie locale avec sédation, hospitalisation ambulatoire, durée de l’in
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 25 décembre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 26 décembre 2026.
 
 #### Prendre rendez-vous
 
@@ -4544,6 +4714,10 @@ Identique à la chirurgie de la cataracte par phacoémulsification ; voir la pag
 - **Explant-échange** pour un implant monofocal en cas d’intolérance définitive : il reste rare, la plupart des gênes ayant une cause traitable (correction optique d’appoint, laser de la capsule, traitement de la sécheresse).
 - La meilleure prévention reste la sélection préopératoire.
 
+**Après l’opération, faites-vous examiner immédiatement** si vous avez une douleur forte, qui augmente ou que le paracétamol ne calme pas, une baisse brutale de la vision ou une vision moins bonne que le lendemain de l’opération, une rougeur qui apparaît ou qui augmente, du pus, un voile noir, des éclairs ou de nouvelles mouches volantes.
+
+[Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Après l’opération : les suites](https://docteurmajoulet.com/apres-operation)
+
 #### Alternatives
 
 - **[Implants monofocaux](https://docteurmajoulet.com/implants-monofocaux)** avec lunettes de près : solution remboursée, contraste préservé, halos plus rares la nuit.
@@ -4567,7 +4741,7 @@ Identique à la chirurgie de la cataracte par phacoémulsification ; voir la pag
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 25 décembre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 26 décembre 2026.
 
 #### Prendre rendez-vous
 
