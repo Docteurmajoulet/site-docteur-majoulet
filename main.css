@@ -9504,3 +9504,71 @@ html:not(.js) .simulation,
     main .carte-gaz .carte-gaz-champs li { min-height: 20pt; align-items: flex-end; }
     html.imprimer-frise .carte-gaz-intro { display: none; }
 }
+
+/* TECH70C-2026-12-26 — « Écouter la page » (ecoute.js) : bouton de la barre de confort, lecteur en bas de l’écran, passage lu entouré */
+.confort button[data-ecouter]:not([data-pret]) { visibility: hidden; }   /* place gardée : rien ne bouge quand le script arrive */
+.confort button[data-ecouter] { gap: 8px; }
+.confort button[data-ecouter] svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ecoute-lu {
+    outline: 2px solid currentColor;   /* couleur du texte : visible sur fond clair, sombre ou contrasté */
+    outline-offset: 5px;
+    border-radius: 2px;
+}
+.ecoute {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 95;
+    padding: 10px 14px calc(12px + env(safe-area-inset-bottom));
+    background: var(--prusse);
+    color: var(--blanc-naturel);
+}
+.ecoute-titre {
+    max-width: 40rem;
+    margin: 0 auto 8px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: inherit;
+    text-align: center;
+}
+.ecoute-boutons,
+.ecoute-boutons > div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+.ecoute button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+    min-height: 48px;
+    padding: 0 12px;
+    border: 1px solid rgba(249, 247, 242, 0.55);
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+}
+.ecoute button.ecoute-principal {
+    min-width: 7.2em;   /* « Pause » et « Reprendre » : la rangée ne bouge pas sous le doigt */
+    border-color: var(--blanc-naturel);
+    background: var(--blanc-naturel);
+    color: var(--prusse);
+}
+.ecoute button[aria-pressed="true"] { border-color: var(--blanc-naturel); background: var(--blanc-naturel); color: var(--prusse); }
+.ecoute button:focus-visible { outline: 3px solid var(--sable-light); outline-offset: 2px; }
+.ecoute svg { width: 22px; height: 22px; fill: currentColor; }
+html.ecoute-active .sticky-rdv { display: none; }   /* une seule barre en bas ; elle revient à la fermeture */
+html.ecoute-active body { padding-bottom: 190px; }
+@media print { .ecoute { display: none !important; } .ecoute-lu { outline: 0; } }

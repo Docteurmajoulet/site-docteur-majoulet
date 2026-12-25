@@ -1158,8 +1158,9 @@ def check(root):
     for pg in pages.values():
         for _m in re.findall(r'\bclass="([^"]*)"', pg.txt): _cls_html67.update(_m.split())
         for _m in re.findall(r'<script\b[^>]*>(.*?)</script>', pg.txt, re.S): _cls_html67.update(re.findall(r'[\w-]+', _m))
-    with open(os.path.join(root, 'nav.js'), encoding='utf-8') as _f: _cls_html67.update(re.findall(r'[\w-]+', _f.read()))
-    for _c in sorted(_cls_css67 - _cls_html67): E(f'main.css : classe « .{_c} » absente des pages et de nav.js (règle morte à retirer, ou faute de frappe) — TECH67BY')
+    for _js67 in ('nav.js', 'ecoute.js'):   # ecoute.js : lecteur de « Écouter la page » (TECH70C)
+        with open(os.path.join(root, _js67), encoding='utf-8') as _f: _cls_html67.update(re.findall(r'[\w-]+', _f.read()))
+    for _c in sorted(_cls_css67 - _cls_html67): E(f'main.css : classe « .{_c} » absente des pages, de nav.js et d’ecoute.js (règle morte à retirer, ou faute de frappe) — TECH67BY')
     # ---- TECH67BZ-2026-09-21 : bloc « rendez-vous » des fiches — un paragraphe .cta-alt de plusieurs liens est une rangée .cta-links (sans <br> ni
     #      séparateur : chaque lien a sa zone de 44 px), et le numéro de téléphone reste la dernière ligne du bloc
     def _div_inner67(txt, start):
@@ -1341,6 +1342,19 @@ def check(root):
     for _c in ('html.texte-2 {', 'html.texte-3 {', 'html.contraste {'):
         if _c not in css_txt: E(f'main.css : règle « {_c.strip(" {")} » absente — TECH69BF')
     if 'Confort de lecture' not in pages['confidentialite.html'].txt: E('confidentialite.html : le choix gardé dans le navigateur (confort de lecture) n’est plus mentionné — TECH69BF')
+    # ---- TECH70C-2026-12-26 : « Écouter la page » sur chaque fiche en français (ecoute.js), même version que nav.js ; voix de l'appareil seulement,
+    #      sinon Chrome et Edge peuvent envoyer le texte à Google ou à Microsoft (localService) ; lecteur éprouvé par ecoute.mjs.
+    #      Pas sur /urgences-ophtalmologiques : sur téléphone, le bouton repousse les numéros 24h/24 hors du premier écran (TECH69AM).
+    _js = open(os.path.join(root, 'ecoute.js'), encoding='utf-8').read() if exists('ecoute.js') else ''
+    for _x in ('v.localService &&', "addEventListener('pagehide'", 'prefers-reduced-motion'):
+        if _x not in _js: E(f'ecoute.js : « {_x} » absent — TECH70C')
+    if re.search(r'innerHTML|insertAdjacentHTML|\.style\b|fetch\(|XMLHttpRequest|sendBeacon', _js): E('ecoute.js : écriture de HTML, style en ligne ou envoi de données — TECH70C')
+    for name, pg in pages.items():
+        _v = re.search(r'src="/nav\.js\?v=(\w+)"', pg.txt)
+        _attendu = '<article class="pathology-content">' in pg.txt and name not in ('en.html', 'urgences-ophtalmologiques.html')
+        if (pg.txt.count('data-ecouter') == 1 and _v and pg.txt.count(f'<script type="module" src="/ecoute.js?v={_v.group(1)}"></script>') == 1) != _attendu:
+            E(f'{name} : bouton « Écouter la page » ' + ('absent, en double ou script d’une autre version' if _attendu else 'non prévu ici') + ' — TECH70C')
+    if 'Écouter la page' not in pages['confidentialite.html'].txt: E('confidentialite.html : « Écouter la page » n’est plus expliqué — TECH70C')
     # TECH69AR-2026-11-22 : sur téléphone, les tableaux des fiches s'empilent (table.empile) ; chaque cellule après la première porte
     # le nom de sa colonne (data-label), sans quoi la valeur s'afficherait sans son intitulé. Les paliers de /secheresse-oculaire gardent leur règle.
     for _n, _pg in pages.items():

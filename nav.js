@@ -568,7 +568,7 @@
     if (barresConfort.length) {
         document.addEventListener('click', function (e) {
             var bouton = e.target.closest ? e.target.closest('.confort button') : null;
-            if (!bouton) { return; }
+            if (!bouton || bouton.hasAttribute('data-ecouter')) { return; }   /* « Écouter la page » : ecoute.js (TECH70C) */
             var taille = bouton.getAttribute('data-texte');
             var contraste = racineDoc.classList.contains('contraste');
             if (!taille) { contraste = !contraste; taille = racineDoc.classList.contains('texte-3') ? '3' : racineDoc.classList.contains('texte-2') ? '2' : '1'; }
