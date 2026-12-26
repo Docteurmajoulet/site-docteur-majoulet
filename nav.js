@@ -354,6 +354,14 @@
         });
         return feries.indexOf(mois + '-' + jour) !== -1;
     };
+    /* ---------- TECH70D-2026-12-26 : jours où le cabinet ferme à une autre heure que d’habitude ----------
+       Jeudi 31 décembre 2026 : 18 h au lieu de 20 h (Dr Majoulet, 26/12). « fin: 0 » vaudrait une fermeture toute la journée. La ligne
+       s’affiche avec les horaires (accueil, /contact, page de Boulogne, menu du téléphone) sept jours avant, puis disparaît le
+       lendemain : rien à retirer des pages. */
+    var HORAIRES_PARTICULIERS = [{ annee: 2026, mois: 12, jour: 31, fin: 18, nom: 'jeudi 31 décembre' }];
+    var horaireParticulier = function (annee, mois, jour) {
+        return HORAIRES_PARTICULIERS.filter(function (x) { return x.annee === annee && x.mois === mois && x.jour === jour; })[0] || null;
+    };
     var etatCabinetParis = function () {
         if (!window.Intl || !Intl.DateTimeFormat) { return null; }
         try {
@@ -361,9 +369,12 @@
             new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Paris', weekday: 'short', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric', hour12: false })
                 .formatToParts(new Date()).forEach(function (p) { heureParis[p.type] = p.value; });
             var fin = { Mon: 20, Tue: 20, Wed: 20, Thu: 20, Fri: 18, Sat: 18 }[heureParis.weekday];
-            if (jourFerie(parseInt(heureParis.year, 10), parseInt(heureParis.month, 10), parseInt(heureParis.day, 10))) { fin = 0; }
+            var annee = parseInt(heureParis.year, 10), mois = parseInt(heureParis.month, 10), jour = parseInt(heureParis.day, 10);
+            if (jourFerie(annee, mois, jour)) { fin = 0; }
+            var particulier = horaireParticulier(annee, mois, jour);
+            if (particulier) { fin = particulier.fin; }
             var h = parseInt(heureParis.hour, 10) % 24;
-            return { ouvert: Boolean(fin && h >= 9 && h < fin), fin: fin || 0, minute: parseInt(heureParis.minute, 10) || 0, seconde: parseInt(heureParis.second, 10) || 0 };
+            return { ouvert: Boolean(fin && h >= 9 && h < fin), fin: fin || 0, date: Date.UTC(annee, mois - 1, jour), minute: parseInt(heureParis.minute, 10) || 0, seconde: parseInt(heureParis.second, 10) || 0 };
         } catch (e) { return null; /* fuseau inconnu */ }
     };
     /* ---------- TECH69AH-2026-10-29 : barre fixe selon l’heure de Paris (demande du Dr Majoulet, 29/10) ----------
@@ -445,6 +456,41 @@
         urgences: CABINET_FERME + '.'
     };
     Array.prototype.forEach.call(document.querySelectorAll('[data-mention-ferme]'), function (el) { el.textContent = MENTIONS_FERME[el.getAttribute('data-mention-ferme')] || ''; });
+    /* TECH70D : la ligne de l’horaire particulier, recalculée avec le reste (une page peut rester ouverte plusieurs jours) */
+    var lignesParticulieres = [];
+    var afficherParticulier = function (etat) {
+        lignesParticulieres.forEach(function (el) { if (el.parentNode) { el.parentNode.removeChild(el); } });
+        lignesParticulieres = [];
+        if (!etat) { return; }
+        HORAIRES_PARTICULIERS.forEach(function (x) {
+            var avant = (Date.UTC(x.annee, x.mois - 1, x.jour) - etat.date) / 86400000;
+            if (avant < 0 || avant > 7) { return; }
+            var poser = function (parent, el, suivant) { parent.insertBefore(el, suivant || null); lignesParticulieres.push(el); };
+            var creer = function (balise, texte) { var el = document.createElement(balise); el.textContent = texte; return el; };
+            var nom = x.nom.charAt(0).toUpperCase() + x.nom.slice(1);
+            var heures = x.fin ? '9\u00a0h – ' + x.fin + '\u00a0h' : 'fermé';
+            Array.prototype.forEach.call(document.querySelectorAll('.cv12-hours'), function (liste) {
+                var li = document.createElement('li');
+                li.setAttribute('data-horaire-particulier', '');
+                li.appendChild(creer('span', nom));
+                var h = creer('span', heures);
+                h.className = 'cv12-h';
+                li.appendChild(h);
+                poser(liste, li, liste.lastElementChild);
+            });
+            Array.prototype.forEach.call(document.querySelectorAll('[data-place-horaire]'), function (place) {
+                var el = creer('span', nom + '\u00a0: ' + heures);
+                el.setAttribute('data-horaire-particulier', '');
+                el.insertBefore(document.createElement('br'), el.firstChild);
+                poser(place, el);
+            });
+            Array.prototype.forEach.call(document.querySelectorAll('.drawer-horaires'), function (p) {
+                var el = creer('span', ' · ' + x.nom + ' ' + (x.fin ? '9\u00a0h-' + x.fin + '\u00a0h' : 'fermé'));
+                el.setAttribute('data-horaire-particulier', '');
+                poser(p, el);
+            });
+        });
+    };
     var etatCabinet = document.querySelector('[data-etat-cabinet]');
     var urgencesFerme = document.querySelector('[data-urgences-ferme]');
     var lblTel = stickyRdv ? stickyRdv.querySelector('.sticky-tel .lbl') : null;
@@ -462,6 +508,7 @@
         var ferme = Boolean(etat) && !ouvert;
         body.classList.toggle('cabinet-ouvert', ouvert);
         body.classList.toggle('cabinet-ferme', ferme);
+        afficherParticulier(etat);
         if (lienRdv) {
             if (lblTel) { lblTel.textContent = ouvert ? 'Appeler le cabinet' : libellesOrigine.tel; }
             if (texteRdv) { texteRdv.nodeValue = ouvert ? 'Rendez-vous' : libellesOrigine.rdv; }

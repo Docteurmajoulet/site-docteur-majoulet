@@ -812,6 +812,33 @@ try {
       await ctx.close();
     }
   }
+  // TECH70D-2026-12-26 — jeudi 31 décembre 2026, le cabinet ferme à 18 h (Dr Majoulet, 26/12) : 17 h 30 ouvert, 18 h 30 fermé ; la veille
+  // à 19 h ouvert ; un autre 31 décembre, horaire habituel. La ligne « Jeudi 31 décembre : 9 h – 18 h » est affichée du 24 au 31, pas avant ni après.
+  for (const slug of ['index', 'contact', 'ophtalmologue-boulogne-billancourt'].filter(s => slugs.includes(s))) {
+    for (const [quand, ouvert, ligne] of [['2026-12-31T17:30:00+01:00', true, true], ['2026-12-31T18:30:00+01:00', false, true], ['2026-12-30T19:00:00+01:00', true, true],
+      ['2026-12-23T10:30:00+01:00', true, false], ['2027-01-04T10:30:00+01:00', true, false], ['2027-12-31T17:30:00+01:00', true, false]]) {
+      for (const w of [390, 1366]) {
+        const ctx = await _newContext({ viewport: { width: w, height: 844 }, deviceScaleFactor: 1, locale: 'fr-FR' });
+        await ctx.clock.setFixedTime(new Date(quand));
+        await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
+        const page = await ctx.newPage();
+        try {
+          await page.goto(urlFor(slug, PORT), { waitUntil: 'networkidle', timeout: 30000 });
+          const r = await page.evaluate(() => {
+            const els = [...document.querySelectorAll('main [data-horaire-particulier]')];
+            const menu = document.querySelector('.drawer-horaires [data-horaire-particulier]');
+            return { ouvert: document.body.classList.contains('cabinet-ouvert'), lignes: els.map(e => e.textContent.replace(/\s+/g, ' ').trim()), visibles: els.every(e => e.offsetHeight > 0),
+              menu: menu ? menu.textContent.replace(/\s+/g, ' ').trim() : null, deborde: document.documentElement.scrollWidth - innerWidth };
+          });
+          const texte = r.lignes.join('|').replace(/ :/g, '');
+          const bon = r.ouvert === ouvert && r.deborde <= 0 && (ligne ? /^Jeudi 31 décembre ?9 h – 18 h$/.test(texte) && r.visibles && r.menu === '· jeudi 31 décembre 9 h-18 h' : !r.lignes.length && !r.menu);
+          if (!bon) failures.push(`${slug} @${w} horaire du 31 décembre (${quand}) — attendu ${ouvert ? 'ouvert' : 'fermé'}, ligne ${ligne ? 'affichée' : 'absente'}, trouvé ${JSON.stringify(r)} (TECH70D)`);
+          loads++;
+        } catch (e) { failures.push(`${slug} @${w} horaire du 31 décembre (${quand}) — ${String(e).slice(0, 160)}`); }
+        await ctx.close();
+      }
+    }
+  }
   // TECH69AI-2026-10-29 — badge « Ouvert / Fermé » de /urgences : même calcul (fermé le mercredi 11 novembre, ouvert le jeudi 12).
   if (slugs.includes('urgences-ophtalmologiques')) {
     for (const [quand, attendu] of [['2026-11-11T10:30:00+01:00', 'Fermé'], ['2026-11-12T10:30:00+01:00', 'Ouvert']]) {
