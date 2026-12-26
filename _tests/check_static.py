@@ -1404,6 +1404,18 @@ def check(root):
         for _phrase in ('Il n’y a pas de consultation à la clinique.', 'Il ne consulte pas à la Clinique Jouvenet.',
                         'à Boulogne-Billancourt, commune voisine du 16<sup>e</sup> arrondissement'):
             if _phrase not in _paris.txt: E(f'chirurgien-retine-paris.html : phrase validée absente (« {_phrase} ») — TECH69AU')
+    # ---- TECH70F-2026-12-26 : audit SEO du 26/12. L'accueil est la page que Google montre sur « ophtalmologue boulogne billancourt » : son titre
+    # porte le nom complet de la ville (il existe aussi Boulogne-sur-Mer), et la page de Boulogne porte celui du cabinet pour ne pas lui faire concurrence.
+    # La page Paris garde le tableau des opérations, tiré des fiches : si une durée ou une position change sur une fiche, la changer aussi ici.
+    if 'index.html' in pages and '<title>Dr Alexandre Majoulet | Ophtalmologue à Boulogne-Billancourt</title>' not in pages['index.html'].txt: E('index.html : titre sans « Ophtalmologue à Boulogne-Billancourt » — TECH70F')
+    if 'ophtalmologue-boulogne-billancourt.html' in pages and '<title>Cabinet Ophtalife à Boulogne-Billancourt | ' not in pages['ophtalmologue-boulogne-billancourt.html'].txt: E('ophtalmologue-boulogne-billancourt.html : titre qui concurrence l’accueil — TECH70F')
+    if _paris:
+        _tab = re.search(r'(?s)<table[^>]*aria-labelledby="les-operations-de-la-retine".*?</table>', _paris.txt)
+        for _fait, _fiche, _source in (('en général 45&nbsp;minutes', 'decollement-retine.html', r'en général 45(?:&nbsp;| )minutes'), ('en général 48&nbsp;heures', 'decollement-retine.html', r'en général 48(?:&nbsp;| )heures'),
+                                       ('environ 40&nbsp;minutes', 'trou-maculaire.html', r'environ 40(?:&nbsp;| )minutes'), ('Pendant 48&nbsp;heures, face vers le bas', 'trou-maculaire.html', r'48(?:&nbsp;| )heures'),
+                                       ('30 à 45&nbsp;minutes', 'membrane-epiretinienne.html', r'30 à 45(?:&nbsp;| )minutes'), ('tous les 6&nbsp;mois', 'membrane-epiretinienne.html', r'tous les 6(?:&nbsp;| )mois')):
+            if not _tab or _fait not in _tab.group(0): E(f'chirurgien-retine-paris.html : tableau des opérations sans « {_fait} » — TECH70F')
+            if _fiche in pages and not re.search(_source, pages[_fiche].txt): E(f'{_fiche} : « {_fait} » n’y est plus, alors que la page Paris le donne — TECH70F')
     for name, pg in pages.items():
         if re.search(r'consult\w*\s+(?:aussi\s+)?à la (?:<strong>)?Clinique Jouvenet', re.sub(r'ne consulte pas à la Clinique Jouvenet', '', pg.txt)):
             E(f'{name} : la page dit qu’il consulte à la Clinique Jouvenet (il y opère, il n’y consulte pas) — TECH69AU')
