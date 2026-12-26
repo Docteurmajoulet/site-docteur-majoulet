@@ -495,7 +495,7 @@ Métro Boulogne-Jean Jaurès (ligne 10) ou Marcel Sembat (ligne 9). Pour prépar
 
 ##### Le cabinet est-il accessible aux personnes à mobilité réduite ?
 
-Oui, le cabinet est aménagé pour les personnes à mobilité réduite. Signalez-le au secrétariat en prenant rendez-vous.
+Oui. Signalez-le au secrétariat en prenant rendez-vous, pour que votre venue soit préparée.
 
 ##### Quelles langues sont parlées en consultation ?
 
@@ -1216,7 +1216,7 @@ C’est la forme la plus fréquente, et la plus lente : les **cellules visuelles
 
 ##### Forme humide (exsudative ou néovasculaire) : 15 à 20 % des cas
 
-Des vaisseaux anormaux, les **néovaisseaux choroïdiens**, poussent sous la macula. Fragiles, ils **fuient** (exsudation, œdème) et peuvent **saigner** : la vision baisse **vite**, en quelques semaines. C’est une **urgence relative** : plus le traitement commence tôt, meilleur est le résultat sur la vision. Une page dédiée détaille les [sous-types de néovaisseaux (type 1, 2, 3, vasculopathie polypoïdale)](https://docteurmajoulet.com/dmla-humide).
+Des vaisseaux anormaux, les **néovaisseaux choroïdiens**, poussent sous la macula. Fragiles, ils **fuient** (exsudation, œdème) et peuvent **saigner** : la vision baisse **vite**, en quelques semaines. C’est une **urgence thérapeutique relative** : plus le traitement commence tôt, meilleur est le résultat sur la vision. Une page dédiée détaille les [sous-types de néovaisseaux (type 1, 2, 3, vasculopathie polypoïdale)](https://docteurmajoulet.com/dmla-humide).
 
 ##### Maculopathie liée à l’âge débutante
 
@@ -2391,7 +2391,7 @@ La durée dépend de la maladie et du tamponnement : 48 heures pour un trou macu
 
 La vitrectomie par micro-incisions est une chirurgie sûre. Comme toute opération de l’œil, elle comporte des risques. Les principaux :
 
-- **Cataracte** : si le cristallin est conservé, elle progresse dans plus de 95 % des yeux dans les 2 ans. En chirurgie de la macula, elle est donc souvent opérée dans le même temps (phaco-vitrectomie) ; pas dans le décollement de rétine, sauf si elle gêne l’opération.
+- **Cataracte** : si le cristallin est conservé, elle progresse dans plus de 95 % des yeux dans les 2 ans. En chirurgie de la macula, elle est donc souvent opérée dans le même temps (phaco-vitrectomie) ; pas dans le décollement de rétine, sauf si elle est déjà gênante.
 - **Pression de l’œil élevée** (hypertonie oculaire), passagère (inflammation, tamponnement) ou durable (glaucome après vitrectomie).
 - **Infection de l’œil** (endophtalmie) : rare, de l’ordre de **0,03 à 0,1 %** (moins de 1 cas sur 1 000).
 - **Nouveau décollement de rétine** : 1 à 5 % selon les indications.
@@ -4309,7 +4309,7 @@ La consultation pré-opératoire comprend :
 - **Mesure de l’acuité visuelle** de loin et de près, avec et sans correction.
 - **Examen à la lampe à fente** (microscope) : il confirme la cataracte et précise son type.
 - **Mesure de la pression intraoculaire**.
-- **Fond d’œil** après dilatation : recherche d’une maladie de la rétine (DMLA, membrane épirétinienne, œdème maculaire diabétique ou OMD) qui peut influencer le résultat et le choix de l’implant.
+- **Fond d’œil** après dilatation : recherche d’une maladie de la rétine (DMLA, membrane épirétinienne, œdème maculaire diabétique) qui peut influencer le résultat et le choix de l’implant.
 - **Biométrie optique** : mesures de l’œil pour calculer la **puissance de l’implant**.
 - **Kératométrie ou topographie** (courbure de la cornée), si astigmatisme ou implant premium envisagé.
 - **OCT maculaire** (coupe de la rétine) : recommandé pour écarter une maladie de la macula pouvant limiter le résultat.
@@ -4590,7 +4590,7 @@ Les **contre-indications relatives** : maladie de la rétine gênant la fixation
 
 #### Principe et choix de l’implant
 
-L’implant torique est une lentille monofocale classique à laquelle s’ajoute un **cylindre correcteur** sur l’une des faces. Des **marques gravées** sur l’optique indiquent l’axe du cylindre : le chirurgien aligne l’implant sur l’axe prévu de la cornée. Les implants modernes en acrylique hydrophobe sont les plus stables. Les implants actuels tournent peu : moins de 4° en moyenne à un an dans l’essai randomisé le plus large.
+L’implant torique est une lentille monofocale classique à laquelle s’ajoute un **cylindre correcteur** sur l’une des faces. Des **marques gravées** sur l’optique indiquent l’axe du cylindre : le chirurgien aligne l’implant sur l’axe prévu de la cornée. Les implants modernes en acrylique hydrophobe, à haptiques fermées ou en plaque, sont les plus stables. Les implants actuels tournent peu : moins de 4° en moyenne à un an dans l’essai randomisé le plus large.
 
 Les cylindres disponibles couvrent en général de 1,00 à 6,00 D au plan de l’implant (T2 à T9). Au-delà, un geste complémentaire (LASIK de retouche, PKR) peut être envisagé.
 
@@ -4694,7 +4694,7 @@ Les contre-indications, absolues ou relatives, comptent autant que les indicatio
 - Glaucome avec atteinte nette du champ visuel ou du nerf optique.
 - Maladie du nerf optique (neuropathie optique).
 - Sécheresse oculaire sévère non contrôlée : elle dégrade l’image et accentue halos et éblouissements.
-- Kératocône, astigmatisme irrégulier, cornée déjà opérée au laser (LASIK, PKR).
+- Kératocône, astigmatisme irrégulier, cornée déjà opérée au laser (LASIK, PKR), qui demande un calcul particulier de l’implant.
 - Dystrophie endothéliale avancée (Fuchs).
 - Métiers ou loisirs qui demandent une très bonne vision de nuit : chauffeur de nuit, pilote, chirurgien intervenant de nuit. Pour ces profils, un **implant EDOF** modéré est préférable au trifocal.
 - Personnalité perfectionniste ou anxieuse : facteur majeur d’insatisfaction.
@@ -4918,7 +4918,7 @@ La **photocoagulation laser rétinienne** consiste à appliquer de fins impacts 
 - **Rétinopathie diabétique proliférante** (et sévère non proliférante à haut risque) : **panphotocoagulation rétinienne (PPR)**. Les impacts couvrent toute la périphérie de la rétine, mal irriguée, en épargnant la macula et le nerf optique. Elle réduit la production de VEGF et fait régresser les néovaisseaux (vaisseaux anormaux).
 - **Occlusion de la veine centrale de la rétine (OVCR) ischémique** avec néovaisseaux sur l’iris ou la rétine (risque de glaucome néovasculaire) : PPR rapide.
 - **Occlusion de branche veineuse rétinienne (OBVR) ischémique** avec néovaisseaux : laser sur la seule zone ischémique.
-- **Déchirures de la rétine avec symptômes** (éclairs, corps flottants) : **barrage laser** en couronne autour de la déchirure, pour empêcher la progression vers un décollement. Voir [déchirure rétinienne](https://docteurmajoulet.com/dechirure-retine-corps-flottants).
+- **Déchirures de la rétine avec symptômes** (éclairs, corps flottants) : **barrage laser** en couronne autour de la déchirure, qui réduit fortement le risque de décollement. Voir [déchirure rétinienne](https://docteurmajoulet.com/dechirure-retine-corps-flottants).
 - **Rétinoschisis acquis étendu** à risque, angiomes rétiniens, maladie de Coats, rétinopathie radique, certaines pathologies vasculaires rares.
 - **Œdème maculaire diabétique focal** : laser focal ou micropulse sur les points qui fuient, désormais en deuxième intention après les anti-VEGF (DRCR.net Protocol I).
 
@@ -5316,7 +5316,7 @@ Le patient décrit une baisse brutale de la vision d’un œil, indolore et souv
 - **Occlusion d’une branche de l’artère rétinienne** (OBAR) : baisse partielle de la vision, déficit en quadrant.
 - **Occlusion de la veine centrale de la rétine** ([OVCR](https://docteurmajoulet.com/occlusions-veineuses)) : hémorragies disséminées, veines tortueuses.
 - **Neuropathie optique ischémique antérieure** (NOIA) : œdème papillaire pâle sectoriel, déficit altitudinal.
-- **AVC occipital** : hémianopsie bilatérale homonyme (atteinte du cortex visuel).
+- **AVC occipital** : hémianopsie latérale homonyme (atteinte du cortex visuel).
 - **Décollement de rétine étendu**.
 
 **Fond d’œil d’une occlusion d’une artère de la rétine, associée à une occlusion veineuse.** La plage blanchâtre, entre le nerf optique et le centre de la macula, est la rétine privée de sang. Au bord du nerf optique, l’hémorragie en flammèche et, autour, les petits points hémorragiques viennent de l’occlusion veineuse.
@@ -5902,7 +5902,7 @@ Le rendez-vous d’injection est un créneau de **20 minutes**, mais prévoyez *
 
 ##### Faut-il traiter en urgence un néovaisseau du myope fort ?
 
-**Semi-urgente.** L’objectif est de commencer les injections dans les **1 à 2 semaines** suivant le diagnostic. Un retard réduit les chances de récupération visuelle complète car l’aire maculaire, plus petite chez le myope fort, tolère mal les hémorragies et l’exsudation prolongées. Tout signe aigu (métamorphopsies, scotome central) doit amener à consulter rapidement.
+**Oui, rapidement.** L’objectif est de commencer les injections dans les **1 à 2 semaines** suivant le diagnostic. Un retard réduit les chances de récupération visuelle complète car l’aire maculaire, plus petite chez le myope fort, tolère mal les hémorragies et l’exsudation prolongées. Tout signe aigu (métamorphopsies, scotome central) doit amener à consulter rapidement.
 
 ##### Néovaisseau du myope fort : vais-je récupérer ma vision ?
 
@@ -7130,7 +7130,7 @@ Chez l’enfant, l’hypermétropie physiologique (normale à cet âge) diminue 
 
 ##### Je suis hypermétrope et j’ai la cataracte : puis-je bénéficier d’un implant qui corrige mon hypermétropie ?
 
-Oui. L’opération de la cataracte est l’occasion de corriger durablement l’hypermétropie, grâce à un implant calculé sur mesure (biométrie). Selon vos attentes et votre mode de vie, l’implant peut être monofocal (vision de loin uniquement), torique (en cas d’astigmatisme) ou multifocal / EDOF, pour retrouver aussi la vision de près sans lunettes. Voir la fiche sur la [cataracte](https://docteurmajoulet.com/cataracte).
+Oui. L’opération de la cataracte est l’occasion de corriger durablement l’hypermétropie, grâce à un implant calculé sur mesure (biométrie). Selon vos attentes et votre mode de vie, l’implant peut être monofocal (vision de loin uniquement), torique (en cas d’astigmatisme) ou multifocal / EDOF, pour voir aussi de près, le plus souvent sans lunettes. Voir la fiche sur la [cataracte](https://docteurmajoulet.com/cataracte).
 
 ##### Auteur et révision médicale
 
