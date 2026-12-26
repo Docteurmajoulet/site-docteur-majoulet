@@ -42,6 +42,25 @@ un staff, un cours ou une présentation.
 - Ne poser une question que si le document ne permet pas de trancher (par
   exemple, l'ordre avant/après de deux clichés).
 
+## Deux dépôts : le public et les brouillons
+
+Décision du 26/12/2026 : les brouillons du Dr Majoulet restent privés.
+
+- **`site-docteur-majoulet`** (remote `origin`) est public et Netlify publie
+  `main`. Il ne reçoit que ce que le Dr Majoulet a validé.
+- **`site-docteur-majoulet-brouillons`** (remote `brouillons`) est privé. Toute
+  branche de travail y va, et seulement là : `git push brouillons <branche>`.
+  C'est aussi la destination d'un `git push` sans argument.
+- Un hook git refuse de pousser une branche de travail vers `origin`. Seule
+  exception : le Dr Majoulet demande un aperçu en ligne. Lui rappeler alors que
+  la branche sera lisible par tous sur GitHub, puis
+  `APERCU_DEMANDE=1 git push origin <branche>` et ouvrir la PR. Sinon, montrer
+  le rendu par des captures à 390 et 1 366 px dans la conversation.
+- Une session a besoin des deux dépôts. Si `brouillons` est injoignable, le dire
+  et demander de l'ajouter ; ne jamais se rabattre sur `origin`.
+- Mise en ligne sur accord explicite : `git fetch origin`, fusionner la branche
+  dans `main`, lancer les contrôles, puis `git push origin main`.
+
 ## Rien ne doit rester en suspens entre deux sessions
 
 Les sessions de travail partent de `main` et leur espace temporaire est effacé
@@ -54,8 +73,8 @@ prépapillaire) a été perdue parce que la session a été interrompue avant le
 commit de fin de tâche. Depuis le 21/12, la sauvegarde est donc automatique.
 
 - **Sauvegarde automatique** : des hooks (`.claude/settings.json`, script
-  `.claude/hooks/sauvegarde.py`) commitent et poussent la branche de travail
-  au fil de l'eau (au plus toutes les 2 minutes), à chaque fin de tour, à
+  `.claude/hooks/sauvegarde.py`) commitent la branche de travail et la poussent
+  dans le dépôt privé au fil de l'eau (au plus toutes les 2 minutes), à chaque fin de tour, à
   l'interruption et en fin de session. Les commits « wip: sauvegarde
   automatique » sont normaux ; le commit final garde un message descriptif.
   Ne jamais désactiver ces hooks. S'ils signalent un push en échec ou des
@@ -78,7 +97,8 @@ commit de fin de tâche. Depuis le 21/12, la sauvegarde est donc automatique.
   sous-dossier `AAAA-MM-JJ sujet`, et donner le lien. Sans connecteur Drive,
   le dire : la pièce jointe reste alors la seule copie.
 - **Images et pages du site** : commitées et poussées sur la branche de travail
-  dans la même réponse, jamais laissées seulement dans l'espace temporaire.
+  (dépôt privé) dans la même réponse, jamais laissées seulement dans l'espace
+  temporaire.
 - **Fin de tâche sur le site** : dire en une ligne si c'est en ligne ou non ;
   si non, demander l'accord pour fusionner dans `main` (c'est ce qui publie).
   Pas d'autorisation permanente (décision du 05/12) : chaque mise en ligne

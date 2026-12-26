@@ -7,6 +7,10 @@ temporaire) et à la page « hémorragie prépapillaire » du 15/12 (session int
 Ce script, appelé par les hooks de .claude/settings.json, commite et pousse la branche de travail au fil
 de l'eau au lieu d'attendre la fin de la tâche.
 
+Depuis le 26/12/2026, les brouillons partent dans un dépôt PRIVÉ (remote « brouillons »), plus jamais dans le
+dépôt public (décision du Dr Majoulet). « origin » ne reçoit que main (mise en ligne) et les aperçus qu'il
+demande : un hook git pre-push, posé en début de session cloud, refuse tout autre push vers origin.
+
     debut         SessionStart          liste le travail poussé mais pas fusionné (15 derniers jours)
     outil         PostToolUse           commit local, push en arrière-plan ; au plus toutes les 2 minutes
     fin           Stop                  commit + push immédiats ; bloque la fin du tour si le push échoue
@@ -15,7 +19,8 @@ de l'eau au lieu d'attendre la fin de la tâche.
 Actif seulement dans les sessions cloud (CLAUDE_CODE_REMOTE=true), dont le conteneur disparaît. Sur un ordinateur, les
 fichiers restent sur le disque : le script ne commite rien (le bilan de début de session est fait partout).
 
-Garde-fous (le dépôt est public, Netlify publie main) :
+Garde-fous (Netlify publie main) :
+- dépôt privé injoignable : la sauvegarde échoue et le dit, elle ne se rabat jamais sur le dépôt public ;
 - jamais de commit sur main, ni hors d'une branche, ni pendant une fusion ou un rebase ;
 - fichiers déjà suivis : toujours sauvegardés ;
 - nouveaux fichiers : seulement les pages et le code (html, css, js, py, json…) et les médias rangés dans
@@ -35,6 +40,26 @@ import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BRANCHES_PROTEGEES = {'main', 'master'}
+PRIVE = 'brouillons'                    # nom du remote privé
+PRIVE_URL = os.environ.get('CLAUDE_BROUILLONS_URL',
+                           'https://github.com/Docteurmajoulet/site-docteur-majoulet-brouillons.git')
+PRE_PUSH = """#!/bin/sh
+# Posé par .claude/hooks/sauvegarde.py : les brouillons ne partent pas dans le dépôt public.
+# Aperçu demandé par le Dr Majoulet : APERCU_DEMANDE=1 git push origin <branche>
+[ "$1" = "brouillons" ] && exit 0
+[ "$2" = "@URL@" ] && exit 0
+[ "$APERCU_DEMANDE" = "1" ] && exit 0
+while read -r _ sha ref _; do
+  case "$sha" in *[!0]*) ;; *) continue ;; esac
+  case "$ref" in
+    refs/heads/main) ;;
+    *) echo "Refusé : $ref irait dans le dépôt PUBLIC. Brouillon : git push brouillons <branche>." >&2
+       echo "Aperçu demandé par le Dr Majoulet : APERCU_DEMANDE=1 git push origin <branche>." >&2
+       exit 1 ;;
+  esac
+done
+exit 0
+"""
 DELAI_OUTIL = 120                       # secondes entre deux sauvegardes déclenchées par les outils
 JOURS_EN_ATTENTE = 15                   # fenêtre du bilan de début de session (CLAUDE.md)
 TAILLE_MAX = 25 * 1024 * 1024
@@ -54,6 +79,30 @@ def git(*args, timeout=60):
 def dossier_git():
     d = git('rev-parse', '--git-dir').stdout.strip()
     return d if os.path.isabs(d) else os.path.join(ROOT, d)
+
+
+def preparer_prive():
+    """Déclare le dépôt privé, en fait la destination par défaut des push et protège le dépôt public."""
+    actuel = git('remote', 'get-url', PRIVE)
+    if actuel.returncode:
+        git('remote', 'add', PRIVE, PRIVE_URL)
+    elif actuel.stdout.strip() != PRIVE_URL:
+        git('remote', 'set-url', PRIVE, PRIVE_URL)
+    git('config', 'remote.pushDefault', PRIVE)
+    hooks = os.path.join(dossier_git(), 'hooks')
+    p, contenu = os.path.join(hooks, 'pre-push'), PRE_PUSH.replace('@URL@', PRIVE_URL)
+    try:
+        os.makedirs(hooks, exist_ok=True)
+        if os.path.exists(p):
+            with open(p, encoding='utf-8') as f:
+                present = f.read()
+            if present == contenu or 'sauvegarde.py' not in present:
+                return                   # déjà posé, ou hook d'un autre outil : ne pas l'écraser
+        with open(p, 'w', encoding='utf-8') as f:
+            f.write(contenu)
+        os.chmod(p, 0o755)
+    except OSError:
+        pass
 
 
 def lire_etat(gd):
@@ -124,7 +173,7 @@ def refus_nouveau_fichier(rel):
             return 'image ou vidéo hors de img/, video/ ou fonts/'
         blocs = image_avec_metadonnees(rel)
         return f'métadonnées dans l’image ({", ".join(blocs)})' if blocs else ''
-    return 'type jamais sauvegardé automatiquement (dépôt public)'
+    return 'type jamais sauvegardé automatiquement'
 
 
 def operation_en_cours(gd):
@@ -138,9 +187,9 @@ def branche_courante():
 
 
 def commits_a_pousser(b):
-    if git('rev-parse', '--verify', '-q', f'refs/remotes/origin/{b}').returncode:
+    if git('rev-parse', '--verify', '-q', f'refs/remotes/{PRIVE}/{b}').returncode:
         return 1                         # branche jamais poussée
-    r = git('rev-list', '--count', f'refs/remotes/origin/{b}..HEAD')
+    r = git('rev-list', '--count', f'refs/remotes/{PRIVE}/{b}..HEAD')
     return int(r.stdout.strip() or 0) if r.returncode == 0 else 1
 
 
@@ -149,14 +198,14 @@ def pousser(b, fusion_permise):
     err = ''
     for attente in (0, 2, 4, 8):
         time.sleep(attente)
-        r = git('push', '-u', 'origin', b, timeout=90)
+        r = git('push', PRIVE, f'refs/heads/{b}:refs/heads/{b}', timeout=90)
         if r.returncode == 0:
             return ''
         err = (r.stderr or r.stdout).strip()
         rejete = any(s in err for s in ('rejected', 'non-fast-forward', 'fetch first'))
         if rejete and fusion_permise:
             # La branche distante a des commits que ce conteneur n'a pas (une autre session) : on fusionne, jamais de force.
-            git('fetch', 'origin', b, timeout=90)
+            git('fetch', PRIVE, b, timeout=90)
             m = git('merge', '--no-edit', 'FETCH_HEAD')
             if m.returncode:
                 git('merge', '--abort')
@@ -226,6 +275,7 @@ def sauvegarder(mode):
                 res['erreur'] = 'commit impossible : ' + (c.stderr or c.stdout).strip()[-300:]
 
     etat['derniere'] = time.time()
+    preparer_prive()
     if commits_a_pousser(b):
         if mode == 'outil':
             # Push détaché : le hook rend la main tout de suite ; une erreur est relevée au Stop suivant.
@@ -266,17 +316,21 @@ def refus_nouveaux(res):
 
 
 def texte_refus(refus):
-    return ('Non sauvegardés automatiquement (le dépôt est public) : '
+    return ('Non sauvegardés automatiquement : '
             + ' ; '.join(f'{f} ({r})' for f, r in refus)
             + '. Si l’un d’eux doit être gardé : image finale dans img/ sans métadonnées, ou livrable hors site dans Google Drive (CLAUDE.md).')
 
 
 def bilan_debut():
     git('fetch', 'origin', '--prune', '-q', timeout=40)
+    prive_ok = True
+    if EN_CLOUD:
+        preparer_prive()
+        prive_ok = git('fetch', PRIVE, '--prune', '-q', timeout=40).returncode == 0
     limite = time.time() - JOURS_EN_ATTENTE * 86400
     lignes = []
     refs = git('for-each-ref', '--sort=-committerdate', '--format=%(refname:short)\t%(committerdate:unix)\t%(subject)',
-               'refs/remotes/origin/claude/').stdout.splitlines()
+               f'refs/remotes/{PRIVE}/claude/', 'refs/remotes/origin/claude/').stdout.splitlines()
     for ligne in refs:
         ref, quand, sujet = (ligne.split('\t') + ['', ''])[:3]
         if not quand.isdigit() or int(quand) < limite:
@@ -284,10 +338,16 @@ def bilan_debut():
         n = sum(1 for l in git('cherry', 'origin/main', ref).stdout.splitlines() if l.startswith('+'))
         if n:
             jour = time.strftime('%d/%m', time.localtime(int(quand)))
-            lignes.append(f'- {ref[len("origin/"):]} ({jour}, {n} commit{"s" if n > 1 else ""} hors de main) : {sujet}')
+            lieu, nom = ref.split('/', 1)
+            lignes.append(f'- {nom} ({"dépôt privé" if lieu == PRIVE else "dépôt public"}, {jour}, {n} commit{"s" if n > 1 else ""} hors de main) : {sujet}')
     entete = ('Sauvegarde automatique active (.claude/hooks/sauvegarde.py) : la branche de travail est commitée et poussée '
-              'au fil de l’eau (commits « wip: sauvegarde automatique »), à chaque fin de tour et à l’interruption.\n'
+              'au fil de l’eau dans le dépôt PRIVÉ « brouillons » (commits « wip: sauvegarde automatique »), à chaque fin '
+              'de tour et à l’interruption. Ne pousser dans origin (public) que main, sur accord, ou un aperçu qu’il demande.\n'
               if EN_CLOUD else 'Session sur un ordinateur : la sauvegarde automatique ne commite rien ici.\n')
+    if not prive_ok:
+        entete += ('ATTENTION : dépôt privé injoignable, rien ne sera sauvegardé hors de ce conteneur. Le dire au Dr Majoulet : '
+                   'ajouter Docteurmajoulet/site-docteur-majoulet-brouillons aux dépôts de la session ou du projet. '
+                   'Ne pas se rabattre sur le dépôt public.\n')
     if lignes:
         return (entete + f'Travail poussé mais pas fusionné dans main (branches claude/* des {JOURS_EN_ATTENTE} derniers jours), '
                 'à signaler au Dr Majoulet avant de commencer (CLAUDE.md) :\n' + '\n'.join(lignes))
@@ -326,7 +386,7 @@ def main():
             raison = ('Des fichiers sont modifiés sur main, hors de toute branche de travail : rien n’a été sauvegardé. '
                       'Crée la branche de travail (claude/…), commite et pousse avant de terminer.')
         elif err:
-            raison = (f'La sauvegarde automatique n’a pas pu pousser la branche {res["branche"]} sur GitHub : {err}. '
+            raison = (f'La sauvegarde automatique n’a pas pu pousser la branche {res["branche"]} dans le dépôt privé : {err}. '
                       'Règle-le et pousse avant de terminer ; sinon, dis au Dr Majoulet que ce travail n’existe que dans ce conteneur.')
         else:
             raison = ''
