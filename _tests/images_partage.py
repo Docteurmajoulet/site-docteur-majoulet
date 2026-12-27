@@ -64,6 +64,7 @@ CARTES = {
     'retinite-pigmentaire': ('Rétinite pigmentaire', 'Diagnostic et suivi', 0),
     'retinopathie-diabetique': ('Rétinopathie diabétique', 'Dépistage et suivi', 0),
     'rupture-membrane-bruch': ('Rupture de la membrane de Bruch', 'Une fissure sous la rétine', None),
+    'hemorragie-prepapillaire': ('Hémorragie prépapillaire', 'Du sang sur le nerf optique, souvent bénin', None),
     'secheresse-oculaire': ('Sécheresse oculaire et blépharite', 'Yeux secs, paupières irritées, chalazions', 0),
     'suivi-corrections-optiques': ('Suivi et corrections optiques', 'Bilan, lunettes et lentilles', None),
     'suivi-diabete-hta': ('Diabète et hypertension', 'Le bilan de la rétine', 0),
