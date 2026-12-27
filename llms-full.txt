@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-12-26
+Dernière mise à jour : 2026-12-27
 
 ## Identité et coordonnées
 
@@ -1075,6 +1075,7 @@ Inflammations du fond de l’œil (choroïde, rétine), infectieuses (toxoplasmo
 - [Œdème maculaire cystoïde](https://docteurmajoulet.com/oedeme-maculaire-cystoide)
 - [Néovaisseaux du myope fort](https://docteurmajoulet.com/neovaisseaux-choroidiens-myope-fort)
 - [Rupture de la membrane de Bruch](https://docteurmajoulet.com/rupture-membrane-bruch)
+- [Hémorragie prépapillaire](https://docteurmajoulet.com/hemorragie-prepapillaire)
 - [Rétinite pigmentaire](https://docteurmajoulet.com/retinite-pigmentaire)
 - [Suivi diabète et hypertension](https://docteurmajoulet.com/suivi-diabete-hta)
 
@@ -1105,7 +1106,7 @@ Inflammations du fond de l’œil (choroïde, rétine), infectieuses (toxoplasmo
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 24 août 2026 · Dernière mise à jour : 26 décembre 2026.
+Dernière révision : 24 août 2026 · Dernière mise à jour : 27 décembre 2026.
 
 #### Une question sur votre vision ?
 
@@ -3249,7 +3250,7 @@ Les **néovaisseaux**, vaisseaux anormaux et fragiles, peuvent se rompre seuls o
 
 ##### Décollement postérieur du vitré (DPV) hémorragique
 
-En se décollant, le vitré peut arracher un vaisseau de la rétine, qui saigne. Une hémorragie lors d’un décollement du vitré peut aussi s’accompagner d’une **déchirure** de la rétine, parfois difficile à voir quand le sang masque le fond d’œil. Un examen de la rétine et un suivi adaptés sont nécessaires pour la rechercher. Voir [DPV](https://docteurmajoulet.com/decollement-posterieur-vitre).
+En se décollant, le vitré peut arracher un vaisseau de la rétine, qui saigne. Une hémorragie lors d’un décollement du vitré peut aussi s’accompagner d’une **déchirure** de la rétine, parfois difficile à voir quand le sang masque le fond d’œil. Un examen de la rétine et un suivi adaptés sont nécessaires pour la rechercher. Voir [DPV](https://docteurmajoulet.com/decollement-posterieur-vitre). Le vitré peut aussi tirer sur un vaisseau au bord du nerf optique : voir [Hémorragie prépapillaire](https://docteurmajoulet.com/hemorragie-prepapillaire).
 
 ##### Déchirure rétinienne / décollement de rétine
 
@@ -3334,7 +3335,7 @@ Oui, le plus souvent : la plupart des anticoagulants et antiagrégants sont **po
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Selon la cause : [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) ; [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré et les déchirures de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / RPPS : 10101500121 · Dernière révision : 22 avril 2026 · Dernière mise à jour : 26 décembre 2026.
+Selon la cause : [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) ; [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré et les déchirures de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / RPPS : 10101500121 · Dernière révision : 22 avril 2026 · Dernière mise à jour : 27 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -3852,7 +3853,7 @@ Passagère, les premiers jours, quand le vitré se détache.
 Le vitré est normalement attaché à la rétine autour du nerf optique, autour de la macula et en périphérie (**base du vitré**). Si une attache est anormalement forte, le vitré peut **tirer sur la rétine** en se décollant et provoquer :
 
 - Une **déchirure rétinienne** (environ 1 cas sur 7 lorsque les corps flottants ou les éclairs sont récents : 14 % dans une [méta-analyse de 17 études (JAMA, 2009)](https://doi.org/10.1001/jama.2009.1714)). Voir [Déchirure rétinienne](https://docteurmajoulet.com/dechirure-retine-corps-flottants).
-- Une **hémorragie intravitréenne** si un vaisseau rétinien est lésé.
+- Une **hémorragie intravitréenne** si un vaisseau rétinien est lésé, ou une [hémorragie prépapillaire](https://docteurmajoulet.com/hemorragie-prepapillaire) si le vitré reste accroché au bord du nerf optique.
 - Un **décollement de rétine** rhegmatogène si une déchirure laisse passer du liquide sous la rétine. Voir [Décollement de rétine](https://docteurmajoulet.com/decollement-retine).
 
 **Décollement postérieur du vitré.** Avec l’âge, le gel vitréen se décolle de la surface de la rétine. Là où une adhérence est anormalement forte, il tire sur la rétine.
@@ -3946,7 +3947,7 @@ Oui. La myopie, surtout à partir de 6 dioptries, augmente le risque de déchiru
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 27 décembre 2026.
 
 ### Baisse brutale de la vision
 
@@ -6051,6 +6052,140 @@ Rédigé à partir de la [série de ruptures choroïdiennes traumatiques d’Ame
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
+### Hémorragie prépapillaire
+
+- URL : https://docteurmajoulet.com/hemorragie-prepapillaire
+- Description : Hémorragie prépapillaire : du sang sur le nerf optique. Causes (décollement du vitré, papille du myope, glaucome), examens, évolution. Dr Majoulet, Boulogne.
+- Relu le : 2026-12-27
+
+Du sang sur le nerf optique : souvent bénin, mais la cause doit être trouvée
+
+Une **hémorragie prépapillaire** est un saignement situé sur la **papille**, la tête du nerf optique, ou juste à son bord. Elle est souvent découverte au fond d’œil, parfois après l’apparition de corps flottants. Le plus souvent, le sang vient d’un petit vaisseau tiré par le **vitré** qui se décolle, ou d’une papille fragile chez le myope ; il se résorbe seul en quelques semaines à quelques mois. Une hémorragie de la papille peut aussi signaler un **glaucome**, une **occlusion veineuse** ou des vaisseaux anormaux : l’examen sert à faire la différence.
+
+- **≈ 3 mois** — Délai moyen de résorption, sans traitement, chez le myope
+- **24-48 h** — Pour un fond d’œil dilaté si des corps flottants apparaissent
+- **Le jour même** — Si un voile s’étend devant l’œil
+
+#### Qu’est-ce qu’une hémorragie prépapillaire ?
+
+La **papille** est l’endroit où les fibres de la rétine se rassemblent pour former le nerf optique. C’est aussi par là qu’entrent et sortent l’artère et la veine centrales de la rétine. Au fond d’œil, elle apparaît comme un disque clair d’où partent les vaisseaux.
+
+On parle d’hémorragie **prépapillaire** quand le sang se trouve devant la papille ou à son bord : dans la couche superficielle des fibres nerveuses, ou sous la fine membrane qui limite le vitré en arrière. Le sang peut aussi glisser sous la rétine voisine, ou passer dans le vitré ; il s’agit alors aussi d’une [hémorragie intravitréenne](https://docteurmajoulet.com/hemorragie-intravitreenne), qui trouble davantage la vision.
+
+#### D’où vient le saignement ?
+
+##### Le décollement postérieur du vitré
+
+Avec l’âge, ou plus tôt chez le myope, le vitré se décolle de la rétine : c’est le [décollement postérieur du vitré](https://docteurmajoulet.com/decollement-posterieur-vitre). Il reste parfois accroché au bord de la papille et tire sur un petit vaisseau, qui saigne. L’hémorragie prend souvent la forme d’une **flammèche**, plus étendue que celle du glaucome. Elle est en général bénigne, mais le même décollement du vitré peut déchirer la rétine en périphérie : le fond d’œil dilaté vérifie toute la rétine.
+
+##### La papille du myope
+
+Chez le myope, surtout jeune, la papille est souvent petite, inclinée et un peu bombée. Elle peut saigner brutalement, sans cause retrouvée ou après un effort : du sang dans la papille, souvent un croissant de sang sous la rétine sur son bord nasal, parfois un peu de sang dans le vitré. Dans une série de 38 yeux, tous myopes, suivis deux ans, le sang s’est résorbé seul en un peu moins de **trois mois** en moyenne, sans séquelle ni récidive. Voir [Myopie forte](https://docteurmajoulet.com/myopie-forte).
+
+##### Le glaucome
+
+Une petite hémorragie fine, en écharde, au bord de la papille (**hémorragie de Drance**) est un signe connu de glaucome. Elle ne gêne pas la vision et passe souvent inaperçue. Chez près de 1 600 patients à la pression oculaire élevée suivis environ huit ans, son apparition multipliait par 3,7 le risque de glaucome ; la plupart de ces yeux n’en ont pourtant pas développé pendant l’étude. Elle justifie un bilan : pression oculaire, OCT des fibres optiques, champ visuel. Voir [Glaucome](https://docteurmajoulet.com/glaucome).
+
+##### D’autres causes, plus rares
+
+- une [occlusion de la veine centrale de la rétine](https://docteurmajoulet.com/occlusions-veineuses) : les hémorragies débordent alors largement la papille, dans toute la rétine ;
+- des **néovaisseaux de la papille**, dans la [rétinopathie diabétique](https://docteurmajoulet.com/retinopathie-diabetique) proliférante ;
+- une **anse vasculaire prépapillaire**, un vaisseau en boucle présent dès la naissance, le plus souvent sans conséquence, qui saigne rarement dans le vitré ;
+- un **œdème de la papille** (hypertension intracrânienne, inflammation du nerf) ou des **drusen de la papille** ;
+- une hypertension artérielle sévère, un trouble de la coagulation, ou un effort violent à glotte fermée (port d’une charge lourde, vomissements).
+
+#### Symptômes
+
+Souvent aucun : l’hémorragie est découverte lors d’un fond d’œil. Sinon :
+
+- des **corps flottants** récents, points ou filaments sombres, quand du sang passe dans le vitré ;
+- une **tache** ou une ombre devant l’œil ;
+- une vision un peu moins nette.
+
+La vision centrale est en général conservée : la macula, qui sert à lire et à reconnaître les visages, est à distance de la papille.
+
+**Consultation rapide.** Des corps flottants ou des éclairs récents justifient un fond d’œil dilaté sous **24-48 h**. Un voile qui s’étend, ou une baisse brutale de la vision, justifient une consultation le jour même.
+
+[Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
+
+#### Les examens
+
+Tout se fait au cabinet, en une consultation, après dilatation de la pupille :
+
+##### Fond d’œil dilaté
+
+Il localise le sang, décrit la papille (taille, inclinaison, excavation) et examine toute la rétine, jusqu’à la périphérie, à la recherche d’une [déchirure](https://docteurmajoulet.com/dechirure-retine-corps-flottants).
+
+##### Photographies du fond d’œil
+
+Elles servent de référence : les clichés suivants, comparés au premier, montrent que le sang se résorbe.
+
+##### OCT de la papille et de la macula
+
+Il montre où se trouve le sang et si le vitré tire encore sur la papille. Il mesure aussi l’épaisseur des fibres optiques autour du nerf, utile quand un glaucome est suspecté.
+
+##### Selon le contexte
+
+Pression oculaire et champ visuel en cas de suspicion de glaucome ; échographie si le sang du vitré masque le fond d’œil ; angiographie au moindre doute sur des vaisseaux anormaux ; prise de la tension artérielle et, si besoin, bilan sanguin (glycémie, coagulation) avec le médecin traitant.
+
+#### Évolution et traitement
+
+**L’hémorragie elle-même ne se traite pas.** Le sang se résorbe seul, en quelques semaines à quelques mois selon sa quantité. Le traitement, quand il y en a un, est celui de la cause :
+
+- **Décollement du vitré, papille du myope** : une surveillance, avec un nouveau fond d’œil dans les semaines qui suivent.
+- **Déchirure de la rétine** : un laser, sans attendre, pour éviter le [décollement de rétine](https://docteurmajoulet.com/decollement-retine).
+- **Glaucome** : des collyres ou un laser pour abaisser la pression de l’œil.
+- **Occlusion veineuse, néovaisseaux** : des [injections intravitréennes](https://docteurmajoulet.com/injection-intravitreenne) ou un laser, selon la cause.
+- **Sang abondant dans le vitré qui ne se résorbe pas** : une [vitrectomie](https://docteurmajoulet.com/vitrectomie) peut être proposée.
+
+En attendant la résorption, il est d’usage d’éviter les efforts violents (avis d’expert, sans étude dédiée). Un traitement anticoagulant ou antiagrégant ne s’arrête jamais sans l’avis du médecin qui l’a prescrit.
+
+##### Un cas, en images : une hémorragie au bord de la papille, disparue en trois mois
+
+Chez un homme d’une quarantaine d’années, hypertendu, le fond d’œil gauche montre une hémorragie en flammèche au bord inférieur de la papille, de part et d’autre des vaisseaux qui descendent, et une petite ombre floue de l’autre côté du nerf : un peu de sang en suspension dans le vitré. La macula est épargnée. Cinq jours plus tard, le sang commence à se résorber et l’ombre a disparu. Aucun traitement n’est nécessaire : à trois mois, il ne reste aucune trace de l’hémorragie.
+
+**Au premier examen.** Hémorragie en flammèche au bord inférieur de la papille (à gauche), le long des vaisseaux ; à sa gauche, une ombre floue : un peu de sang dans le vitré. La macula, à droite du nerf, est épargnée ; la tache bleutée qui la recouvre est un reflet de l’appareil.
+
+**Cinq jours plus tard.** Le sang commence à se résorber ; l’ombre dans le vitré a disparu.
+
+**Trois mois plus tard.** L’hémorragie a disparu, sans séquelle visible sur la papille ni sur les vaisseaux.
+
+*Chaque cas est différent : c’est la cause de l’hémorragie, trouvée à l’examen, qui décide du suivi.*
+
+#### Questions fréquentes
+
+##### Une hémorragie prépapillaire est-elle grave ?
+
+Le plus souvent, **non** : quand elle vient du décollement du vitré ou d’une papille de myope, le sang se résorbe seul et la vision ne garde pas de séquelle. Elle mérite pourtant un examen complet : elle peut accompagner une déchirure de la rétine, ou révéler un glaucome ou une occlusion veineuse.
+
+##### Combien de temps met-elle à disparaître ?
+
+Quelques semaines à quelques mois, selon la quantité de sang : un peu moins de **trois mois** en moyenne dans les séries publiées. Elle ne laisse en général pas de trace.
+
+##### Faut-il un traitement ?
+
+Pas pour l’hémorragie elle-même. On traite la cause quand il y en a une (déchirure, glaucome, diabète, occlusion veineuse). Une vitrectomie n’est discutée que si du sang abondant dans le vitré ne se résorbe pas.
+
+##### Est-ce un signe de glaucome ?
+
+Parfois. Une petite hémorragie fine au bord de la papille est un signe classique de glaucome, même sans gêne visuelle. Une mesure de la pression oculaire, un OCT des fibres optiques et un champ visuel font la part des choses.
+
+##### Peut-elle revenir ?
+
+Rarement quand elle vient d’une papille de myope : aucune récidive n’a été observée dans les séries suivies jusqu’à deux ans. Dans le glaucome, de nouvelles hémorragies sont possibles et signalent une maladie à surveiller de près.
+
+##### Quels signes doivent me faire consulter rapidement ?
+
+Des corps flottants ou des éclairs nouveaux : fond d’œil dilaté sous **24-48 h**. Un voile qui s’étend ou une baisse brutale de la vision : consultation le jour même.
+
+##### Auteur et révision médicale
+
+**Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
+
+Rédigé à partir de la [série de Katz et coll. sur les hémorragies de la papille liées à la traction du vitré (1995)](https://doi.org/10.1016/s0161-6420(95)31018-4), des séries de [Kokame et coll. (2004)](https://doi.org/10.1016/j.ophtha.2003.08.040) et de [Zou et coll. (2020)](https://doi.org/10.1186/s12886-020-01426-9) sur les hémorragies de la papille du myope, de la [comparaison des hémorragies liées au décollement du vitré et au glaucome (2023)](https://doi.org/10.1038/s41598-023-32327-8), de l’[étude OHTS sur les hémorragies papillaires (2006)](https://doi.org/10.1016/j.ophtha.2006.06.022), de la [série internationale d’anses vasculaires prépapillaires (2021)](https://doi.org/10.1038/s41433-020-0859-3) et des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré et les déchirures de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / RPPS : 10101500121 · Dernière révision : 27 décembre 2026 · Dernière mise à jour : 27 décembre 2026.
+
+*Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
+
 ### Rétinite pigmentaire
 
 - URL : https://docteurmajoulet.com/retinite-pigmentaire
@@ -6340,7 +6475,7 @@ Le diagnostic de glaucome repose sur **plusieurs examens** :
 - **Mesure de la pression de l’œil (PIO)**, ou tonométrie.
 - **Pachymétrie** : épaisseur de la cornée, pour interpréter la pression et évaluer le risque.
 - **Gonioscopie** : examen de l’angle entre l’iris et la cornée (ouvert, étroit, fermé).
-- **Examen du nerf optique** au microscope (lampe à fente) : le médecin recherche un creusement de la papille, le départ du nerf (excavation).
+- **Examen du nerf optique** au microscope (lampe à fente) : le médecin recherche un creusement de la papille, le départ du nerf (excavation), et une petite hémorragie à son bord, autre signe de glaucome (voir [Hémorragie prépapillaire](https://docteurmajoulet.com/hemorragie-prepapillaire)).
 - **OCT** (RNFL et GCC) : cette imagerie mesure l’épaisseur des fibres nerveuses. Répétée, elle montre si le glaucome progresse.
 - **Champ visuel automatisé** : il mesure l’atteinte de la vision des côtés (périphérique).
 - **Rétinographie** ou photographie du nerf optique : documentation et comparaison.
@@ -6541,7 +6676,7 @@ Majoulet A, Scemla B, Hamard P, et al. *Safety and Efficacy of the Preserflo Mic
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de la Société européenne du glaucome (EGS, 6e édition, 2025)](https://doi.org/10.1136/bjophthalmol-2025-egsguidelines). / Dernière révision : 20 août 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir des [recommandations de la Société européenne du glaucome (EGS, 6e édition, 2025)](https://doi.org/10.1136/bjophthalmol-2025-egsguidelines). / Dernière révision : 20 août 2026 · Dernière mise à jour : 27 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
