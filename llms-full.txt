@@ -30,13 +30,31 @@ Pour toute question médicale personnelle, ces pages ne remplacent pas une consu
 
 Chirurgie de la rétine et de la cataracte
 
+Voile noir ou baisse brutale de la vision : appelez le jour même ([01 84 19 11 66](tel:+33184191166) ; hors horaires, urgences hospitalières). Éclairs ou corps flottants récents : créneau sous 24-48 h.
+
+#### Que voyez-vous ?
+
+Choisissez votre gêne : l’image la montre, et vous lisez quoi faire.
+
+- [Voile noir, rideau ou baisse brutale de la vision À examiner le jour même](https://docteurmajoulet.com/urgences-ophtalmologiques)
+- [Éclairs ou corps flottants récents Fond d’œil dilaté sous 24-48 h](https://docteurmajoulet.com/flashs-phosphenes-myodesopsies)
+- [Lignes déformées, tache centrale Si c’est récent, consultation sous 24-48 h](https://docteurmajoulet.com/dmla#symptomes-et-signes-d-alerte)
+- [Œil rouge ou douloureux Quel délai, selon les autres signes](https://docteurmajoulet.com/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe)
+- [Baisse progressive de la vision Cataracte, une cause fréquente](https://docteurmajoulet.com/cataracte#les-symptomes-de-la-cataracte)
+
+Images indicatives, d’après les symptômes décrits par les patients. Ce que vous voyez peut être différent. Elles ne remplacent pas un examen avec fond d’œil et OCT.
+
+**Urgence rétinienne**
+
+Voile noir, baisse brutale de la vision : le jour même. Appelez le cabinet ; hors horaires, urgences hospitalières 24h/24. Éclairs, corps flottants récents : créneau sous 24-48 h.
+
+[Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
+
 Je vous accueille au [cabinet de Boulogne-Billancourt](https://docteurmajoulet.com/ophtalmologue-boulogne-billancourt) pour des **consultations spécialisées rétine et cataracte** comme pour le suivi ophtalmologique habituel : **OCT maculaire** (imagerie fine de la rétine) **sur place le jour même**, **injections intravitréennes en salle dédiée**.
 
 J’opère la rétine et la cataracte à la [**Clinique Jouvenet**, à Paris 16](https://docteurmajoulet.com/chirurgien-retine-paris).
 
 Co-fondateur du Cabinet Ophtalife, **Praticien Contractuel à l’hôpital des Quinze-Vingts** (CHNO, service du Pr Baudouin), ancien interne et assistant des Hôpitaux de Paris, certifié FEBO (Board européen) et titulaire du DIU de chirurgie vitréo-rétinienne.
-
-Voile noir ou baisse brutale de la vision : appelez le jour même ([01 84 19 11 66](tel:+33184191166) ; hors horaires, urgences hospitalières). Éclairs ou corps flottants récents : créneau sous 24-48 h.
 
 [Consultation classique & spécialisée rétine](https://docteurmajoulet.com/ophtalmologue-boulogne-billancourt)
 
@@ -45,20 +63,6 @@ Voile noir ou baisse brutale de la vision : appelez le jour même ([01 84 19 11 
 [Chirurgie rétine & cataracte](https://docteurmajoulet.com/chirurgie-retine)
 
 [Vitrectomie, décollement, membrane, trou maculaire ; cataracte. Clinique Jouvenet (Paris 16)](https://docteurmajoulet.com/chirurgie-retine)
-
-**Urgence rétinienne**
-
-Voile noir, baisse brutale de la vision : le jour même. Appelez le cabinet ; hors horaires, urgences hospitalières 24h/24. Éclairs, corps flottants récents : créneau sous 24-48 h.
-
-[Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
-
-#### Par symptômes
-
-- [Voile noir, rideau ou baisse brutale de la vision À examiner le jour même](https://docteurmajoulet.com/urgences-ophtalmologiques)
-- [Éclairs ou corps flottants récents Fond d’œil dilaté sous 24-48 h](https://docteurmajoulet.com/flashs-phosphenes-myodesopsies)
-- [Lignes déformées, tache centrale Si c’est récent, consultation sous 24-48 h](https://docteurmajoulet.com/dmla#symptomes-et-signes-d-alerte)
-- [Œil rouge ou douloureux Quel délai, selon les autres signes](https://docteurmajoulet.com/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe)
-- [Baisse progressive de la vision Cataracte, une cause fréquente](https://docteurmajoulet.com/cataracte#les-symptomes-de-la-cataracte)
 
 Consultation & chirurgie
 
@@ -1161,6 +1165,8 @@ The rest of this website is in French. This page gives the essentials in English
 
 Formes sèche et humide, symptômes et traitements
 
+**Macula** Au centre de la rétine. Elle sert à lire et à reconnaître un visage.
+
 La **DMLA (dégénérescence maculaire liée à l’âge)** est une maladie de la **macula**, le centre de la rétine. La macula sert à voir les détails, à lire et à reconnaître les visages. Après 65 ans, la DMLA est la **première cause de malvoyance** dans les pays industrialisés.
 
 #### En bref
@@ -1345,6 +1351,8 @@ Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife. L’
 
 Forme la plus fréquente de la DMLA : surveillance et prise en charge par le Dr Majoulet
 
+**Macula** Au centre de la rétine. Elle sert à lire et à reconnaître un visage.
+
 La **DMLA sèche** (ou atrophique) est la forme la plus fréquente de la [**dégénérescence maculaire liée à l’âge**](https://docteurmajoulet.com/dmla) : 80 à 85 % des cas. Les cellules visuelles de la macula, le centre de la rétine, disparaissent **lentement**, sur des années. Aucun médicament n’est encore autorisé en France pour cette forme. On peut pourtant agir sur son évolution : surveillance au cabinet et chez vous, compléments alimentaires dans certaines formes, et traitement sans délai d’une éventuelle complication.
 
 - **80-85 %** — Des cas de DMLA
@@ -1454,6 +1462,8 @@ Rédigé à partir des [recommandations de la Fédération France Macula sur la 
 - Relu le : 2026-12-04
 
 Néovaisseaux de type 1, 2 ou 3, vasculopathie polypoïdale : comprendre votre compte rendu
+
+**Macula** Au centre de la rétine. Elle sert à lire et à reconnaître un visage.
 
 La **DMLA humide** (ou exsudative, ou néovasculaire : trois noms pour la même forme) représente 15 à 20 % des cas de [**dégénérescence maculaire liée à l’âge**](https://docteurmajoulet.com/dmla). Des vaisseaux anormaux, les **néovaisseaux**, poussent sous la macula, y laissent fuir du liquide et peuvent saigner. C’est la forme la plus rapide de la maladie. C’est aussi celle qui se traite le mieux : débutées tôt, les [injections d’anti-VEGF](https://docteurmajoulet.com/injection-intravitreenne) stabilisent la vision de la grande majorité des patients.
 
@@ -1600,6 +1610,8 @@ Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.
 
 On vous a trouvé des drusen au fond d’œil : ce que c’est, lesquels se surveillent, et comment
 
+**Macula** Au centre de la rétine. Elle sert à lire et à reconnaître un visage.
+
 Les **drusen** sont de petits dépôts jaunâtres qui s’accumulent avec l’âge sous la rétine. Ils sont très fréquents après 50 ans et souvent découverts par hasard, lors d’un fond d’œil de routine. La plupart ne donneront jamais la moindre gêne. Certains, par leur taille, leur nombre ou leur aspect, signalent une maculopathie liée à l’âge débutante, le terrain sur lequel peut se développer une [**DMLA**](https://docteurmajoulet.com/dmla) : ceux-là se surveillent.
 
 #### En bref
@@ -1731,6 +1743,8 @@ Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.
 - Relu le : 2026-09-01
 
 Le déroulement, les suites et le suivi au cabinet
+
+**Vitré** Le gel transparent qui remplit l’œil, devant la rétine.
 
 Une **injection intravitréenne (IVT)** dépose un médicament dans le **vitré**, le gel transparent à l’intérieur de l’œil, au contact de la rétine. Elle traite notamment la DMLA humide, certains œdèmes de la macula et les néovaisseaux liés à la myopie forte.
 
@@ -1947,6 +1961,8 @@ Rédigé à partir des [recommandations de la SFO et de la Société française 
 
 Test quotidien d’autosurveillance de la macula : DMLA et maculopathies
 
+**Macula** Au centre de la rétine. Elle sert à lire et à reconnaître un visage.
+
 La **grille d’Amsler** est un test simple pour **surveiller soi-même sa macula**, le centre de la rétine. Fait chez soi en moins d’une minute, il sert à repérer tôt une [**DMLA**](https://docteurmajoulet.com/dmla), ou l’aggravation d’une DMLA connue. Il s’adresse aux plus de 55 ans, surtout en cas de **drusen**, de DMLA déjà connue sur un œil ou d’antécédents familiaux.
 
 - **1×/jour** — Fréquence recommandée
@@ -2027,6 +2043,8 @@ Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.
 - Relu le : 2026-09-01
 
 Vitrectomie 25G, chirurgie maculaire, traitement du décollement : cœur de pratique chirurgicale
+
+**Rétine** Elle tapisse le fond de l’œil et reçoit l’image.
 
 La **chirurgie de la rétine** (chirurgie vitréo-rétinienne) traite les maladies du vitré et de la rétine : décollement de rétine, trou maculaire, membrane épirétinienne, hémorragie intravitréenne, complications sévères de la rétinopathie diabétique. L’opération principale est la **vitrectomie par micro-incisions**, sous anesthésie locorégionale, le plus souvent en ambulatoire.
 
@@ -2257,6 +2275,8 @@ Dernière révision : 1er septembre 2026 · Dernière mise à jour : 26 décembr
 - Relu le : 2026-04-20
 
 Chirurgie vitréo-rétinienne mini-invasive (25G / 27G)
+
+**Vitré** Le gel transparent qui remplit l’œil, devant la rétine.
 
 La **vitrectomie** est une opération : le chirurgien retire le **vitré**, le gel transparent qui remplit l’œil, pour atteindre la rétine et la soigner. Elle traite notamment le décollement de rétine, la membrane épirétinienne et le trou maculaire. Elle se fait par des **micro-incisions** de 0,4 à 0,5 mm, **en ambulatoire et sous anesthésie locorégionale**.
 
@@ -2492,6 +2512,8 @@ Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife, à B
 
 Urgence ophtalmologique
 
+**Rétine** Elle tapisse le fond de l’œil et reçoit l’image.
+
 [Appeler le cabinet : 01 84 19 11 66](tel:+33184191166)
 
 **Voile noir, rideau ou baisse brutale de la vision :** suspicion de décollement de rétine, à examiner **le jour même**. Aux heures d’ouverture, appelez le cabinet ; en dehors, rendez-vous sans attendre dans un service d’urgences ophtalmologiques hospitalier, ouvert 24h/24 ; hors Île-de-France, le CHU de votre région.
@@ -2663,6 +2685,8 @@ Signes d’alerte et prévention des déchirures : [recommandations de l’Ameri
 - Relu le : 2026-09-01
 
 Diagnostic OCT et chirurgie par vitrectomie avec pelage
+
+**Macula** Au centre de la rétine. Elle sert à lire et à reconnaître un visage.
 
 Une **membrane épirétinienne (MER)** est une fine pellicule qui se forme à la surface de la rétine, le plus souvent dans sa partie centrale, la **macula**. En se contractant, elle plisse la rétine : les lignes droites paraissent déformées et la vision peut baisser progressivement.
 
@@ -2933,6 +2957,8 @@ Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife, à B
 - Relu le : 2026-09-01
 
 Comprendre le diagnostic, l’opération et la récupération
+
+**Macula** Au centre de la rétine. Elle sert à lire et à reconnaître un visage.
 
 Un **trou maculaire** est une ouverture dans toute l’épaisseur de la rétine, au centre de la **macula**, la zone qui sert à voir les détails. Il fait baisser la vision centrale et déforme les images. Il se confirme par un OCT et se traite par une opération, la vitrectomie.
 
@@ -3220,6 +3246,8 @@ Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife, à B
 
 Sang dans la cavité vitréenne : diagnostic par échographie, traitement adapté à la cause
 
+**Vitré** Le gel transparent qui remplit l’œil, devant la rétine.
+
 L’**hémorragie intravitréenne** est la présence de sang dans le vitré, le gel transparent qui remplit les 4/5 de l’œil. Le sang vient en règle de la **rupture d’un vaisseau de la rétine** ou d’un vaisseau anormal (néovaisseau). Cela va d’un **petit saignement**, vu comme quelques mouches noires, à une **hémorragie massive** avec perte de vision complète. Elle impose une **consultation ophtalmologique rapide** pour en trouver la cause, qui peut être bénigne ou relever d’une urgence chirurgicale.
 
 - **3** — Causes principales (RD proliférante, DPV, déchirure)
@@ -3346,6 +3374,8 @@ Selon la cause : [recommandations de l’American Academy of Ophthalmology sur l
 - Relu le : 2026-08-19
 
 Quand la lentille de l’œil se déplace : une prise en charge vitréo-rétinienne spécialisée
+
+**Cristallin** La lentille de l’œil, derrière l’iris.
 
 Le **cristallin**, ou l’**implant** qui l’a remplacé après une chirurgie de la cataracte, est normalement maintenu derrière l’iris par un réseau de fibres, la **zonule**. Quand ce support cède, en partie ou en totalité, la lentille se décale ou bascule dans la cavité vitréenne, à l’arrière de l’œil : c’est la **luxation**. Elle relève de la chirurgie vitréo-rétinienne, le cœur de mon activité chirurgicale.
 
@@ -3582,6 +3612,8 @@ Rédigé à partir des fiches d’information de la [Société française d’op
 
 Consultation sous 24-48 h
 
+**Rétine** Elle tapisse le fond de l’œil et reçoit l’image.
+
 [Appeler le cabinet : 01 84 19 11 66](tel:+33184191166)
 
 **Voile noir, ombre fixe ou amputation d’un secteur du champ visuel :** suspicion de décollement de rétine, à examiner **le jour même**. Aux heures d’ouverture, appelez le cabinet ; en dehors, rendez-vous sans attendre dans un service d’urgences ophtalmologiques hospitalier, ouvert 24h/24.
@@ -3721,6 +3753,8 @@ Rédigé à partir des [recommandations de l’American Academy of Ophthalmology
 
 Bénin (DPV) dans 85 % des cas, mais un fond d’œil dilaté est indispensable
 
+**Vitré** Le gel transparent qui remplit l’œil, devant la rétine.
+
 Un **phosphène** est un éclair lumineux bref dans le champ de vision. Comme les **corps flottants** (myodésopsies, ou « mouches volantes ») ou un **voile dans le champ visuel**, il vient le plus souvent d’un **décollement postérieur du vitré (DPV)**, bénin et lié à l’âge. Mais ces signes peuvent aussi révéler une **déchirure rétinienne** ou un **décollement de rétine débutant** : un fond d’œil dilaté est indispensable.
 
 - **85 %** — DPV isolé bénin
@@ -3818,6 +3852,8 @@ Rédigé à partir des [recommandations de l’American Academy of Ophthalmology
 - Relu le : 2026-08-19
 
 Corps flottants et éclairs lumineux : comprendre et identifier les signes d’alerte
+
+**Vitré** Le gel transparent qui remplit l’œil, devant la rétine.
 
 Le **décollement postérieur du vitré (DPV)** est un phénomène naturel du vieillissement de l’œil, qui arrive à tout le monde un jour ou l’autre. Le vitré, le gel qui remplit l’œil, devient plus liquide avec l’âge, puis se détache de la rétine. Typiquement, des **corps flottants** (« mouches volantes ») apparaissent brutalement, parfois avec des **éclairs lumineux**. Le DPV lui-même n’est pas grave, mais une **déchirure rétinienne** doit toujours être recherchée.
 
@@ -4070,6 +4106,8 @@ Dernière révision : 22 décembre 2026 · Dernière mise à jour : 22 décembre
 
 Phacoémulsification par micro-incision, choix de l’implant intraoculaire
 
+**Cristallin** La lentille de l’œil, derrière l’iris.
+
 La chirurgie de la cataracte remplace le cristallin opacifié par un implant artificiel (IOL). La technique de référence en France est la phacoémulsification : le cristallin est fragmenté par ultrasons à travers une incision de 2,2 à 2,8 mm. Un implant pliable est ensuite posé dans l’enveloppe du cristallin, le sac capsulaire.
 
 L’implant se choisit à la consultation pré-opératoire : monofocal (la référence), monofocal torique (astigmatisme cornéen), EDOF ou multifocal (indépendance aux lunettes, avec des compromis).
@@ -4249,6 +4287,8 @@ Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cata
 - Relu le : 2026-08-20
 
 Chirurgie par phacoémulsification avec implantation intraoculaire
+
+**Cristallin** La lentille de l’œil, derrière l’iris.
 
 La **cataracte** est l’opacification progressive du cristallin, la lentille naturelle de l’œil. Elle survient habituellement après 60 ans. C’est la première cause de baisse de vision réversible dans le monde. Le seul traitement est la **chirurgie** : aucun collyre ni médicament ne la fait régresser.
 
@@ -4449,6 +4489,8 @@ Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cata
 
 Implants intraoculaires standards · Chirurgie de la cataracte
 
+**Cristallin** La lentille de l’œil, derrière l’iris.
+
 Les **implants monofocaux** sont les lentilles artificielles qui remplacent le cristallin opacifié lors de la [chirurgie de la cataracte](https://docteurmajoulet.com/chirurgie-cataracte). Ils visent une vision nette à **une seule distance**, le plus souvent de loin. C’est la référence depuis plus de trente ans. Ils sont intégralement pris en charge par l’Assurance Maladie (LPPR). Quand le reste de l’œil est sain, la vision de loin est le plus souvent bonne. Dans le registre britannique, 8 yeux sur 10 voient au moins 5/10 sans lunettes, et 95 % avec lunettes.
 
 #### En bref
@@ -4560,6 +4602,8 @@ Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cata
 
 Correction de l’astigmatisme · Chirurgie de la cataracte
 
+**Cristallin** La lentille de l’œil, derrière l’iris.
+
 Les **implants toriques** sont des lentilles intraoculaires pliables conçues pour corriger en même temps la [cataracte](https://docteurmajoulet.com/cataracte) et un **astigmatisme cornéen régulier**. Chez les patients astigmates opérés d’une cataracte, ils réduisent de façon marquée la dépendance aux lunettes pour la vision de loin. Leur efficacité repose sur deux conditions impératives : un **calcul précis** (biométrie et topographie) et un **alignement rigoureux** de l’implant pendant l’opération.
 
 #### En bref
@@ -4665,6 +4709,8 @@ Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cata
 - Relu le : 2026-04-22
 
 Indépendance aux lunettes · Chirurgie de la cataracte
+
+**Cristallin** La lentille de l’œil, derrière l’iris.
 
 Les **implants multifocaux** et les implants **EDOF** (à profondeur de champ étendue) sont des lentilles intraoculaires dites « premium », posées lors de la [chirurgie de la cataracte](https://docteurmajoulet.com/chirurgie-cataracte). Ils sont conçus pour donner une vision nette à plusieurs distances : de loin, en vision intermédiaire et souvent de près. Environ 8 patients sur 10 n’ont plus besoin de lunettes, tous implants multifocaux confondus. Ils reposent sur un **compromis optique** : la lumière est partagée entre plusieurs foyers. D’où de possibles halos nocturnes et une légère baisse du contraste, dont la tolérance varie d’une personne à l’autre. Une sélection rigoureuse des patients est le facteur clé de satisfaction.
 
@@ -4783,6 +4829,8 @@ Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cata
 - Relu le : 2026-04-20
 
 Opacification capsulaire postérieure, traitement par capsulotomie au laser YAG
+
+**Cristallin** La lentille de l’œil, derrière l’iris.
 
 La **cataracte secondaire** est l’opacification de la capsule qui porte l’implant (opacification capsulaire postérieure, PCO). C’est la complication tardive la plus fréquente de la chirurgie de la cataracte. La vision baisse peu à peu, plusieurs mois à plusieurs années après l’opération, ce qui donne souvent l’impression que « la cataracte est revenue ». Le traitement, indolore, dure quelques minutes au cabinet : la **capsulotomie au laser YAG**.
 
@@ -4904,6 +4952,8 @@ Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 décembre 202
 
 Laser Argon · PPR · Barrage laser
 
+**Rétine** Elle tapisse le fond de l’œil et reçoit l’image.
+
 La **photocoagulation laser rétinienne** consiste à appliquer de fins impacts de laser sur la rétine pour créer des **cicatrices chorio-rétiniennes contrôlées**. Dans la [rétinopathie diabétique proliférante](https://docteurmajoulet.com/retinopathie-diabetique), l’essai de référence a montré qu’elle **réduit de 50 % le risque de cécité sévère** à 2 ans. Elle reste un traitement de base, complété dans certaines indications par les **injections intravitréennes d’anti-VEGF**. Elle se fait en consultation, sans hospitalisation, sous anesthésie par collyre.
 
 #### En bref
@@ -5011,6 +5061,8 @@ Principales indications : [recommandations de l’American Academy of Ophthalmol
 - Relu le : 2026-04-20
 
 Dépistage et suivi, traitement de l’œdème maculaire, laser et chirurgie
+
+**Rétine** Elle tapisse le fond de l’œil et reçoit l’image.
 
 La **rétinopathie diabétique** est une atteinte des petits vaisseaux de la rétine due au diabète (microangiopathie). Dans les pays industrialisés, c’est l’une des principales causes de cécité évitable chez l’adulte en âge de travailler. Elle évolue longtemps **sans aucun symptôme** : d’où un dépistage régulier chez l’ophtalmologue pour toute personne diabétique.
 
@@ -5152,6 +5204,8 @@ Rédigé à partir des [recommandations de l’American Academy of Ophthalmology
 
 OVCR et OBVR : diagnostic, œdème maculaire et prise en charge
 
+**Rétine** Elle tapisse le fond de l’œil et reçoit l’image.
+
 Une **occlusion veineuse rétinienne (OVR)** est une veine de la rétine qui se bouche brutalement. La rétine saigne et son centre gonfle : c’est l’**œdème maculaire**. Dans les formes évoluées, le manque de sang (ischémie) expose à des néovaisseaux. C’est la deuxième maladie vasculaire de la rétine par sa fréquence, après la rétinopathie diabétique, et le plus souvent un signal d’alerte cardiovasculaire.
 
 #### Symptômes
@@ -5289,6 +5343,8 @@ Rédigé à partir des [recommandations EURETINA sur les occlusions veineuses r�
 
 Urgence vasculaire : AVC rétinien, fenêtre thérapeutique < 4-6 h
 
+**Rétine** Elle tapisse le fond de l’œil et reçoit l’image.
+
 **Perte de vision brutale, indolore et quasi totale d’un œil ? Chaque heure compte.** Appelez le cabinet pour un rendez-vous en urgence ([01 84 19 11 66](tel:+33184191166)) ou rendez-vous directement à la Fondation Rothschild (Paris 19e), urgences ophtalmologiques 24h/24 avec unité neuro-vasculaire sur place. L’occlusion de l’artère de la rétine est un « AVC de l’œil » : la fenêtre de traitement se compte en heures, et un bilan vasculaire hospitalier est nécessaire dans tous les cas. / La suite de cette page s’adresse aux patients qui veulent comprendre comme aux médecins qui orientent.
 
 L’**occlusion de l’artère centrale de la rétine (OACR)** est un accident vasculaire de la rétine : son artère principale se bouche. Elle provoque une **baisse brutale de la vision** d’un œil, indolore et profonde. C’est une **urgence absolue** : la fenêtre de traitement est estimée à 4 à 6 heures au maximum.
@@ -5389,6 +5445,8 @@ Rédigé en tenant compte des [recommandations de l’American Academy of Ophtha
 - Relu le : 2026-04-22
 
 Accumulation de liquide dans la macula, cause la plus fréquente de mauvais résultat visuel après une chirurgie de la cataracte
+
+**Macula** Au centre de la rétine. Elle sert à lire et à reconnaître un visage.
 
 L’**œdème maculaire cystoïde (OMC)** est une accumulation de liquide dans la macula, le centre de la rétine, qui sert à la vision précise. Le liquide fuit des vaisseaux de la rétine et forme de petites poches, les **logettes cystoïdes**. L’OMC est une réaction de la rétine commune à plusieurs situations, et non une maladie en soi. La plus classique est l’opération de la cataracte (**syndrome d’Irvine-Gass**).
 
@@ -5530,6 +5588,8 @@ Syndrome d’Irvine-Gass (œdème après chirurgie de la cataracte) : [recommand
 - Relu le : 2026-04-20
 
 Une atteinte maculaire fréquente chez l’homme actif, souvent liée au stress
+
+**Macula** Au centre de la rétine. Elle sert à lire et à reconnaître un visage.
 
 La **choriorétinopathie séreuse centrale (CRSC)** est une maladie de la macula, le centre de la rétine : du liquide passe dessous et la soulève (**décollement séreux rétinien**). Elle touche principalement les **hommes actifs entre 25 et 50 ans**, souvent en période de stress ou sous corticoïdes. Elle se manifeste typiquement sur un œil : baisse de la vision centrale, lignes déformées (métamorphopsies), impression de « tache » ou de couleurs ternes.
 
@@ -5788,6 +5848,8 @@ Néovaisseaux choroïdiens myopiques : [consensus international sur les néovais
 - Relu le : 2026-04-22
 
 Complication maculaire de la myopie forte, à traiter vite par anti-VEGF
+
+**Macula** Au centre de la rétine. Elle sert à lire et à reconnaître un visage.
 
 Les **néovaisseaux choroïdiens du myope fort** (NVC, mCNV en anglais) sont des vaisseaux anormaux qui poussent sous la rétine, à travers la **membrane de Bruch**, dans la **myopie pathologique**. C’est la **première cause** de néovaisseaux maculaires (au centre de la rétine) avant 50 ans : 62 % des cas dans une série française. Les patients sont plus jeunes que dans la DMLA. Le diagnostic doit être précoce : traités vite par **injections intravitréennes d’anti-VEGF**, ces néovaisseaux ont un pronostic visuel nettement meilleur que ceux de la DMLA.
 
@@ -6060,6 +6122,8 @@ Rédigé à partir de la [série de ruptures choroïdiennes traumatiques d’Ame
 
 Du sang sur le nerf optique : souvent bénin, mais la cause doit être trouvée
 
+**Nerf optique** Il porte l’image de l’œil au cerveau.
+
 Une **hémorragie prépapillaire** est un saignement situé sur la **papille**, la tête du nerf optique, ou juste à son bord. Elle est souvent découverte au fond d’œil, parfois après l’apparition de corps flottants. Le plus souvent, le sang vient d’un petit vaisseau tiré par le **vitré** qui se décolle, ou d’une papille fragile chez le myope ; il se résorbe seul en quelques semaines à quelques mois. Une hémorragie de la papille peut aussi signaler un **glaucome**, une **occlusion veineuse** ou des vaisseaux anormaux : l’examen sert à faire la différence.
 
 - **≈ 3 mois** — Délai moyen de résorption, sans traitement, chez le myope
@@ -6193,6 +6257,8 @@ Rédigé à partir de la [série de Katz et coll. sur les hémorragies de la pap
 - Relu le : 2026-04-20
 
 Dystrophies rétiniennes héréditaires : diagnostic, suivi et thérapie génique
+
+**Rétine** Elle tapisse le fond de l’œil et reçoit l’image.
 
 La **rétinite pigmentaire (RP)** est la plus fréquente des maladies héréditaires de la rétine (dystrophies rétiniennes). Elle touche environ **1 personne sur 4000** dans le monde. Les cellules visuelles (photorécepteurs) disparaissent peu à peu : d’abord les **bâtonnets** (vision nocturne et périphérique), puis les **cônes** (vision centrale et des couleurs). Depuis 2018, une première **thérapie génique** (Luxturna®) existe pour certains patients porteurs d’une mutation des deux copies du gène *RPE65*.
 
@@ -6339,6 +6405,8 @@ Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 décembre 202
 
 Pourquoi, à quelle fréquence et comment surveiller la rétine
 
+**Rétine** Elle tapisse le fond de l’œil et reçoit l’image.
+
 Le **diabète** et l’**hypertension artérielle** (HTA) peuvent abîmer la rétine pendant des années sans aucun symptôme, avant une baisse brutale de la vision ou une baisse progressive. Le dépistage et le suivi systématiques chez l’ophtalmologue servent à prévenir la cécité évitable.
 
 - **Cause majeure** — de cécité évitable chez l’adulte en âge de travailler (diabète)
@@ -6451,6 +6519,8 @@ Rétinopathie diabétique : [recommandation de la HAS sur le dépistage (2010)](
 - Relu le : 2026-08-20
 
 Diagnostic, collyres, laser et chirurgie du glaucome
+
+**Nerf optique** Il porte l’image de l’œil au cerveau.
 
 Le **glaucome** est une maladie chronique du nerf optique. Ses fibres se détruisent lentement et de façon irréversible, et le champ visuel se dégrade. C’est la **première cause de cécité irréversible dans le monde**. Une **pression de l’œil (pression intraoculaire, PIO)** élevée est le principal facteur de risque sur lequel on peut agir. Elle ne l’est pas toujours, mais la faire baisser reste le seul traitement prouvé pour ralentir la maladie.
 

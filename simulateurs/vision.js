@@ -211,7 +211,7 @@ class SimulateurVision extends HTMLElement {
     /** Tout ce qui ne dépend que du stade est calculé une fois : pendant le mouvement, il ne reste que des copies d’images. */
     calculer() {
         if (!this.source) { return; }
-        const { l, h, d } = this, u = Math.min(1, l / 760), k = this.force / 100, m = this.maladie;
+        const { l, h, d } = this, u = Math.min(this.ampleur || 1, l / 760), k = this.force / 100, m = this.maladie;   /* ampleur : regard.js, scène pleine largeur */
         if (this.f) { o.liberer(this.f.floue, this.f.voile, this.f.sang); }
         const f = this.f = {};
         const flou = px => o.flouter(this.source, px * d);
@@ -362,6 +362,12 @@ class SimulateurVision extends HTMLElement {
         if (f.voile) { x.drawImage(f.voile, rx - l, ry - h, l * 2, h * 2); }
         if (f.sang) { x.drawImage(f.sang, rx - l + e.tx * 0.6, ry - h + e.ty * 0.6, l * 2, h * 2); }
     }
+}
+
+/** Le moteur (scène, regard, déformations), prêté à la scène de l’accueil (regard.js). */
+export function moteur(outils) {
+    o = outils;
+    return { SimulateurVision, MALADIES };
 }
 
 export function definir(outils) {

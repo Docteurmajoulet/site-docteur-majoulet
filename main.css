@@ -291,13 +291,6 @@ body.v26 {
     font-style: italic;
     letter-spacing: 0.02em;
 }
-:where(body.page-index) .hero-text {
-    font-size: 0.98rem;
-    color: var(--text-light);
-    margin-bottom: 36px;
-    max-width: 500px;
-    font-weight: 400;
-}
 :where(body.page-index) .hero-buttons {
     display: flex;
     gap: 16px;
@@ -2386,9 +2379,6 @@ body.m6.menu-open nav.main-nav {
 :where(body.m7) .hero-left {
     padding: 40px 0;
 }
-:where(body.m7) .hero-text {
-    margin: 0 auto 36px;
-}
 :where(body.m7) .hero-buttons {
     justify-content: center;
 }
@@ -3375,31 +3365,6 @@ body.page-index .hero-v3 .hero-subtitle {
     max-width: 52ch;
     text-wrap: balance;
 }
-body.page-index .hero-v3 .hero-text {
-    color: var(--bleu-gris-light);   /* TECH8O-2026-09-07 : 7,3:1 sur l'ardoise (ex-bleu-gris 5,4:1) */
-    font-size: 0.95rem;
-    line-height: 1.75;
-    max-width: 52ch;
-    margin-bottom: 16px;
-}
-body.page-index .hero-v3 .hero-text strong {
-    color: var(--blanc-naturel);
-    font-weight: 600;
-}
-body.page-index .hero-v3 .hero-text a {
-    color: var(--blanc-naturel);
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-decoration-color: rgba(191, 178, 151, 0.6);
-    text-underline-offset: 3px;
-    transition: color 0.2s, text-decoration-color 0.2s;
-}
-@media (hover: hover) {
-body.page-index .hero-v3 .hero-text a:hover {
-    color: var(--sable-light);
-    text-decoration-color: var(--sable);
-}
-}
 /* --- Actions : cuivre intact, outline passé en clair --- */
 body.page-index .hero-v3 .hero-buttons {
     margin-bottom: 24px;
@@ -3505,18 +3470,16 @@ body.page-index .hero-v3 .h1-name   { animation: heroRise 0.55s cubic-bezier(0.1
 body.page-index .hero-v3 .h1-major  { animation: heroRise 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both; }
 body.page-index .hero-v3 .h1-city   { animation: heroRise 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both; }
 body.page-index .hero-v3 .hero-subtitle { animation: heroRise 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.24s both; }
-body.page-index .hero-v3 .hero-text     { animation: heroRise 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.32s both; }
 body.page-index .hero-v3 .hero-buttons  { animation: heroRise 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.42s both; }
 body.page-index .hero-v3 .hero-note     { animation: heroRise 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.5s both; }
 @media (prefers-reduced-motion: reduce) {
 body.page-index .hero-v3 .h1-name,
-    body.page-index .hero-v3 .h1-major,
-    body.page-index .hero-v3 .h1-city,
-    body.page-index .hero-v3 .hero-subtitle,
-    body.page-index .hero-v3 .hero-text,
-    body.page-index .hero-v3 .hero-buttons,
-    body.page-index .hero-v3 .hero-note,
-    body.page-index .hero-v3 .hero-oct-path {
+body.page-index .hero-v3 .h1-major,
+body.page-index .hero-v3 .h1-city,
+body.page-index .hero-v3 .hero-subtitle,
+body.page-index .hero-v3 .hero-buttons,
+body.page-index .hero-v3 .hero-note,
+body.page-index .hero-v3 .hero-oct-path {
         animation: none;
     }
 body.page-index .hero-v3 .hero-oct-path {
@@ -3579,10 +3542,6 @@ body.page-index .hero-v3 .hero-subtitle {
         margin-left: auto;
         margin-right: auto;
         margin-bottom: 24px;
-    }
-body.page-index .hero-v3 .hero-text {
-        max-width: 38ch;
-        margin: 0 auto 14px;
     }
 body.page-index .hero-v3 .hero-buttons {
         justify-content: center;
@@ -4203,7 +4162,6 @@ body.page-index .parcours-card {
 body.page-index .hero-v3 h1 { order: 1; }
 body.page-index .hero-v3 .hero-subtitle { order: 2; }
 body.page-index .hero-v3 .hero-buttons { order: 4; margin: 6px 0 26px; }
-body.page-index .hero-v3 .hero-text { order: 3; }
 body.page-index .hero-v3 .hero-note { order: 5; }
 }
 /* ============================================================
@@ -4315,9 +4273,6 @@ nav.main-nav .drawer-horaires {
    21/09/2026 ; note 6, chips 7) ; bloc centré, lignes
    alignées à gauche pour que les filets restent sur un même axe.
    ============================================================ */
-body.page-index .hero-v3 .hero-text {
-    margin-bottom: 14px;
-}
 @media (min-width: 56.3125em) {
 body.page-index .hero-v3 h1 {
         margin-bottom: 18px;
@@ -4453,10 +4408,6 @@ body.page-index .pc-where sup {
 @media (min-width: 56.3125em) {
 body.page-index .hero-v3 .hero-subtitle {
         margin-bottom: 18px;
-    }
-body.page-index .hero-v3 .hero-text {
-        line-height: 1.65;
-        margin-bottom: 12px;
     }
 }
 @media (min-width: 64.0625em) {
@@ -7938,8 +7889,7 @@ body.page-index .cv12-h { font-variant-numeric: tabular-nums; }
     :where(body.v9) .pillar-card { grid-template-columns: minmax(0, 1fr); }
     :where(body.v9) .pillar-card h3 { grid-row: auto; }
     :where(body.v9) .pillar-card .read-more { grid-column: 1; }
-    body.page-index .hero-v3 .hero-text,
-    body.page-index .hero-v3 .hero-note { text-align: left; }
+body.page-index .hero-v3 .hero-note { text-align: left; }
 }
 @media print {
     :where(body.v9) .pillar-card { break-inside: avoid; }
@@ -8106,7 +8056,7 @@ article.pathology-content .consultation-route p {
     }
     .page-index .hero h1 { margin-block: 8pt !important; font-size: 22pt !important; }
     .page-index .hero :is(.h1-major, .h1-amp) { font-size: 22pt !important; }
-    .page-index .hero :is(.hero-text, .hero-note, .hero-subtitle) { text-align: left !important; }
+    .page-index .hero :is(.hero-note, .hero-subtitle) { text-align: left !important; }
     .page-index :is(.accueil-section, .accueil-acces, .accueil-reperes) { padding-block: 12pt !important; }
     .page-index :is(.accueil-entrees, .accueil-reperes-liste, .parcours-v11, .contact-v12) { display: block !important; }
     .page-index :is(.accueil-ligne, .accueil-entree, .accueil-reperes-liste > li, .parcours-card, .contact-card-v12) {
@@ -8580,12 +8530,9 @@ body.page-pathologies .hub-sym-list .dest .ico {
     body.page-index .hero-v3 .hero-content {
         text-align: left;
     }
-    body.page-index .hero-v3 :is(.hero-subtitle, .hero-text) {
+    body.page-index .hero-v3 :is(.hero-subtitle) {
         margin-left: 0;
         margin-right: 0;
-    }
-    body.page-index .hero-v3 .hero-text {
-        max-width: 36em;
     }
     body.page-index .hero-v3 .hero-buttons {
         justify-content: flex-start;
@@ -9152,88 +9099,6 @@ article.pathology-content .volet-contenu { padding-bottom: 18px; }
         padding-right: 16px;
     }
 }
-/* Accueil, sous l’encadré d’urgence : cinq entrées par symptôme, en lignes (pas en cartes). Même bord gauche que le reste de la page. */
-.accueil-acces .accueil-symptomes {
-    margin: 36px 0 0;
-    padding: 0;
-}
-body.page-index.page-index .accueil-symptomes h2 {
-    margin: 0 0 6px;
-    padding: 0;
-    font-size: 1.25rem;
-    font-weight: 600;
-    line-height: 1.3;
-    letter-spacing: 0;
-    text-align: left;
-    text-transform: none;
-    color: var(--prusse);
-}
-body.page-index.page-index .accueil-symptomes h2::after {
-    content: none;
-}
-.accueil-symptomes ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-.accueil-symptomes li {
-    border-top: 1px solid var(--border);
-}
-.accueil-symptomes li:last-child {
-    border-bottom: 1px solid var(--border);
-}
-.accueil-symptomes a {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: center;
-    gap: 2px 16px;
-    min-height: 56px;
-    padding: 10px 0;
-    color: var(--text);
-    text-decoration: none;
-}
-.accueil-symptomes .signe {
-    font-size: 1.05rem;
-    font-weight: 600;
-    line-height: 1.4;
-    color: var(--prusse);
-}
-.accueil-symptomes .conduite {
-    grid-column: 1;
-    font-size: 0.96rem;
-    line-height: 1.5;
-    color: var(--text-light);
-}
-.accueil-symptomes .ico {
-    grid-column: 2;
-    grid-row: 1 / span 2;
-    width: 18px;
-    height: 18px;
-    color: var(--prusse);
-}
-.accueil-symptomes a:focus-visible .signe {
-    text-decoration: underline;
-    text-underline-offset: 3px;
-}
-@media (hover: hover) {
-    .accueil-symptomes a:hover .signe {
-        text-decoration: underline;
-        text-underline-offset: 3px;
-    }
-}
-@media (min-width: 48em) {
-    .accueil-symptomes a {
-        grid-template-columns: minmax(0, 24rem) minmax(0, 1fr) auto;
-        min-height: 52px;
-    }
-    .accueil-symptomes .conduite {
-        grid-column: 2;
-    }
-    .accueil-symptomes .ico {
-        grid-column: 3;
-        grid-row: 1;
-    }
-}
 /* TECH69BF-2026-12-12 — confort de lecture (audit du 12/12) : barre discrète en haut des pages (A, A+, A++ et contraste renforcé).
    nav.js pose html.texte-2, html.texte-3 et html.contraste ; le script du <head> les repose avant le premier affichage. */
 .confort {
@@ -9572,3 +9437,846 @@ html:not(.js) .simulation,
 html.ecoute-active .sticky-rdv { display: none; }   /* une seule barre en bas ; elle revient à la fermeture */
 html.ecoute-active body { padding-bottom: 190px; }
 @media print { .ecoute { display: none !important; } .ecoute-lu { outline: 0; } }
+
+/* ============================================================
+   TECH70H-2026-12-27 — « le site montre la vue » (maquette, demande du Dr Majoulet du 27/12 : un site « didactique, agréable
+   et qui se différencie des autres sites des chirurgiens »).
+   1. Accueil, « Que voyez-vous ? » : le patient choisit sa gêne, la scène la montre, la ligne ouverte dit quoi faire.
+   2. Accueil, spécialités : une coupe de l’œil s’éclaire à l’endroit dont parle la ligne lue.
+   3. Fiches : la même coupe dans l’en-tête, éclairée sur la partie concernée ; texte à gauche, sommaire suivi à droite.
+   Fond de page blanc froid à la place du crème ; intertitres plus grands, sans filet sable. Aucun texte validé n’est retiré.
+   ============================================================ */
+:root {
+    --blanc-naturel: #f6f8f8;
+    --border: #d9e0e2;
+    --lumiere: #ffe7ae;
+    --pied-entete: calc(var(--header-scroll-space, 96px) - 19px);
+}
+
+header.site-header,
+.sticky-rdv.sticky-rdv {
+    background: rgba(255, 255, 255, 0.97);
+}
+
+/* ---------- 1. Intertitres : plus grands, sans filet ---------- */
+body.page-index.page-index .accueil-tete h2,
+body.page-index .vue h2 {
+    font-size: clamp(1.85rem, 1.35rem + 1.9vw, 2.75rem);
+    font-weight: 600;
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+}
+body.page-index.page-index .accueil-tete h2::after,
+body.page-pathologies.page-pathologies main h2::after,
+article.pathology-content h2::after {
+    content: none;
+}
+.accueil-tete {
+    display: flex;
+    flex-direction: column;
+}
+/* Le sur-titre se lit après le titre, comme un sous-titre */
+.accueil-surtitre {
+    order: 1;
+    margin: 12px 0 0;
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--text-light);
+}
+.accueil-chapo {
+    order: 2;
+    margin-top: 12px;
+}
+article.pathology-content h2:where(:not(.h-sub, .volet-titre)) {
+    margin-top: 72px;
+    padding-bottom: 0;
+    font-size: clamp(1.55rem, 1.25rem + 1.2vw, 2.1rem);
+    line-height: 1.18;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+}
+
+/* ---------- 2. Accueil : le bandeau, sans les paragraphes de présentation (ils suivent, en grand) ---------- */
+@media (min-width: 56.3125em) {
+    body.page-index .hero-v3 .hero-left {
+        min-height: 41rem;
+        padding: 56px 0 72px;
+    }
+}
+body.page-index .hero-v3 .confort {
+    order: 7;
+    margin-top: 24px;
+}
+@media (min-width: 56.3125em) {
+    /* Le portrait se fond dans l’ardoise jusqu’à ses bords : plus de cadre visible */
+    body.page-index .hero-v3 .hero-photo picture {
+        -webkit-mask-image: radial-gradient(ellipse 50% 56% at 50% 46%, #000 52%, rgba(0, 0, 0, 0) 100%);
+        mask-image: radial-gradient(ellipse 50% 56% at 50% 46%, #000 52%, rgba(0, 0, 0, 0) 100%);
+    }
+}
+
+/* ---------- 3. Accueil : « Que voyez-vous ? » ---------- */
+.vue {
+    position: relative;
+    padding: 0;
+    background: var(--prusse-dark);
+}
+.vue-scene {
+    display: block;
+    position: sticky;
+    top: var(--pied-entete);
+    z-index: 1;
+    height: 18.5rem;
+    overflow: hidden;
+    background: #cfd8d9;
+}
+.vue-scene > img,
+.vue-scene > canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+.vue-scene > img {
+    object-fit: cover;
+    object-position: 86% 50%;
+}
+.vue-scene > canvas {
+    opacity: 0;
+}
+.vue-scene.vue-prete > canvas {
+    opacity: 1;
+}
+.vue-legende {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    margin: 0;
+    padding: 8px 14px;
+    background: rgba(31, 40, 45, 0.92);
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.4;
+}
+.vue-panneau {
+    padding: 32px 0 24px;
+    color: var(--blanc-naturel);
+}
+body.page-index .vue h2 {
+    margin: 0;
+    color: var(--blanc-naturel);
+    text-transform: none;
+}
+.vue-mode {
+    margin: 12px 0 20px;
+    font-size: 1.05rem;
+    line-height: 1.55;
+    color: var(--bleu-gris-light);
+}
+.vue ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.vue li {
+    margin: 0;
+    border-top: 1px solid rgba(249, 247, 242, 0.2);
+}
+.vue li:last-child {
+    border-bottom: 1px solid rgba(249, 247, 242, 0.2);
+}
+.vue li > a {
+    display: block;
+    padding: 14px 0;
+    color: var(--blanc-naturel);
+    text-decoration: none;
+}
+.vue li > a .signe {
+    display: block;
+    font-weight: 600;
+}
+.vue li > a .conduite {
+    color: var(--bleu-gris-light);
+    font-size: 0.95rem;
+}
+.vue li > a .ico {
+    display: none;   /* sans JavaScript, la ligne entière est le lien */
+}
+/* .vue-prete (posée par charger.js) : le lien a déjà l’aspect et la hauteur du bouton qui le remplace, rien ne bouge au chargement */
+.vue-prete li > a .conduite {
+    display: none;
+}
+.vue-signe,
+.vue-prete li > a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    min-height: 56px;
+    padding: 12px 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.35;
+    text-align: left;
+    cursor: pointer;
+}
+/* Le rond : une pupille. Fermée au repos, éclairée quand la ligne est choisie. */
+.vue-signe::before,
+.vue-prete li > a::before {
+    content: "";
+    flex: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    background: radial-gradient(circle, currentColor 0 3px, transparent 3.5px);
+}
+.vue-signe[aria-expanded="true"]::before {
+    border-color: var(--lumiere);
+    background: var(--lumiere);
+}
+@media (hover: hover) {
+    .vue-signe:hover {
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 4px;
+    }
+}
+.vue-signe:focus-visible,
+.vue-reponse a:focus-visible,
+.vue li > a:focus-visible {
+    outline: 3px solid var(--lumiere);
+    outline-offset: 2px;
+}
+.vue-reponse {
+    padding: 0 0 18px 34px;
+}
+.vue-reponse[hidden] {
+    display: none;
+}
+.vue-reponse p {
+    margin: 0 0 8px;
+    font-size: 1rem;
+    line-height: 1.55;
+    color: var(--blanc-naturel);
+}
+.vue-reponse .vue-conduite strong {
+    font-weight: 700;
+    color: var(--lumiere);
+}
+.vue-reponse a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--blanc-naturel);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+.vue-reserve {
+    max-width: 40rem;
+    margin: 0;
+    padding: 0 0 28px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--bleu-gris-light);
+}
+@media (min-width: 56.3125em) {
+    .vue-scene {
+        position: absolute;
+        inset: 0 0 auto;
+        z-index: 0;
+        height: 43rem;
+    }
+    .vue-scene > img {
+        object-position: 66% 50%;
+    }
+    .vue .container {
+        position: relative;
+        z-index: 1;
+    }
+    body.page-index .vue h2 {
+        font-size: 2.35rem;
+        white-space: nowrap;
+    }
+    .vue-cadre {
+        display: flex;
+        min-height: 43rem;
+        padding-block: 0;
+        pointer-events: none;   /* le regard suit la souris jusque sous les marges du panneau */
+    }
+    .vue-panneau {
+        position: relative;
+        width: 27rem;
+        padding: 48px 40px 24px 0;
+        background: var(--prusse-dark);
+        pointer-events: auto;
+    }
+    /* L’ardoise du panneau se prolonge jusqu’au bord gauche de la fenêtre */
+    .vue-panneau::before {
+        content: "";
+        position: absolute;
+        inset: 0 100% 0 -50vw;
+        z-index: -1;
+        background: var(--prusse-dark);
+    }
+    .vue-legende {
+        padding: 10px 18px;
+        font-size: 1rem;
+    }
+    .vue-reserve {
+        padding: 18px 0 20px;
+    }
+}
+
+/* ---------- 4. Accueil : l’alerte en bande, puis la présentation ---------- */
+@media (min-width: 56.3125em) {
+    .alert-urgence.accueil-urgence {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        column-gap: 40px;
+        align-items: center;
+    }
+    .alert-urgence.accueil-urgence > :is(.accueil-urgence-titre, .accueil-urgence-texte, .urgences-fermeture) {
+        grid-column: 1;
+    }
+    .alert-urgence.accueil-urgence > .alert-actions {
+        grid-column: 2;
+        grid-row: 1 / span 3;
+        flex-direction: column;
+        align-items: stretch;
+        margin: 0;
+    }
+}
+.accueil-urgence {
+    margin-top: 0;
+}
+.accueil-presentation {
+    display: grid;
+    gap: 40px;
+    padding: 72px 0 88px;
+}
+.accueil-mot {
+    margin: 0 0 1.1em;
+    max-width: 41.475rem;
+    font-size: clamp(1.1rem, 1rem + 0.5vw, 1.3rem);
+    line-height: 1.6;
+    color: var(--text);
+}
+.accueil-mot:last-child {
+    margin-bottom: 0;
+}
+.accueil-mot strong {
+    font-weight: 600;
+}
+.accueil-mot a {
+    color: var(--prusse);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+@media (min-width: 64em) {
+    .accueil-presentation {
+        grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+        gap: 72px;
+    }
+    .accueil-presentation .accueil-entrees {
+        grid-template-columns: minmax(0, 1fr);
+        align-content: start;
+        gap: 0;
+    }
+}
+/* Les deux entrées : des lignes, sans carte */
+body.page-index a.accueil-entree {
+    padding: 22px 0;
+    background: none;
+    border: 0;
+    border-top: 1px solid var(--bleu-gris);
+    border-radius: 0;
+}
+@media (hover: hover) {
+    body.page-index a.accueil-entree:hover {
+        box-shadow: none;
+        border-color: var(--prusse);
+    }
+    body.page-index a.accueil-entree:hover .accueil-entree-titre {
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 4px;
+    }
+}
+@media (max-width: 56.25em) {
+    .accueil-presentation {
+        padding: 48px 0 64px;
+    }
+}
+
+/* ---------- 5. Accueil : spécialités sur l’ardoise, la coupe de l’œil suit la ligne lue ---------- */
+body.page-index.page-index #specialites {
+    background: var(--prusse);
+    color: var(--blanc-naturel);
+}
+body.page-index.page-index #specialites :is(h2, h3) {
+    color: var(--blanc-naturel);
+}
+body.page-index.page-index #specialites :is(.accueil-surtitre, .accueil-chapo, .accueil-ligne p) {
+    color: var(--bleu-gris-light);
+}
+#specialites .accueil-suite {
+    color: var(--blanc-naturel);
+}
+#specialites :is(.accueil-sommaire, a.accueil-ligne) {
+    border-color: rgba(249, 247, 242, 0.2);
+}
+#specialites a.accueil-ligne:focus-visible {
+    outline-color: var(--lumiere);
+}
+.atlas-cadre {
+    position: sticky;
+    top: var(--pied-entete);
+    z-index: 1;
+    margin-inline: -16px;
+    padding: 8px 16px;
+    background: var(--prusse);
+}
+.atlas {
+    display: block;
+    width: 100%;
+    max-width: 24rem;
+    height: auto;
+}
+.atlas > g[class^="at-"] {
+    visibility: hidden;
+}
+.js .atlas > [class^="at-"] {
+    opacity: 0;
+    transition: opacity 0.35s, visibility 0.35s;
+}
+html .atlas-cadre[data-zone="retine"] .at-retine,
+html .atlas-cadre[data-zone="macula"] .at-macula,
+html .atlas-cadre[data-zone="vitre"] .at-vitre,
+html .atlas-cadre[data-zone="cristallin"] .at-cristallin,
+html .atlas-cadre[data-zone="nerf"] .at-nerf,
+html .atlas-cadre[data-zone="oeil"] .at-oeil {
+    visibility: visible;
+    opacity: 1;
+}
+@media (min-width: 64em) {
+    .accueil-atlas {
+        display: grid;
+        grid-template-columns: minmax(0, 31rem) minmax(0, 1fr);
+        gap: 40px;
+        align-items: start;
+    }
+    .atlas-cadre {
+        top: calc(var(--pied-entete) + 40px);
+        margin: 0;
+        padding: 0;
+        background: none;
+    }
+    .atlas {
+        max-width: none;
+    }
+    .accueil-atlas a.accueil-ligne {
+        grid-template-columns: 64px minmax(0, 1fr);
+        column-gap: 24px;
+        padding: 28px 0;
+    }
+    body.page-index.page-index .accueil-atlas .specialty-icon {
+        grid-row: 1 / span 3;
+    }
+    body.page-index.page-index .accueil-atlas :is(h3, p),
+    .accueil-atlas .accueil-suite {
+        grid-column: 2;
+    }
+    body.page-index.page-index .accueil-atlas h3 {
+        padding-top: 4px;
+        font-size: 1.35rem;
+        letter-spacing: -0.01em;
+    }
+    body.page-index.page-index .accueil-atlas p {
+        padding-top: 8px;
+    }
+    .accueil-atlas .accueil-suite {
+        padding-top: 12px;
+    }
+    /* La ligne lue ressort ; les autres restent lisibles */
+    .accueil-atlas a.accueil-ligne {
+        position: relative;
+    }
+    .accueil-atlas a.accueil-ligne::before {
+        content: "";
+        position: absolute;
+        top: -1px;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background: var(--lumiere);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.35s;
+    }
+    .accueil-atlas a.accueil-ligne.lue::before {
+        transform: none;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .js .atlas > [class^="at-"],
+    .accueil-atlas a.accueil-ligne::before {
+        transition: none;
+    }
+}
+
+/* La photo du microscope, seule dans sa section, prolonge l’ardoise ; le cadre noir du fichier est rogné à l’affichage */
+body.page-index.page-index :is(#sans-objet, .section-espace) {   /* même poids que la règle des fonds de TECH69AQ */
+    padding: 8px 0 88px;
+    background: var(--prusse);
+}
+body.page-index.page-index .section-espace .img-bloc {
+    display: block;
+    width: 100%;
+    max-width: 43.75rem;
+    margin-inline: auto;
+    border-radius: 0;
+    -webkit-clip-path: inset(2.4% 1.7% round 6px);
+    clip-path: inset(2.4% 1.7% round 6px);
+}
+body.page-index.page-index .accueil-reperes {
+    padding-top: 56px;
+}
+
+/* ---------- 6. Pied de page : l’ardoise de la charte ---------- */
+footer.site-footer.site-footer {
+    background: var(--prusse-dark);
+}
+
+/* ---------- 7. Fiches : l’œil dans l’en-tête ---------- */
+.repere {
+    display: grid;
+    grid-template-columns: 9.5rem minmax(0, 1fr);
+    align-items: center;
+    column-gap: 4px;
+    margin: 20px 0 0;
+}
+.repere-oeil {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.repere figcaption {
+    padding-left: 8px;
+    font-size: 0.95rem;
+    line-height: 1.45;
+    text-align: left;
+    color: var(--bleu-gris-light);
+}
+.repere figcaption strong {
+    display: block;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+:where(body.v1) header.page-header :is(h1, .tagline, .breadcrumb-mini) {
+    text-align: left;
+    margin-inline: 0;
+}
+:where(body.v1) header.page-header .confort {
+    justify-content: flex-start;
+}
+:where(body.v1) header.page-header.page-header h1 {
+    letter-spacing: -0.02em;
+}
+@media (min-width: 60em) {
+    header.page-header:has(.repere) {
+        padding: 56px 0 48px;
+    }
+    header.page-header:has(.repere) .container {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-rows: auto auto 1fr auto;
+        column-gap: 48px;
+    }
+    header.page-header:has(.repere) .container > :not(.repere) {
+        grid-column: 1;
+        justify-self: start;
+    }
+    header.page-header:has(.repere) .container > .confort {
+        grid-column: 1 / -1;
+        margin-top: 24px;
+    }
+    .repere {
+        grid-column: 2;
+        grid-row: 1 / span 3;
+        grid-template-columns: 20rem 11.5rem;
+        align-items: start;
+        align-self: center;
+        margin: 0;
+    }
+    /* Le nom arrive au bout du trait : hauteur du trait dans le dessin (490 unités pour 20 rem), moins une demi-ligne */
+    .repere--retine figcaption { margin-top: calc(38 / 490 * 20rem - 0.8rem); }
+    .repere--cristallin figcaption { margin-top: calc(8 / 490 * 20rem - 0.8rem); }
+    .repere--macula figcaption { margin-top: calc(110 / 490 * 20rem - 0.8rem); }
+    .repere--nerf figcaption { margin-top: calc(222 / 490 * 20rem - 0.8rem); }
+    .repere--vitre figcaption { margin-top: calc(70 / 490 * 20rem - 0.8rem); }
+}
+
+/* Une vignette seule, ou la dernière d’un nombre impair : le dessin à gauche, la légende à droite, sur toute la colonne */
+@media (min-width: 48em) {
+    .schema-grille > .schema-vignette.schema-vignette:last-child:nth-child(odd) {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 28px;
+        align-items: center;
+        justify-self: stretch;
+        width: auto;
+        padding-right: 28px;
+    }
+    .schema-grille > .schema-vignette:last-child:nth-child(odd) > figcaption {
+        margin-top: 0;
+    }
+}
+/* « Ma pratique » : le médecin parle, on le voit */
+.ma-pratique-portrait {
+    float: right;
+    width: 88px;
+    height: 88px;
+    margin: -40px 0 8px 20px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 38%;
+}
+
+/* ---------- 8. Fiches : texte à gauche, sommaire suivi à droite ; barre de plan sur téléphone ---------- */
+.plan-bouton {
+    display: none;
+}
+/* En-tête et texte partent du même bord gauche */
+@media (min-width: 60em) {
+    :where(body.v1:has(.toc, .repere)) main .container {
+        max-width: calc(64rem + 48px);
+    }
+    :where(body.v1:has(.toc, .repere)) article.pathology-content {
+        max-width: 41.475rem;
+        margin-inline: 0;
+    }
+    :where(body.v1:has(.toc, .repere)) article.pathology-content :is(.schema-grille.schema-grille, .ma-pratique.ma-pratique) {
+        margin-inline: 0;
+    }
+}
+@media (min-width: 72em) {
+    :where(body.v1) article.pathology-content:has(> .toc) {
+        position: relative;
+    }
+    :where(body.v1) article.pathology-content > .toc {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: calc(100% + 4.5rem);
+        width: 18rem;
+        margin: 0;
+        padding: 0;
+        background: none;
+        border: 0;
+    }
+    :where(body.v1) article.pathology-content > .toc :is(.toc-title, .toc-list) {
+        position: sticky;
+    }
+    :where(body.v1) article.pathology-content > .toc .toc-title {
+        top: calc(var(--pied-entete) + 32px);
+        margin: 0;
+        padding: 6px 0 6px 20px;
+        font-size: 0.95rem;
+        font-weight: 600;
+    }
+    :where(body.v1) article.pathology-content > .toc .toc-list {
+        top: calc(var(--pied-entete) + 68px);
+        grid-template-columns: minmax(0, 1fr);
+        max-height: calc(100vh - var(--pied-entete) - 100px);
+        margin-left: -5px;
+        padding-left: 5px;
+        overflow-y: auto;
+        background: linear-gradient(var(--border), var(--border)) 5px 0 / 1px 100% no-repeat;
+    }
+    article.pathology-content > .toc .toc-list a {
+        position: relative;
+        min-height: 40px;
+        padding: 6px 8px 6px 20px;
+        border-bottom: 0;
+        color: var(--text-light);
+        font-size: 0.95rem;
+    }
+    article.pathology-content > .toc .toc-list a::before {
+        content: none;
+    }
+    article.pathology-content > .toc .toc-list a[aria-current] {
+        color: var(--prusse);
+        font-weight: 600;
+    }
+    /* La partie lue : la même pupille que dans « Que voyez-vous ? », posée sur le fil */
+    article.pathology-content > .toc .toc-list li:has(a[aria-current]) {
+        position: relative;
+    }
+    article.pathology-content > .toc .toc-list li:has(a[aria-current])::before {
+        content: "";
+        position: absolute;
+        top: 15px;
+        left: -5px;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: var(--prusse);
+    }
+}
+@media (max-width: 47.9375em) {
+    html.js:has(article.pathology-content > .toc) {
+        scroll-padding-top: calc(var(--header-scroll-space, 96px) + 52px);
+    }
+    html.js article.pathology-content > .toc {
+        position: sticky;
+        top: var(--pied-entete);
+        z-index: 5;
+        margin: 28px -16px 8px;
+        padding: 0;
+        background: var(--blanc);
+        border: solid var(--border);
+        border-width: 1px 0;
+        border-radius: 0;
+    }
+    html.js article.pathology-content > .toc .toc-title {
+        display: none;
+    }
+    .plan-bouton {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        min-height: 52px;
+        padding: 8px 16px;
+        border: 0;
+        background: none;
+        color: var(--prusse);
+        font: inherit;
+        font-size: 1rem;
+        font-weight: 600;
+        line-height: 1.3;
+        text-align: left;
+        cursor: pointer;
+    }
+    .plan-rang {
+        flex: none;
+        font-weight: 500;
+        color: var(--text-light);
+    }
+    .plan-nom {
+        flex: 1;
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    .plan-bouton svg {
+        flex: none;
+        width: 22px;
+        height: 22px;
+        transition: transform 0.2s;
+    }
+    .plan-bouton[aria-expanded="true"] svg {
+        transform: rotate(180deg);
+    }
+    .plan-bouton:focus-visible {
+        outline: 3px solid var(--prusse);
+        outline-offset: -3px;
+    }
+    html.js article.pathology-content > .toc .toc-list {
+        display: none;
+    }
+    html.js article.pathology-content > .toc.toc--ouvert .toc-list {
+        display: grid;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        max-height: calc(100vh - var(--pied-entete) - 130px);
+        overflow-y: auto;
+        padding: 4px 16px 12px;
+        background: var(--blanc);
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 12px 24px rgba(31, 40, 45, 0.16);
+    }
+    article.pathology-content > .toc .toc-list a[aria-current] {
+        font-weight: 600;
+    }
+}
+/* Fenêtre basse ou texte très agrandi : la hauteur va au texte */
+@media (max-height: 30em) {
+    html.js article.pathology-content > .toc {
+        position: relative;
+        top: auto;
+    }
+}
+@media (max-width: 56.25em) and (max-height: 44em) {
+    .vue-scene,
+    .atlas-cadre {
+        position: relative;
+        top: auto;
+    }
+}
+@media (max-width: 56.25em) {
+    html.texte-3 :is(.vue-scene, .atlas-cadre) {
+        position: relative;
+        top: auto;
+    }
+}
+@media (max-width: 23.4375em) {
+    .repere {
+        grid-template-columns: 7.5rem minmax(0, 1fr);
+    }
+}
+/* Au clavier, l’élément choisi ne passe pas sous la scène ou sous l’œil, qui restent collés en haut */
+@media (max-width: 56.25em) {
+    .vue :is(.vue-signe, .vue-reponse a) {
+        scroll-margin-top: 20rem;
+    }
+    .accueil-atlas a.accueil-ligne {
+        scroll-margin-top: 15rem;
+    }
+}
+@media (min-width: 56.3125em) and (max-width: 63.9375em) {
+    .accueil-atlas a.accueil-ligne {
+        scroll-margin-top: 17rem;
+    }
+}
+@media (max-width: 47.9375em) {
+    article.pathology-content h2:where(:not(.h-sub, .volet-titre)) {
+        margin-top: 56px;
+    }
+    body.page-index .hero-v3 .hero-photo,
+    body.page-index .hero-v3 .hero-visual {
+        height: 19rem;
+        min-height: 0;
+        max-height: none;
+    }
+    body.page-index .hero-v3 .hero-photo img {
+        height: 19rem;
+        object-fit: cover;
+        object-position: 50% 42%;
+    }
+}
+.alert-urgence .btn-alert-tel .num {
+    margin-left: -8px;   /* l’écart du bouton séparait « cabinet » de ses deux-points */
+}
+@media print {
+    .vue,
+    .atlas-cadre,
+    .plan-bouton {
+        display: none;
+    }
+}

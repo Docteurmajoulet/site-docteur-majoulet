@@ -13,7 +13,7 @@ const IMPLANTS = ['cataracte', 'implants-monofocaux', 'implants-multifocaux'];
 const VISION = { dmla: 'dmla', 'membrane-epiretinienne': 'mer', 'trou-maculaire': 'trou_maculaire', 'decollement-posterieur-vitre': 'dpv',
   'flashs-phosphenes-myodesopsies': 'dpv', 'decollement-retine': 'decollement', 'retinopathie-diabetique': 'diabete', pathologies: null };
 let total = 0; const echecs = [];
-const serveur = await startHttpsServer(8799);
+const serveur = await startHttpsServer(Number(process.env.PORT_ESSAI) || 8799);
 const origine = serveur.origin || serveur.url || serveur;
 
 // netteté : écart moyen entre pixels voisins d'une toile (une image floue en a peu)
@@ -159,6 +159,43 @@ for (const nom of choisis) {
     const r = await page.evaluate(() => window.axe.run('.simulation', { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag2aaa', 'wcag21a', 'wcag21aa', 'wcag22aa'] } }));
     assert.deepEqual(r.violations.flatMap(v => v.nodes.map(n => `${v.id} ${n.target} ${n.any[0]?.data?.contrastRatio || ''}`)), []);
   });
+  // TECH70H-2026-12-27 — accueil, « Que voyez-vous ? » : chaque gêne change l’image, donne le délai et une fiche ; refermer rend la vue
+  // normale. « Spécialités » : la ligne lue éclaire sa partie de l’œil, et elle seule (le 27/12, l’œil restait éteint sans qu’un test le voie).
+  const vue = page => page.evaluate(() => { const c = document.querySelector('vue-patient canvas'), d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let h = 0; for (let i = 0; i < d.length; i += 41) h = (h * 31 + d[i]) >>> 0; return h; });
+  for (const largeur of [390, 1366]) await essai('que voyez-vous', largeur, '', async page => {
+    await page.locator('vue-patient').scrollIntoViewIfNeeded(); await page.waitForSelector('vue-patient canvas');
+    const boutons = page.locator('.vue button.vue-signe'), images = new Set(); assert.equal(await boutons.count(), 5);
+    await page.waitForTimeout(500); const normale = await vue(page);
+    for (let i = 0; i < 5; i++) {
+      await boutons.nth(i).press('Enter'); await page.waitForTimeout(900);
+      assert.equal(await page.locator('.vue button[aria-expanded="true"]').count(), 1);
+      const reponse = page.locator('.vue li').nth(i).locator('.vue-reponse'); assert.ok(await reponse.isVisible(), 'réponse masquée');
+      assert.ok(await reponse.locator('a[href^="/"]').isVisible(), 'pas de fiche proposée'); images.add(await vue(page));
+    }
+    images.delete(normale); assert.ok(images.size >= 4, `${images.size} images différentes de la vue normale (4 au moins)`);
+    await boutons.nth(4).press('Enter'); await page.waitForTimeout(900);
+    assert.equal(await vue(page), normale, 'vue normale non rétablie'); assert.match(await page.locator('.vue-legende').textContent(), /Vision normale/);
+  }, { reducedMotion: 'reduce' });
+  for (const largeur of [390, 1366]) await essai('que voyez-vous : la liste ne change pas de hauteur au chargement', largeur, '', async page => {
+    let ouvrirCode; const attente = new Promise(f => { ouvrirCode = f; });
+    await page.route('**/simulateurs/regard.js*', async r => { await attente; await r.continue(); }); await page.reload(); await page.evaluate(() => document.fonts.ready);
+    const h = () => page.evaluate(() => Math.round(document.querySelector('.vue ul').getBoundingClientRect().height));
+    await page.locator('.vue ul').scrollIntoViewIfNeeded(); const avant = await h(); ouvrirCode(); await page.waitForSelector('.vue button.vue-signe');
+    assert.ok(Math.abs(await h() - avant) <= 2, `liste de ${avant} px, puis ${await h()} px`);
+  });
+  for (const largeur of [390, 1366]) await essai('œil des spécialités', largeur, '', async page => {
+    for (const [i, zone] of ['retine', 'macula', 'vitre', 'cristallin', 'nerf', 'oeil'].entries()) {
+      await page.evaluate(i => { const l = document.querySelectorAll('.accueil-ligne[data-zone]')[i]; scrollTo({ top: l.getBoundingClientRect().top + scrollY - innerHeight * 0.45, behavior: 'instant' }); }, i);
+      await page.waitForTimeout(700);
+      assert.deepEqual(await page.evaluate(() => [...document.querySelectorAll('.atlas > [class^="at-"]')].filter(g => { const c = getComputedStyle(g); return c.visibility === 'visible' && c.opacity > 0.9; }).map(g => g.getAttribute('class'))), ['at-' + zone]);
+    }
+  });
+  await essai('réseau coupé : les cinq gênes restent des liens', 390, '', async page => {
+    await page.route('**/simulateurs/regard.js*', r => r.abort()); await page.reload();
+    await page.locator('.vue').scrollIntoViewIfNeeded(); await page.waitForTimeout(600);
+    assert.equal(await page.locator('.vue li > a').filter({ visible: true }).count(), 5);
+    assert.equal(await page.locator('.vue li > a .conduite').filter({ visible: true }).count(), 5, 'délais masqués');
+  }, { toleree: /ERR_FAILED|NetworkError|Failed to load|Load failed|blocked/ });
   await navigateur.close();
 }
 await serveur.close?.();

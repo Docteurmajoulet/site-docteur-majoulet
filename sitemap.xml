@@ -9,6 +9,9 @@
             <image:loc>https://docteurmajoulet.com/img/dr-majoulet-hero3-800.jpg</image:loc>
         </image:image>
         <image:image>
+            <image:loc>https://docteurmajoulet.com/img/scene-regard-1440.webp</image:loc>
+        </image:image>
+        <image:image>
             <image:loc>https://docteurmajoulet.com/img/chirurgie-800.jpg</image:loc>
         </image:image>
     </url>

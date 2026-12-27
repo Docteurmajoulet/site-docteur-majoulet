@@ -196,11 +196,15 @@ try {
         const name = document.querySelector('.site-logo').getBoundingClientRect();
         return name.top >= header.top && name.bottom <= header.bottom;
       }, undefined, { timeout: 2000 });
+      // TECH70H-2026-12-27 : sur téléphone, le sommaire est une barre repliée sous l’en-tête ; l’ancre arrive sous cette barre aussi
+      const barre = page.locator('.plan-bouton');
+      if (await barre.isVisible()) { await barre.focus(); await page.keyboard.press('Enter'); }
       await page.locator('.toc a').first().focus();
       await page.keyboard.press('Enter');
       await page.waitForFunction(() => {
-        const target = document.querySelector(location.hash);
-        return target && target.getBoundingClientRect().top >= document.querySelector('.site-header').getBoundingClientRect().bottom + 8;
+        const target = location.hash && document.querySelector(location.hash);
+        const plan = document.querySelector('.plan-bouton').getBoundingClientRect();   // rectangle vide quand la barre n’existe pas
+        return target && target.getBoundingClientRect().top >= Math.max(document.querySelector('.site-header').getBoundingClientRect().bottom, plan.bottom) + 8;
       }, undefined, { timeout: 2000 });
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
     }, 'amblyopie');
@@ -264,14 +268,18 @@ try {
         await page.waitForFunction(font => getComputedStyle(document.documentElement).fontSize === font + 'px', font, { timeout: 2000 });
         await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
         for (const position of ['bas', 'centre', 'derriere-entete']) {
+          // TECH70H-2026-12-27 : le bouton tient désormais dans le premier écran. Quand la position demandée est hors d’atteinte,
+          // la page reste en haut : le bouton doit alors être visible et la barre masquée, comme au centre.
+          const enHaut = position !== 'derriere-entete' && await page.evaluate(position =>
+            scrollY + document.querySelector('.hero-buttons .btn-primary').getBoundingClientRect().top < (position === 'bas' ? innerHeight - 2 : innerHeight / 2), position);
           await page.evaluate(position => {
             const button = document.querySelector('.hero-buttons .btn-primary').getBoundingClientRect();
             const header = document.querySelector('.site-header').getBoundingClientRect();
             const top = position === 'bas' ? innerHeight - 2 : position === 'centre' ? innerHeight / 2 : header.height - button.height - 2;
             window.scrollTo({ top: scrollY + button.top - top, behavior: 'instant' });
           }, position);
-          await page.waitForFunction(hidden => document.body.classList.contains('hero-cta-visible') === hidden, position === 'centre', { timeout: 2000 });
-          const selector = position === 'centre' ? '.hero-buttons .btn-primary' : '.sticky-doctolib';
+          await page.waitForFunction(hidden => document.body.classList.contains('hero-cta-visible') === hidden, enHaut || position === 'centre', { timeout: 2000 });
+          const selector = enHaut || position === 'centre' ? '.hero-buttons .btn-primary' : '.sticky-doctolib';
           await page.waitForFunction(selector => {
             const button = document.querySelector(selector), r = button.getBoundingClientRect();
             const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);

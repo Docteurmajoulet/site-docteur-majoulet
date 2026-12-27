@@ -331,6 +331,7 @@ try {
       await page.goto(urlFor('decollement-retine', PORT), { waitUntil: 'networkidle', timeout: 30000 });
       const hoverMedia = await page.evaluate(() => matchMedia('(hover: hover)').matches);
       if (hoverMedia) failures.push('decollement-retine @390 tactile — le contexte tactile annonce (hover: hover)');
+      if (await page.isVisible('.plan-bouton')) { await page.tap('.plan-bouton'); }   // TECH70H : sur téléphone, le sommaire est replié
       await page.tap('.toc-list a'); await page.waitForTimeout(500);
       const td = await page.$eval('.toc-list a', a => getComputedStyle(a).textDecorationLine);
       if (td.includes('underline')) failures.push('decollement-retine @390 tactile — après un tap, le lien du sommaire reste en état :hover (souligné)');
@@ -1007,7 +1008,8 @@ try {
         await page.focus('.mobile-toggle');
         const seq = [];
         for (let i = 0; i < 3; i++) { await page.keyboard.press('Tab'); seq.push(await page.evaluate(() => { const a = document.activeElement; return (a.className || '').toString().split(' ')[0] || a.tagName + (a.closest('main') ? ' (main)' : ''); })); }
-        if (seq[0] !== 'sticky-tel' || seq[1] !== 'sticky-doctolib') failures.push(`${slug} @390 barre fixe — après le bouton de menu, Tab donne ${seq.slice(0, 2).join(' → ')} (attendu sticky-tel → sticky-doctolib)`);
+        const ctaVu = await page.evaluate(() => document.body.classList.contains('hero-cta-visible'));   // TECH70H : « Prendre rendez-vous » tient désormais dans le premier écran de l’accueil
+        if (ctaVu ? seq[0] !== 'btn-primary' : seq[0] !== 'sticky-tel' || seq[1] !== 'sticky-doctolib') failures.push(`${slug} @390 barre fixe — après le bouton de menu, Tab donne ${seq.slice(0, 2).join(' → ')} (attendu sticky-tel → sticky-doctolib)`);
         const third = await page.evaluate(() => !!document.activeElement.closest('main'));
         if (!third) failures.push(`${slug} @390 barre fixe — le 3e Tab après le menu n'est pas dans <main> (${seq[2]})`);
         if (slug === 'index') {
@@ -1386,9 +1388,10 @@ try {
             const xs = lignes.map(l => l.querySelector(sel).getBoundingClientRect().left);
             if (Math.max(...xs) - Math.min(...xs) > 1) out.push(`« ${sel} » : bords gauches décalés de ${(Math.max(...xs) - Math.min(...xs)).toFixed(1)} px d'une ligne à l'autre`);
           }
+          // TECH70H-2026-12-27 : à côté de la coupe de l’œil, intitulé, description et « En savoir plus » l’un sous l’autre, sur un même bord
           if (w >= 1024) for (const l of lignes) {
-            const centres = ['h3', 'p', '.accueil-suite'].map(sel => { const e = l.querySelector(sel); const r = document.createRange(); r.selectNodeContents(e); const q = [...r.getClientRects()].filter(x => x.width > 2 && x.height > 6).sort((a, b) => a.top - b.top)[0]; return q.top + q.height / 2; });
-            if (Math.max(...centres) - Math.min(...centres) > 2.5) out.push(`${l.getAttribute('href')} : premières lignes décalées de ${(Math.max(...centres) - Math.min(...centres)).toFixed(1)} px`);
+            const q = ['h3', 'p', '.accueil-suite'].map(sel => l.querySelector(sel).getBoundingClientRect());
+            if (Math.max(...q.map(r => r.left)) - Math.min(...q.map(r => r.left)) > 1 || q[1].top < q[0].bottom - 1 || q[2].top < q[1].bottom - 1) out.push(`${l.getAttribute('href')} : intitulé, description et suite pas l’un sous l’autre sur le même bord`);
           }
           for (const l of lignes) { const im = l.querySelector('.specialty-icon img'); if (!im || !im.complete || !im.naturalWidth || Math.abs(im.getBoundingClientRect().width - picto) > 1) out.push(`pictogramme absent ou mal dimensionné (${l.getAttribute('href')} : ${im ? Math.round(im.getBoundingClientRect().width) : '—'} px, ${picto} attendus)`); }
           const ph = document.querySelector('.section-espace img.img-bloc');
@@ -1397,7 +1400,7 @@ try {
           if (w === 390) {
             const hero = document.querySelector('.hero'); const hors = new Map();
             for (const bloc of document.querySelectorAll('main :is(p, h2, h3, h4, li, dt, dd, .tc-title, .tc-text)')) {
-              if (hero.contains(bloc) || bloc.closest('.sr-only, [hidden], .map-facade, .alert-actions, .cv12-action, .cv12-map-note') || !bloc.getClientRects().length) continue;
+              if (hero.contains(bloc) || bloc.closest('.sr-only, [hidden], .map-facade, .alert-actions, .cv12-action, .cv12-map-note, .vue-legende') || !bloc.getClientRects().length) continue;
               if (bloc.querySelector('p, li, dt, dd, h3, h4')) continue;   // conteneur : ses blocs sont mesurés
               const r = document.createRange(); r.selectNodeContents(bloc); const rs = [...r.getClientRects()].filter(x => x.width > 2 && x.height > 6);
               if (!rs.length) continue;

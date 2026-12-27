@@ -779,4 +779,81 @@
             if (e.key === 'Tab') { body.classList.remove('sticky-rdv-repli'); lastY = window.pageYOffset; }
         });
     }
+
+    /* ---------- TECH70H-2026-12-27 : la lecture suivie (maquette) ----------
+       Accueil : la coupe de l’œil éclaire la partie dont parle la ligne survolée, au clavier ou au milieu de l’écran.
+       Fiches : le sommaire indique la partie en cours ; sur téléphone, il se replie en une barre qui reste sous l’en-tête. */
+    var atlas = document.querySelector('.atlas-cadre');
+    if (atlas) {
+        var lignesOeil = Array.prototype.slice.call(document.querySelectorAll('.accueil-ligne[data-zone]'));
+        var eclairer = function (ligne) {
+            atlas.setAttribute('data-zone', ligne.getAttribute('data-zone'));
+            lignesOeil.forEach(function (l) { l.classList.toggle('lue', l === ligne); });
+        };
+        lignesOeil.forEach(function (l) {
+            l.addEventListener('mouseenter', function () { eclairer(l); });
+            l.addEventListener('focus', function () { eclairer(l); });
+        });
+        if ('IntersectionObserver' in window) {
+            var guetteur = new IntersectionObserver(function (entrees) {
+                entrees.forEach(function (e) { if (e.isIntersecting) { eclairer(e.target); } });
+            }, { rootMargin: '-55% 0px -44% 0px' });
+            lignesOeil.forEach(function (l) { guetteur.observe(l); });
+        }
+    }
+
+    var plan = document.querySelector('article.pathology-content > .toc');
+    if (plan) {
+        var liensPlan = Array.prototype.slice.call(plan.querySelectorAll('.toc-list a[href^="#"]'));
+        var ciblesPlan = liensPlan.map(function (a) { return document.getElementById(decodeURIComponent(a.hash.slice(1))); });
+        var listePlan = plan.querySelector('.toc-list');
+        var boutonPlan = document.createElement('button');
+        var rangPlan = document.createElement('span');
+        var nomPlan = document.createElement('span');
+        var fleche = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        var trait = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        listePlan.id = listePlan.id || 'toc-liste';
+        boutonPlan.type = 'button';
+        boutonPlan.className = 'plan-bouton';
+        boutonPlan.setAttribute('aria-expanded', 'false');
+        boutonPlan.setAttribute('aria-controls', listePlan.id);
+        rangPlan.className = 'plan-rang';
+        nomPlan.className = 'plan-nom';
+        nomPlan.textContent = 'Sommaire';
+        rangPlan.textContent = liensPlan.length + ' parties';
+        [['viewBox', '0 0 24 24'], ['fill', 'none'], ['stroke', 'currentColor'], ['stroke-width', '2'], ['stroke-linecap', 'round'], ['aria-hidden', 'true'], ['focusable', 'false']].forEach(function (a) { fleche.setAttribute(a[0], a[1]); });
+        trait.setAttribute('d', 'M6 9.5l6 6 6-6');
+        fleche.appendChild(trait);
+        boutonPlan.appendChild(nomPlan);
+        boutonPlan.appendChild(rangPlan);
+        boutonPlan.appendChild(fleche);
+        plan.insertBefore(boutonPlan, listePlan);
+        var ouvrirPlan = function (ouvert) {
+            plan.classList.toggle('toc--ouvert', ouvert);
+            boutonPlan.setAttribute('aria-expanded', ouvert ? 'true' : 'false');
+        };
+        boutonPlan.addEventListener('click', function () { ouvrirPlan(boutonPlan.getAttribute('aria-expanded') !== 'true'); });
+        listePlan.addEventListener('click', function (e) { if (e.target.closest('a')) { ouvrirPlan(false); } });
+        document.addEventListener('click', function (e) { if (!plan.contains(e.target)) { ouvrirPlan(false); } });
+        plan.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && plan.classList.contains('toc--ouvert')) { ouvrirPlan(false); boutonPlan.focus(); }
+        });
+        var partieLue = -1;
+        var attente = false;
+        var suivre = function () {
+            attente = false;
+            var ligne = (header ? header.getBoundingClientRect().height : 0) + 120;
+            var i = -1;
+            ciblesPlan.forEach(function (c, n) { if (c && c.getBoundingClientRect().top <= ligne) { i = n; } });
+            if (i === partieLue) { return; }
+            partieLue = i;
+            liensPlan.forEach(function (a, n) { if (n === i) { a.setAttribute('aria-current', 'location'); } else { a.removeAttribute('aria-current'); } });
+            nomPlan.textContent = i < 0 ? 'Sommaire' : liensPlan[i].textContent;
+            rangPlan.textContent = i < 0 ? liensPlan.length + ' parties' : (i + 1) + '/' + liensPlan.length;
+        };
+        window.addEventListener('scroll', function () {
+            if (!attente) { attente = true; window.requestAnimationFrame(suivre); }
+        }, { passive: true });
+        suivre();
+    }
 })();

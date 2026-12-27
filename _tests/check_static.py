@@ -1109,7 +1109,7 @@ def check(root):
     _sp = re.search(r'<section id="specialites"[^>]*>(.*?)</section>', _ix, re.S)
     if not _sp: E('index.html : section #specialites introuvable — TECH69AQ')
     else:
-        _cards = re.findall(r'<a class="accueil-ligne" href="(/[a-z-]+)">(.*?)</a>', _sp.group(1), re.S)
+        _cards = re.findall(r'<a data-zone="(?:retine|macula|vitre|cristallin|nerf|oeil)" class="accueil-ligne" href="(/[a-z-]+)">(.*?)</a>', _sp.group(1), re.S)
         if [h for h, _ in _cards] != ['/chirurgie-retine', '/dmla', '/injection-intravitreenne', '/chirurgie-cataracte', '/glaucome', '/suivi-corrections-optiques']: E(f'index.html : lignes des spécialités inattendues ({[h for h, _ in _cards]}) — TECH69AQ')
         for _h, _c in _cards:
             _ic = re.search(r'<div class="specialty-icon">(.*?)</div>', _c, re.S)
@@ -1158,7 +1158,7 @@ def check(root):
     for pg in pages.values():
         for _m in re.findall(r'\bclass="([^"]*)"', pg.txt): _cls_html67.update(_m.split())
         for _m in re.findall(r'<script\b[^>]*>(.*?)</script>', pg.txt, re.S): _cls_html67.update(re.findall(r'[\w-]+', _m))
-    for _js67 in ('nav.js', 'ecoute.js'):   # ecoute.js : lecteur de « Écouter la page » (TECH70C)
+    for _js67 in ('nav.js', 'ecoute.js', 'simulateurs/regard.js', 'simulateurs/charger.js'):   # ecoute.js : lecteur de « Écouter la page » (TECH70C) ; regard.js : « Que voyez-vous ? » (TECH70H)
         with open(os.path.join(root, _js67), encoding='utf-8') as _f: _cls_html67.update(re.findall(r'[\w-]+', _f.read()))
     for _c in sorted(_cls_css67 - _cls_html67): E(f'main.css : classe « .{_c} » absente des pages, de nav.js et d’ecoute.js (règle morte à retirer, ou faute de frappe) — TECH67BY')
     # ---- TECH67BZ-2026-09-21 : bloc « rendez-vous » des fiches — un paragraphe .cta-alt de plusieurs liens est une rangée .cta-links (sans <br> ni
@@ -1289,16 +1289,16 @@ def check(root):
     # (aucun puits d'exécution, aucun <style>) ; même ?v= que nav.js ; flou calculé, jamais ctx.filter (ignoré par Safari : toutes les
     # distances paraîtraient nettes) ; conduites à tenir conformes aux règles du site.
     _SIM = {'cataracte': 'iol', 'implants-monofocaux': 'iol', 'implants-multifocaux': 'iol', 'dmla': 'dmla', 'membrane-epiretinienne': 'mer', 'trou-maculaire': 'trou_maculaire',
-            'decollement-posterieur-vitre': 'dpv', 'flashs-phosphenes-myodesopsies': 'dpv', 'decollement-retine': 'decollement', 'retinopathie-diabetique': 'diabete', 'pathologies': '', 'apres-operation': 'bulle'}
+            'decollement-posterieur-vitre': 'dpv', 'flashs-phosphenes-myodesopsies': 'dpv', 'decollement-retine': 'decollement', 'retinopathie-diabetique': 'diabete', 'pathologies': '', 'apres-operation': 'bulle', 'index': 'regard'}   # index : <vue-patient> (TECH70H)
     for name, pg in pages.items():
-        _vus = re.findall(r'<(iol-simulator|retinal-vision-simulator|gas-bubble-simulator)(?: pathology="([a-z_]+)")?', pg.txt); _att = _SIM.get(name[:-5])
+        _vus = re.findall(r'<(iol-simulator|retinal-vision-simulator|gas-bubble-simulator|vue-patient)(?: pathology="([a-z_]+)")?', pg.txt); _att = _SIM.get(name[:-5])
         if _att is None:
             if _vus or 'simulateurs/charger.js' in pg.txt: E(f'{name} : simulateur non prévu — TECH69BI')
             continue
-        if len(_vus) != 1 or (_att == 'iol') != (_vus[0][0] == 'iol-simulator') or (_att == 'bulle') != (_vus[0][0] == 'gas-bubble-simulator') or (_att not in ('iol', 'bulle') and _vus[0][1] != _att): E(f'{name} : simulateur attendu « {_att or "toutes les maladies"} », trouvé {_vus} — TECH69BI')
+        if len(_vus) != 1 or (_att == 'iol') != (_vus[0][0] == 'iol-simulator') or (_att == 'bulle') != (_vus[0][0] == 'gas-bubble-simulator') or (_att == 'regard') != (_vus[0][0] == 'vue-patient') or (_att not in ('iol', 'bulle', 'regard') and _vus[0][1] != _att): E(f'{name} : simulateur attendu « {_att or "toutes les maladies"} », trouvé {_vus} — TECH69BI')
         _v = re.search(r'/nav\.js\?v=([^"]+)"', pg.txt)
         if not _v or f'<script type="module" src="/simulateurs/charger.js?v={_v.group(1)}"></script>' not in pg.txt: E(f'{name} : charger.js absent ou d’une autre version que nav.js — TECH69BI')
-    for _f in ('charger.js', 'outils.js', 'implants.js', 'vision.js', 'bulle.js'):
+    for _f in ('charger.js', 'outils.js', 'implants.js', 'vision.js', 'bulle.js', 'regard.js'):
         if not exists('simulateurs/' + _f): E(f'simulateurs/{_f} absent — TECH69BI'); continue
         _s = re.sub(r'/\*.*?\*/|(?<![:\w])//[^\n]*', '', open(os.path.join(root, 'simulateurs', _f), encoding='utf-8').read(), flags=re.S)
         for _sink in (r'\.innerHTML', r'\.outerHTML', r'insertAdjacentHTML', r'\bsrcdoc\b', r'\beval\s*\(', r'new\s+Function', r'document\.write', r"createElement\('style'\)", r'\.filter\s*=', r'\.style\b'):
@@ -1326,8 +1326,8 @@ def check(root):
         _p = re.search(r'id="mega-symptomes">(.*?)</ul>', pg.txt, re.S)
         _un = re.search(r'<li><a href="([^"]+)">(.*?)</a></li>', _p.group(1), re.S) if _p else None
         if not _un or _un.group(1) != '/urgences-ophtalmologiques' or not all(x in _un.group(2) for x in ('Voile noir', 'baisse brutale de la vision', 'le jour même')): E(f'{name} : le menu « Symptômes » ne commence pas par « Voile noir, rideau, baisse brutale de la vision : le jour même » → /urgences-ophtalmologiques — TECH69BE')
-    _s = re.search(r'<section class="accueil-symptomes"[^>]*>(.*?)</section>', pages['index.html'].txt, re.S)
-    if not _s or not re.search(r'<li><a href="/urgences-ophtalmologiques"><span class="signe">[^<]*Voile noir[^<]*baisse brutale de la vision</span>', _s.group(1)): E('index.html : « Par symptômes » ne commence pas par « Voile noir, rideau ou baisse brutale de la vision » — TECH69BE')
+    _s = re.search(r'<section class="vue" aria-labelledby="par-symptomes">(.*?)</section>', pages['index.html'].txt, re.S)
+    if not _s or not re.search(r'<ul role="list">\s*<li data-vue="decollement"[^>]*><a href="/urgences-ophtalmologiques"><span class="signe">[^<]*Voile noir[^<]*baisse brutale de la vision</span>', _s.group(1)): E('index.html : « Que voyez-vous ? » ne commence pas par « Voile noir, rideau ou baisse brutale de la vision » — TECH69BE')
     # ---- TECH69BG-2026-12-12 : une image de partage par page (titre, accroche, schéma de la fiche, signature) ; l'accueil et /le-dr-majoulet
     # gardent le portrait. Le nom du fichier suit le contenu : un schéma ou un titre modifié demande une nouvelle image.
     for _e in images_partage.controle(root): E(f'{_e} — TECH69BG (python3 _tests/images_partage.py --write)')

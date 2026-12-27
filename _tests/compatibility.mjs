@@ -112,6 +112,9 @@ try {
               if (width === 375) {
                 // Le bouton du hero peut être recouvert par l’en-tête fixe sans sortir de la fenêtre.
                 for (const position of ['bas', 'centre', 'derriere-entete']) {
+                  // TECH70H-2026-12-27 : position hors d’atteinte = page en haut, bouton visible dès le premier écran (comme navigation.mjs)
+                  const enHaut = position !== 'derriere-entete' && await page.evaluate(position =>
+                    scrollY + document.querySelector('.hero-buttons .btn-primary').getBoundingClientRect().top < (position === 'bas' ? innerHeight - 2 : innerHeight / 2), position);
                   await page.evaluate(position => {
                     const button = document.querySelector('.hero-buttons .btn-primary').getBoundingClientRect();
                     const header = document.querySelector('.site-header').getBoundingClientRect();
@@ -119,8 +122,8 @@ try {
                     window.scrollTo({ top: scrollY + button.top - top, behavior: 'instant' });
                   }, position);
                   await page.waitForFunction(hidden => document.body.classList.contains('hero-cta-visible') === hidden,
-                    position === 'centre', { timeout: 2000 });
-                  const selector = position === 'centre' ? '.hero-buttons .btn-primary' : '.sticky-doctolib';
+                    enHaut || position === 'centre', { timeout: 2000 });
+                  const selector = enHaut || position === 'centre' ? '.hero-buttons .btn-primary' : '.sticky-doctolib';
                   await page.waitForFunction(selector => {
                     const button = document.querySelector(selector), r = button.getBoundingClientRect();
                     const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
