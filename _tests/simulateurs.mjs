@@ -172,6 +172,11 @@ for (const nom of choisis) {
       const reponse = page.locator('.vue li').nth(i).locator('.vue-reponse'); assert.ok(await reponse.isVisible(), 'réponse masquée');
       assert.ok(await reponse.locator('a[href^="/"]').isVisible(), 'pas de fiche proposée'); images.add(await vue(page));
     }
+    if (nom === 'chromium') {   // la scène s’anime 0,7 s après le chargement : browser.mjs peut passer avant, l’accessibilité se vérifie donc ici, réponse ouverte
+      const cdp = await page.context().newCDPSession(page); await cdp.send('Runtime.evaluate', { expression: axe });
+      const r = await page.evaluate(() => window.axe.run('.vue', { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag2aaa', 'wcag21a', 'wcag21aa', 'wcag22aa'] } }));
+      assert.deepEqual(r.violations.flatMap(v => v.nodes.map(n => `${v.id} ${n.target} ${n.any[0]?.data?.contrastRatio || ''}`)), []);
+    }
     images.delete(normale); assert.ok(images.size >= 4, `${images.size} images différentes de la vue normale (4 au moins)`);
     await boutons.nth(4).press('Enter'); await page.waitForTimeout(900);
     assert.equal(await vue(page), normale, 'vue normale non rétablie'); assert.match(await page.locator('.vue-legende').textContent(), /Vision normale/);
@@ -192,7 +197,7 @@ for (const nom of choisis) {
   });
   await essai('réseau coupé : les cinq gênes restent des liens', 390, '', async page => {
     await page.route('**/simulateurs/regard.js*', r => r.abort()); await page.reload();
-    await page.locator('.vue').scrollIntoViewIfNeeded(); await page.waitForTimeout(600);
+    await page.locator('.vue').scrollIntoViewIfNeeded(); await page.waitForFunction(() => !document.querySelector('.vue-prete'));   // l’échec du chargement rend les liens d’origine
     assert.equal(await page.locator('.vue li > a').filter({ visible: true }).count(), 5);
     assert.equal(await page.locator('.vue li > a .conduite').filter({ visible: true }).count(), 5, 'délais masqués');
   }, { toleree: /ERR_FAILED|NetworkError|Failed to load|Load failed|blocked/ });
