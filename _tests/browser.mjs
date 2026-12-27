@@ -351,11 +351,11 @@ try {
     await page2.close(); await ctx2.close();
   }
   // TECH9Q-2026-09-12 — portrait du hero (home) entier sur écran large : à 1 024, 1 366 et 1 920 px, l'image est rendue à son
-  // ratio naturel (± 1 %, donc sans recadrage) ; à 390 px rien ne change (recadrage autorisé). TECH10U-2026-09-12 : il déborde
+  // ratio naturel (± 1 %, donc sans recadrage) ; à 390 px aussi depuis le 27/12 (TECH70H : « mon visage doit rester entier »). TECH10U-2026-09-12 : il déborde
   // de sa colonne vers la droite (≤ 12 % hors écran), aussi large qu'elle au moins, ≥ 60 % de sa hauteur dès 1 366 px, masqué en fondu.
   // Trouvé le 12/09/2026 : la colonne de 993 px de haut étirait le portrait, 44 % de sa largeur (et la moitié du visage) perdus.
   if (slugs.includes('index')) {
-    for (const w of [1024, 1366, 1920]) {
+    for (const w of [390, 820, 1024, 1366, 1920]) {
       const ctx = await browser.newContext({ viewport: { width: w, height: 800 }, deviceScaleFactor: 1, locale: 'fr-FR', reducedMotion: 'reduce' });
       await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
       const page = await ctx.newPage();
@@ -369,6 +369,11 @@ try {
           const natural = parseInt(img.getAttribute('width'), 10) / parseInt(img.getAttribute('height'), 10);
           const shown = r.width / r.height;
           if (Math.abs(shown / natural - 1) > 0.01) out.push(`portrait recadré : boîte ${Math.round(r.width)}×${Math.round(r.height)} (ratio ${shown.toFixed(3)}) pour une image de ratio ${natural.toFixed(3)}`);
+          if (innerWidth <= 900) {   // TECH70H-2026-12-27 : sur téléphone et tablette, des cheveux (15 % du haut du fichier) au menton (79 %), rien sous l’en-tête ni sous le nom
+            const entete = document.querySelector('.site-header').getBoundingClientRect().bottom, nom = document.querySelector('.h1-name').getBoundingClientRect().top;
+            if (r.top + 0.145 * r.height < entete + 8) out.push('cheveux sous l’en-tête'); if (r.top + 0.79 * r.height > nom - 8) out.push('menton sous le nom'); if (r.left < 0 || r.right > innerWidth) out.push('portrait hors de l’écran');
+            return out;
+          }
           // TECH10U-2026-09-12 : le portrait déborde de sa colonne vers la droite (au plus 12 % hors écran), jamais vers le haut,
           // le bas ni la gauche ; au moins aussi large que sa colonne ; dès 1 366 px, au moins 60 % de la hauteur de la colonne ;
           // masque elliptique présent (fondu dans l'ardoise).
@@ -1396,7 +1401,7 @@ try {
           for (const l of lignes) { const im = l.querySelector('.specialty-icon img'); if (!im || !im.complete || !im.naturalWidth || Math.abs(im.getBoundingClientRect().width - picto) > 1) out.push(`pictogramme absent ou mal dimensionné (${l.getAttribute('href')} : ${im ? Math.round(im.getBoundingClientRect().width) : '—'} px, ${picto} attendus)`); }
           const ph = document.querySelector('.section-espace img.img-bloc');
           if (!ph || ph.closest('a, #specialites')) out.push('photo du microscope absente ou placée dans un lien');
-          else { const r = ph.getBoundingClientRect(); if (r.width > 701 || r.width < 250 || !ph.naturalWidth) out.push(`photo du microscope : largeur ${Math.round(r.width)} px`); if (r.top + scrollY < document.querySelector('#specialites').getBoundingClientRect().bottom + scrollY - 1) out.push('photo du microscope avant la fin des spécialités'); }
+          else { const r = ph.getBoundingClientRect(); if (r.width > 701 || r.width < 250 || !ph.naturalWidth) out.push(`photo du microscope : largeur ${Math.round(r.width)} px`); if (r.top < document.querySelector('#parcours').getBoundingClientRect().bottom - 1 || r.bottom > document.querySelector('#specialites').getBoundingClientRect().top + 1) out.push('photo du microscope hors de sa place, entre le parcours et les spécialités');   /* TECH70H */ }
           if (w === 390) {
             const hero = document.querySelector('.hero'); const hors = new Map();
             for (const bloc of document.querySelectorAll('main :is(p, h2, h3, h4, li, dt, dd, .tc-title, .tc-text)')) {

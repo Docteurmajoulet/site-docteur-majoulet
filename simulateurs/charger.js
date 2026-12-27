@@ -30,7 +30,7 @@ async function charger(balise) {
 /* Réseau coupé : pas de titre « Simulation » au-dessus d’un vide. Sans JavaScript, main.css masque déjà la section. */
 const masquer = cible => { const section = cible.closest('.simulation'); if (section) { section.hidden = true; } };
 
-/* TECH70H-2026-12-27 — la scène de l’accueil touche le premier écran : elle attend que la page soit affichée, le portrait passe d’abord.
+/* TECH70H-2026-12-27 — la scène de « Que voyez-vous ? » est haut dans la page : elle attend que la page soit affichée.
    En attendant, .vue-prete donne aux cinq liens la hauteur des boutons ; sans réseau, ils redeviennent des liens avec leur délai. */
 const pageAffichee = new Promise(suite => {
     const prete = () => setTimeout(suite, 700);   // marge après le chargement : la scène est déjà à l’écran en image, seule l’animation attend

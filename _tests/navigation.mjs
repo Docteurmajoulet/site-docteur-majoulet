@@ -269,7 +269,7 @@ try {
         await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
         for (const position of ['bas', 'centre', 'derriere-entete']) {
           // TECH70H-2026-12-27 : le bouton tient désormais dans le premier écran. Quand la position demandée est hors d’atteinte,
-          // la page reste en haut : le bouton doit alors être visible et la barre masquée, comme au centre.
+          // la page reste en haut : bouton entier au-dessus de la barre → il est seul à l’écran, comme au centre ; coupé par la barre → c’est elle qui sert.
           const enHaut = position !== 'derriere-entete' && await page.evaluate(position =>
             scrollY + document.querySelector('.hero-buttons .btn-primary').getBoundingClientRect().top < (position === 'bas' ? innerHeight - 2 : innerHeight / 2), position);
           await page.evaluate(position => {
@@ -278,8 +278,9 @@ try {
             const top = position === 'bas' ? innerHeight - 2 : position === 'centre' ? innerHeight / 2 : header.height - button.height - 2;
             window.scrollTo({ top: scrollY + button.top - top, behavior: 'instant' });
           }, position);
-          await page.waitForFunction(hidden => document.body.classList.contains('hero-cta-visible') === hidden, enHaut || position === 'centre', { timeout: 2000 });
-          const selector = enHaut || position === 'centre' ? '.hero-buttons .btn-primary' : '.sticky-doctolib';
+          const seul = enHaut ? await page.evaluate(() => document.querySelector('.hero-buttons .btn-primary').getBoundingClientRect().bottom <= innerHeight - Math.ceil(document.querySelector('.sticky-rdv').getBoundingClientRect().height)) : position === 'centre';
+          await page.waitForFunction(hidden => document.body.classList.contains('hero-cta-visible') === hidden, seul, { timeout: 2000 });
+          const selector = seul ? '.hero-buttons .btn-primary' : '.sticky-doctolib';
           await page.waitForFunction(selector => {
             const button = document.querySelector(selector), r = button.getBoundingClientRect();
             const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);

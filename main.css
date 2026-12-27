@@ -7325,17 +7325,11 @@ div.key-facts:not(:has(.key-fact)) {
    ============================================================ */
 
 /* ---------- 1. Fonds et rythme : une seule couleur de page, des sections séparées par l’espace ---------- */
-body.page-index.page-index :is(#specialites, #parcours, .accueil-acces, .accueil-reperes, .section-espace) {
+body.page-index.page-index :is(#specialites, #parcours, .section-espace) {
     background: var(--blanc-naturel);
 }
 .accueil-section {
     padding: 88px 0;
-}
-.accueil-acces {
-    padding: 56px 0 0;
-}
-.accueil-reperes {
-    padding: 24px 0 0;
 }
 body.page-index.page-index .section-espace {
     padding: 0 0 40px;
@@ -7752,9 +7746,6 @@ body.page-index.page-index #contact .map-facade {
 body.page-index.page-index #contact.accueil-section {
     padding: 64px 0;
 }
-.accueil-acces {
-    padding-top: 40px;
-}
 .accueil-tete {
     margin-bottom: 32px;
 }
@@ -8057,7 +8048,7 @@ article.pathology-content .consultation-route p {
     .page-index .hero h1 { margin-block: 8pt !important; font-size: 22pt !important; }
     .page-index .hero :is(.h1-major, .h1-amp) { font-size: 22pt !important; }
     .page-index .hero :is(.hero-note, .hero-subtitle) { text-align: left !important; }
-    .page-index :is(.accueil-section, .accueil-acces, .accueil-reperes) { padding-block: 12pt !important; }
+    .page-index :is(.accueil-section, .accueil-pratique, .accueil-gene) { padding-block: 12pt !important; }
     .page-index :is(.accueil-entrees, .accueil-reperes-liste, .parcours-v11, .contact-v12) { display: block !important; }
     .page-index :is(.accueil-ligne, .accueil-entree, .accueil-reperes-liste > li, .parcours-card, .contact-card-v12) {
         padding: 6pt 0 !important;
@@ -9441,8 +9432,9 @@ html.ecoute-active body { padding-bottom: 190px; }
 /* ============================================================
    TECH70H-2026-12-27 — « le site montre la vue » (maquette, demande du Dr Majoulet du 27/12 : un site « didactique, agréable
    et qui se différencie des autres sites des chirurgiens »).
-   1. Accueil, « Que voyez-vous ? » : le patient choisit sa gêne, la scène la montre, la ligne ouverte dit quoi faire.
-   2. Accueil, spécialités : une coupe de l’œil s’éclaire à l’endroit dont parle la ligne lue.
+   1. Accueil : le médecin d’abord (portrait entier, titres, sa pratique, son parcours, le bloc), puis les spécialités : une coupe
+      de l’œil s’éclaire à l’endroit dont parle la ligne lue.
+   2. /pathologies, « Que voyez-vous ? » : le patient choisit sa gêne, la scène la montre, la ligne ouverte dit quoi faire.
    3. Fiches : la même coupe dans l’en-tête, éclairée sur la partie concernée ; texte à gauche, sommaire suivi à droite.
    Fond de page blanc froid à la place du crème ; intertitres plus grands, sans filet sable. Aucun texte validé n’est retiré.
    ============================================================ */
@@ -9460,7 +9452,8 @@ header.site-header,
 
 /* ---------- 1. Intertitres : plus grands, sans filet ---------- */
 body.page-index.page-index .accueil-tete h2,
-body.page-index .vue h2 {
+body.page-index :is(.accueil-pratique, #premiere-consultation) h2,
+.vue h2.vue-titre {
     font-size: clamp(1.85rem, 1.35rem + 1.9vw, 2.75rem);
     font-weight: 600;
     line-height: 1.14;
@@ -9497,26 +9490,68 @@ article.pathology-content h2:where(:not(.h-sub, .volet-titre)) {
     text-wrap: balance;
 }
 
-/* ---------- 2. Accueil : le bandeau, sans les paragraphes de présentation (ils suivent, en grand) ---------- */
+/* ---------- 2. Accueil : le bandeau. Le portrait reste entier, des cheveux aux épaules (demande du 27/12) : jamais rogné, aucun voile sur le
+   visage ; seul le fond de la photo se fond dans l’ardoise. Sur ordinateur, place et taille de TECH10U et TECH11W. ---------- */
+body.page-index .hero-v3 .confort {
+    order: 7;
+    margin-top: 24px;
+}
+body.page-index .hero-v3 .hero-photo::after {
+    content: none;
+}
+body.page-index .hero-v3 .hero-photo {
+    aspect-ratio: 800 / 919;   /* celles du fichier : rien n’est coupé */
+}
+body.page-index .hero-v3 .hero-photo img {
+    display: block;
+    object-fit: contain;
+}
+body.page-index .hero-v3 .hero-photo picture {
+    -webkit-mask-image: radial-gradient(ellipse 62% 68% at 50% 56%, #000 64%, transparent), linear-gradient(to right, transparent, #000 13%, #000 87%, transparent), linear-gradient(to bottom, transparent, #000 13%, #000 90%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-image: radial-gradient(ellipse 62% 68% at 50% 56%, #000 64%, transparent), linear-gradient(to right, transparent, #000 13%, #000 87%, transparent), linear-gradient(to bottom, transparent, #000 13%, #000 90%, transparent);
+    mask-composite: intersect;
+}
+body.page-index .hero-v3 .hero-text {
+    margin: 0 0 28px;
+    max-width: 34rem;
+    font-size: 1rem;
+    line-height: 1.65;
+    color: var(--bleu-gris-light);
+}
+body.page-index .hero-v3 .hero-text strong {
+    font-weight: 600;
+    color: var(--blanc-naturel);
+}
 @media (min-width: 56.3125em) {
     body.page-index .hero-v3 .hero-left {
         min-height: 41rem;
         padding: 56px 0 72px;
     }
 }
-body.page-index .hero-v3 .confort {
-    order: 7;
-    margin-top: 24px;
-}
-@media (min-width: 56.3125em) {
-    /* Le portrait se fond dans l’ardoise jusqu’à ses bords : plus de cadre visible */
-    body.page-index .hero-v3 .hero-photo picture {
-        -webkit-mask-image: radial-gradient(ellipse 50% 56% at 50% 46%, #000 52%, rgba(0, 0, 0, 0) 100%);
-        mask-image: radial-gradient(ellipse 50% 56% at 50% 46%, #000 52%, rgba(0, 0, 0, 0) 100%);
+@media (max-width: 56.25em) {
+    body.page-index .hero-v3 .hero-visual {
+        height: auto;
+        max-height: none;
+        margin-top: -30px;   /* le haut du fichier est du fond : 25 px d’air restent au-dessus des cheveux */
+    }
+    body.page-index .hero-v3 .hero-photo {
+        position: relative;
+        inset: auto;
+        width: min(82%, 25rem);   /* à 390 × 844, « Prendre rendez-vous » reste entier dans le premier écran */
+        height: auto;
+        margin-inline: auto;
+    }
+    body.page-index .hero-v3 .hero-left {
+        margin-top: 0;
+    }
+    body.page-index .hero-v3 .hero-text {
+        order: 5;
+        margin: 0;
     }
 }
 
-/* ---------- 3. Accueil : « Que voyez-vous ? » ---------- */
+/* ---------- 3. /pathologies : « Que voyez-vous ? » ---------- */
 .vue {
     position: relative;
     padding: 0;
@@ -9565,7 +9600,7 @@ body.page-index .hero-v3 .confort {
     padding: 32px 0 24px;
     color: var(--blanc-naturel);
 }
-body.page-index .vue h2 {
+.vue h2.vue-titre {
     margin: 0;
     color: var(--blanc-naturel);
     text-transform: none;
@@ -9703,7 +9738,7 @@ body.page-index .vue h2 {
         position: relative;
         z-index: 1;
     }
-    body.page-index .vue h2 {
+    .vue h2.vue-titre {
         font-size: 2.35rem;
         white-space: nowrap;
     }
@@ -9737,7 +9772,19 @@ body.page-index .vue h2 {
     }
 }
 
-/* ---------- 4. Accueil : l’alerte en bande, puis la présentation ---------- */
+body.page-pathologies .hub:has(+ .vue) {
+    padding-bottom: 40px;
+}
+
+/* ---------- 4. Accueil : sa pratique, l’alerte en bande, la première consultation ---------- */
+.accueil-pratique {
+    padding: 80px 0 0;
+}
+body.page-index :is(.accueil-pratique, #premiere-consultation) h2 {
+    margin: 0;
+    text-transform: none;
+    color: var(--prusse);
+}
 @media (min-width: 56.3125em) {
     .alert-urgence.accueil-urgence {
         display: grid;
@@ -9762,7 +9809,7 @@ body.page-index .vue h2 {
 .accueil-presentation {
     display: grid;
     gap: 40px;
-    padding: 72px 0 88px;
+    padding: 36px 0 56px;
 }
 .accueil-mot {
     margin: 0 0 1.1em;
@@ -9814,8 +9861,11 @@ body.page-index a.accueil-entree {
     }
 }
 @media (max-width: 56.25em) {
+    .accueil-pratique {
+        padding-top: 56px;
+    }
     .accueil-presentation {
-        padding: 48px 0 64px;
+        padding: 24px 0 40px;
     }
 }
 
@@ -9937,7 +9987,7 @@ html .atlas-cadre[data-zone="oeil"] .at-oeil {
 
 /* La photo du microscope, seule dans sa section, prolonge l’ardoise ; le cadre noir du fichier est rogné à l’affichage */
 body.page-index.page-index :is(#sans-objet, .section-espace) {   /* même poids que la règle des fonds de TECH69AQ */
-    padding: 8px 0 88px;
+    padding: 88px 0 0;
     background: var(--prusse);
 }
 body.page-index.page-index .section-espace .img-bloc {
@@ -9949,8 +9999,36 @@ body.page-index.page-index .section-espace .img-bloc {
     -webkit-clip-path: inset(2.4% 1.7% round 6px);
     clip-path: inset(2.4% 1.7% round 6px);
 }
-body.page-index.page-index .accueil-reperes {
-    padding-top: 56px;
+.accueil-gene {
+    padding: 72px 0 0;
+}
+.accueil-gene a.accueil-entree {
+    margin-bottom: 36px;
+    border-bottom: 1px solid var(--bleu-gris);
+}
+.accueil-venue {
+    display: grid;
+    gap: 28px 56px;
+    margin: 32px 0 0;
+}
+.accueil-venue dt {
+    margin: 0 0 6px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--prusse);
+}
+.accueil-venue dd {
+    margin: 0;
+    max-width: 41.475rem;
+    font-size: 1rem;
+    line-height: 1.65;
+    color: var(--text);
+}
+@media (min-width: 64em) {
+    .accueil-venue {
+        grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr) minmax(0, 1.2fr);
+    }
 }
 
 /* ---------- 6. Pied de page : l’ardoise de la charte ---------- */
@@ -10046,12 +10124,10 @@ footer.site-footer.site-footer {
 /* « Ma pratique » : le médecin parle, on le voit */
 .ma-pratique-portrait {
     float: right;
-    width: 88px;
-    height: 88px;
-    margin: -40px 0 8px 20px;
-    border-radius: 50%;
-    object-fit: cover;
-    object-position: 50% 38%;
+    width: 96px;
+    height: auto;   /* la photo entière, jamais rognée (demande du 27/12) */
+    margin: -40px 0 12px 20px;
+    border-radius: 6px;
 }
 
 /* ---------- 8. Fiches : texte à gauche, sommaire suivi à droite ; barre de plan sur téléphone ---------- */
@@ -10257,17 +10333,6 @@ footer.site-footer.site-footer {
 @media (max-width: 47.9375em) {
     article.pathology-content h2:where(:not(.h-sub, .volet-titre)) {
         margin-top: 56px;
-    }
-    body.page-index .hero-v3 .hero-photo,
-    body.page-index .hero-v3 .hero-visual {
-        height: 19rem;
-        min-height: 0;
-        max-height: none;
-    }
-    body.page-index .hero-v3 .hero-photo img {
-        height: 19rem;
-        object-fit: cover;
-        object-position: 50% 42%;
     }
 }
 .alert-urgence .btn-alert-tel .num {

@@ -9,9 +9,6 @@
             <image:loc>https://docteurmajoulet.com/img/dr-majoulet-hero3-800.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://docteurmajoulet.com/img/scene-regard-1440.webp</image:loc>
-        </image:image>
-        <image:image>
             <image:loc>https://docteurmajoulet.com/img/chirurgie-800.jpg</image:loc>
         </image:image>
     </url>
@@ -38,6 +35,9 @@
         <lastmod>2026-12-27</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://docteurmajoulet.com/img/scene-regard-1440.webp</image:loc>
+        </image:image>
     </url>
     <url>
         <loc>https://docteurmajoulet.com/dmla</loc>

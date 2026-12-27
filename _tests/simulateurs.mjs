@@ -159,10 +159,10 @@ for (const nom of choisis) {
     const r = await page.evaluate(() => window.axe.run('.simulation', { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag2aaa', 'wcag21a', 'wcag21aa', 'wcag22aa'] } }));
     assert.deepEqual(r.violations.flatMap(v => v.nodes.map(n => `${v.id} ${n.target} ${n.any[0]?.data?.contrastRatio || ''}`)), []);
   });
-  // TECH70H-2026-12-27 — accueil, « Que voyez-vous ? » : chaque gêne change l’image, donne le délai et une fiche ; refermer rend la vue
-  // normale. « Spécialités » : la ligne lue éclaire sa partie de l’œil, et elle seule (le 27/12, l’œil restait éteint sans qu’un test le voie).
+  // TECH70H-2026-12-27 — /pathologies, « Que voyez-vous ? » : chaque gêne change l’image, donne le délai et une fiche ; refermer rend la vue
+  // normale. Accueil, « Spécialités » : la ligne lue éclaire sa partie de l’œil, et elle seule (le 27/12, l’œil restait éteint sans qu’un test le voie).
   const vue = page => page.evaluate(() => { const c = document.querySelector('vue-patient canvas'), d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let h = 0; for (let i = 0; i < d.length; i += 41) h = (h * 31 + d[i]) >>> 0; return h; });
-  for (const largeur of [390, 1366]) await essai('que voyez-vous', largeur, '', async page => {
+  for (const largeur of [390, 1366]) await essai('que voyez-vous', largeur, 'pathologies', async page => {
     await page.locator('vue-patient').scrollIntoViewIfNeeded(); await page.waitForSelector('vue-patient canvas');
     const boutons = page.locator('.vue button.vue-signe'), images = new Set(); assert.equal(await boutons.count(), 5);
     await page.waitForTimeout(500); const normale = await vue(page);
@@ -181,7 +181,7 @@ for (const nom of choisis) {
     await boutons.nth(4).press('Enter'); await page.waitForTimeout(900);
     assert.equal(await vue(page), normale, 'vue normale non rétablie'); assert.match(await page.locator('.vue-legende').textContent(), /Vision normale/);
   }, { reducedMotion: 'reduce' });
-  for (const largeur of [390, 1366]) await essai('que voyez-vous : la liste ne change pas de hauteur au chargement', largeur, '', async page => {
+  for (const largeur of [390, 1366]) await essai('que voyez-vous : la liste ne change pas de hauteur au chargement', largeur, 'pathologies', async page => {
     let ouvrirCode; const attente = new Promise(f => { ouvrirCode = f; });
     await page.route('**/simulateurs/regard.js*', async r => { await attente; await r.continue(); }); await page.reload(); await page.evaluate(() => document.fonts.ready);
     const h = () => page.evaluate(() => Math.round(document.querySelector('.vue ul').getBoundingClientRect().height));
@@ -195,7 +195,7 @@ for (const nom of choisis) {
       assert.deepEqual(await page.evaluate(() => [...document.querySelectorAll('.atlas > [class^="at-"]')].filter(g => { const c = getComputedStyle(g); return c.visibility === 'visible' && c.opacity > 0.9; }).map(g => g.getAttribute('class'))), ['at-' + zone]);
     }
   });
-  await essai('réseau coupé : les cinq gênes restent des liens', 390, '', async page => {
+  await essai('réseau coupé : les cinq gênes restent des liens', 390, 'pathologies', async page => {
     await page.route('**/simulateurs/regard.js*', r => r.abort()); await page.reload();
     await page.locator('.vue').scrollIntoViewIfNeeded(); await page.waitForFunction(() => !document.querySelector('.vue-prete'));   // l’échec du chargement rend les liens d’origine
     assert.equal(await page.locator('.vue li > a').filter({ visible: true }).count(), 5);

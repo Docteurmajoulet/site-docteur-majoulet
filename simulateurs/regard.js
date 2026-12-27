@@ -1,4 +1,4 @@
-/* simulateurs/regard.js — TECH70H-2026-12-27 — <vue-patient> : « Que voyez-vous ? » sur l’accueil.
+/* simulateurs/regard.js — TECH70H-2026-12-27 — <vue-patient> : « Que voyez-vous ? » sur /pathologies.
    La liste des symptômes de la page (des liens, lisibles sans JavaScript) devient un choix : la scène montre la gêne, la ligne ouverte
    dit quoi faire et garde le lien. Le moteur (regard, déformations, voile, corps flottants) est celui de vision.js.
    Rien ne bouge tout seul (WCAG 2.2.2) : la scène ne change qu’au choix d’une ligne ou quand le lecteur déplace le regard. */

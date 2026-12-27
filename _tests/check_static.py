@@ -1098,11 +1098,21 @@ def check(root):
         if re.search(r'text-transform:\s*uppercase|letter-spacing:\s*0\.[1-9]', _b): E('main.css : majuscules ou lettres espacées dans le bloc de l’accueil (casse normale, comme le reste du site) — TECH69AQ')
     _hv = sorted(set(re.findall(r'\bhv-[\w-]+', _ix + css_txt)))
     if _hv: E(f'accueil : classes du gabarit « cadre double » encore présentes ({", ".join(_hv[:6])}) — TECH69AQ')
-    _acc = re.search(r'<section class="accueil-acces" aria-label="Accès rapide">(.*?)</section>', _ix, re.S)
-    if not _acc: E('index.html : section .accueil-acces « Accès rapide » introuvable — TECH69AQ')
+    # TECH70H-2026-12-27 (demande du Dr Majoulet : « la homepage doit être une présentation de ma pratique et un moyen de se rassurer avant une prise
+    # de rendez-vous ») : le médecin d'abord. Ordre : portrait et titres, sa pratique, son parcours, le bloc, les spécialités, puis les symptômes et
+    # l'urgence, la première consultation, le cabinet. La scène « Que voyez-vous ? » reste sur /pathologies ; l'accueil n'en garde qu'un lien.
+    _ord = [_ix.find(x) for x in ('id="presentation"', 'class="accueil-pratique"', 'id="parcours"', 'class="section-espace"', 'id="specialites"', 'class="accueil-gene"', 'id="premiere-consultation"', 'id="contact"')]
+    if -1 in _ord or _ord != sorted(_ord): E(f'index.html : sections dans un autre ordre que portrait, pratique, parcours, bloc, spécialités, symptômes, première consultation, cabinet ({_ord}) — TECH70H')
+    if '<vue-patient' in _ix or 'charger.js' in _ix: E('index.html : simulateur sur l’accueil (il présente le médecin ; la scène est sur /pathologies) — TECH70H')
+    for _x in ('Je vous accueille au <a href="/ophtalmologue-boulogne-billancourt">cabinet de Boulogne-Billancourt</a> pour des <strong>consultations spécialisées rétine et cataracte</strong>', 'J’opère la rétine et la cataracte à la <a href="/chirurgien-retine-paris"><strong>Clinique Jouvenet</strong>, à Paris 16</a>.', 'Co-fondateur du Cabinet Ophtalife, <strong>Praticien Contractuel à l’hôpital des Quinze-Vingts</strong> (CHNO, service du Pr&nbsp;Baudouin), ancien interne et assistant des Hôpitaux de Paris, certifié FEBO (Board européen) et titulaire du DIU de chirurgie vitréo-rétinienne.'):
+        if _x not in _ix: E(f'index.html : paragraphe de présentation modifié ou absent (« {_x[:50]}… ») — TECH70H')
+    if re.search(r'\.hero-photo[^{}]*\{[^}]*object-fit:\s*cover', css_txt[css_txt.find('TECH70H-2026-12-27'):]) or 'aspect-ratio: 800 / 919;' not in css_txt: E('main.css : le portrait de l’accueil doit rester entier (proportions du fichier, jamais rogné) — TECH70H')
+    if re.search(r'\.ma-pratique-portrait\s*\{[^}]*(object-fit|border-radius:\s*50%)', css_txt): E('main.css : le portrait de « Ma pratique » doit rester entier (ni rond, ni rogné) — TECH70H')
+    _acc = re.search(r'<section class="accueil-pratique".*?</section>.*?<section class="accueil-gene" aria-label="Symptômes et urgences">.*?</section>', _ix, re.S)
+    if not _acc: E('index.html : sections .accueil-pratique et .accueil-gene introuvables — TECH69AQ')
     else:
-        _a = _acc.group(1)
-        if len(re.findall(r'<a class="accueil-entree" href="/[a-z-]+">', _a)) != 2: E('index.html : deux entrées-liens .accueil-entree attendues dans l’accès rapide — TECH69AQ')
+        _a = ''.join(re.findall(r'<section class="accueil-(?:pratique|gene)".*?</section>', _acc.group(0), re.S))
+        if re.findall(r'<a class="accueil-entree" href="([^"]+)">', _a) != ['/ophtalmologue-boulogne-billancourt', '/chirurgie-retine', '/pathologies#que-voyez-vous']: E('index.html : entrées-liens .accueil-entree attendues : consultation, chirurgie, « Que voyez-vous ? » — TECH69AQ')
         if not re.search(r'<div class="alert-urgence accueil-urgence" data-ferme="urgences">.*?<p class="alert-actions">\s*<a class="btn-alert-tel" href="tel:\+33184191166">.*?</a>\s*<a class="btn-alert-rdv" href="/urgences-ophtalmologiques">', _a, re.S):
             E('index.html : encadré d’alerte de l’accueil sans ses deux boutons (appel du cabinet, « Urgences : conduite à tenir ») — TECH69AQ')
         if 'btn-rdv"' in _a or 'btn-doctolib' in _a or 'doctolib.fr' in _a: E('index.html : rendez-vous en ligne dans l’accès rapide (ambre et cuivre ne se côtoient pas) — TECH69AQ')
@@ -1117,9 +1127,9 @@ def check(root):
             if re.search(r'<img[^>]+(chirurgie-|hero)', _c): E(f'index.html : photo dans la ligne {_h} — les photos restent hors des liens — TECH69AQ')
             if not re.search(r'<h3>[^<]+</h3>\s*<p>[^<]+</p>\s*<span class="accueil-suite">En savoir plus <svg class="ico"[^>]*aria-hidden="true"', _c): E(f'index.html : ligne {_h} sans intitulé, description et « En savoir plus » — TECH69AQ')
         if 'class="section-espace"' in _sp.group(1): E('index.html : la photo du microscope est dans la section des spécialités — elle reste une section à part — TECH69AQ')
-    _ph = re.search(r'</section>\s*<!-- ===== PHOTO CHIRURGIE ===== -->\s*<div class="section-espace">(.*?)\n</div>', _ix, re.S)
-    if not _ph or _ix.count('class="section-espace"') != 1 or _ph.group(1).count('<img ') != 1 or 'class="img-bloc"' not in _ph.group(1) or re.search(r'<a\b', _ph.group(1)): E('index.html : la photo du microscope doit rester une section à part (.section-espace, une image .img-bloc, hors lien), juste après les spécialités — TECH69AQ')
-    _lg = re.search(r'<section class="accueil-reperes" aria-label="Points clés">(.*?)</section>', _ix, re.S)
+    _ph = re.search(r'<section id="parcours".*?</section>\s*<!-- ===== PHOTO CHIRURGIE ===== -->\s*<div class="section-espace">(.*?)\n</div>', _ix, re.S)
+    if not _ph or _ix.count('class="section-espace"') != 1 or _ph.group(1).count('<img ') != 1 or 'class="img-bloc"' not in _ph.group(1) or re.search(r'<a\b', _ph.group(1)): E('index.html : la photo du microscope doit rester une section à part (.section-espace, une image .img-bloc, hors lien), entre le parcours et les spécialités — TECH69AQ')
+    _lg = re.search(r'<ul class="accueil-reperes-liste" role="list">(.*?)</ul>', _ix, re.S)
     if not _lg or len(re.findall(r'<li><p class="usp-title">[^<]+</p><p class="usp-text">[^<]+</p></li>', _lg.group(1))) != 4 or '<svg' in _lg.group(1): E('index.html : quatre repères attendus (.accueil-reperes-liste, titre + texte, sans coche ni pictogramme) — TECH69AQ')
     for _sid, _eb, _h2 in (('specialites', 'Consultation &amp; chirurgie', 'Spécialités'), ('parcours', 'Parcours', 'Formation &amp; expérience'), ('contact', 'Le cabinet', 'Informations pratiques')):
         if not re.search(r'<section id="' + _sid + r'" class="accueil-section">\s*<div class="container">\s*<div class="accueil-tete[^"]*">\s*<p class="accueil-surtitre">' + re.escape(_eb) + r'</p>\s*<h2>' + re.escape(_h2) + r'</h2>\s*<p class="accueil-chapo">[^<]+</p>', _ix): E(f'index.html : en-tête de #{_sid} (sur-titre « {_eb} », h2, chapô) attendu — TECH69AQ')
@@ -1289,13 +1299,16 @@ def check(root):
     # (aucun puits d'exécution, aucun <style>) ; même ?v= que nav.js ; flou calculé, jamais ctx.filter (ignoré par Safari : toutes les
     # distances paraîtraient nettes) ; conduites à tenir conformes aux règles du site.
     _SIM = {'cataracte': 'iol', 'implants-monofocaux': 'iol', 'implants-multifocaux': 'iol', 'dmla': 'dmla', 'membrane-epiretinienne': 'mer', 'trou-maculaire': 'trou_maculaire',
-            'decollement-posterieur-vitre': 'dpv', 'flashs-phosphenes-myodesopsies': 'dpv', 'decollement-retine': 'decollement', 'retinopathie-diabetique': 'diabete', 'pathologies': '', 'apres-operation': 'bulle', 'index': 'regard'}   # index : <vue-patient> (TECH70H)
+            'decollement-posterieur-vitre': 'dpv', 'flashs-phosphenes-myodesopsies': 'dpv', 'decollement-retine': 'decollement', 'retinopathie-diabetique': 'diabete', 'pathologies': '', 'apres-operation': 'bulle'}   # /pathologies porte aussi <vue-patient> (TECH70H)
     for name, pg in pages.items():
         _vus = re.findall(r'<(iol-simulator|retinal-vision-simulator|gas-bubble-simulator|vue-patient)(?: pathology="([a-z_]+)")?', pg.txt); _att = _SIM.get(name[:-5])
         if _att is None:
             if _vus or 'simulateurs/charger.js' in pg.txt: E(f'{name} : simulateur non prévu — TECH69BI')
             continue
-        if len(_vus) != 1 or (_att == 'iol') != (_vus[0][0] == 'iol-simulator') or (_att == 'bulle') != (_vus[0][0] == 'gas-bubble-simulator') or (_att == 'regard') != (_vus[0][0] == 'vue-patient') or (_att not in ('iol', 'bulle', 'regard') and _vus[0][1] != _att): E(f'{name} : simulateur attendu « {_att or "toutes les maladies"} », trouvé {_vus} — TECH69BI')
+        if name == 'pathologies.html':
+            if [v[0] for v in _vus] != ['vue-patient', 'retinal-vision-simulator']: E(f'{name} : « Que voyez-vous ? » puis la simulation de la vision attendus, trouvé {_vus} — TECH70H')
+            _vus = _vus[1:]
+        if len(_vus) != 1 or (_att == 'iol') != (_vus[0][0] == 'iol-simulator') or (_att == 'bulle') != (_vus[0][0] == 'gas-bubble-simulator') or (_att not in ('iol', 'bulle') and _vus[0][1] != _att): E(f'{name} : simulateur attendu « {_att or "toutes les maladies"} », trouvé {_vus} — TECH69BI')
         _v = re.search(r'/nav\.js\?v=([^"]+)"', pg.txt)
         if not _v or f'<script type="module" src="/simulateurs/charger.js?v={_v.group(1)}"></script>' not in pg.txt: E(f'{name} : charger.js absent ou d’une autre version que nav.js — TECH69BI')
     for _f in ('charger.js', 'outils.js', 'implants.js', 'vision.js', 'bulle.js', 'regard.js'):
@@ -1320,14 +1333,14 @@ def check(root):
         if -1 not in _pos and _pos != sorted(_pos): E(f'{name} : fin de fiche dans un autre ordre que « auteur, rendez-vous, pour aller plus loin » — TECH69BH')
         for _m in re.finditer(r'<h[23][^>]*>\s*(L’essentiel en 30(?:&nbsp;| )secondes|Questions fréquentes des patients|Pages liées|Pages associées|À propos de cette (?:page|fiche))\s*</h[23]>', _art):
             E(f'{name} : intertitre « {html.unescape(_m.group(1))} » hors du gabarit commun — TECH69BH')
-    # ---- TECH69BE-2026-12-12 : les deux entrées par symptôme (menu de chaque page, accueil) commencent par les signes à examiner le jour même,
+    # ---- TECH69BE-2026-12-12 : les deux entrées par symptôme (menu de chaque page, « Que voyez-vous ? » de /pathologies) commencent par les signes à examiner le jour même,
     # « baisse brutale de la vision » comprise : sans elle, un patient n'y trouvait que la baisse progressive, et partait vers la cataracte.
     for name, pg in pages.items():
         _p = re.search(r'id="mega-symptomes">(.*?)</ul>', pg.txt, re.S)
         _un = re.search(r'<li><a href="([^"]+)">(.*?)</a></li>', _p.group(1), re.S) if _p else None
         if not _un or _un.group(1) != '/urgences-ophtalmologiques' or not all(x in _un.group(2) for x in ('Voile noir', 'baisse brutale de la vision', 'le jour même')): E(f'{name} : le menu « Symptômes » ne commence pas par « Voile noir, rideau, baisse brutale de la vision : le jour même » → /urgences-ophtalmologiques — TECH69BE')
-    _s = re.search(r'<section class="vue" aria-labelledby="par-symptomes">(.*?)</section>', pages['index.html'].txt, re.S)
-    if not _s or not re.search(r'<ul role="list">\s*<li data-vue="decollement"[^>]*><a href="/urgences-ophtalmologiques"><span class="signe">[^<]*Voile noir[^<]*baisse brutale de la vision</span>', _s.group(1)): E('index.html : « Que voyez-vous ? » ne commence pas par « Voile noir, rideau ou baisse brutale de la vision » — TECH69BE')
+    _s = re.search(r'<section class="vue" aria-labelledby="que-voyez-vous">(.*?)</section>', pages['pathologies.html'].txt, re.S)
+    if not _s or not re.search(r'<ul role="list">\s*<li data-vue="decollement"[^>]*><a href="/urgences-ophtalmologiques"><span class="signe">[^<]*Voile noir[^<]*baisse brutale de la vision</span>', _s.group(1)): E('pathologies.html : « Que voyez-vous ? » ne commence pas par « Voile noir, rideau ou baisse brutale de la vision » — TECH69BE')
     # ---- TECH69BG-2026-12-12 : une image de partage par page (titre, accroche, schéma de la fiche, signature) ; l'accueil et /le-dr-majoulet
     # gardent le portrait. Le nom du fichier suit le contenu : un schéma ou un titre modifié demande une nouvelle image.
     for _e in images_partage.controle(root): E(f'{_e} — TECH69BG (python3 _tests/images_partage.py --write)')

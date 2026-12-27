@@ -208,7 +208,7 @@
                     <div class="mega-panel mega-panel--compact" id="mega-symptomes">
                         <div class="mega-grid-dmla">
                             <div class="mega-col">
-                                <p class="mega-title"><a href="/pathologies#hub-sym-title">Commencer par vos symptômes</a></p>
+                                <p class="mega-title"><a href="/pathologies#que-voyez-vous">Commencer par vos symptômes</a></p>
                                 <ul class="mega-list" role="list">
                                     <li><a href="/urgences-ophtalmologiques"><span>Voile noir, rideau, baisse brutale de la vision&nbsp;: <span class="sans-coupure">le jour même</span></span></a></li>
                                     <li><a href="/apres-operation"><span>Après une opération, douleur forte ou baisse de la vision&nbsp;: <span class="sans-coupure">immédiatement</span></span></a></li>
@@ -427,6 +427,32 @@
     </section>
 
     <!-- ===== PAR SYMPTÔME ===== -->
+</div>
+
+<!-- ===== QUE VOYEZ-VOUS ? ===== -->
+<!-- TECH70H-2026-12-27 : la scène montre la gêne choisie (simulateurs/regard.js). Sans JavaScript : la liste de liens, à côté de l’image. -->
+<section class="vue" aria-labelledby="que-voyez-vous">
+    <vue-patient class="vue-scene"><img src="/img/scene-regard-1440.webp" srcset="/img/scene-regard-1440.webp 1440w, /img/scene-regard-2880.webp 2880w" sizes="(max-width: 48em) 180vw, 110vw" alt="Une table devant une fenêtre&nbsp;: un immeuble en face, un portrait au mur, un journal et des mots croisés" width="2880" height="1240" loading="lazy" decoding="async"></vue-patient>
+    <div class="container vue-cadre">
+        <div class="vue-panneau">
+            <h2 id="que-voyez-vous" class="vue-titre">Que voyez-vous&nbsp;?</h2>
+            <p class="vue-mode">Choisissez votre gêne&nbsp;: l’image la montre, et vous lisez quoi faire.</p>
+            <ul role="list">
+            <li data-vue="decollement" data-lien="Que faire maintenant&nbsp;?"><a href="/urgences-ophtalmologiques"><span class="signe">Voile noir, rideau ou baisse brutale de la vision</span> <span class="conduite">À examiner le jour même</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+            <li data-vue="dpv" data-lien="Éclairs et corps flottants, la fiche"><a href="/flashs-phosphenes-myodesopsies"><span class="signe">Éclairs ou corps flottants récents</span> <span class="conduite">Fond d’œil dilaté sous <span class="sans-coupure">24-48&nbsp;h</span></span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+            <li data-vue="dmla" data-lien="Les signes d’alerte de la DMLA"><a href="/dmla#symptomes-et-signes-d-alerte"><span class="signe">Lignes déformées, tache centrale</span> <span class="conduite">Si c’est récent, consultation sous <span class="sans-coupure">24-48&nbsp;h</span></span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+            <li data-vue="rouge" data-lien="Quel délai pour quel signe"><a href="/urgences-ophtalmologiques#tableau-recapitulatif-quel-delai-pour-quel-signe"><span class="signe">Œil rouge ou douloureux</span> <span class="conduite">Quel délai, selon les autres signes</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+            <li data-vue="cataracte" data-lien="Les symptômes de la cataracte"><a href="/cataracte#les-symptomes-de-la-cataracte"><span class="signe">Baisse progressive de la vision</span> <span class="conduite">Cataracte, une cause fréquente</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+        </ul>
+        </div>
+    </div>
+    <div class="container">
+        <p class="vue-reserve">Images indicatives, d’après les symptômes décrits par les patients. Ce que vous voyez peut être différent. Elles ne remplacent pas un examen avec fond d’œil et OCT.</p>
+    </div>
+</section>
+
+<div class="container hub hub--suite">
+
     <section class="hub-symptoms" aria-labelledby="hub-sym-title">
         <h2 id="hub-sym-title" class="hub-sym-title">Commencer par vos symptômes</h2>
         <ul class="hub-sym-list">
