@@ -444,7 +444,7 @@ def check(root):
         # TECH69AO-2026-11-21 : encadrés d’alerte à deux niveaux (décision du Dr Majoulet du 21/11). « Appeler le cabinet » seul en tête,
         # avant « voile noir → le jour même » ; le bouton Doctolib « Créneau urgence » (motif Urgence, premier créneau en ligne souvent
         # à plusieurs jours) suit le dernier niveau, « sous 24 à 48 h », jamais avant le niveau du jour même.
-        for _bx in re.finditer(r'<div class="alert-urgence alert-urgence--niveaux">(.*?)</div>', t, re.S):
+        for _bx in re.finditer(r'<div class="alert-urgence alert-urgence--niveaux"[^>]*>(.*?)</div>', t, re.S):
             _b = _bx.group(1)
             _n1, _nz = _b.find('class="alert-niveau"'), _b.rfind('class="alert-niveau"')
             _tel, _rv = _b.find('btn-alert-tel'), _b.find('btn-alert-rdv')
@@ -1229,10 +1229,19 @@ def check(root):
     # (d) Quel encadré d'alerte reçoit quoi, cabinet fermé (relecture du 21/11 : le 15 n'a pas sa place sous un encadré « sous 24-48 h ») :
     #     data-ferme="urgences" sur les encadrés qui portent un signe à examiner le jour même ; data-ferme="rothschild" sur l'OACR
     #     (la Fondation Rothschild seule, sans le 15 : règle du Dr Majoulet) ; rien sur les encadrés « sous 24-48 h ». La liste fait foi.
+    # TECH70K-2026-12-28 : « Pluie de points noirs, voile rouge ou noir : examen le jour même » (décision du Dr Majoulet du 28/12 : « Oui, le jour même, partout »).
+    # Une phrase qui donne 24-48 h ne cite donc plus la pluie de points noirs, le voile rouge ni les filaments rouges, sauf pour les écarter (« sans pluie de points noirs »).
+    for name, pg in pages.items():
+        _tx = re.sub(r'<(script|style|svg)\b.*?</\1>', ' ', pg.txt, flags=re.S)
+        _tx = html.unescape(re.sub(r'<[^>]+>', '', re.sub(r'</?(?:p|li|td|tr|div|h[1-6]|ul|ol|br|figcaption)\b[^>]*>', '\x01', _tx)))
+        for _ph in _tx.split('\x01'):
+            _ph = re.sub(r'\s+', ' ', _ph)
+            for _s in re.split(r'(?<=[.!?])\s', _ph):
+                if re.search(r'24\s*(?:-|à)\s*48', _s) and re.search(r'(?<!sans )(?:pluie|nuée) (?:soudaine )?de|voile rouge|filaments rouges|brouillard rouge', _s, re.I) and 'jour même' not in _s: E(f'{name} : pluie de points noirs ou voile rouge « sous 24-48 h » — c’est le jour même (TECH70K) : {_s[:90]}')
     _FERME69AP = {'baisse-brutale-vision': 'urgences', 'dechirure-retine-corps-flottants': 'urgences', 'decollement-posterieur-vitre': 'urgences',
                   'decollement-retine': 'urgences', 'flashs-phosphenes-myodesopsies': 'urgences', '404': 'urgences', 'pathologies': 'urgences',
                   'cataracte': 'urgences', 'myopie-forte': 'urgences', 'luxation-cristallin-implant': 'urgences', 'chirurgie-retine': 'urgences',
-                  'neovaisseaux-choroidiens-myope-fort': 'urgences', 'rupture-membrane-bruch': 'urgences', 'hemorragie-prepapillaire': 'urgences', 'secheresse-oculaire': 'urgences', 'index': 'urgences', 'apres-operation': 'urgences', 'vitrectomie': 'urgences',
+                  'neovaisseaux-choroidiens-myope-fort': 'urgences', 'rupture-membrane-bruch': 'urgences', 'hemorragie-prepapillaire': 'urgences', 'hemorragie-intravitreenne': 'urgences', 'secheresse-oculaire': 'urgences', 'index': 'urgences', 'apres-operation': 'urgences', 'vitrectomie': 'urgences',
                   'trou-maculaire': 'urgences', 'membrane-epiretinienne': 'urgences', 'chirurgie-cataracte': 'urgences', 'implants-monofocaux': 'urgences', 'implants-toriques': 'urgences', 'implants-multifocaux': 'urgences',
                   'occlusion-artere-centrale-retine': 'rothschild'}
     for name, pg in pages.items():

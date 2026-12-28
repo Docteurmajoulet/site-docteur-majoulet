@@ -752,6 +752,7 @@ Une **urgence ophtalmologique** expose à une **perte de vision irréversible** 
 |---|---|
 | Baisse brutale et indolore de la vision d’un œil | Le jour même : aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, urgences ophtalmologiques 24h/24. Si une occlusion de l’artère centrale de la rétine (OACR) est suspectée : rendez-vous en urgence au cabinet ou directement à la Fondation Rothschild. Causes possibles : OACR, neuropathie optique ischémique (NOIA), occlusion veineuse, DMLA exsudative, hémorragie. |
 | Voile noir ou rideau fixe dans le champ visuel | Le jour même : aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, urgences ophtalmologiques 24h/24 (suspicion de décollement de rétine). |
+| Pluie de points noirs, voile rouge | Le jour même : aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, urgences ophtalmologiques 24h/24 (peut-être un saignement dans l’œil). |
 | Flashs lumineux ou corps flottants récents, sans voile noir ni baisse brutale de la vision | Consultation ophtalmologique dans les 24-48 h (fond d’œil dilaté) |
 | Œil rouge, douloureux, baisse de vision + nausées | Sous 6 h : aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, urgences ophtalmologiques 24h/24 (suspicion de glaucome aigu par fermeture de l’angle). |
 | Traumatisme oculaire avec plaie pénétrante | Protection coque, à jeun, urgence chirurgicale |
@@ -814,7 +815,7 @@ Si gêne persistante, consultation urgente au cabinet ou aux urgences (retrait s
 | Immédiatement | Suspicion d’endophtalmie (infection de l’œil) [après une opération](https://docteurmajoulet.com/apres-operation) ou une injection : contacter immédiatement l’ophtalmologue ou se rendre aux urgences ophtalmologiques. |
 | < 4-6 h | Suspicion d’OACR (fenêtre thérapeutique) |
 | < 6 h | Glaucome aigu (le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques 24h/24), plaie oculaire, brûlure chimique |
-| Le jour même | Voile noir ou rideau (décollement de rétine débutant) : le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques 24h/24 |
+| Le jour même | Voile noir ou rideau (décollement de rétine débutant), pluie de points noirs ou voile rouge (saignement dans l’œil) : le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques 24h/24 |
 | < 24 h | Occlusion veineuse (OVCR), uvéite aiguë avec douleur, kératite sévère |
 | 24-48 h | Flashs ou corps flottants récents, sans voile noir ni baisse brutale de la vision (fond d’œil dilaté) |
 | 24-72 h | Œil rouge modéré |
@@ -866,7 +867,9 @@ Elle peut orienter sur le niveau d’urgence (hôpital ou cabinet), sans remplac
 
 ##### Combien de temps peut-on attendre pour voir un ophtalmologue après un flash lumineux ou des corps flottants ?
 
-L’apparition récente de flashs lumineux ou de nombreux corps flottants justifie un fond d’œil dilaté dans les 24 à 48 heures.
+L’apparition récente de flashs lumineux ou de nouveaux corps flottants justifie un fond d’œil dilaté dans les 24 à 48 heures.
+
+Une pluie de points noirs ou un voile rouge : examen le jour même.
 
 En effet, une déchirure rétinienne associée au décollement postérieur du vitré est retrouvée dans environ 1 cas sur 7 (14 % dans une [méta-analyse de 17 études (JAMA, 2009)](https://doi.org/10.1001/jama.2009.1714)), et un traitement laser de barrage précoce réduit fortement le risque d’évolution vers un décollement de rétine constitué.
 
@@ -884,7 +887,7 @@ En effet, une déchirure rétinienne associée au décollement postérieur du vi
 
 Rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris.
 
-Dernière révision : 19 avril 2026 · Dernière mise à jour : 26 décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
+Dernière révision : 19 avril 2026 · Dernière mise à jour : 28 décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
 
 ### Publications scientifiques
 
@@ -3930,7 +3933,7 @@ Les symptômes dépendent du volume et de la localisation du sang dans le vitré
 
 L’hémorragie intravitréenne correspond à la présence de sang dans la cavité vitréenne (le gel transparent qui remplit les 4/5 du volume de l’œil). Le sang provient en règle de la rupture d’un vaisseau rétinien ou d’un néovaisseau pathologique.
 
-**Consultation ophtalmologique sous 24 à 48 heures.** Une hémorragie intravitréenne récente doit bénéficier d’un examen en ophtalmologie dans les 24 à 48 heures, pour rechercher une cause chirurgicale urgente (déchirure, décollement de rétine).
+**Consultation ophtalmologique le jour même.** Une hémorragie intravitréenne récente doit bénéficier d’un examen en ophtalmologie le jour même, pour rechercher une cause chirurgicale urgente (déchirure, décollement de rétine).
 
 [Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
 
@@ -4045,7 +4048,7 @@ Oui, le plus souvent : la plupart des anticoagulants et antiagrégants sont **po
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Selon la cause : [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) ; [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré et les déchirures de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / RPPS : 10101500121 · Dernière révision : 22 avril 2026 · Dernière mise à jour : 27 décembre 2026.
+Selon la cause : [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) ; [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré et les déchirures de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / RPPS : 10101500121 · Dernière révision : 22 avril 2026 · Dernière mise à jour : 28 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -4362,7 +4365,9 @@ Consultation sous 24-48 h
 
 **Voile noir, ombre fixe ou amputation d’un secteur du champ visuel :** suspicion de décollement de rétine, à examiner **le jour même**. Aux heures d’ouverture, appelez le cabinet ; en dehors, rendez-vous sans attendre dans un service d’urgences ophtalmologiques hospitalier, ouvert 24h/24.
 
-**Apparition brutale de nouveaux corps flottants, éclairs lumineux ([phosphènes](https://docteurmajoulet.com/flashs-phosphenes-myodesopsies)) dans la vision latérale, pluie de points noirs ou de filaments rouges, sans voile :** fond d’œil dilaté **sous 24 à 48 h**. Ces symptômes peuvent annoncer une **déchirure rétinienne** qui, non traitée, peut évoluer vers un **décollement de rétine** ; prenez un créneau urgence.
+**Pluie de points noirs ou de filaments rouges, voile rouge :** peut-être un saignement dans l’œil. Même conduite : examen **le jour même**.
+
+**Apparition brutale de nouveaux corps flottants, éclairs lumineux ([phosphènes](https://docteurmajoulet.com/flashs-phosphenes-myodesopsies)) dans la vision latérale, sans pluie de points noirs ni voile :** fond d’œil dilaté **sous 24 à 48 h**. Ces symptômes peuvent annoncer une **déchirure rétinienne** qui, non traitée, peut évoluer vers un **décollement de rétine** ; prenez un créneau urgence.
 
 [Créneau urgence sur Doctolib](https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&source=profile&speciality_ids%5B%5D=4&telehealth=false&vmids%5B%5D=13767008)
 
@@ -4470,9 +4475,13 @@ Si les corps flottants sont anciens et stables, avec un fond d’œil normal, il
 
 ##### Quand faut-il consulter en urgence pour des mouches volantes ?
 
-Consultez **le jour même** en cas de **voile noir progressif** ou d’amputation d’un secteur du champ visuel (suspicion de décollement de rétine). Appelez le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques hospitalières, ouvertes 24h/24.
+Consultez **le jour même** en cas de **voile noir progressif** ou d’amputation d’un secteur du champ visuel (suspicion de décollement de rétine).
 
-Consultez dans les **24 à 48 heures** devant toute **apparition soudaine** de nouveaux corps flottants, surtout avec des **éclairs lumineux** ou une **pluie de points noirs**. Ces symptômes peuvent révéler une déchirure, qui risque d’évoluer vers un décollement de rétine.
+Le jour même aussi en cas de **pluie de points noirs** ou de **voile rouge** : c’est peut-être un saignement dans l’œil.
+
+Appelez le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques hospitalières, ouvertes 24h/24.
+
+Consultez dans les **24 à 48 heures** devant toute **apparition soudaine** de quelques nouveaux corps flottants, surtout avec des **éclairs lumineux**. Ces symptômes peuvent révéler une déchirure, qui risque d’évoluer vers un décollement de rétine.
 
 ##### Les corps flottants sont-ils toujours graves ?
 
@@ -4519,7 +4528,7 @@ Dans [une étude](https://doi.org/10.1136/bjo.84.11.1264), 23 déchirures sur 25
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 24 août 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 24 août 2026 · Dernière mise à jour : 28 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -4573,7 +4582,9 @@ Ses signes habituels :
 
 **Voile noir, ombre fixe ou amputation d’un secteur du champ visuel :** suspicion de décollement de rétine, à examiner **le jour même**. Aux heures d’ouverture, appelez le cabinet ; en dehors, rendez-vous sans attendre dans un service d’urgences ophtalmologiques hospitalier, ouvert 24h/24.
 
-**Éclairs lumineux répétés, pluie de corps flottants ou de points noirs récents, sans voile :** fond d’œil dilaté **sous 24 à 48 h**. Éclairs + corps flottants récents = déchirure rétinienne jusqu’à preuve du contraire ; prenez un créneau urgence.
+**Pluie de points noirs ou de filaments rouges, voile rouge :** peut-être un saignement dans l’œil. Même conduite : examen **le jour même**.
+
+**Éclairs lumineux répétés ou nouveaux corps flottants, sans pluie de points noirs ni voile :** fond d’œil dilaté **sous 24 à 48 h**. Éclairs + corps flottants récents = déchirure rétinienne jusqu’à preuve du contraire ; prenez un créneau urgence.
 
 [Créneau urgence sur Doctolib](https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&source=profile&speciality_ids%5B%5D=4&telehealth=false&vmids%5B%5D=13767008)
 
@@ -4613,7 +4624,7 @@ Un phosphène est le plus souvent bénin. Un éclair bref, sur le côté, dans u
 
 Ce **décollement postérieur du vitré** est un phénomène bénin du vieillissement de l’œil.
 
-Mais seul un **fond d’œil dilaté** écarte une déchirure de la rétine : des éclairs ou des corps flottants récents justifient cet examen **sous 24 à 48 h**, et un voile noir, une ombre fixe, un rideau ou une baisse brutale de la vision, un **examen le jour même**.
+Mais seul un **fond d’œil dilaté** écarte une déchirure de la rétine : des éclairs ou des corps flottants récents justifient cet examen **sous 24 à 48 h**, et une pluie de points noirs, un voile noir ou rouge, une ombre fixe, un rideau ou une baisse brutale de la vision, un **examen le jour même**.
 
 ##### Les éclairs peuvent-ils venir d’une migraine ?
 
@@ -4635,7 +4646,7 @@ Une perte de la vision d’un œil qui s’installe d’un coup, sans scintiller
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023) ; aura migraineuse : [classification internationale des céphalées de l’International Headache Society (ICHD-3, 2018)](https://doi.org/10.1177/0333102417738202). / Dernière révision : 19 août 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023) ; aura migraineuse : [classification internationale des céphalées de l’International Headache Society (ICHD-3, 2018)](https://doi.org/10.1177/0333102417738202). / Dernière révision : 19 août 2026 · Dernière mise à jour : 28 décembre 2026.
 
 ### Décollement postérieur du vitré
 
@@ -4712,7 +4723,9 @@ Ces symptômes évoquent une **déchirure rétinienne** ou un **décollement de 
 
 **Voile noir, ombre fixe ou amputation d’un secteur du champ visuel :** suspicion de décollement de rétine, à examiner **le jour même**. Aux heures d’ouverture, appelez le cabinet ; en dehors, rendez-vous sans attendre dans un service d’urgences ophtalmologiques hospitalier, ouvert 24h/24.
 
-**Pluie soudaine de corps flottants, éclairs lumineux persistants ou filaments rouges (sang), sans voile :** fond d’œil dilaté **sous 24 à 48 h** pour rechercher une déchirure rétinienne compliquant le DPV ; prenez un créneau urgence.
+**Pluie de points noirs ou de filaments rouges, voile rouge :** peut-être un saignement dans l’œil. Même conduite : examen **le jour même**.
+
+**Nouveaux corps flottants ou éclairs lumineux persistants, sans pluie de points noirs ni voile :** fond d’œil dilaté **sous 24 à 48 h** pour rechercher une déchirure rétinienne compliquant le DPV ; prenez un créneau urgence.
 
 [Créneau urgence sur Doctolib](https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&source=profile&speciality_ids%5B%5D=4&telehealth=false&vmids%5B%5D=13767008)
 
@@ -4761,7 +4774,7 @@ Après plus de 6 mois, certains corps flottants restent très gênants. Deux tra
 
 Le principal risque est qu’en se décollant, le vitré tire sur la rétine et la déchire, et une déchirure non traitée peut conduire à un décollement de rétine.
 
-C’est pourquoi l’apparition brutale de corps flottants ou d’éclairs justifie un **fond d’œil dilaté sous 24 à 48 h**, et un voile noir, une ombre fixe, un rideau ou une baisse brutale de la vision, un **examen le jour même** : aux heures d’ouverture, au Cabinet Ophtalife de Boulogne-Billancourt ([01 84 19 11 66](tel:+33184191166)) ; en dehors, aux urgences ophtalmologiques ouvertes 24h/24 (Quinze-Vingts, Rothschild, Cochin).
+C’est pourquoi l’apparition brutale de corps flottants ou d’éclairs justifie un **fond d’œil dilaté sous 24 à 48 h**, et une pluie de points noirs, un voile noir ou rouge, une ombre fixe, un rideau ou une baisse brutale de la vision, un **examen le jour même** : aux heures d’ouverture, au Cabinet Ophtalife de Boulogne-Billancourt ([01 84 19 11 66](tel:+33184191166)) ; en dehors, aux urgences ophtalmologiques ouvertes 24h/24 (Quinze-Vingts, Rothschild, Cochin).
 
 Sans déchirure, aucun traitement n’est nécessaire, mais un contrôle est recommandé 4 à 6 semaines plus tard ; une déchirure se traite par un laser de barrage, au cabinet.
 
@@ -4771,7 +4784,7 @@ L’anneau de Weiss est un **corps flottant en forme d’anneau**, parfois incom
 
 Vu au fond d’œil, il indique que le décollement postérieur du vitré est **complet**. Il n’est pas grave en lui-même.
 
-Mais il faut vérifier l’absence de déchirure de la rétine : l’apparition brutale de corps flottants justifie un **fond d’œil dilaté sous 24 à 48 h**, et un voile noir, une ombre fixe, un rideau ou une baisse brutale de la vision, un **examen le jour même**.
+Mais il faut vérifier l’absence de déchirure de la rétine : l’apparition brutale de corps flottants justifie un **fond d’œil dilaté sous 24 à 48 h**, et une pluie de points noirs, un voile noir ou rouge, une ombre fixe, un rideau ou une baisse brutale de la vision, un **examen le jour même**.
 
 ##### Peut-on prévenir un DPV ?
 
@@ -4791,7 +4804,7 @@ Un contrôle du fond d’œil est recommandé 4 à 6 semaines après le premier 
 
 Si des corps flottants restent très gênants après plus de 6 mois, une vitrectomie ou, pour certaines opacités, une vitréolyse au laser YAG (d’efficacité peu prouvée) peuvent se discuter, de manière exceptionnelle et au cas par cas.
 
-Entre-temps, l’apparition brutale de nouveaux corps flottants ou d’éclairs justifie un fond d’œil dilaté sous 24 à 48 h, et un voile noir, une ombre fixe, un rideau ou une baisse brutale de la vision, un examen le jour même.
+Entre-temps, l’apparition brutale de nouveaux corps flottants ou d’éclairs justifie un fond d’œil dilaté sous 24 à 48 h, et une pluie de points noirs, un voile noir ou rouge, une ombre fixe, un rideau ou une baisse brutale de la vision, un examen le jour même.
 
 ##### Le second œil fera-t-il aussi un décollement du vitré ?
 
@@ -4807,7 +4820,7 @@ Un fond d’œil dilaté soigneux est indispensable, et un suivi plus rapproché
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 27 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 28 décembre 2026.
 
 ### Baisse brutale de la vision
 
