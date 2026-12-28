@@ -627,6 +627,12 @@ try {
         const page = await ctx.newPage();
         try {
           await page.goto(urlFor(slug, PORT), { waitUntil: 'networkidle', timeout: 30000 });
+          // « Que voyez-vous ? » remplace ses cinq liens par des boutons quand on s'en approche : attendre l'échange avant de relever les éléments
+          // (28/12, contrôle GitHub de f9dd769 : « Could not find node with given id » sur un lien retiré entre deux captures)
+          if (await page.$('.vue vue-patient')) {
+            await page.evaluate(() => document.querySelector('.vue').scrollIntoView({ block: 'center' }));
+            await page.waitForSelector('.vue button.vue-signe', { timeout: 15000 });
+          }
           await page.addStyleTag({ content: '*, *::before, *::after { transition: none !important; animation: none !important; caret-color: transparent !important; }' });
           const cdp = await ctx.newCDPSession(page);
           await cdp.send('DOM.enable'); await cdp.send('CSS.enable');

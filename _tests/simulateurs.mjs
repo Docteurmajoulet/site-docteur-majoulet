@@ -188,6 +188,14 @@ for (const nom of choisis) {
     await page.locator('.vue ul').scrollIntoViewIfNeeded(); const avant = await h(); ouvrirCode(); await page.waitForSelector('.vue button.vue-signe');
     assert.ok(Math.abs(await h() - avant) <= 2, `liste de ${avant} px, puis ${await h()} px`);
   });
+  // 28/12 : arrivé au clavier sur un des cinq liens avant l'animation, le lecteur garde sa place quand le lien devient un bouton
+  await essai('que voyez-vous : la place au clavier est gardée au chargement', 1366, 'pathologies', async page => {
+    let ouvrirCode; const attente = new Promise(f => { ouvrirCode = f; });
+    await page.route('**/simulateurs/regard.js*', async r => { await attente; await r.continue(); }); await page.reload();
+    await page.locator('.vue li > a').nth(2).focus(); const haut = await page.evaluate(() => scrollY); ouvrirCode(); await page.waitForSelector('.vue button.vue-signe');
+    assert.equal(await page.evaluate(() => [...document.querySelectorAll('.vue li')].findIndex(li => li.contains(document.activeElement) && document.activeElement.matches('button.vue-signe'))), 2, 'place perdue');
+    assert.ok(Math.abs(await page.evaluate(() => scrollY) - haut) <= 2, 'la page a sauté');
+  });
   for (const largeur of [390, 1366]) await essai('œil des spécialités', largeur, '', async page => {
     for (const [i, zone] of ['retine', 'macula', 'vitre', 'cristallin', 'nerf', 'oeil'].entries()) {
       await page.evaluate(i => { const l = document.querySelectorAll('.accueil-ligne[data-zone]')[i]; scrollTo({ top: l.getBoundingClientRect().top + scrollY - innerHeight * 0.45, behavior: 'instant' }); }, i);

@@ -53,7 +53,9 @@ export function definir(outils, dessins, vision) {
             const reponse = el('div', { class: 'vue-reponse', id: 'vue-' + vue, hidden: true },
                 texte ? el('p', {}, texte) : null, el('p', { class: 'vue-conduite' }, el('strong', {}, ...outils.delais(conduite))), el('p', {}, suite));
             const bouton = el('button', { type: 'button', class: 'vue-signe', 'aria-expanded': false, 'aria-controls': 'vue-' + vue, onclick: () => this.choisir(bouton.getAttribute('aria-expanded') === 'true' ? null : li) }, signe);
+            const actif = document.activeElement === lien;   // arrivé au clavier sur ce lien : il garde sa place sur le bouton
             li.replaceChildren(bouton, reponse);
+            if (actif) { bouton.focus({ preventScroll: true }); }
         }
 
         choisir(li) {
