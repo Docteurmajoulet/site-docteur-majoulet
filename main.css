@@ -9430,6 +9430,15 @@ html.ecoute-active body { padding-bottom: 190px; }
 @media print { .ecoute { display: none !important; } .ecoute-lu { outline: 0; } }
 
 /* ============================================================
+   TECH70I-2026-12-28 — une idée par paragraphe (demande du Dr Majoulet du 28/12 :
+   « un saut à la ligne aurait été souhaitable pour pouvoir différencier les deux
+   informations »). Une réponse de FAQ peut tenir en plusieurs <p class="r"> :
+   le filet de gauche reste continu, l'espace est pris à l'intérieur du paragraphe.
+   ============================================================ */
+.qr-block .r + .r { padding-top: .8em; }
+.frise-etape p + p, .frise-pied + .frise-pied { margin-top: .6em; }
+
+/* ============================================================
    TECH70H-2026-12-27 — « le site montre la vue » (maquette, demande du Dr Majoulet du 27/12 : un site « didactique, agréable
    et qui se différencie des autres sites des chirurgiens »).
    1. Accueil : le médecin d’abord (portrait entier, titres, sa pratique, son parcours, le bloc), puis les spécialités : une coupe
