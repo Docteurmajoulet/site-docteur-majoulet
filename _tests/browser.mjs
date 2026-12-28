@@ -1636,12 +1636,14 @@ try {
           const out = [], vs = [...document.querySelectorAll('video')];
           if (!vs.length) out.push('aucune vidéo');
           for (const v of vs) {
+            const avant = v.getBoundingClientRect().height;
             v.scrollIntoView({ block: 'center' });
-            for (let i = 0; i < 40 && !v.poster; i++) await new Promise(r => setTimeout(r, 50));
+            for (let i = 0; i < 40 && !v.poster.includes('/video/'); i++) await new Promise(r => setTimeout(r, 50));
             const img = new Image(); img.src = v.poster; await img.decode().catch(() => out.push('affiche illisible : ' + v.poster));
             const r = v.getBoundingClientRect(), src = v.getAttribute('src') || v.querySelector('source').src;
             if (src.includes('-vertical.mp4') !== haute || v.poster.includes('-vertical-') !== haute) out.push(`mauvais format : ${src}`);
             if (haute !== img.naturalHeight > img.naturalWidth) out.push(`affiche ${img.naturalWidth} × ${img.naturalHeight}`);
+            if (Math.abs(r.height - avant) > 1) out.push(`cadre de ${Math.round(avant)} px avant l’affiche, ${Math.round(r.height)} px après`);
             if (r.height > h * 0.9 || r.width > innerWidth || r.height < 150) out.push(`vidéo de ${Math.round(r.width)} × ${Math.round(r.height)} px`);
           }
           return out;

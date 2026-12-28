@@ -1500,7 +1500,7 @@ def check(root):
         if len(_obj) != len(_lus): E(f'{name} : {len(_lus)} vidéo(s), {len(_obj)} VideoObject — TECH70J')
         for _att, _src, _lien, _mo, _m, _s in _lus:
             _v = re.search(r'data-vertical="([^"]+)"', _att)
-            if not _v or 'preload="none"' not in _att or _lien != _src + '.mp4' or f'data-affiche="{_src}-960.jpg"' not in _att or ' poster=' in _att: E(f'{name} : {_src}, attributs de la vidéo (format vertical, affiche, preload) — TECH70J'); continue
+            if not _v or 'preload="none"' not in _att or _lien != _src + '.mp4' or f'data-affiche="{_src}-960.jpg"' not in _att or 'poster="data:image/gif' not in _att: E(f'{name} : {_src}, attributs de la vidéo (format vertical, affiche, preload) — TECH70J'); continue
             for _f in (_src + '.mp4', _src + '.jpg', _src + '-960.jpg', _v.group(1) + '.mp4', _v.group(1) + '-720.jpg'):
                 _vid70.add(_f)
                 if not os.path.exists(os.path.join(root, _f[1:])): E(f'{name} : {_f} absent — TECH70J')

@@ -784,7 +784,7 @@
        Le texte des vidéos s’affiche à l’écran : dans une vidéo horizontale réduite à la largeur d’un téléphone, il serait illisible.
        Le choix se fait au chargement et ne change plus (tourner le téléphone n’interrompt pas la lecture). Sans JavaScript : vidéo horizontale.
        On écrit video.src, jamais video.load() : Chrome oublierait preload="none" et téléchargerait la vidéo avant la lecture.
-       L’affiche (data-affiche) n’est demandée qu’à l’approche de la vidéo : elle ne retarde pas l’affichage de la page. */
+       L’affiche (data-affiche) n’est demandée qu’à l’approche de la vidéo : elle ne retarde pas l’affichage de la page. En attendant, une image vide laisse voir le fond clair (sans elle : un rectangle noir). */
     var videos = document.querySelectorAll('video[data-vertical]');
     if (videos.length) {
         var telephone = window.matchMedia('(max-width: 40em) and (orientation: portrait)').matches;
