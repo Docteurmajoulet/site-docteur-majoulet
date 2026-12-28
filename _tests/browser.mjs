@@ -1615,6 +1615,36 @@ try {
     }
     await ctx.close();
   }
+  // TECH70J-2026-12-28 — vidéos : verticale sur un téléphone tenu droit, horizontale ailleurs ; entière à l'écran ; aucun MP4 demandé avant la lecture
+  for (const [w, h, haute] of [[390, 844, true], [844, 390, false], [768, 1024, false], [1366, 900, false]]) {
+    const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1, locale: 'fr-FR' });
+    await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
+    for (const slug of ['chirurgie-cataracte', 'membrane-epiretinienne', 'trou-maculaire', 'decollement-retine', 'decollement-posterieur-vitre', 'dechirure-retine-corps-flottants', 'secheresse-oculaire']) {
+      if (!slugs.includes(slug)) continue;
+      const page = await ctx.newPage(); const mp4 = [];
+      page.on('request', r => { if (r.url().endsWith('.mp4')) mp4.push(r.url()); });
+      try {
+        await page.goto(`${BASE}/${slug}`, { waitUntil: 'load' }); loads++;
+        const bad = await page.evaluate(async ([haute, h]) => {
+          const out = [], vs = [...document.querySelectorAll('video')];
+          if (!vs.length) out.push('aucune vidéo');
+          for (const v of vs) {
+            v.scrollIntoView({ block: 'center' });
+            const img = new Image(); img.src = v.poster; await img.decode().catch(() => out.push('affiche illisible : ' + v.poster));
+            const r = v.getBoundingClientRect(), src = v.querySelector('source').src;
+            if (src.includes('-vertical.mp4') !== haute || v.poster.includes('-vertical-') !== haute) out.push(`mauvais format : ${src}`);
+            if (haute !== img.naturalHeight > img.naturalWidth) out.push(`affiche ${img.naturalWidth} × ${img.naturalHeight}`);
+            if (r.height > h * 0.9 || r.width > innerWidth || r.height < 150) out.push(`vidéo de ${Math.round(r.width)} × ${Math.round(r.height)} px`);
+          }
+          return out;
+        }, [haute, h]);
+        for (const x of bad) failures.push(`${slug} @${w} — vidéo : ${x} (TECH70J)`);
+        if (mp4.length) failures.push(`${slug} @${w} — vidéo téléchargée avant la lecture : ${mp4[0]} (TECH70J)`);
+      } catch (e) { failures.push(`${slug} @${w} — vidéo : ${String(e).slice(0, 160)} (TECH70J)`); }
+      await page.close();
+    }
+    await ctx.close();
+  }
 } finally { await browser.close(); stop(); }
 
 for (const f of failures) console.log('  ÉCHEC : ' + f);

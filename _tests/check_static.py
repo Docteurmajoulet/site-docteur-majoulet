@@ -1488,6 +1488,29 @@ def check(root):
         for _r in re.findall(r'<p class="r">(.*?)</p>', pg.txt, re.S):
             _r = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', _r)).strip()
             if len(re.findall(r'[.!?…](?=\s+[«A-ZÀÉÈÊÎÔÇ])', _r)) >= 3: E(f'{name} : réponse de FAQ de quatre phrases ou plus en un seul paragraphe (« {_r[:60]}… ») : une idée par ligne — TECH70I')
+    # ---- TECH70J-2026-12-28 : vidéos animées pour les patients. Chaque <video> a ses deux formats (horizontal, vertical pour les téléphones), ses
+    #      affiches, son texte dépliable et son VideoObject, avec la même durée ; aucun fichier de video/ ne reste sans usage.
+    #      Consignes du Dr Majoulet du 28/12 : laser d'une déchirure 5 à 10 minutes ; fond d'œil un mois après un décollement du vitré sans déchirure ;
+    #      chalazion opéré quand il persiste ou s'enkyste (jamais « abcédé »), pommade à mettre dans l'œil.
+    _vid70 = set()
+    for name, pg in pages.items():
+        _lus = re.findall(r'<video ([^>]*)>\s*<source src="(/video/[^"]+)\.mp4" type="video/mp4">\s*<p>[^<]*<a href="([^"]+)">[^<]*MP4, (\d+)&nbsp;Mo.*?<figcaption[^>]*>Vidéo de (\d+)&nbsp;min&nbsp;(\d\d).*?<details class="video-texte">', pg.txt, re.S)
+        if len(_lus) != pg.txt.count('<video '): E(f'{name} : vidéo sans légende, lien de repli ou texte dépliable — TECH70J')
+        _obj = [json.loads(b) for b in re.findall(r'<script type="application/ld\+json">(\{\s*"@context": "https://schema.org",\s*"@type": "VideoObject".*?)</script>', pg.txt, re.S)]
+        if len(_obj) != len(_lus): E(f'{name} : {len(_lus)} vidéo(s), {len(_obj)} VideoObject — TECH70J')
+        for _att, _src, _lien, _mo, _m, _s in _lus:
+            _v = re.search(r'data-vertical="([^"]+)"', _att)
+            if not _v or 'preload="none"' not in _att or _lien != _src + '.mp4' or f'poster="{_src}-960.jpg"' not in _att: E(f'{name} : {_src}, attributs de la vidéo (format vertical, affiche, preload) — TECH70J'); continue
+            for _f in (_src + '.mp4', _src + '.jpg', _src + '-960.jpg', _v.group(1) + '.mp4', _v.group(1) + '-720.jpg'):
+                _vid70.add(_f)
+                if not os.path.exists(os.path.join(root, _f[1:])): E(f'{name} : {_f} absent — TECH70J')
+            if os.path.exists(os.path.join(root, _src[1:] + '.mp4')) and round(os.path.getsize(os.path.join(root, _src[1:] + '.mp4')) / 1e6) != int(_mo): E(f'{name} : poids de {_src}.mp4 différent de « {_mo} Mo » — TECH70J')
+            if not any(o['contentUrl'].endswith(_src + '.mp4') and o['thumbnailUrl'].endswith(_src + '.jpg') and o['duration'] == f'PT{_m}M{int(_s)}S' for o in _obj): E(f'{name} : VideoObject de {_src} absent, ou durée différente de la légende — TECH70J')
+        if re.search(r'chalazion[^.<]{0,60}abcéd', pg.txt): E(f'{name} : chalazion « abcédé » (il s’opère quand il s’enkyste) — TECH70J')
+        if re.search(r'(?:barrage|déchirure)[^<]{0,80}15 à 30(?:&nbsp;| )minutes', pg.txt): E(f'{name} : laser d’une déchirure en 15 à 30 minutes (5 à 10 minutes) — TECH70J')
+        if name in ('decollement-posterieur-vitre.html', 'dechirure-retine-corps-flottants.html') and re.search(r'4 à 6(?:&nbsp;| )semaines', pg.txt): E(f'{name} : contrôle à 4 à 6 semaines (un mois) — TECH70J')
+    for _f in sorted(glob.glob(os.path.join(root, 'video', '*'))):
+        if '/video/' + os.path.basename(_f) not in _vid70: E(f'video/{os.path.basename(_f)} : fichier sans usage — TECH70J')
     # ---- cohérence des versions
     if len(css_versions) != 1: E(f'main.css référencé avec {len(css_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in css_versions.items()))
     if len(js_versions) != 1: E(f'nav.js référencé avec {len(js_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in js_versions.items()))

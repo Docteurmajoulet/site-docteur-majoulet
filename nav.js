@@ -780,6 +780,22 @@
         });
     }
 
+    /* ---------- TECH70J-2026-12-28 : sur un téléphone tenu droit, la vidéo verticale ----------
+       Le texte des vidéos s’affiche à l’écran : dans une vidéo horizontale réduite à la largeur d’un téléphone, il serait illisible.
+       Le choix se fait au chargement et ne change plus (tourner le téléphone n’interrompt pas la lecture). Sans JavaScript : vidéo horizontale. */
+    if (window.matchMedia('(max-width: 40em) and (orientation: portrait)').matches) {
+        Array.prototype.forEach.call(document.querySelectorAll('video[data-vertical]'), function (video) {
+            var nom = video.getAttribute('data-vertical');
+            var source = video.querySelector('source');
+            if (!source) { return; }
+            video.width = 1080;
+            video.height = 1920;
+            video.poster = nom + '-720.jpg';
+            source.src = nom + '.mp4';
+            video.load();   /* relit la source ; avec preload="none", rien n’est téléchargé avant la lecture */
+        });
+    }
+
     /* ---------- TECH70H-2026-12-27 : la lecture suivie (maquette) ----------
        Accueil : la coupe de l’œil éclaire la partie dont parle la ligne survolée, au clavier ou au milieu de l’écran.
        Fiches : le sommaire indique la partie en cours ; sur téléphone, il se replie en une barre qui reste sous l’en-tête. */

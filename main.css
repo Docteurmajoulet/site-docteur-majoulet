@@ -8770,6 +8770,7 @@ body.cabinet-ferme .sticky-rdv .sticky-tel {
     display: block;
     width: 100%;
     height: auto;
+    max-height: 88vh;   /* TECH70J-2026-12-28 : la vidéo verticale des téléphones (nav.js) reste entière à l’écran, même téléphone tourné */
     border-radius: var(--radius-sm);
     background: var(--blanc-naturel);
 }
