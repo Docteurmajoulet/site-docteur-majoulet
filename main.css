@@ -9572,3 +9572,11 @@ html:not(.js) .simulation,
 html.ecoute-active .sticky-rdv { display: none; }   /* une seule barre en bas ; elle revient à la fermeture */
 html.ecoute-active body { padding-bottom: 190px; }
 @media print { .ecoute { display: none !important; } .ecoute-lu { outline: 0; } }
+/* ============================================================
+   TECH70I-2026-12-28 — une idée par paragraphe (demande du Dr Majoulet du 28/12 :
+   « un saut à la ligne aurait été souhaitable pour pouvoir différencier les deux
+   informations »). Une réponse de FAQ peut tenir en plusieurs <p class="r"> :
+   le filet de gauche reste continu, l'espace est pris à l'intérieur du paragraphe.
+   ============================================================ */
+.qr-block .r + .r { padding-top: .8em; }
+.frise-etape p + p, .frise-pied + .frise-pied { margin-top: .6em; }

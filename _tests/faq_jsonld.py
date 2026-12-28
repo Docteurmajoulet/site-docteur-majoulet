@@ -2,7 +2,7 @@
 """FAQ structurée = FAQ visible (TECH6H-2026-09-07).
 
 Le bloc JSON-LD « FAQPage » de chaque page est GÉNÉRÉ à partir des questions-réponses visibles
-(`<div class="qr-block"><h3 class="q">…</h3><p class="r">…</p></div>`) : mêmes questions, mêmes réponses,
+(`<div class="qr-block"><h3 class="q">…</h3><p class="r">…</p></div>`, un ou plusieurs `<p class="r">`) : mêmes questions, mêmes réponses,
 dans le même ordre. Une page sans FAQ visible n'a pas de FAQPage. C'est ce qu'exigent les consignes de
 Google sur les données structurées (« ne balisez pas un contenu invisible ») et c'est la seule façon de
 garantir que le contenu structuré est celui qui a été relu et validé médicalement.
@@ -15,7 +15,7 @@ Utilisable aussi comme module (check_static.py s'en sert) : visible_faq(html), f
 import glob, html as htmlmod, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-QR = re.compile(r'<div class="qr-block">\s*<(?:h3|p) class="q">(.*?)</(?:h3|p)>\s*<p class="r">(.*?)</p>\s*</div>', re.S)
+QR = re.compile(r'<div class="qr-block">\s*<(?:h3|p) class="q">(.*?)</(?:h3|p)>\s*<p class="r">((?:(?!</div>).)*)</p>\s*</div>', re.S)
 SCRIPT = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 
 

@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-12-27
+Dernière mise à jour : 2026-12-28
 
 ## Identité et coordonnées
 
@@ -2934,7 +2934,9 @@ Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife, à B
 
 Comprendre le diagnostic, l’opération et la récupération
 
-Un **trou maculaire** est une ouverture dans toute l’épaisseur de la rétine, au centre de la **macula**, la zone qui sert à voir les détails. Il fait baisser la vision centrale et déforme les images. Il se confirme par un OCT et se traite par une opération, la vitrectomie.
+Un **trou maculaire** est une ouverture dans toute l’épaisseur de la rétine, au centre de la **macula**, la zone qui sert à voir les détails. Il fait baisser la vision centrale et déforme les images.
+
+Il se confirme par un OCT et se traite par une opération, la vitrectomie.
 
 #### En bref
 
@@ -2956,7 +2958,9 @@ Je retire une fine membrane à la surface de la rétine et je laisse une bulle d
 
 #### Qu’est-ce qu’un trou maculaire ?
 
-Avec l’âge, le vitré, le gel qui remplit l’œil, devient plus liquide et se décolle peu à peu de la rétine : c’est le **décollement postérieur du vitré (DPV)**. S’il reste trop attaché à la **fovéa**, le centre de la macula, il tire dessus (**traction vitréomaculaire**) et peut y ouvrir un trou. C’est le **trou maculaire idiopathique** : plus de 80 % des cas.
+Avec l’âge, le vitré, le gel qui remplit l’œil, devient plus liquide et se décolle peu à peu de la rétine : c’est le **décollement postérieur du vitré (DPV)**. S’il reste trop attaché à la **fovéa**, le centre de la macula, il tire dessus (**traction vitréomaculaire**) et peut y ouvrir un trou.
+
+C’est le **trou maculaire idiopathique** : plus de 80 % des cas.
 
 **Trou maculaire.** Une ouverture dans toute l’épaisseur de la rétine, au centre de la macula.
 
@@ -2976,7 +2980,9 @@ L’acuité visuelle est habituellement entre 1/10 et 3/10. L’opération refer
 
 ##### Trou maculaire de grande taille (> 400 µm)
 
-Jusqu’à 650 µm environ, le trou se referme encore dans environ 90 % des cas ; au-delà, dans 75 à 80 % environ avec un pelage simple. Pour les grands trous et les trous anciens, des pelages plus avancés de la **membrane limitante interne (MLI)**, notamment le **lambeau inversé de MLI**, sont utilisés pour améliorer les résultats.
+Jusqu’à 650 µm environ, le trou se referme encore dans environ 90 % des cas ; au-delà, dans 75 à 80 % environ avec un pelage simple.
+
+Pour les grands trous et les trous anciens, des pelages plus avancés de la **membrane limitante interne (MLI)**, notamment le **lambeau inversé de MLI**, sont utilisés pour améliorer les résultats.
 
 #### Symptômes d’un trou maculaire
 
@@ -3003,7 +3009,9 @@ L’OCT distingue aussi le **trou maculaire de pleine épaisseur**, qui s’opè
 
 #### Traitement chirurgical : vitrectomie + pelage MLI + gaz
 
-Le seul traitement ayant fait la preuve de son efficacité est la chirurgie. Elle se déroule en **ambulatoire**, sous **anesthésie locorégionale** (péribulbaire), exceptionnellement générale, et dure **environ 40 minutes**.
+Le seul traitement ayant fait la preuve de son efficacité est la chirurgie.
+
+Elle se déroule en **ambulatoire**, sous **anesthésie locorégionale** (péribulbaire), exceptionnellement générale, et dure **environ 40 minutes**.
 
 ##### Ma pratique
 
@@ -3037,7 +3045,9 @@ De la consultation au troisième mois, ce que vous vivez à chaque étape. Le tr
 
 ##### Avant La consultation
 
-Examen et OCT au cabinet. Si le cristallin est encore en place, la cataracte est souvent opérée dans le même temps. Anticoagulants : en règle, il n’est pas nécessaire de les arrêter ; la conduite est fixée par le protocole d’anesthésie.
+Examen et OCT au cabinet. Si le cristallin est encore en place, la cataracte est souvent opérée dans le même temps.
+
+Anticoagulants : en règle, il n’est pas nécessaire de les arrêter ; la conduite est fixée par le protocole d’anesthésie.
 
 2.
 
@@ -3051,7 +3061,9 @@ Vitrectomie, pelage de la membrane limitante interne et bulle de gaz, le plus so
 
 Un maximum de temps pendant 48 heures, et sur le ventre la nuit. Collyres pendant 1 mois.
 
-Tant que la bulle est là, la vision de l’œil opéré est très floue, l’avion et l’altitude sont contre-indiqués, et le gaz doit être signalé à tout soignant (pas de protoxyde d’azote pendant au moins 3 mois). Elle se résorbe en 2 semaines environ pour le SF6, en 4 à 5 semaines pour le C2F6.
+Tant que la bulle est là, la vision de l’œil opéré est très floue, l’avion et l’altitude sont contre-indiqués, et le gaz doit être signalé à tout soignant (pas de protoxyde d’azote pendant au moins 3 mois).
+
+Elle se résorbe en 2 semaines environ pour le SF6, en 4 à 5 semaines pour le C2F6.
 
 4.
 
@@ -3071,7 +3083,9 @@ Examen et OCT. Fin des collyres.
 
 Examen et OCT. La récupération visuelle est progressive, sur 6 à 12 mois.
 
-Ces repères ne remplacent pas les consignes personnalisées remises à la sortie. Dr Alexandre Majoulet, Cabinet Ophtalife, 37 rue d’Aguesseau, 92100 Boulogne-Billancourt, 01 84 19 11 66.
+Ces repères ne remplacent pas les consignes personnalisées remises à la sortie.
+
+Dr Alexandre Majoulet, Cabinet Ophtalife, 37 rue d’Aguesseau, 92100 Boulogne-Billancourt, 01 84 19 11 66.
 
 #### Positionnement post-opératoire et suites
 
@@ -3113,7 +3127,11 @@ Plus l’opération est **précoce** (moins de 6 à 12 mois d’évolution) et p
 
 ##### Un cas, en images : un trou maculaire opéré
 
-Une patiente d’environ 65 ans voit baisser la vision de son œil droit, à 3/10. L’OCT montre un trou maculaire de pleine épaisseur. Elle est opérée par vitrectomie, avec une bulle de gaz ; la cataracte est opérée dans le même temps. Un mois après, le trou est refermé et l’acuité est de 10/10 avec ses lunettes. Onze mois après l’opération, elle n’a ni baisse de vision ni déformation des lignes.
+Une patiente d’environ 65 ans voit baisser la vision de son œil droit, à 3/10. L’OCT montre un trou maculaire de pleine épaisseur.
+
+Elle est opérée par vitrectomie, avec une bulle de gaz ; la cataracte est opérée dans le même temps.
+
+Un mois après, le trou est refermé et l’acuité est de 10/10 avec ses lunettes. Onze mois après l’opération, elle n’a ni baisse de vision ni déformation des lignes.
 
 **Avant l’opération.** Le trou traverse toute l’épaisseur de la rétine.
 
@@ -3125,39 +3143,83 @@ Une patiente d’environ 65 ans voit baisser la vision de son œil droit, à 3/1
 
 ##### Combien de temps dure l’opération du trou maculaire, et comment se passe-t-elle ?
 
-L’opération du trou maculaire dure **environ 40 minutes**. Elle se fait en ambulatoire, sous anesthésie locorégionale (exceptionnellement générale), à la Clinique Jouvenet (Paris 16e). Le Dr Majoulet réalise une vitrectomie : il retire le vitré, puis la membrane limitante interne, une fine membrane à la surface de la rétine. Il laisse dans l’œil une bulle de gaz, le plus souvent du SF6, sinon du C2F6. Si le cristallin est encore en place, il opère souvent la cataracte dans le même temps. Pendant 48 heures, vous restez face vers le bas un maximum de temps le jour, et sur le ventre la nuit. Tant que la bulle est présente (environ 2 semaines pour le SF6, 4 à 5 semaines pour le C2F6), la vision est très floue, et l’avion comme l’altitude sont contre-indiqués. Les collyres durent 1 mois ; les contrôles ont lieu au cabinet, à J7, à 1 mois et à 3 mois. La vision récupère peu à peu, sur 6 à 12 mois.
+L’opération du trou maculaire dure **environ 40 minutes**. Elle se fait en ambulatoire, sous anesthésie locorégionale (exceptionnellement générale), à la Clinique Jouvenet (Paris 16e).
+
+Le Dr Majoulet réalise une vitrectomie : il retire le vitré, puis la membrane limitante interne, une fine membrane à la surface de la rétine. Il laisse dans l’œil une bulle de gaz, le plus souvent du SF6, sinon du C2F6. Si le cristallin est encore en place, il opère souvent la cataracte dans le même temps.
+
+Pendant 48 heures, vous restez face vers le bas un maximum de temps le jour, et sur le ventre la nuit.
+
+Tant que la bulle est présente (environ 2 semaines pour le SF6, 4 à 5 semaines pour le C2F6), la vision est très floue, et l’avion comme l’altitude sont contre-indiqués.
+
+Les collyres durent 1 mois ; les contrôles ont lieu au cabinet, à J7, à 1 mois et à 3 mois.
+
+La vision récupère peu à peu, sur 6 à 12 mois.
 
 ##### Combien de temps faut-il rester face vers le bas après l’opération ?
 
-La posture dure **48 heures** après l’opération : face vers le bas un maximum de temps le jour, sur le ventre la nuit. Pour les trous de **moins de 400 µm**, un essai randomisé montre que la position ne change pas la fermeture. Pour les **grands trous** (400 µm et plus) ou anciens, elle reste recommandée. Les consignes précises vous sont remises selon votre cas.
+La posture dure **48 heures** après l’opération : face vers le bas un maximum de temps le jour, sur le ventre la nuit.
+
+Pour les trous de **moins de 400 µm**, un essai randomisé montre que la position ne change pas la fermeture. Pour les **grands trous** (400 µm et plus) ou anciens, elle reste recommandée.
+
+Les consignes précises vous sont remises selon votre cas.
 
 ##### Comment dormir après l’opération du trou maculaire ?
 
-Dormez sur le ventre pendant **48 heures** après l’opération du trou maculaire. Le jour, pendant ces 48 heures, gardez la tête face vers le bas un maximum de temps. Les consignes précises vous sont remises à la sortie.
+Dormez sur le ventre pendant **48 heures** après l’opération du trou maculaire. Le jour, pendant ces 48 heures, gardez la tête face vers le bas un maximum de temps.
+
+Les consignes précises vous sont remises à la sortie.
 
 ##### Quel est le taux de succès de la chirurgie du trou maculaire ?
 
-L’opération referme le trou maculaire dans **90 à 95 %** des cas pour les trous petits ou moyens opérés dans l’année. Ce taux reste d’environ 90 % jusqu’à 650 µm environ, puis baisse (75 à 80 % environ avec un pelage simple). Pour les très grands trous et les trous anciens, on utilise le lambeau inversé de MLI. La vision récupère peu à peu, sur 6 à 12 mois, avec un gain moyen de **2 à 4 lignes** d’acuité visuelle.
+L’opération referme le trou maculaire dans **90 à 95 %** des cas pour les trous petits ou moyens opérés dans l’année. Ce taux reste d’environ 90 % jusqu’à 650 µm environ, puis baisse (75 à 80 % environ avec un pelage simple).
+
+Pour les très grands trous et les trous anciens, on utilise le lambeau inversé de MLI.
+
+La vision récupère peu à peu, sur 6 à 12 mois, avec un gain moyen de **2 à 4 lignes** d’acuité visuelle.
 
 ##### Quand reprendre une vie normale après l’opération du trou maculaire ?
 
-La reprise est progressive. Évitez les efforts violents et la natation pendant **1 mois**. Conduite : pas avant le contrôle de J7, où le Dr Majoulet vous dit si votre vision répond aux exigences légales ; en général 2 à 4 semaines après l’opération. **L’avion et l’altitude sont contre-indiqués tant que la bulle de gaz est présente.** Les délais de résorption sont indicatifs : les consignes de votre chirurgien priment.
+La reprise est progressive. Évitez les efforts violents et la natation pendant **1 mois**.
+
+Conduite : pas avant le contrôle de J7, où le Dr Majoulet vous dit si votre vision répond aux exigences légales ; en général 2 à 4 semaines après l’opération.
+
+**L’avion et l’altitude sont contre-indiqués tant que la bulle de gaz est présente.**
+
+Les délais de résorption sont indicatifs : les consignes de votre chirurgien priment.
 
 ##### Vais-je avoir une cataracte après l’opération ?
 
-Après 50 ans, si le cristallin est conservé, la cataracte progresse dans **plus de 95 % des yeux** dans les 2 ans qui suivent la vitrectomie. Elle est donc souvent opérée dans le même temps (**chirurgie combinée** : vitrectomie + phacoémulsification + implant), ce qui évite une seconde opération.
+Après 50 ans, si le cristallin est conservé, la cataracte progresse dans **plus de 95 % des yeux** dans les 2 ans qui suivent la vitrectomie.
+
+Elle est donc souvent opérée dans le même temps (**chirurgie combinée** : vitrectomie + phacoémulsification + implant), ce qui évite une seconde opération.
 
 ##### Un trou maculaire peut-il se refermer tout seul ?
 
-Un trou maculaire peut se refermer seul, mais c’est **rare** : surtout quand il est très petit, ou quand le vitré se décolle et cesse de tirer. Pour un trou installé, de pleine épaisseur, il ne faut pas attendre qu’il se referme seul. **Plus l’opération est précoce** (moins de 6 à 12 mois d’évolution), meilleure est la vision finale.
+Un trou maculaire peut se refermer seul, mais c’est **rare** : surtout quand il est très petit, ou quand le vitré se décolle et cesse de tirer.
+
+Pour un trou installé, de pleine épaisseur, il ne faut pas attendre qu’il se referme seul. **Plus l’opération est précoce** (moins de 6 à 12 mois d’évolution), meilleure est la vision finale.
 
 ##### Trou maculaire, pseudo-trou maculaire et trou lamellaire : quelle différence ?
 
-C’est l’OCT qui les distingue. Le trou maculaire est une ouverture de toute l’épaisseur de la rétine, au centre de la macula : il se traite par une opération. Dans le pseudo-trou, la rétine n’est pas ouverte : une [membrane épirétinienne](https://docteurmajoulet.com/membrane-epiretinienne) la plisse et donne l’image d’un trou. Il se surveille à l’OCT et s’opère s’il gêne. Dans le trou lamellaire, la rétine a perdu une partie de son épaisseur sans être percée. La conduite se décide au cas par cas.
+C’est l’OCT qui les distingue.
+
+Le trou maculaire est une ouverture de toute l’épaisseur de la rétine, au centre de la macula : il se traite par une opération.
+
+Dans le pseudo-trou, la rétine n’est pas ouverte : une [membrane épirétinienne](https://docteurmajoulet.com/membrane-epiretinienne) la plisse et donne l’image d’un trou. Il se surveille à l’OCT et s’opère s’il gêne.
+
+Dans le trou lamellaire, la rétine a perdu une partie de son épaisseur sans être percée. La conduite se décide au cas par cas.
 
 ##### Combien coûte l’opération du trou maculaire ?
 
-L’opération est remboursée par l’Assurance Maladie sur la base du tarif conventionnel. Le Dr Majoulet exerce en secteur 2, à honoraires libres : son dépassement d’honoraires est de **600 €** pour une opération de la rétine seule et de **1 000 €** pour une chirurgie combinée, où la cataracte est opérée dans le même temps. Les honoraires de l’anesthésiste et les frais de la clinique sont facturés à part. Montants au 28 octobre 2026. Aucun dépassement n’est appliqué aux bénéficiaires de la complémentaire santé solidaire (C2S). Selon votre contrat, votre complémentaire santé peut en rembourser tout ou partie. Un devis détaillé vous est remis avant l’intervention.
+L’opération est remboursée par l’Assurance Maladie sur la base du tarif conventionnel.
+
+Le Dr Majoulet exerce en secteur 2, à honoraires libres : son dépassement d’honoraires est de **600 €** pour une opération de la rétine seule et de **1 000 €** pour une chirurgie combinée, où la cataracte est opérée dans le même temps. Les honoraires de l’anesthésiste et les frais de la clinique sont facturés à part. Montants au 28 octobre 2026.
+
+Aucun dépassement n’est appliqué aux bénéficiaires de la complémentaire santé solidaire (C2S).
+
+Selon votre contrat, votre complémentaire santé peut en rembourser tout ou partie.
+
+Un devis détaillé vous est remis avant l’intervention.
 
 #### Approche du Dr Majoulet
 
@@ -3206,7 +3268,9 @@ Rédigé à partir des [recommandations de l’American Academy of Ophthalmology
 
 **Un avis sur une intervention de la rétine**
 
-Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife, à Boulogne-Billancourt. Les interventions libérales ont lieu à la Clinique Jouvenet, Paris 16.
+Le Dr Majoulet vous reçoit en consultation libérale au Cabinet Ophtalife, à Boulogne-Billancourt.
+
+Les interventions libérales ont lieu à la Clinique Jouvenet, Paris 16.
 
 [Préparer votre consultation rétine](https://docteurmajoulet.com/contact#avis-retine)
 
