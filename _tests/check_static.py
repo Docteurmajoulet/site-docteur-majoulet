@@ -1462,6 +1462,12 @@ def check(root):
         # (03/12) les photos à la lampe à fente (img/lampe-fente-*) et (05/12) les photos externes (img/photo-*) sont des images cliniques comme les OCT et les fonds d’œil
         if re.search(r'<img [^>]*src="/img/(?:oct|fond-oeil|lampe-fente|photo)-', pg.txt) and pg.txt.count('schema-cliche') != len(re.findall(r'<img [^>]*src="/img/(?:oct|fond-oeil|lampe-fente|photo)-', pg.txt)):
             E(f'{name} : image clinique hors d’une figure .schema-cliche — TECH69AW')
+    # ---- TECH70I-2026-12-28 : une idée par ligne (demande d'Alexandre : « la mise à la ligne quand les idées s'enchaînent »). Une réponse de FAQ de
+    #      quatre phrases ou plus ne tient pas en un seul paragraphe : la couper en plusieurs <p class="r"> (faq_jsonld.py les réunit pour Google).
+    for name, pg in pages.items():
+        for _r in re.findall(r'<p class="r">(.*?)</p>', pg.txt, re.S):
+            _r = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', _r)).strip()
+            if len(re.findall(r'[.!?…](?=\s+[«A-ZÀÉÈÊÎÔÇ])', _r)) >= 3: E(f'{name} : réponse de FAQ de quatre phrases ou plus en un seul paragraphe (« {_r[:60]}… ») : une idée par ligne — TECH70I')
     # ---- cohérence des versions
     if len(css_versions) != 1: E(f'main.css référencé avec {len(css_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in css_versions.items()))
     if len(js_versions) != 1: E(f'nav.js référencé avec {len(js_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in js_versions.items()))
