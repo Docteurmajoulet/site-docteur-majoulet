@@ -211,7 +211,7 @@ aux outils qui le demandent à l'aveugle), `Permissions-Policy` refuse `browsing
 d'Amsler déclare sa page `/grille-amsler` comme canonique (en-tête `Link`) : `check_static.py` vérifie le fichier ICO, la politique et
 les deux blocs de `_headers` ; `prod_check.py` contrôle `/favicon.ico`, la politique servie et l'en-tête `Link` du PDF en production.
 
-Depuis le 16/11/2026 (TECH69AN), l'icône du site est le visage du portrait de l'accueil (recadré dans `img/dr-majoulet-hero3-1080.jpg`),
+Depuis le 16/11/2026 (TECH69AN), l'icône du site est le visage du portrait de l'accueil (recadré dans l’ancien `img/dr-majoulet-hero3-1080.jpg`, remplacé le 28/12 par `hero5`),
 à la place du monogramme « DM » : c'est elle que Google affiche à côté du nom du site. Fichiers `favicon-portrait-16/32/96.png`,
 `apple-touch-icon-portrait.png` (et `apple-touch-icon.png`, demandé à l'aveugle par Safari), `android-chrome-portrait-192/512.png`
 (manifeste), `favicon.ico` (16, 32, 48 px). `check_static.py` vérifie que les 49 pages déclarent les mêmes quatre icônes, que chaque PNG

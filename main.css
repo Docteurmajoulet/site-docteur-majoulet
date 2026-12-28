@@ -9744,6 +9744,19 @@ body.page-pathologies .hub:has(+ .vue) {
         margin-top: 6px;
     }
 }
+/* Le croquis de la devanture : centré sous le texte, fondu dans la page, sans cadre ni légende (demande du 28/12) */
+.accueil-croquis {
+    grid-column: 1 / -1;
+    margin: 40px 0 0;
+}
+.accueil-croquis img {
+    display: block;
+    width: 100%;
+    max-width: 35rem;
+    height: auto;
+    margin-inline: auto;
+    mix-blend-mode: multiply;
+}
 body.page-index .accueil-pratique h2 {
     margin: 0;
     text-transform: none;
@@ -9878,6 +9891,11 @@ html .atlas-cadre[data-zone="oeil"] .at-oeil {
         padding: 0;
         background: none;
     }
+    .atlas-cadre--suit {   /* placé par nav.js en face de la ligne lue ; sans JavaScript, l’œil reste collé en haut */
+        position: relative;
+        top: auto;
+        transition: transform 0.35s ease-out;
+    }
     .atlas {
         max-width: none;
     }
@@ -9925,6 +9943,7 @@ html .atlas-cadre[data-zone="oeil"] .at-oeil {
     }
 }
 @media (prefers-reduced-motion: reduce) {
+    .atlas-cadre--suit,
     .js .atlas > [class^="at-"],
     .accueil-atlas a.accueil-ligne::before {
         transition: none;

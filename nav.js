@@ -786,9 +786,26 @@
     var atlas = document.querySelector('.atlas-cadre');
     if (atlas) {
         var lignesOeil = Array.prototype.slice.call(document.querySelectorAll('.accueil-ligne[data-zone]'));
+        /* Sur ordinateur, l’œil vient se placer en face de la ligne lue (demande du 28/12) ; en dessous de 64 em, il reste collé en haut de l’écran */
+        var ligneLue = null;
+        var placerOeil = function () {
+            var ligne = (ligneLue || lignesOeil[0]).getBoundingClientRect();
+            var ecart = ligne.top + ligne.height / 2 - atlas.parentNode.getBoundingClientRect().top - atlas.offsetHeight / 2;
+            atlas.style.transform = window.matchMedia('(min-width: 64em)').matches ? 'translateY(' + Math.round(ecart) + 'px)' : '';
+        };
         var eclairer = function (ligne) {
+            ligneLue = ligne;
             atlas.setAttribute('data-zone', ligne.getAttribute('data-zone'));
             lignesOeil.forEach(function (l) { l.classList.toggle('lue', l === ligne); });
+            placerOeil();
+        };
+        /* La ligne sous la souris, ou choisie au clavier et visible, passe avant celle du milieu de l’écran */
+        var ligneTenue = function () {
+            var survol = window.matchMedia('(hover: hover)').matches;
+            return lignesOeil.some(function (l) {
+                var r = l.getBoundingClientRect();
+                return (survol && l.matches(':hover')) || (l === document.activeElement && r.bottom > 0 && r.top < window.innerHeight);
+            });
         };
         lignesOeil.forEach(function (l) {
             l.addEventListener('mouseenter', function () { eclairer(l); });
@@ -796,10 +813,14 @@
         });
         if ('IntersectionObserver' in window) {
             var guetteur = new IntersectionObserver(function (entrees) {
-                entrees.forEach(function (e) { if (e.isIntersecting) { eclairer(e.target); } });
+                entrees.forEach(function (e) { if (e.isIntersecting && !ligneTenue()) { eclairer(e.target); } });
             }, { rootMargin: '-55% 0px -44% 0px' });
             lignesOeil.forEach(function (l) { guetteur.observe(l); });
         }
+        atlas.classList.add('atlas-cadre--suit');
+        placerOeil();
+        window.addEventListener('resize', placerOeil);
+        window.addEventListener('load', placerOeil);
     }
 
     var plan = document.querySelector('article.pathology-content > .toc');

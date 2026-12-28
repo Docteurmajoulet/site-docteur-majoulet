@@ -195,6 +195,16 @@ for (const nom of choisis) {
       assert.deepEqual(await page.evaluate(() => [...document.querySelectorAll('.atlas > [class^="at-"]')].filter(g => { const c = getComputedStyle(g); return c.visibility === 'visible' && c.opacity > 0.9; }).map(g => g.getAttribute('class'))), ['at-' + zone]);
     }
   });
+  // 28/12, demande du Dr Majoulet : « la souris est sur le texte, mais le schéma n’est pas en regard »
+  for (const largeur of [1024, 1366, 1920]) await essai('œil en face de la spécialité survolée, puis de celle lue au défilement', largeur, '', async page => {
+    const mesure = i => page.evaluate(i => { const l = document.querySelectorAll('.accueil-ligne[data-zone]')[i], r = l.getBoundingClientRect(), a = document.querySelector('.atlas').getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, ecart: Math.abs(a.top + a.height / 2 - r.top - r.height / 2), zone: document.querySelector('.atlas-cadre').dataset.zone === l.dataset.zone, chapo: a.top - document.querySelector('#specialites .accueil-chapo').getBoundingClientRect().bottom }; }, i);
+    const amener = (i, f) => page.evaluate(([i, f]) => { const r = document.querySelectorAll('.accueil-ligne[data-zone]')[i].getBoundingClientRect(); scrollTo({ top: r.top + r.height / 2 + scrollY - innerHeight * f, behavior: 'instant' }); }, [i, f]);
+    for (const f of [0.25, 0.75]) for (let i = 0; i < 6; i++) {
+      await page.mouse.move(4, 4); await amener(i, f); await page.waitForTimeout(80); const l = await mesure(i); await page.mouse.move(l.x, l.y); await page.waitForTimeout(80); const m = await mesure(i);
+      assert.ok(m.zone, `ligne ${i + 1} survolée à ${f * 100} % de l’écran : une autre partie de l’œil est éclairée`); assert.ok(m.ecart <= 2, `ligne ${i + 1} survolée à ${f * 100} % de l’écran : œil à ${Math.round(m.ecart)} px du texte`); assert.ok(m.chapo >= 8, `ligne ${i + 1} : l’œil touche le chapô (${Math.round(m.chapo)} px)`);
+    }
+    await page.mouse.move(4, 4); for (const i of [0, 3, 5]) { await amener(i, 0.55); await page.waitForTimeout(200); const m = await mesure(i); assert.ok(m.zone && m.ecart <= 2, `ligne ${i + 1} lue au défilement : œil à ${Math.round(m.ecart)} px`); }
+  }, { reducedMotion: 'reduce' });
   await essai('réseau coupé : les cinq gênes restent des liens', 390, 'pathologies', async page => {
     await page.route('**/simulateurs/regard.js*', r => r.abort()); await page.reload();
     await page.locator('.vue').scrollIntoViewIfNeeded(); await page.waitForFunction(() => !document.querySelector('.vue-prete'));   // l’échec du chargement rend les liens d’origine

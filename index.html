@@ -6,16 +6,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Tronc CSS commun (charte + reset + a11y) -->
-    <link rel="stylesheet" href="/main.css?v=20261228b">
+    <link rel="stylesheet" href="/main.css?v=20261228c">
     <!-- Preload LCP hero portrait — AVIF seul (Chromium/Safari 16.4+ chargeaient les deux formats ; le WebP reste le repli du <picture>) -->
     <link rel="preload" as="image" type="image/avif" media="(max-width: 860px)"
-          href="/img/dr-majoulet-hero3-800.avif"
-          imagesrcset="/img/dr-majoulet-hero3-400.avif 400w, /img/dr-majoulet-hero3-800.avif 800w"
+          href="/img/dr-majoulet-hero5-800.avif"
+          imagesrcset="/img/dr-majoulet-hero5-400.avif 400w, /img/dr-majoulet-hero5-800.avif 800w"
           imagesizes="100vw"
           fetchpriority="high">
     <link rel="preload" as="image" type="image/avif" media="(min-width: 860.02px)"
-          href="/img/dr-majoulet-hero3-800.avif"
-          imagesrcset="/img/dr-majoulet-hero3-400.avif 400w, /img/dr-majoulet-hero3-800.avif 800w, /img/dr-majoulet-hero3-1080.avif 1080w"
+          href="/img/dr-majoulet-hero5-800.avif"
+          imagesrcset="/img/dr-majoulet-hero5-400.avif 400w, /img/dr-majoulet-hero5-800.avif 800w, /img/dr-majoulet-hero5-1080.avif 1080w"
           imagesizes="560px"
           fetchpriority="high">
     <!-- FONTS-2026-08-29 / TECH12Y-2026-09-12 : Montserrat auto-hébergé — une seule police variable (graisses 300 à 700, 37,3 Ko) préchargée -->
@@ -516,12 +516,12 @@
                 <div class="hero-photo">
                     <picture>
                         <!-- TECH21BE-2026-09-16 : écrans ≤ 860 px (téléphones, y compris 3×) — candidats 400 et 800 px seulement ; les écrans plus larges gardent 400/800/1080 -->
-                        <source media="(max-width: 860px)" type="image/avif" srcset="/img/dr-majoulet-hero3-400.avif 400w, /img/dr-majoulet-hero3-800.avif 800w" sizes="100vw">
-                        <source media="(max-width: 860px)" type="image/webp" srcset="/img/dr-majoulet-hero3-400.webp 400w, /img/dr-majoulet-hero3-800.webp 800w" sizes="100vw">
-                        <source media="(max-width: 860px)" srcset="/img/dr-majoulet-hero3-400.jpg 400w, /img/dr-majoulet-hero3-800.jpg 800w" sizes="100vw">
-                        <source type="image/avif" srcset="/img/dr-majoulet-hero3-400.avif 400w, /img/dr-majoulet-hero3-800.avif 800w, /img/dr-majoulet-hero3-1080.avif 1080w" sizes="(max-width: 860px) 100vw, 560px">
-                        <source type="image/webp" srcset="/img/dr-majoulet-hero3-400.webp 400w, /img/dr-majoulet-hero3-800.webp 800w, /img/dr-majoulet-hero3-1080.webp 1080w" sizes="(max-width: 860px) 100vw, 560px">
-                        <img src="/img/dr-majoulet-hero3-800.jpg" srcset="/img/dr-majoulet-hero3-400.jpg 400w, /img/dr-majoulet-hero3-800.jpg 800w, /img/dr-majoulet-hero3-1080.jpg 1080w" sizes="(max-width: 860px) 100vw, 560px" alt="Portrait du Dr Alexandre Majoulet, chirurgien ophtalmologue à Boulogne-Billancourt" width="1080" height="1240" fetchpriority="high" decoding="async">
+                        <source media="(max-width: 860px)" type="image/avif" srcset="/img/dr-majoulet-hero5-400.avif 400w, /img/dr-majoulet-hero5-800.avif 800w" sizes="100vw">
+                        <source media="(max-width: 860px)" type="image/webp" srcset="/img/dr-majoulet-hero5-400.webp 400w, /img/dr-majoulet-hero5-800.webp 800w" sizes="100vw">
+                        <source media="(max-width: 860px)" srcset="/img/dr-majoulet-hero5-400.jpg 400w, /img/dr-majoulet-hero5-800.jpg 800w" sizes="100vw">
+                        <source type="image/avif" srcset="/img/dr-majoulet-hero5-400.avif 400w, /img/dr-majoulet-hero5-800.avif 800w, /img/dr-majoulet-hero5-1080.avif 1080w" sizes="(max-width: 860px) 100vw, 560px">
+                        <source type="image/webp" srcset="/img/dr-majoulet-hero5-400.webp 400w, /img/dr-majoulet-hero5-800.webp 800w, /img/dr-majoulet-hero5-1080.webp 1080w" sizes="(max-width: 860px) 100vw, 560px">
+                        <img src="/img/dr-majoulet-hero5-800.jpg" srcset="/img/dr-majoulet-hero5-400.jpg 400w, /img/dr-majoulet-hero5-800.jpg 800w, /img/dr-majoulet-hero5-1080.jpg 1080w" sizes="(max-width: 860px) 100vw, 560px" alt="Portrait du Dr Alexandre Majoulet, chirurgien ophtalmologue à Boulogne-Billancourt" width="1080" height="1240" fetchpriority="high" decoding="async">
                     </picture>
                 </div>
             </div>
@@ -546,7 +546,16 @@
             <p class="accueil-mot">
                 J’opère la rétine et la cataracte à la <a href="/chirurgien-retine-paris"><strong>Clinique Jouvenet</strong>, à&nbsp;Paris&nbsp;16</a>.
             </p>
+            <p class="accueil-mot">
+                Pour une cataracte ou une membrane de la rétine, la décision d’opérer repose sur <strong>votre gêne</strong>, associée à l’examen clinique.
+            </p>
         </div>
+        <figure class="accueil-croquis">
+            <picture>
+                <source type="image/webp" srcset="/img/croquis-cabinet-480.webp 480w, /img/croquis-cabinet-1120.webp 1120w" sizes="(max-width: 600px) calc(100vw - 32px), 560px">
+                <img src="/img/croquis-cabinet-1120.jpg" alt="Croquis de la devanture du Cabinet Ophtalife, au 37&nbsp;rue d’Aguesseau à Boulogne-Billancourt : une grande façade vitrée arrondie, au rez-de-chaussée d’un immeuble." width="1120" height="819" loading="lazy" decoding="async">
+            </picture>
+        </figure>
     </div>
 </section>
 
@@ -565,14 +574,14 @@
             <a data-zone="retine" class="accueil-ligne" href="/chirurgie-retine">
                 <div class="specialty-icon"><picture><source srcset="Chirurgie-Retine-120.webp" type="image/webp"><img src="Chirurgie-Retine-120.webp" alt="" width="40" height="40" loading="lazy" decoding="async"></picture></div>
                 <h3>Chirurgie de la rétine</h3>
-                <p>Chirurgie vitréo-rétinienne&nbsp;: décollement de rétine, membrane épirétinienne, trou maculaire, hémorragie du vitré. Vitrectomie mini-invasive.</p>
+                <p>Décollement de rétine, membrane épirétinienne, trou maculaire, hémorragie du vitré.<br>L’opération, appelée vitrectomie, se fait par de très petites incisions.</p>
                 <span class="accueil-suite">En savoir plus <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h13M13 7l5 5-5 5"/></svg></span>
             </a>
             <!-- DMLA -->
             <a data-zone="macula" class="accueil-ligne" href="/dmla">
                 <div class="specialty-icon"><picture><source srcset="DMLA-120.webp" type="image/webp"><img src="DMLA-120.webp" alt="" width="40" height="40" loading="lazy" decoding="async"></picture></div>
                 <h3>DMLA</h3>
-                <p>Diagnostic et traitement de la dégénérescence maculaire liée à l’âge (forme sèche et exsudative). Suivi par OCT et injections intravitréennes d’anti-VEGF (médicaments qui assèchent les vaisseaux anormaux).</p>
+                <p>Diagnostic et traitement de la dégénérescence maculaire liée à l’âge (forme sèche et exsudative).<br>Suivi par OCT et injections intravitréennes d’anti-VEGF (médicaments qui assèchent les vaisseaux anormaux).</p>
                 <span class="accueil-suite">En savoir plus <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h13M13 7l5 5-5 5"/></svg></span>
             </a>
             <!-- IVT -->
@@ -586,14 +595,14 @@
             <a data-zone="cristallin" class="accueil-ligne" href="/chirurgie-cataracte">
                 <div class="specialty-icon"><picture><source srcset="Cataracte-120.webp" type="image/webp"><img src="Cataracte-120.webp" alt="" width="40" height="40" loading="lazy" decoding="async"></picture></div>
                 <h3>Chirurgie de la cataracte</h3>
-                <p>Phacoémulsification par micro-incision avec implant personnalisé (monofocal, multifocal, torique).</p>
+                <p>Le cristallin devenu opaque est retiré par une très petite incision, puis remplacé par un implant (monofocal, multifocal ou torique).</p>
                 <span class="accueil-suite">En savoir plus <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h13M13 7l5 5-5 5"/></svg></span>
             </a>
             <!-- Glaucome -->
             <a data-zone="nerf" class="accueil-ligne" href="/glaucome">
                 <div class="specialty-icon"><picture><source srcset="Glaucome-120.webp" type="image/webp"><img src="Glaucome-120.webp" alt="" width="40" height="40" loading="lazy" decoding="async"></picture></div>
                 <h3>Glaucome</h3>
-                <p>Dépistage, suivi et traitement du glaucome. Mesure de la pression intraoculaire, champ visuel, OCT du nerf optique et prise en charge médicale ou chirurgicale.</p>
+                <p>Dépistage, suivi et traitement du glaucome.<br>Mesure de la pression intraoculaire, champ visuel, OCT du nerf optique et prise en charge médicale ou chirurgicale.</p>
                 <span class="accueil-suite">En savoir plus <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h13M13 7l5 5-5 5"/></svg></span>
             </a>
             <!-- Suivi ophtalmologique -->
@@ -841,7 +850,7 @@
     </div>
 </footer>
 
-<script src="/nav.js?v=20261228b" defer></script>
+<script src="/nav.js?v=20261228c" defer></script>
 
 
 </body>

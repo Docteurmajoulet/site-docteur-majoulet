@@ -6,7 +6,10 @@
         <changefreq>monthly</changefreq>
         <priority>1.0</priority>
         <image:image>
-            <image:loc>https://docteurmajoulet.com/img/dr-majoulet-hero3-800.jpg</image:loc>
+            <image:loc>https://docteurmajoulet.com/img/dr-majoulet-hero5-800.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://docteurmajoulet.com/img/croquis-cabinet-1120.jpg</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://docteurmajoulet.com/img/chirurgie-800.jpg</image:loc>

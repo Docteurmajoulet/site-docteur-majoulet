@@ -1101,7 +1101,7 @@ try {
       const ctx = await browser.newContext({ viewport: { width: pr.w, height: pr.h }, deviceScaleFactor: pr.d, locale: 'fr-FR', ...(pr.mob ? { isMobile: true, hasTouch: true } : {}) });
       await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
       const page = await ctx.newPage(); const hero = [];
-      page.on('request', r => { if (/\/img\/dr-majoulet-hero3-/.test(r.url())) hero.push(r.url()); });
+      page.on('request', r => { if (/\/img\/dr-majoulet-hero5-/.test(r.url())) hero.push(r.url()); });
       try {
         await page.goto(urlFor('index', PORT), { waitUntil: 'networkidle', timeout: 30000 });
         const cur = await page.evaluate(async () => { const img = document.querySelector('.hero-photo img'); if (img && !img.complete) await new Promise(r => img.addEventListener('load', r, { once: true })); return img ? img.currentSrc : ''; });
