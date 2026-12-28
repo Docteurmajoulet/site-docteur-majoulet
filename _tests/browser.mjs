@@ -412,7 +412,8 @@ try {
             await page.keyboard.press(dir); steps++;
             const info = await page.evaluate(() => {
               const a = document.activeElement; if (!a || a === document.body) return null;
-              const b = a.getBoundingClientRect(); if (!b.width) return { key: 'zero' + Math.random() };
+              let b = a.getBoundingClientRect(); if (!b.width) return { key: 'zero' + Math.random() };
+              if (a.tagName === 'VIDEO') b = new DOMRect(b.left, b.bottom - 84, b.width, 84);   // TECH70J : une vidéo verticale est plus haute que la zone libre ; ce qui doit rester visible, ce sont ses commandes, en bas
               const key = a.tagName + '|' + (a.getAttribute('href') || '') + '|' + a.textContent.trim().slice(0, 30);
               if (a.classList.contains('skip-link')) return { key, covered: 0, outside: 0 };   // lien d'évitement : glisse depuis le haut (transition)
               const pts = []; for (let i = 0; i <= 4; i++) for (let j = 0; j <= 4; j++) pts.push([b.left + b.width * (i / 4 + 0.01) - (i === 4 ? 2 : 0), b.top + b.height * (j / 4 + 0.01) - (j === 4 ? 2 : 0)]);
@@ -1624,14 +1625,15 @@ try {
       const page = await ctx.newPage(); const mp4 = [];
       page.on('request', r => { if (r.url().endsWith('.mp4')) mp4.push(r.url()); });
       try {
-        await page.goto(`${BASE}/${slug}`, { waitUntil: 'load' }); loads++;
+        await page.goto(urlFor(slug, PORT), { waitUntil: 'load' }); loads++;
         const bad = await page.evaluate(async ([haute, h]) => {
           const out = [], vs = [...document.querySelectorAll('video')];
           if (!vs.length) out.push('aucune vidéo');
           for (const v of vs) {
             v.scrollIntoView({ block: 'center' });
+            for (let i = 0; i < 40 && !v.poster; i++) await new Promise(r => setTimeout(r, 50));
             const img = new Image(); img.src = v.poster; await img.decode().catch(() => out.push('affiche illisible : ' + v.poster));
-            const r = v.getBoundingClientRect(), src = v.querySelector('source').src;
+            const r = v.getBoundingClientRect(), src = v.getAttribute('src') || v.querySelector('source').src;
             if (src.includes('-vertical.mp4') !== haute || v.poster.includes('-vertical-') !== haute) out.push(`mauvais format : ${src}`);
             if (haute !== img.naturalHeight > img.naturalWidth) out.push(`affiche ${img.naturalWidth} × ${img.naturalHeight}`);
             if (r.height > h * 0.9 || r.width > innerWidth || r.height < 150) out.push(`vidéo de ${Math.round(r.width)} × ${Math.round(r.height)} px`);
