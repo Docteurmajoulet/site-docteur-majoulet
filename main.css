@@ -7369,9 +7369,6 @@ body.page-index.page-index .accueil-tete h2::after {
     line-height: 1.7;
     color: var(--text-light);
 }
-.accueil-tete--sombre .accueil-surtitre {
-    color: var(--sable-light);
-}
 body.page-index.page-index .accueil-tete--sombre h2 {
     color: var(--blanc-naturel);
 }
@@ -7435,17 +7432,10 @@ body.page-index.page-index .hero-v3 .hero-note {
     line-height: 1.6;
 }
 
-/* ---------- 4. Accès rapide : deux entrées en cartes simples, puis l’encadré d’alerte des fiches ---------- */
-.accueil-entrees {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: auto auto;
-    gap: 0 20px;
-}
+/* ---------- 4. Entrée-lien vers les symptômes, puis l’encadré d’alerte des fiches ---------- */
 a.accueil-entree {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
-    grid-row: span 2;
     column-gap: 20px;
     align-content: start;
     padding: 22px 24px;
@@ -7455,12 +7445,6 @@ a.accueil-entree {
     color: inherit;
     text-decoration: none;
     transition: border-color 0.2s, box-shadow 0.2s;
-}
-@supports (grid-template-rows: subgrid) {
-    a.accueil-entree {
-        grid-template-rows: subgrid;
-        row-gap: 0;
-    }
 }
 .accueil-entree-titre {
     grid-column: 1;
@@ -7589,34 +7573,6 @@ a.accueil-ligne:focus-visible {
     outline: 3px solid var(--prusse);
     outline-offset: 2px;
     border-radius: 4px;
-}
-
-/* ---------- 6. Points clés : quatre repères entre deux filets, sans coche ---------- */
-.accueil-reperes-liste {
-    list-style: none;
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 20px 40px;
-    margin: 0;
-    padding: 28px 0;
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
-}
-.accueil-reperes-liste > li {
-    margin: 0;
-}
-body.page-index .accueil-reperes-liste .usp-title {
-    margin: 0 0 4px;
-    font-size: 1rem;
-    font-weight: 600;
-    line-height: 1.4;
-    color: var(--prusse);
-}
-body.page-index .accueil-reperes-liste .usp-text {
-    margin: 0;
-    font-size: 0.96rem;
-    line-height: 1.55;
-    color: var(--text-light);
 }
 
 /* ---------- 7. Parcours : récit intact ; « Postes et diplômes » en colonne réglée, années sur une même verticale ---------- */
@@ -7777,9 +7733,6 @@ body.page-index.page-index .accueil-ligne p {
 .accueil-suite {
     padding-top: 8px;
 }
-.accueil-reperes-liste {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-}
 body.page-index.page-index #parcours .parcours-v11 {
     grid-template-columns: minmax(0, 1fr);
     gap: 48px;
@@ -7790,14 +7743,7 @@ body.page-index.page-index #parcours .parcours-v11 {
 body.page-index.page-index #contact.accueil-section {
     padding: 56px 0;
 }
-.accueil-entrees {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: none;
-    gap: 12px;
-}
 a.accueil-entree {
-    grid-row: auto;
-    grid-template-rows: none;
     padding: 18px 16px;
     column-gap: 12px;
 }
@@ -7826,11 +7772,6 @@ body.page-index.page-index .accueil-ligne .specialty-icon img {
 }
 body.page-index.page-index .accueil-ligne h3 {
     padding-top: 11px;
-}
-.accueil-reperes-liste {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 16px;
-    padding: 24px 0;
 }
 /* Même marge intérieure que les deux cartes et l’encadré d’alerte : un seul bord pour les textes posés sur une surface */
 body.page-index.page-index #contact .contact-card-v12 {
@@ -8048,14 +7989,14 @@ article.pathology-content .consultation-route p {
     .page-index .hero h1 { margin-block: 8pt !important; font-size: 22pt !important; }
     .page-index .hero :is(.h1-major, .h1-amp) { font-size: 22pt !important; }
     .page-index .hero :is(.hero-note, .hero-subtitle) { text-align: left !important; }
-    .page-index :is(.accueil-section, .accueil-pratique, .accueil-gene) { padding-block: 12pt !important; }
-    .page-index :is(.accueil-entrees, .accueil-reperes-liste, .parcours-v11, .contact-v12) { display: block !important; }
-    .page-index :is(.accueil-ligne, .accueil-entree, .accueil-reperes-liste > li, .parcours-card, .contact-card-v12) {
+    .page-index :is(.accueil-section, .accueil-pratique, .accueil-lieux, .accueil-gene) { padding-block: 12pt !important; }
+    .page-index :is(.accueil-lieux > .container, .parcours-v11, .contact-v12) { display: block !important; }
+    .page-index :is(.accueil-ligne, .accueil-entree, .accueil-lieu, .parcours-card, .contact-card-v12) {
         padding: 6pt 0 !important;
         margin: 0 !important;
         border-radius: 0 !important;
     }
-    .page-index :is(.accueil-ligne, .accueil-entree, .cv12-row) { break-inside: avoid; }
+    .page-index :is(.accueil-ligne, .accueil-entree, .accueil-lieu, .cv12-row) { break-inside: avoid; }
     .page-index :is(.accueil-ligne, .accueil-entree) { display: block !important; border: 0 !important; }
     .page-index .cv12-row {
         grid-template-columns: 140pt minmax(0, 1fr) !important;
@@ -9441,8 +9382,8 @@ html.ecoute-active body { padding-bottom: 190px; }
 /* ============================================================
    TECH70H-2026-12-27 — « le site montre la vue » (maquette, demande du Dr Majoulet du 27/12 : un site « didactique, agréable
    et qui se différencie des autres sites des chirurgiens »).
-   1. Accueil : le médecin d’abord (portrait entier, titres, sa pratique, son parcours, le bloc), puis les spécialités : une coupe
-      de l’œil s’éclaire à l’endroit dont parle la ligne lue.
+   1. Accueil : le médecin d’abord (portrait entier, titres, sa pratique), les spécialités (une coupe de l’œil s’éclaire à
+      l’endroit dont parle la ligne lue), consultation et chirurgie, puis son parcours et le bloc : ordre dicté le 28/12.
    2. /pathologies, « Que voyez-vous ? » : le patient choisit sa gêne, la scène la montre, la ligne ouverte dit quoi faire.
    3. Fiches : la même coupe dans l’en-tête, éclairée sur la partie concernée ; texte à gauche, sommaire suivi à droite.
    Fond de page blanc froid à la place du crème ; intertitres plus grands, sans filet sable. Aucun texte validé n’est retiré.
@@ -9461,7 +9402,7 @@ header.site-header,
 
 /* ---------- 1. Intertitres : plus grands, sans filet ---------- */
 body.page-index.page-index .accueil-tete h2,
-body.page-index :is(.accueil-pratique, #premiere-consultation) h2,
+body.page-index .accueil-pratique h2,
 .vue h2.vue-titre {
     font-size: clamp(1.85rem, 1.35rem + 1.9vw, 2.75rem);
     font-weight: 600;
@@ -9785,11 +9726,25 @@ body.page-pathologies .hub:has(+ .vue) {
     padding-bottom: 40px;
 }
 
-/* ---------- 4. Accueil : sa pratique, l’alerte en bande, la première consultation ---------- */
+/* ---------- 4. Accueil : sa pratique, consultation et chirurgie, l’alerte en bande ---------- */
 .accueil-pratique {
-    padding: 80px 0 0;
+    padding: 88px 0;
 }
-body.page-index :is(.accueil-pratique, #premiere-consultation) h2 {
+.accueil-mots {
+    margin-top: 24px;
+}
+@media (min-width: 64em) {
+    .accueil-pratique > .container {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
+        column-gap: 56px;
+        align-items: start;
+    }
+    .accueil-mots {
+        margin-top: 6px;
+    }
+}
+body.page-index .accueil-pratique h2 {
     margin: 0;
     text-transform: none;
     color: var(--prusse);
@@ -9815,16 +9770,12 @@ body.page-index :is(.accueil-pratique, #premiere-consultation) h2 {
 .accueil-urgence {
     margin-top: 0;
 }
-.accueil-presentation {
-    display: grid;
-    gap: 40px;
-    padding: 36px 0 56px;
-}
 .accueil-mot {
     margin: 0 0 1.1em;
     max-width: 41.475rem;
-    font-size: clamp(1.1rem, 1rem + 0.5vw, 1.3rem);
+    font-size: clamp(1.15rem, 1rem + 0.55vw, 1.4rem);
     line-height: 1.6;
+    text-wrap: pretty;
     color: var(--text);
 }
 .accueil-mot:last-child {
@@ -9839,18 +9790,7 @@ body.page-index :is(.accueil-pratique, #premiere-consultation) h2 {
     text-decoration-thickness: 1px;
     text-underline-offset: 4px;
 }
-@media (min-width: 64em) {
-    .accueil-presentation {
-        grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
-        gap: 72px;
-    }
-    .accueil-presentation .accueil-entrees {
-        grid-template-columns: minmax(0, 1fr);
-        align-content: start;
-        gap: 0;
-    }
-}
-/* Les deux entrées : des lignes, sans carte */
+/* L’entrée vers les symptômes : une ligne, sans carte */
 body.page-index a.accueil-entree {
     padding: 22px 0;
     background: none;
@@ -9871,10 +9811,7 @@ body.page-index a.accueil-entree {
 }
 @media (max-width: 56.25em) {
     .accueil-pratique {
-        padding-top: 56px;
-    }
-    .accueil-presentation {
-        padding: 24px 0 40px;
+        padding: 56px 0 48px;
     }
 }
 
@@ -10008,36 +9945,117 @@ body.page-index.page-index .section-espace .img-bloc {
     -webkit-clip-path: inset(2.4% 1.7% round 6px);
     clip-path: inset(2.4% 1.7% round 6px);
 }
+/* Consultation et chirurgie : deux lieux côte à côte, les mêmes lignes à la même hauteur ; le secteur vaut pour les deux */
+.accueil-lieux {
+    padding: 80px 0 16px;
+}
+.accueil-lieux > .container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+.accueil-lieu {
+    padding-bottom: 40px;
+}
+body.page-index .accueil-lieu h3 {
+    margin: 0;
+    font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    text-transform: none;
+}
+.accueil-lieu h3 a {
+    display: block;
+    padding: 8px 0;
+    color: var(--prusse);
+    text-decoration: none;
+}
+.accueil-lieu h3 .ico {
+    width: 20px;
+    height: 20px;
+    margin-left: 6px;
+    vertical-align: -3px;
+}
+.accueil-lieu h3 a:focus-visible {
+    outline: 3px solid var(--prusse);
+    outline-offset: 3px;
+}
+@media (hover: hover) {
+    .accueil-lieu h3 a:hover {
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 5px;
+    }
+}
+.accueil-lieu-ou {
+    margin: 0 0 20px;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: var(--text-light);
+}
+.accueil-faits {
+    margin: 0;
+}
+.accueil-faits > div {
+    padding: 14px 0;
+    border-top: 1px solid var(--border);
+}
+.accueil-faits dt {
+    font-weight: 600;
+    line-height: 1.45;
+    color: var(--prusse);
+}
+.accueil-faits dd {
+    margin: 2px 0 0;
+    line-height: 1.55;
+    color: var(--text);
+}
+.accueil-secteur {
+    margin: 0;
+    padding: 20px 0;
+    border-block: 1px solid var(--bleu-gris);
+    line-height: 1.55;
+    color: var(--text);
+}
+.accueil-secteur strong {
+    display: block;
+    font-weight: 600;
+    color: var(--prusse);
+}
+@media (min-width: 48em) {
+    .accueil-lieux > .container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 72px;
+    }
+    .accueil-lieu {
+        display: grid;
+        grid-row: span 3;
+        grid-template-rows: auto auto 1fr;
+    }
+    @supports (grid-template-rows: subgrid) {
+        .accueil-lieu {
+            grid-template-rows: subgrid;
+        }
+    }
+    .accueil-secteur {
+        grid-column: 1 / -1;
+    }
+    .accueil-secteur strong {
+        display: inline-block;
+        margin-right: 20px;
+    }
+}
+@media (max-width: 47.9375em) {
+    .accueil-lieux {
+        padding: 48px 0 0;
+    }
+}
 .accueil-gene {
-    padding: 72px 0 0;
+    padding: 72px 0 80px;
 }
 .accueil-gene a.accueil-entree {
     margin-bottom: 36px;
     border-bottom: 1px solid var(--bleu-gris);
-}
-.accueil-venue {
-    display: grid;
-    gap: 28px 56px;
-    margin: 32px 0 0;
-}
-.accueil-venue dt {
-    margin: 0 0 6px;
-    font-size: 1.1rem;
-    font-weight: 600;
-    line-height: 1.4;
-    color: var(--prusse);
-}
-.accueil-venue dd {
-    margin: 0;
-    max-width: 41.475rem;
-    font-size: 1rem;
-    line-height: 1.65;
-    color: var(--text);
-}
-@media (min-width: 64em) {
-    .accueil-venue {
-        grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr) minmax(0, 1.2fr);
-    }
 }
 
 /* ---------- 6. Pied de page : l’ardoise de la charte ---------- */

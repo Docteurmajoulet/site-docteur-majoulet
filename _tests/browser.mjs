@@ -1401,7 +1401,7 @@ try {
           for (const l of lignes) { const im = l.querySelector('.specialty-icon img'); if (!im || !im.complete || !im.naturalWidth || Math.abs(im.getBoundingClientRect().width - picto) > 1) out.push(`pictogramme absent ou mal dimensionné (${l.getAttribute('href')} : ${im ? Math.round(im.getBoundingClientRect().width) : '—'} px, ${picto} attendus)`); }
           const ph = document.querySelector('.section-espace img.img-bloc');
           if (!ph || ph.closest('a, #specialites')) out.push('photo du microscope absente ou placée dans un lien');
-          else { const r = ph.getBoundingClientRect(); if (r.width > 701 || r.width < 250 || !ph.naturalWidth) out.push(`photo du microscope : largeur ${Math.round(r.width)} px`); if (r.top < document.querySelector('#parcours').getBoundingClientRect().bottom - 1 || r.bottom > document.querySelector('#specialites').getBoundingClientRect().top + 1) out.push('photo du microscope hors de sa place, entre le parcours et les spécialités');   /* TECH70H */ }
+          else { const r = ph.getBoundingClientRect(); if (r.width > 701 || r.width < 250 || !ph.naturalWidth) out.push(`photo du microscope : largeur ${Math.round(r.width)} px`); if (r.top < document.querySelector('#parcours').getBoundingClientRect().bottom - 1 || r.bottom > document.querySelector('.accueil-gene').getBoundingClientRect().top + 1) out.push('photo du microscope hors de sa place, juste après le parcours');   /* TECH70H */ }
           if (w === 390) {
             const hero = document.querySelector('.hero'); const hors = new Map();
             for (const bloc of document.querySelectorAll('main :is(p, h2, h3, h4, li, dt, dd, .tc-title, .tc-text)')) {
@@ -1578,7 +1578,7 @@ try {
   for (const w of [768, 1366]) {
     const ctx = await browser.newContext({ viewport: { width: w, height: 900 }, deviceScaleFactor: 1, locale: 'fr-FR' });
     await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
-    const cas = { 'index': [['.accueil-entrees > a.accueil-entree', ['.accueil-entree-titre', '.accueil-entree-texte']]],   // TECH69AQ : les deux entrées de l'accueil (les spécialités sont en lignes, contrôlées plus haut)
+    const cas = { 'index': [['.accueil-lieux .accueil-lieu', ['h3', '.accueil-lieu-ou', '.accueil-faits dt']]],   // TECH70H : consultation et chirurgie côte à côte (les spécialités sont en lignes, contrôlées plus haut)
       'pathologies': [['.hub-grid > .hub-card', ['p', '.hub-more']], ['.hub-sym-list > li', ['a']]],
       'injection-intravitreenne': [['.key-facts > .key-fact', ['.key-fact-label']]],
       'trou-maculaire': [['.schema-grille > .schema-vignette', ['figcaption']]] };
