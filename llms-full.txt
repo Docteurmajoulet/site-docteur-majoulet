@@ -755,6 +755,7 @@ Une **urgence ophtalmologique** expose à une **perte de vision irréversible** 
 | Pluie de points noirs, voile rouge | Le jour même : aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, urgences ophtalmologiques 24h/24 (peut-être un saignement dans l’œil). |
 | Flashs lumineux ou corps flottants récents, sans voile noir ni baisse brutale de la vision | Consultation ophtalmologique dans les 24-48 h (fond d’œil dilaté) |
 | Œil rouge, douloureux, baisse de vision + nausées | Sous 6 h : aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, urgences ophtalmologiques 24h/24 (suspicion de glaucome aigu par fermeture de l’angle). |
+| Œil rouge et douloureux, avec vision qui baisse ou lumière insupportable, sans nausées | Le jour même : aux heures d’ouverture, appelez le cabinet ([01 84 19 11 66](tel:+33184191166)) ; en dehors, urgences ophtalmologiques 24h/24 (peut-être une infection de la cornée ou une uvéite). |
 | Traumatisme oculaire avec plaie pénétrante | Protection coque, à jeun, urgence chirurgicale |
 | Projection de produit chimique | Rinçage abondant > 15 min au sérum physiologique, puis urgence |
 | Corps étranger intra-oculaire suspecté | Urgence hospitalière (imagerie + chirurgie si confirmé) |
@@ -815,8 +816,8 @@ Si gêne persistante, consultation urgente au cabinet ou aux urgences (retrait s
 | Immédiatement | Suspicion d’endophtalmie (infection de l’œil) [après une opération](https://docteurmajoulet.com/apres-operation) ou une injection : contacter immédiatement l’ophtalmologue ou se rendre aux urgences ophtalmologiques. |
 | < 4-6 h | Suspicion d’OACR (fenêtre thérapeutique) |
 | < 6 h | Glaucome aigu (le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques 24h/24), plaie oculaire, brûlure chimique |
-| Le jour même | Voile noir ou rideau (décollement de rétine débutant), pluie de points noirs ou voile rouge (saignement dans l’œil) : le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques 24h/24 |
-| < 24 h | Occlusion veineuse (OVCR), uvéite aiguë avec douleur, kératite sévère |
+| Le jour même | Voile noir ou rideau (décollement de rétine débutant), pluie de points noirs ou voile rouge (saignement dans l’œil), œil rouge et douloureux avec vision qui baisse ou lumière insupportable (uvéite, kératite) : le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques 24h/24 |
+| < 24 h | Occlusion veineuse (OVCR) |
 | 24-48 h | Flashs ou corps flottants récents, sans voile noir ni baisse brutale de la vision (fond d’œil dilaté) |
 | 24-72 h | Œil rouge modéré |
 | 1-2 semaines | Chalazion persistant, conjonctivite traînante, baisse visuelle modérée progressive |
@@ -8158,7 +8159,7 @@ Cette page décrit le bilan et les traitements que je propose au Cabinet Ophtali
 - Le plus souvent **chronique, mais elle se traite bien** : le confort s’améliore nettement, la vision se stabilise, la cornée est protégée.
 - Le traitement de fond, ce sont d’abord les **soins des paupières** (chaleur, massage, nettoyage) et des **larmes sans conservateur**, tous les jours.
 - Au cabinet : IPL (dysfonction des glandes de Meibomius), bouchons méatiques (déficit de larmes), incision de chalazion. L’IPL n’est pas remboursée (150 € la séance) ; bouchons et incision sont pris en charge.
-- **Consultez vite** si l’œil est rouge et douloureux, si la lumière est insupportable ou si la vision baisse, le jour même si vous portez des lentilles.
+- **Consultez le jour même** si l’œil est rouge et douloureux, si la lumière est insupportable ou si la vision baisse. Si vous portez des lentilles, retirez-les.
 
 #### Sécheresse oculaire : de quoi parle-t-on ?
 
@@ -8193,7 +8194,7 @@ La vision fluctue et s’éclaircit quand on cligne. L’œil irrité peut aussi
 
 Les symptômes s’aggravent typiquement devant l’écran, au vent, sous la climatisation et en fin de journée.
 
-**Ce n’est pas une sécheresse banale si :** l’œil est rouge *et* douloureux, la lumière est insupportable, la vision baisse, ou vous portez des lentilles de contact. Ces signes évoquent une **kératite** ou une inflammation intraoculaire et imposent un examen rapide ; consultez la page [urgences ophtalmologiques](https://docteurmajoulet.com/urgences-ophtalmologiques) (créneau sous 24-48 h ; **le jour même si vous portez des lentilles**).
+**Ce n’est pas une sécheresse banale si :** l’œil est rouge *et* douloureux, la lumière est insupportable, la vision baisse, ou vous portez des lentilles de contact. Ces signes évoquent une **kératite** ou une inflammation intraoculaire et imposent un examen **le jour même**. Si vous portez des lentilles, retirez-les.
 
 [Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
 
@@ -8333,7 +8334,7 @@ Ce sont les collyres avec conservateurs qui, au long cours, peuvent aggraver la 
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Society) : [rapport sur le diagnostic de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.033) et [rapport sur la prise en charge de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.039). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Society) : [rapport sur le diagnostic de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.033) et [rapport sur la prise en charge de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.039). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 28 décembre 2026.
 
 #### Sources et références
 
@@ -8368,7 +8369,7 @@ Une rougeur en plaque, rose saumon à rouge vif, souvent d’un seul côté de l
 
 **Que faire en attendant ?**
 
-Des larmes artificielles sans conservateur, gardées au frais, et pas de collyre à la cortisone sans examen. Douleur forte, baisse de vision ou lumière insupportable : consultation dans la journée.
+Des larmes artificielles sans conservateur, gardées au frais, et pas de collyre à la cortisone sans examen. Douleur forte, baisse de vision ou lumière insupportable : consultation le jour même.
 
 **Ce que je fais au cabinet :**
 
@@ -8446,8 +8447,8 @@ Traitement : un collyre à la cortisone pendant deux semaines, à doses dégress
 | Épisclérite | Plaque rouge localisée, gêne modérée, vision normale | 24-72 h |
 | Conjonctivite | Rougeur diffuse, souvent des deux yeux ; sécrétions, paupières collées le matin ; démangeaisons si allergie | Consultation programmée (le jour même chez le porteur de lentilles) |
 | Hémorragie sous la conjonctive | Tache rouge vif et uniforme, sans aucune gêne, souvent découverte dans le miroir | Non urgente, sauf après un choc |
-| Sclérite | Douleur profonde et intense qui réveille la nuit, teinte violacée, œil douloureux au toucher | < 24 h |
-| Uvéite antérieure (iritis) | Rougeur en couronne autour de la cornée, douleur, lumière insupportable, vision trouble | < 24 h |
+| Sclérite | Douleur profonde et intense qui réveille la nuit, teinte violacée, œil douloureux au toucher | Le jour même |
+| Uvéite antérieure (iritis) | Rougeur en couronne autour de la cornée, douleur, lumière insupportable, vision trouble | Le jour même |
 | Kératite, abcès de cornée | Douleur vive, larmoiement, lumière insupportable, souvent chez le porteur de lentilles | Le jour même |
 | Glaucome aigu | Œil rouge et très douloureux, vision brouillée, halos, maux de tête, nausées | < 6 h : le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques 24h/24 |
 
@@ -8490,7 +8491,7 @@ Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
 - **En cas de récidives** : recherche d’une cause à la surface de l’œil (blépharite, sécheresse) et, si besoin, bilan général coordonné avec le médecin traitant.
 - **Œil rouge récent** : le cabinet reçoit les urgences ambulatoires aux heures d’ouverture : [01 84 19 11 66](tel:+33184191166).
 
-**Ce n’est probablement pas une épisclérite si :** la douleur est profonde ou intense, au point de réveiller la nuit ; la vision baisse ; la lumière devient insupportable ; la rougeur forme une couronne autour de la cornée ou prend une teinte violacée ; l’œil rouge survient chez un porteur de lentilles, ou après un choc ou une projection. Consultation **dans la journée**.
+**Ce n’est probablement pas une épisclérite si :** la douleur est profonde ou intense, au point de réveiller la nuit ; la vision baisse ; la lumière devient insupportable ; la rougeur forme une couronne autour de la cornée ou prend une teinte violacée ; l’œil rouge survient chez un porteur de lentilles, ou après un choc ou une projection. Consultation **le jour même**.
 
 [Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
 
@@ -8534,7 +8535,7 @@ Pas pendant la poussée : retirez-les jusqu’à la guérison et la fin du colly
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [classification de Watson et Hayreh (1976)](https://doi.org/10.1136/bjo.60.3.163), de la [mise au point sur les sclérites et épisclérites de La Revue de médecine interne (2014)](https://doi.org/10.1016/j.revmed.2014.02.004), de trois séries de patients ([1999](https://doi.org/10.1016/S0161-6420(99)90157-4), [2012](https://doi.org/10.1016/j.ophtha.2011.07.013) et [2013](https://doi.org/10.1097/ICO.0b013e3182a407c3)) et d’un [essai randomisé sur le traitement par collyre (2005)](https://doi.org/10.1038/sj.eye.6701632). / Dernière révision : 5 décembre 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir de la [classification de Watson et Hayreh (1976)](https://doi.org/10.1136/bjo.60.3.163), de la [mise au point sur les sclérites et épisclérites de La Revue de médecine interne (2014)](https://doi.org/10.1016/j.revmed.2014.02.004), de trois séries de patients ([1999](https://doi.org/10.1016/S0161-6420(99)90157-4), [2012](https://doi.org/10.1016/j.ophtha.2011.07.013) et [2013](https://doi.org/10.1097/ICO.0b013e3182a407c3)) et d’un [essai randomisé sur le traitement par collyre (2005)](https://doi.org/10.1038/sj.eye.6701632). / Dernière révision : 5 décembre 2026 · Dernière mise à jour : 28 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 

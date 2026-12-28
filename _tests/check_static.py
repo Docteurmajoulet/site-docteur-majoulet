@@ -1238,10 +1238,13 @@ def check(root):
             _ph = re.sub(r'\s+', ' ', _ph)
             for _s in re.split(r'(?<=[.!?])\s', _ph):
                 if re.search(r'24\s*(?:-|à)\s*48', _s) and re.search(r'(?<!sans )(?:pluie|nuée) (?:soudaine )?de|voile rouge|filaments rouges|brouillard rouge', _s, re.I) and 'jour même' not in _s: E(f'{name} : pluie de points noirs ou voile rouge « sous 24-48 h » — c’est le jour même (TECH70K) : {_s[:90]}')
+                # TECH70L-2026-12-28 : œil rouge et douloureux avec vision qui baisse ou lumière insupportable : le jour même, partout (décision du 28/12) ;
+                # la crise de glaucome (halos, nausées) garde « sous 6 heures ».
+                if re.search(r'24\s*(?:-|à)\s*(?:48|72)|<\s*24|dans la journée', _s) and re.search(r'rouge.{0,40}doulou|uvéite|kératite|sclérite|lumière.{0,12}insupportable', _s, re.I): E(f'{name} : œil rouge et douloureux sous 24-48 h ou « dans la journée » — c’est le jour même (TECH70L) : {_s[:90]}')
     _FERME69AP = {'baisse-brutale-vision': 'urgences', 'dechirure-retine-corps-flottants': 'urgences', 'decollement-posterieur-vitre': 'urgences',
                   'decollement-retine': 'urgences', 'flashs-phosphenes-myodesopsies': 'urgences', '404': 'urgences', 'pathologies': 'urgences',
                   'cataracte': 'urgences', 'myopie-forte': 'urgences', 'luxation-cristallin-implant': 'urgences', 'chirurgie-retine': 'urgences',
-                  'neovaisseaux-choroidiens-myope-fort': 'urgences', 'rupture-membrane-bruch': 'urgences', 'hemorragie-prepapillaire': 'urgences', 'hemorragie-intravitreenne': 'urgences', 'secheresse-oculaire': 'urgences', 'index': 'urgences', 'apres-operation': 'urgences', 'vitrectomie': 'urgences',
+                  'neovaisseaux-choroidiens-myope-fort': 'urgences', 'rupture-membrane-bruch': 'urgences', 'hemorragie-prepapillaire': 'urgences', 'hemorragie-intravitreenne': 'urgences', 'episclerite': 'urgences', 'secheresse-oculaire': 'urgences', 'index': 'urgences', 'apres-operation': 'urgences', 'vitrectomie': 'urgences',
                   'trou-maculaire': 'urgences', 'membrane-epiretinienne': 'urgences', 'chirurgie-cataracte': 'urgences', 'implants-monofocaux': 'urgences', 'implants-toriques': 'urgences', 'implants-multifocaux': 'urgences',
                   'occlusion-artere-centrale-retine': 'rothschild'}
     for name, pg in pages.items():
