@@ -780,6 +780,32 @@
         });
     }
 
+    /* ---------- TECH70J-2026-12-28 : sur un téléphone tenu droit, la vidéo verticale ----------
+       Le texte des vidéos s’affiche à l’écran : dans une vidéo horizontale réduite à la largeur d’un téléphone, il serait illisible.
+       Le choix se fait au chargement et ne change plus (tourner le téléphone n’interrompt pas la lecture). Sans JavaScript : vidéo horizontale.
+       On écrit video.src, jamais video.load() : Chrome oublierait preload="none" et téléchargerait la vidéo avant la lecture.
+       L’affiche (data-affiche) n’est demandée qu’à l’approche de la vidéo : elle ne retarde pas l’affichage de la page. En attendant, une image vide laisse voir le fond clair (sans elle : un rectangle noir). */
+    var videos = document.querySelectorAll('video[data-vertical]');
+    if (videos.length) {
+        var telephone = window.matchMedia('(max-width: 40em) and (orientation: portrait)').matches;
+        var poserAffiche = function (video) { video.poster = telephone ? video.getAttribute('data-vertical') + '-720.jpg' : video.getAttribute('data-affiche'); };
+        var guetAffiche = 'IntersectionObserver' in window ? new IntersectionObserver(function (entrees) {
+            entrees.forEach(function (e) { if (e.isIntersecting) { poserAffiche(e.target); guetAffiche.unobserve(e.target); } });
+        }, { rootMargin: '800px 0px' }) : null;
+        Array.prototype.forEach.call(videos, function (video) {
+            if (telephone) {
+                video.width = 1080;
+                video.height = 1920;
+                video.src = video.getAttribute('data-vertical') + '.mp4';
+            }
+            if (guetAffiche) { guetAffiche.observe(video); } else { poserAffiche(video); }
+            /* Au clavier : les commandes, en bas de la vidéo, passent au-dessus de la barre fixe */
+            video.addEventListener('focus', function () {
+                if (video.matches(':focus-visible')) { video.scrollIntoView({ block: 'end', behavior: 'instant' }); }
+            });
+        });
+    }
+
     /* ---------- TECH70H-2026-12-27 : la lecture suivie (maquette) ----------
        Accueil : la coupe de l’œil éclaire la partie dont parle la ligne survolée, au clavier ou au milieu de l’écran.
        Fiches : le sommaire indique la partie en cours ; sur téléphone, il se replie en une barre qui reste sous l’en-tête. */

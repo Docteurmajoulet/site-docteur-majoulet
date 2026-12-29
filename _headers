@@ -78,7 +78,8 @@
   Cache-Control: public, max-age=31536000, immutable
 
 # ---------- Vidéos hébergées (TECH69AL-2026-11-01) ----------
-# Nom de fichier fixe (operation-cataracte.mp4) : une semaine, sans immutable ; l'affiche .jpg reste sous la règle /*.jpg.
+# Une semaine, sans immutable ; l'affiche .jpg reste sous la règle /*.jpg (un an). Vidéo refaite : changer le nom des fichiers
+# (operation-cataracte-2.mp4) et rediriger l'ancien dans _redirects (TECH70J).
 /video/*.mp4
   Cache-Control: public, max-age=604800
 

@@ -412,7 +412,8 @@ try {
             await page.keyboard.press(dir); steps++;
             const info = await page.evaluate(() => {
               const a = document.activeElement; if (!a || a === document.body) return null;
-              const b = a.getBoundingClientRect(); if (!b.width) return { key: 'zero' + Math.random() };
+              let b = a.getBoundingClientRect(); if (!b.width) return { key: 'zero' + Math.random() };
+              if (a.tagName === 'VIDEO') b = new DOMRect(b.left, b.bottom - 84, b.width, 84);   // TECH70J : une vidéo verticale est plus haute que la zone libre ; ce qui doit rester visible, ce sont ses commandes, en bas
               const key = a.tagName + '|' + (a.getAttribute('href') || '') + '|' + a.textContent.trim().slice(0, 30);
               if (a.classList.contains('skip-link')) return { key, covered: 0, outside: 0 };   // lien d'évitement : glisse depuis le haut (transition)
               const pts = []; for (let i = 0; i <= 4; i++) for (let j = 0; j <= 4; j++) pts.push([b.left + b.width * (i / 4 + 0.01) - (i === 4 ? 2 : 0), b.top + b.height * (j / 4 + 0.01) - (j === 4 ? 2 : 0)]);
@@ -1617,6 +1618,39 @@ try {
         }, cas[slug]);
         for (const x of bad) failures.push(`${slug} @${w} — alignement : ${x} (TECH69Q)`);
       } catch (e) { failures.push(`${slug} @${w} — alignement : ${String(e).slice(0, 160)} (TECH69Q)`); }
+      await page.close();
+    }
+    await ctx.close();
+  }
+  // TECH70J-2026-12-28 — vidéos : verticale sur un téléphone tenu droit, horizontale ailleurs ; entière à l'écran ; aucun MP4 demandé avant la lecture
+  for (const [w, h, haute] of [[390, 844, true], [844, 390, false], [768, 1024, false], [1366, 900, false]]) {
+    const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1, locale: 'fr-FR' });
+    await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
+    for (const slug of ['chirurgie-cataracte', 'membrane-epiretinienne', 'trou-maculaire', 'decollement-retine', 'decollement-posterieur-vitre', 'dechirure-retine-corps-flottants', 'secheresse-oculaire']) {
+      if (!slugs.includes(slug)) continue;
+      const page = await ctx.newPage(); const mp4 = [];
+      page.on('request', r => { if (r.url().endsWith('.mp4')) mp4.push(r.url()); });
+      try {
+        await page.goto(urlFor(slug, PORT), { waitUntil: 'load' }); loads++;
+        const bad = await page.evaluate(async ([haute, h]) => {
+          const out = [], vs = [...document.querySelectorAll('video')];
+          if (!vs.length) out.push('aucune vidéo');
+          for (const v of vs) {
+            const avant = v.getBoundingClientRect().height;
+            v.scrollIntoView({ block: 'center' });
+            for (let i = 0; i < 40 && !v.poster.includes('/video/'); i++) await new Promise(r => setTimeout(r, 50));
+            const img = new Image(); img.src = v.poster; await img.decode().catch(() => out.push('affiche illisible : ' + v.poster));
+            const r = v.getBoundingClientRect(), src = v.getAttribute('src') || v.querySelector('source').src;
+            if (src.includes('-vertical.mp4') !== haute || v.poster.includes('-vertical-') !== haute) out.push(`mauvais format : ${src}`);
+            if (haute !== img.naturalHeight > img.naturalWidth) out.push(`affiche ${img.naturalWidth} × ${img.naturalHeight}`);
+            if (Math.abs(r.height - avant) > 1) out.push(`cadre de ${Math.round(avant)} px avant l’affiche, ${Math.round(r.height)} px après`);
+            if (r.height > h * 0.9 || r.width > innerWidth || r.height < 150) out.push(`vidéo de ${Math.round(r.width)} × ${Math.round(r.height)} px`);
+          }
+          return out;
+        }, [haute, h]);
+        for (const x of bad) failures.push(`${slug} @${w} — vidéo : ${x} (TECH70J)`);
+        if (mp4.length) failures.push(`${slug} @${w} — vidéo téléchargée avant la lecture : ${mp4[0]} (TECH70J)`);
+      } catch (e) { failures.push(`${slug} @${w} — vidéo : ${String(e).slice(0, 160)} (TECH70J)`); }
       await page.close();
     }
     await ctx.close();
