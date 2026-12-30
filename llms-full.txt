@@ -2,7 +2,7 @@
 
 > Version longue de [llms.txt](https://docteurmajoulet.com/llms.txt) : le texte intégral des pages de docteurmajoulet.com, converti en Markdown depuis les pages publiées (généré par _tests/llms_full.py — rien n'est rédigé à part). Chaque section est une page du site : titre, URL canonique, description, date de relecture, puis son contenu. Le Dr Alexandre Majoulet est chirurgien ophtalmologue spécialisé en chirurgie vitréo-rétinienne, co-fondateur du Cabinet Ophtalife à Boulogne-Billancourt (92) et praticien au CHNO des Quinze-Vingts (Paris).
 
-Dernière mise à jour : 2026-12-29
+Dernière mise à jour : 2026-12-30
 
 ## Identité et coordonnées
 
@@ -1237,12 +1237,13 @@ Inflammations du fond de l’œil (choroïde, rétine), infectieuses (toxoplasmo
 - [Hypermétropie](https://docteurmajoulet.com/hypermetropie)
 - [Dépistage visuel de l’enfant](https://docteurmajoulet.com/depistage-visuel-enfant)
 - [Amblyopie](https://docteurmajoulet.com/amblyopie)
+- [Daltonisme](https://docteurmajoulet.com/daltonisme)
 
 ##### Auteur et révision médicale
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 24 août 2026 · Dernière mise à jour : 28 décembre 2026.
+Dernière révision : 24 août 2026 · Dernière mise à jour : 30 décembre 2026.
 
 #### Une question sur votre vision ?
 
@@ -8171,16 +8172,26 @@ Cette page décrit le bilan et les traitements que je propose au Cabinet Ophtali
 
 #### Sécheresse oculaire : de quoi parle-t-on ?
 
-La sécheresse oculaire est une **maladie aux causes multiples, qui donne toujours des symptômes**. Les larmes deviennent instables et trop concentrées, la surface de l’œil s’enflamme et s’abîme.
+La sécheresse oculaire est une **maladie aux causes multiples, qui donne toujours des symptômes**. Les larmes deviennent instables et trop concentrées, la surface de l’œil s’enflamme et s’abîme, et ses nerfs peuvent mal fonctionner. Cette définition est celle du consensus international TFOS DEWS III (2025).
 
 Deux mécanismes s’associent, à des degrés divers :
 
-**Glandes de Meibomius.** Ces glandes des paupières produisent la couche grasse qui empêche la larme de s’évaporer.
-
-**Dysfonction des glandes de Meibomius.** Lorsqu’elles s’obstruent ou s’atrophient, la larme s’évapore trop vite.
-
 - la **sécheresse par évaporation**, de loin la plus fréquente, liée à une **dysfonction des glandes de Meibomius** (DGM) : ces glandes des paupières produisent la couche grasse qui empêche la larme de s’évaporer ; lorsqu’elles s’obstruent ou s’atrophient, la larme s’évapore trop vite ;
 - la **sécheresse par manque de larmes** (déficit de production), plus rare, notamment dans le syndrome de Gougerot-Sjögren et après certains traitements.
+
+**Œil bien lubrifié, vu de face.** Les glandes de Meibomius sont alignées dans l’épaisseur des paupières et s’ouvrent sur leur bord. Les larmes couvrent tout l’œil.
+
+**Œil sec, vu de face.** Des glandes sont bouchées, d’autres ont disparu. Le film de larmes se rompt par endroits et l’œil rougit.
+
+**Glandes de Meibomius, vues de profil.** Ces glandes des paupières produisent la couche grasse qui empêche la larme de s’évaporer.
+
+**Dysfonction des glandes de Meibomius, vue de profil.** Lorsqu’elles s’obstruent ou s’atrophient, la larme s’évapore trop vite.
+
+Le consensus classe les causes en trois groupes, souvent associés chez un même patient :
+
+- **les larmes** : il leur manque du gras, de l’eau ou du mucus (la couche qui les fait tenir sur l’œil) ;
+- **les paupières** : elles clignent trop peu, ferment mal ou ont un bord malade (blépharite) ;
+- **la surface de l’œil** : elle est enflammée ou abîmée, son relief est irrégulier, ou ses nerfs fonctionnent mal.
 
 Beaucoup de facteurs la favorisent : âge et ménopause, travail prolongé sur écran (on cligne moins), climatisation et air sec, lentilles de contact, rosacée, collyres avec conservateurs (traitement du glaucome au long cours), certains médicaments (antihistaminiques, antidépresseurs, isotrétinoïne), opération au laser pour corriger la vue (chirurgie réfractive), maladies auto-immunes.
 
@@ -8191,6 +8202,10 @@ La **blépharite** est une inflammation chronique du bord des paupières.
 La blépharite postérieure est la dysfonction des glandes de Meibomius décrite plus haut. Très souvent associée à la rosacée (rougeurs du visage, couperose), elle explique les chalazions à répétition.
 
 La blépharite antérieure touche la base des cils : pellicules, croûtes, parfois un acarien, le *Demodex*.
+
+**Blépharite antérieure, vue de face.** Le bord de la paupière est rouge et des croûtes entourent la base des cils.
+
+**Blépharite postérieure, vue de face.** Des sécrétions épaisses bouchent les orifices des glandes de Meibomius. De petits vaisseaux apparaissent sur le bord de la paupière.
 
 Blépharite et sécheresse forment un cercle : l’inflammation des paupières altère la qualité des larmes, et la sécheresse entretient l’inflammation. C’est pourquoi le traitement de fond repose d’abord sur les **soins des paupières**, quel que soit le traitement ajouté ensuite.
 
@@ -8218,24 +8233,33 @@ La consultation commence par des questions précises : gêne au quotidien, trait
 
 Si un manque de larmes est suspecté, le test de Schirmer mesure leur production.
 
+##### Les critères du diagnostic
+
+Le consensus TFOS DEWS III demande des symptômes (au moins 4 points au questionnaire court OSDI-6) et au moins un de ces signes :
+
+- un film de larmes qui se rompt en moins de 10 secondes, mesuré sans colorant ;
+- des larmes trop concentrées (osmolarité d’au moins 308 mOsm/L, ou plus de 8 mOsm/L d’écart entre les deux yeux) ;
+- une cornée, une conjonctive ou un bord de paupière abîmés, que les colorants font apparaître.
+
 ##### Les examens complémentaires
 
 Si des signes évoquent une maladie générale (bouche sèche, douleurs articulaires), le bilan est complété par des analyses de sang et l’avis d’un médecin interniste ou d’un rhumatologue.
 
-#### Les traitements, par paliers
+#### Les traitements, selon la cause
 
 Les mesures de base valent pour tous.
 
-Les autres traitements sont **choisis selon les causes en jeu** (larmes, paupières, surface de l’œil) et souvent associés. On ajoute un palier quand le précédent ne suffit pas.
+Les autres traitements sont **choisis selon les causes en jeu** (larmes, paupières, surface de l’œil) et souvent associés. Le consensus de 2025 ne raisonne plus par paliers : si plusieurs causes sont en jeu, plusieurs traitements peuvent commencer ensemble.
 
-| Palier | Ce que c’est | Prise en charge |
+| Cause | Traitements | Prise en charge |
 |---|---|---|
-| 1. Les bases, pour tous | **Larmes artificielles sans conservateur** plusieurs fois par jour (avec lipides si les glandes de Meibomius sont en cause ; gel ou pommade le soir). **Soins des paupières** quotidiens : chaleur 5 à 10 minutes, massage doux du bord des paupières, nettoyage des cils. Pauses et clignements sur écran, air humidifié, boire assez. Oméga-3 (bénéfice non démontré dans le plus grand essai). Collyres avec conservateurs remplacés par des unidoses, avec votre médecin. | Sur ordonnance |
-| 2. Traiter l’inflammation | **Ciclosporine en collyre** (Ikervis®) au long cours, dans les sécheresses sévères qui abîment la cornée. **Cyclines orales** (doxycycline à faible dose), plusieurs semaines à quelques mois (glandes de Meibomius, rosacée oculaire). Corticoïdes locaux en cure courte et surveillée, lors des poussées. Traitement du *Demodex* si blépharite antérieure. | Sur ordonnance |
-| 3. Les gestes au cabinet | IPL (dysfonction des glandes de Meibomius, rosacée oculaire) ; bouchons méatiques (déficit de production) ; incision de chalazion si échec des soins locaux au-delà de 4 à 6 semaines. | IPL non remboursée : 150 € la séance (montant au 28 octobre 2026) ; bouchons et incision pris en charge par l’Assurance maladie (secteur 2, avec dépassement d’honoraires) |
-| 4. Les formes sévères | Sérum autologue, lentilles sclérales, greffe de membrane amniotique, fermeture définitive des points lacrymaux. Les patients sont orientés vers le service du CHNO des Quinze-Vingts, où j’exerce. | Prise en charge hospitalière |
+| Les bases, pour tous | **Larmes artificielles sans conservateur** plusieurs fois par jour (avec lipides si les glandes de Meibomius sont en cause ; gel ou pommade le soir). **Soins des paupières** quotidiens : chaleur 5 à 10 minutes, massage doux du bord des paupières, nettoyage des cils. Pauses et clignements sur écran, air humidifié, boire assez. Oméga-3 (bénéfice non démontré dans le plus grand essai). Collyres avec conservateurs remplacés par des unidoses, avec votre médecin. | Sur ordonnance |
+| Larmes : l’œil n’en produit pas assez | Bouchons méatiques, pour garder les larmes plus longtemps sur l’œil. | Pris en charge par l’Assurance maladie (secteur 2, avec dépassement d’honoraires) |
+| Paupières : glandes bouchées, blépharite | IPL (dysfonction des glandes de Meibomius, rosacée oculaire). **Cyclines orales** (doxycycline à faible dose), plusieurs semaines à quelques mois (glandes de Meibomius, rosacée oculaire). Traitement du *Demodex* si blépharite antérieure. Incision de chalazion si échec des soins locaux au-delà de 4 à 6 semaines. | IPL non remboursée : 150 € la séance (montant au 28 octobre 2026) ; cyclines et traitement du *Demodex* sur ordonnance ; incision prise en charge par l’Assurance maladie (secteur 2, avec dépassement d’honoraires) |
+| Surface de l’œil : inflammation | **Ciclosporine en collyre** (Ikervis®) au long cours, dans les sécheresses sévères qui abîment la cornée. Corticoïdes locaux en cure courte et surveillée, lors des poussées. | Sur ordonnance |
+| Les formes sévères | Sérum autologue, lentilles sclérales, greffe de membrane amniotique, fermeture définitive des points lacrymaux. Les patients sont orientés vers le service du CHNO des Quinze-Vingts, où j’exerce. | Prise en charge hospitalière |
 
-Le bilan de la surface oculaire au cabinet identifie le mécanisme en cause et le palier adapté. [Prendre rendez-vous](https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&source=profile&speciality_ids%5B%5D=4&telehealth=false&visit_motive_category_ids%5B%5D=400137)
+Le bilan de la surface oculaire au cabinet identifie la cause et le traitement adapté. [Prendre rendez-vous](https://www.doctolib.fr/ophtalmologue/boulogne-billancourt/alexandre-majoulet-paris/booking?pid=practice-649140&source=profile&speciality_ids%5B%5D=4&telehealth=false&visit_motive_category_ids%5B%5D=400137)
 
 #### L’IPL : la lumière intense pulsée
 
@@ -8267,6 +8291,8 @@ L’IPL n’est **pas prise en charge par l’Assurance maladie** : 150 € la s
 
 Quand l’œil ne produit pas assez de larmes, de petits **bouchons en silicone** (ou en collagène résorbable, pour un essai) sont placés dans les points lacrymaux, au bord interne des paupières. Les larmes s’évacuent moins vite et restent plus longtemps sur l’œil.
 
+**Le trajet des larmes, vu de face.** La glande lacrymale les produit, les points lacrymaux les évacuent vers le nez. Le bouchon ferme un de ces points (dans le rond, en coupe).
+
 La pose se fait en consultation, en quelques minutes, sans douleur, d’abord sur les points inférieurs ; le geste est réversible et pris en charge par l’Assurance maladie (secteur 2, avec dépassement d’honoraires).
 
 Beaucoup de patients se disent soulagés, mais les essais ne permettent pas de chiffrer ce bénéfice ; un larmoiement gênant, l’expulsion spontanée du bouchon ou, plus rarement, une infection du canal lacrymal peuvent conduire à le retirer.
@@ -8276,6 +8302,10 @@ Beaucoup de patients se disent soulagés, mais les essais ne permettent pas de c
 Le **chalazion** est un kyste inflammatoire dû à une glande de Meibomius bouchée : une boule ferme, indolore ou peu douloureuse, dans la paupière. Il est bénin et non contagieux.
 
 L’orgelet est une infection à la racine d’un cil, plus superficielle et douloureuse.
+
+**Chalazion, vu de face.** La glande de Meibomius bouchée gonfle et forme une boule dans l’épaisseur de la paupière.
+
+**Orgelet, vu de face.** Le bouton est au bord de la paupière, à la racine d’un cil.
 
 Des chalazions à répétition révèlent une blépharite ou une rosacée, à traiter pour éviter les récidives.
 
@@ -8342,13 +8372,14 @@ Ce sont les collyres avec conservateurs qui, au long cours, peuvent aggraver la 
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Society) : [rapport sur le diagnostic de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.033) et [rapport sur la prise en charge de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.039). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 28 décembre 2026.
+Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Society) : [rapport sur le diagnostic de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.033) et [rapport sur la prise en charge de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.039). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 30 décembre 2026.
 
 #### Sources et références
 
 - Wolffsohn JS, Benítez-Del-Castillo JM, Loya-Garcia D, et al. *TFOS DEWS III: Diagnostic Methodology.* Am J Ophthalmol. 2025;279:387-450. [doi:10.1016/j.ajo.2025.05.033](https://doi.org/10.1016/j.ajo.2025.05.033)
 - Jones L, Craig JP, Markoulli M, et al. *TFOS DEWS III: Management and Therapy.* Am J Ophthalmol. 2025;279:289-386. [doi:10.1016/j.ajo.2025.05.039](https://doi.org/10.1016/j.ajo.2025.05.039)
-- Craig JP, Nichols KK, Akpek EK, et al. *TFOS DEWS II Definition and Classification Report.* Ocul Surf. 2017;15(3):276-283. [doi:10.1016/j.jtos.2017.05.008](https://doi.org/10.1016/j.jtos.2017.05.008)
+- Stapleton F, Argüeso P, Asbell P, et al. *TFOS DEWS III: Digest.* Am J Ophthalmol. 2025;279:451-553. [doi:10.1016/j.ajo.2025.05.040](https://doi.org/10.1016/j.ajo.2025.05.040)
+- Perez VL, Chen W, Craig JP, et al. *TFOS DEWS III: Executive Summary.* Am J Ophthalmol. 2026;282:135-145. [doi:10.1016/j.ajo.2025.09.035](https://doi.org/10.1016/j.ajo.2025.09.035)
 - Société Française d’Ophtalmologie. *Surface oculaire.* Rapport annuel de la SFO, 2015 (dir. P.-J. Pisella, C. Baudouin, T. Hoang-Xuan).
 
 ### Épisclérite : un œil rouge localisé, le plus souvent bénin
@@ -8987,6 +9018,7 @@ S’y ajoutent les examens de santé obligatoires, notés dans le carnet de sant
 - Amblyopie modérée passée inaperçue.
 - Amétropies modérées : [myopie débutante](https://docteurmajoulet.com/myopie), hypermétropie décompensée, astigmatisme.
 - Troubles fonctionnels : insuffisance de convergence, trouble accommodatif.
+- Erreurs de couleur répétées : recherche d’un [daltonisme](https://docteurmajoulet.com/daltonisme).
 
 ##### Enfant scolarisé (6-15 ans)
 
@@ -9061,7 +9093,7 @@ Les examens complémentaires (champ visuel, OCT) sont prescrits au besoin.
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé en tenant compte des [recommandations de l’AFSOP sur le dépistage visuel de l’enfant (2021)](https://doi.org/10.1016/j.jfo.2020.07.005). / Dernière révision : 6 juillet 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé en tenant compte des [recommandations de l’AFSOP sur le dépistage visuel de l’enfant (2021)](https://doi.org/10.1016/j.jfo.2020.07.005). / Dernière révision : 6 juillet 2026 · Dernière mise à jour : 30 décembre 2026.
 
 ### Amblyopie (« œil paresseux »)
 
@@ -9151,4 +9183,178 @@ Environ 1 enfant sur 4 récidive dans l’année qui suit l’arrêt, d’où un
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
 Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur l’amblyopie (2023)](https://doi.org/10.1016/j.ophtha.2022.11.003) et de l’[AFSOP sur le dépistage visuel de l’enfant (2021)](https://doi.org/10.1016/j.jfo.2020.07.005). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 décembre 2026.
+
+### Daltonisme
+
+- URL : https://docteurmajoulet.com/daltonisme
+- Description : Daltonisme : formes deutan, protan et tritan, transmission, test chez l’enfant, lunettes filtrantes, métiers. Dr Majoulet, ophtalmologue à Boulogne.
+- Relu le : 2026-12-30
+
+Les formes, la transmission, le test chez l’enfant et les aides au quotidien
+
+**Rétine** Elle tapisse le fond de l’œil et reçoit l’image.
+
+Le **daltonisme** est une perception différente des couleurs, présente dès la naissance. Dans la forme la plus fréquente, certains rouges, verts et bruns se confondent.
+
+La vision reste nette dans les formes courantes. Un enfant daltonien a toujours vu ainsi, et son entourage s’en aperçoit souvent avant lui.
+
+Des couleurs qui changent à l’âge adulte n’ont pas la même signification : elles demandent un examen de l’œil.
+
+- **8 %** — Des hommes d’origine européenne
+- **0,4 %** — Des femmes d’origine européenne
+- **5 ans** — Âge où le test est réalisable chez presque tous les enfants
+
+#### Comment voit-on les couleurs ?
+
+La rétine contient trois types de **cônes**, les cellules qui servent à voir les couleurs. Chaque type réagit surtout à une partie de la lumière : le bleu, le vert ou le rouge.
+
+Le cerveau compare leurs trois réponses et en déduit la couleur.
+
+Dans le daltonisme, un type de cône manque ou réagit à des couleurs décalées. Le cerveau reçoit alors deux réponses presque identiques et ne sépare plus certaines teintes.
+
+**Vision habituelle.** Chaque courbe montre à quelles couleurs un type de cône réagit. Le vert et le rouge sont proches, mais distincts.
+
+**Daltonisme le plus fréquent.** Les cônes du vert réagissent à des couleurs plus proches du rouge. En pointillé, leur place habituelle.
+
+#### Les formes et ce que l’on voit
+
+| Forme | Cônes en cause | Ce qui se confond |
+|---|---|---|
+| **Deutan**, la plus fréquente | Ceux du vert, décalés ou absents | Rouge, vert et brun ; parfois rose pâle et gris. |
+| **Protan** | Ceux du rouge, décalés ou absents | Rouge, vert et brun. Le rouge paraît en plus très sombre. |
+| **Tritan**, rare | Ceux du bleu | Bleu et vert, jaune et rose. |
+| **Achromatopsie**, exceptionnelle | Tous | Toutes les couleurs, vues en gris. |
+
+Quand les cônes sont décalés, la confusion est plus ou moins forte (deutéranomalie, protanomalie). Quand ils sont absents, elle est marquée (deutéranopie, protanopie).
+
+L’achromatopsie est une maladie à part, qui touche environ une personne sur 30 000 à 50 000. La vision est basse, la lumière éblouit et les yeux bougent involontairement dès les premiers mois.
+
+**Vision habituelle.** Les cerises se détachent des feuilles, les trois voyants se distinguent.
+
+**Forme deutan.** Cerises et feuilles prennent presque la même teinte. Le voyant vert paraît gris-beige.
+
+**Forme protan.** Les mêmes teintes se confondent et le rouge s’assombrit.
+
+**Forme tritan.** Le vert tire vers le bleu, le jaune vers le rose.
+
+Ces images sont calculées par un modèle de la vision des couleurs, pour une forme complète. Dans une forme légère, l’écart avec la vision habituelle est plus faible.
+
+Si vous êtes daltonien, deux de ces images peuvent vous paraître identiques.
+
+#### Comment se transmet-il ?
+
+Les gènes des cônes du vert et du rouge se trouvent sur le **chromosome X**.
+
+Un garçon n’a qu’un chromosome X, celui que lui donne sa mère. Si ce chromosome porte l’anomalie, il est daltonien.
+
+Une fille en a deux. Si un seul porte l’anomalie, elle voit en général normalement, mais elle peut la transmettre : elle est dite porteuse.
+
+**Quand la mère est porteuse.** En rouge, le chromosome X qui porte l’anomalie. À chaque naissance, un garçon a une chance sur deux d’être daltonien et une fille une chance sur deux d’être porteuse.
+
+Un père daltonien ne transmet pas l’anomalie à ses fils. Toutes ses filles la reçoivent et sont au moins porteuses.
+
+La forme tritan suit une autre règle, car son gène n’est pas sur le chromosome X. Elle touche autant les femmes que les hommes.
+
+#### Les signes, chez l’enfant et chez l’adulte
+
+Un enfant daltonien ne se plaint pas. Ses erreurs de couleur peuvent passer pour de l’inattention ou un retard dans l’apprentissage des couleurs.
+
+- Il colorie l’herbe en brun ou un tronc en vert.
+- Il se trompe quand un exercice repose sur un code couleur.
+- Il ne repère pas des fruits rouges dans le feuillage.
+
+Chez l’adulte, la gêne apparaît dans des situations précises : assortir des vêtements, juger la cuisson d’une viande, lire une carte ou un graphique, suivre un voyant qui passe du rouge au vert.
+
+#### Les tests
+
+Le test le plus connu utilise les **planches d’Ishihara**, des disques remplis de points colorés. Un chiffre s’y lit, change ou disparaît selon la vision des couleurs.
+
+**Vision habituelle.** Un 5 orangé se détache des points verts.
+
+**Forme deutan marquée.** La même planche : le chiffre a disparu.
+
+Ces deux dessins montrent le principe et ne servent pas à se tester.
+
+Les planches d’Ishihara recherchent la confusion entre le rouge et le vert. D’autres tests demandent de ranger des pastilles par ordre de teinte : ils précisent la forme et son importance, et repèrent aussi la forme tritan.
+
+L’âge compte. Dans une étude américaine chez des enfants d’âge préscolaire, le test était réalisable chez 57 % des enfants de 3 ans, 89 % à 4 ans et 98 % à 5 ans.
+
+Un test est utile si l’enfant se trompe souvent de couleur, si un frère ou un grand-père maternel est daltonien, ou avant de choisir un métier où les couleurs comptent.
+
+#### Quand les couleurs changent à l’âge adulte
+
+Un trouble des couleurs qui apparaît au cours de la vie est dit **acquis**. Il vient d’une maladie de l’œil ou du nerf optique, plus rarement d’un médicament ou d’une maladie du cerveau.
+
+Il touche souvent un œil plus que l’autre, évolue avec le temps et gêne surtout la distinction entre le bleu et le jaune.
+
+- La [cataracte](https://docteurmajoulet.com/cataracte) jaunit et ternit les couleurs, peu à peu.
+- Les maladies de la macula, le centre de la rétine, rendent les couleurs plus fades : [choriorétinopathie séreuse centrale](https://docteurmajoulet.com/chorioretinopathie-sereuse-centrale), [œdème maculaire](https://docteurmajoulet.com/oedeme-maculaire-cystoide), [DMLA (dégénérescence maculaire liée à l’âge)](https://docteurmajoulet.com/dmla).
+- L’inflammation du nerf optique (névrite optique) fait pâlir le rouge d’un œil.
+- Certains médicaments peuvent être en cause, comme l’éthambutol, prescrit contre la tuberculose. N’arrêtez pas un traitement sans l’avis du médecin qui l’a prescrit.
+
+**Consultation le jour même.** Des couleurs qui pâlissent sur un œil en quelques heures ou quelques jours, avec une vision qui baisse ou un œil qui fait mal quand il bouge, justifient un examen le jour même.
+
+[Appeler le cabinet : 01 84 19 11 66](tel:+33184191166) [Urgences : conduite à tenir](https://docteurmajoulet.com/urgences-ophtalmologiques)
+
+#### Lunettes filtrantes et traitement
+
+Aucun traitement ne corrige aujourd’hui le daltonisme.
+
+Les **lunettes et lentilles filtrantes** vendues aux daltoniens modifient le contraste entre certaines couleurs. Une revue des études publiée en 2022 n’a pas trouvé de preuve d’une amélioration utile de la perception des couleurs.
+
+Dans un essai mené en 2020 chez neuf daltoniens, les filtres déplaçaient les confusions sans les réduire nettement. Mieux vaut donc les essayer avant d’acheter.
+
+Des applications de téléphone nomment la couleur filmée par l’appareil photo. Les ordinateurs, les téléphones et de nombreux jeux ont aussi un réglage des couleurs pour daltoniens.
+
+La thérapie génique, qui apporte à la cellule une copie normale du gène, est à l’étude dans l’achromatopsie. Son efficacité n’est pas démontrée, et aucun essai chez l’homme n’est enregistré pour la confusion rouge-vert (registre ClinicalTrials.gov, décembre 2026).
+
+#### École et métiers
+
+##### À l’école
+
+Prévenez l’enseignant. Écrire le nom de la couleur sur les crayons suffit souvent pour les plus jeunes.
+
+Un code couleur se double d’un mot, d’un symbole ou de hachures. Sur un tableau vert, une craie blanche ou jaune se lit mieux qu’une craie rouge.
+
+##### Pour choisir un métier
+
+Un examen de la vision des couleurs peut être exigé dans l’aviation, les chemins de fer, la marine ou les armées. Les règles dépendent de l’employeur et du texte en vigueur, et elles changent.
+
+Un test fait au collège, avant l’orientation, évite de découvrir l’obstacle au moment du recrutement.
+
+#### Questions fréquentes
+
+##### Un daltonien voit-il en noir et blanc ?
+
+Non. Il voit des couleurs, mais il en distingue moins. Seule l’achromatopsie, exceptionnelle, fait voir en gris.
+
+##### Une femme peut-elle être daltonienne ?
+
+Oui, mais c’est rare. Il faut en général que son père soit daltonien et que sa mère soit porteuse ou daltonienne.
+
+##### Mon fils est daltonien, faut-il tester ses frères et sœurs ?
+
+C’est utile pour ses frères, qui ont chacun une chance sur deux de l’être aussi. Une sœur est rarement daltonienne si son père ne l’est pas.
+
+##### Le daltonisme s’aggrave-t-il avec l’âge ?
+
+Non, il reste stable toute la vie. Des couleurs qui ternissent peu à peu ont une autre cause, souvent une cataracte.
+
+##### Un test en ligne suffit-il ?
+
+Non. L’écran, sa luminosité et l’éclairage de la pièce modifient les couleurs et faussent le résultat. Si le test est anormal, faites-le vérifier en consultation.
+
+##### Comment reconnaître un feu tricolore quand on est daltonien ?
+
+À sa position : le rouge est en haut, le vert en bas. Dans la forme protan, les feux rouges et les feux de freinage paraissent plus sombres, et garder davantage de distance est prudent.
+
+Les conditions médicales du permis de conduire sont fixées par un arrêté. En cas de doute, surtout pour un permis professionnel, posez la question à un médecin agréé.
+
+##### Auteur et révision médicale
+
+**Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
+
+Rédigé à partir de la [synthèse de Birch sur la fréquence du daltonisme (2012)](https://doi.org/10.1364/JOSAA.29.000313), de la [méta-analyse sur la vision des couleurs de l’enfant et de l’adolescent (2025)](https://doi.org/10.1016/j.ophtha.2025.07.031), de l’[étude MEPEDS chez l’enfant d’âge préscolaire (2014)](https://doi.org/10.1016/j.ophtha.2014.01.018), des revues sur la [génétique de la vision des couleurs (2011)](https://doi.org/10.1016/j.visres.2010.12.002), les [troubles acquis (2016)](https://doi.org/10.1016/j.survophthal.2015.11.004), les [effets des médicaments sur l’œil (2008)](https://doi.org/10.2165/00002018-200831020-00003) et l’[achromatopsie (2022)](https://doi.org/10.1007/s40291-021-00565-z), de la [revue des lunettes et lentilles filtrantes (2022)](https://doi.org/10.1002/hsr2.842), de l’[essai de filtres chez neuf daltoniens (2020)](https://doi.org/10.1097/OPX.0000000000001581) et d’un [essai de thérapie génique de l’achromatopsie (2023)](https://doi.org/10.1016/j.ajo.2023.05.009). Simulations calculées selon le [modèle de Machado et coll. (2009)](https://doi.org/10.1109/TVCG.2009.113). / RPPS : 10101500121 · Dernière révision : 30 décembre 2026 · Dernière mise à jour : 30 décembre 2026.
+
+*Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 

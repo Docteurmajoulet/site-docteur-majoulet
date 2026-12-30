@@ -30,6 +30,7 @@ CARTES = {
     'chirurgien-retine-paris': ('Chirurgien de la rétine à Paris', 'Consultation à Boulogne, opération à Paris 16', None),
     'chorioretinopathie-sereuse-centrale': ('Choriorétinopathie séreuse centrale', 'Symptômes, examens et suivi', 0),
     'contact': ('Contact et rendez-vous', '37 rue d’Aguesseau, Boulogne-Billancourt', None),
+    'daltonisme': ('Daltonisme', 'Formes, transmission et tests', 0),
     'dechirure-retine-corps-flottants': ('Déchirure de rétine', 'Les signes d’alerte et le traitement au laser', 2),
     'decollement-posterieur-vitre': ('Décollement postérieur du vitré', 'Corps flottants et éclairs lumineux', 0),
     'decollement-retine': ('Décollement de rétine', 'Reconnaître les signes d’alerte', 4),

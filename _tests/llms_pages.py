@@ -37,7 +37,7 @@ GROUPES = [
     ('Glaucome', ['glaucome']),
     ('Surface oculaire', ['secheresse-oculaire', 'episclerite']),
     ('Vue et corrections optiques', ['suivi-corrections-optiques', 'myopie', 'hypermetropie']),
-    ('Enfant', ['depistage-visuel-enfant', 'amblyopie']),
+    ('Enfant', ['depistage-visuel-enfant', 'amblyopie', 'daltonisme']),
     ('Optional', ['mentions-legales', 'confidentialite']),
 ]
 JOURS = {'Monday': 'lundi', 'Tuesday': 'mardi', 'Wednesday': 'mercredi', 'Thursday': 'jeudi', 'Friday': 'vendredi', 'Saturday': 'samedi', 'Sunday': 'dimanche'}
