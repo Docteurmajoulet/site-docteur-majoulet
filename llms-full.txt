@@ -4926,17 +4926,17 @@ Si l’une de ces étapes vous retarde, partez sans la faire.
 
 #### Les causes possibles
 
-**La même moitié manque aux deux yeux.** C’est le signe d’un AVC de la zone visuelle du cerveau : appelez le 15.
+**La même moitié manque aux deux yeux.** Un AVC de la zone visuelle du cerveau est possible : appelez le 15.
 
-**Voile noir.** Une ombre avance depuis un côté de la vision, dans le décollement de rétine.
+**Voile noir.** Une ombre avance depuis un côté de la vision. Un décollement de rétine est possible.
 
-**Voile rouge et taches mobiles.** Du sang s’est répandu dans le gel qui remplit l’œil.
+**Voile rouge et taches mobiles.** Du sang a pu se répandre dans le gel qui remplit l’œil.
 
-**La moitié haute ou basse manque à un œil.** Le nerf optique manque de sang.
+**La moitié haute ou basse manque à un œil.** Le nerf optique peut manquer de sang.
 
-**Tache au centre.** La macula, le centre de la rétine, est touchée.
+**Tache au centre.** La macula, le centre de la rétine, peut être touchée.
 
-**Lignes déformées.** Du liquide ou des vaisseaux anormaux se trouvent sous la macula.
+**Lignes déformées.** Du liquide ou des vaisseaux anormaux peuvent se trouver sous la macula.
 
 ##### Une artère ou une veine bouchée
 
@@ -7850,7 +7850,7 @@ Les petits vaisseaux de la rétine s’abîment (microangiopathie) : ils fuient 
 
 Détails cliniques et traitements dans la fiche sur la [rétinopathie diabétique](https://docteurmajoulet.com/retinopathie-diabetique).
 
-**Rétinopathie non proliférante.** Microanévrysmes, petites hémorragies et exsudats, sans néovaisseau.
+**Rétinopathie non proliférante.** Microanévrismes, petites hémorragies et exsudats, sans néovaisseau.
 
 **Rétinopathie proliférante.** Des néovaisseaux poussent sur la papille et sur la rétine.
 
