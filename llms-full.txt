@@ -790,6 +790,8 @@ Une suspicion de décollement de rétine, d’occlusion de l’artère centrale 
 
 Rinçage **immédiat et prolongé** à l’eau ou au sérum physiologique pendant au moins 15 à 30 minutes (paupières ouvertes, tête penchée pour éviter la contamination de l’autre œil). Consultation urgente avec le flacon du produit en cause.
 
+**Rincer du nez vers la tempe.** L’eau coule sur l’œil ouvert, sans atteindre l’autre œil.
+
 ##### Traumatisme oculaire
 
 **Ne pas frotter, ne pas rincer, ne rien retirer** (corps étranger apparent).
@@ -799,6 +801,8 @@ Protéger l’œil par une coque rigide ou un gobelet retourné (pas de pansemen
 Rester à jeun (prévoir une éventuelle anesthésie générale).
 
 Consultation urgente.
+
+**Coque de protection.** Elle s’appuie sur l’os, autour de l’œil, et ne touche pas l’œil.
 
 ##### Corps étranger superficiel
 
@@ -888,7 +892,7 @@ En effet, une déchirure rétinienne associée au décollement postérieur du vi
 
 Rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris.
 
-Dernière révision : 19 avril 2026 · Dernière mise à jour : 28 décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
+Dernière révision : 19 avril 2026 · Dernière mise à jour : 30 décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
 
 ### Publications scientifiques
 
@@ -1732,6 +1736,14 @@ Les rétinologues classent les néovaisseaux selon l’étage où ils poussent. 
 
 Trois types, plus une variante.
 
+**Type 1.** Les néovaisseaux s’étalent sous l’épithélium pigmentaire, sans le traverser.
+
+**Type 2.** Ils traversent l’épithélium pigmentaire et poussent sous les cellules visuelles.
+
+**Type 3.** Le vaisseau anormal naît dans la rétine et plonge vers la profondeur.
+
+**Vasculopathie polypoïdale.** Sous l’épithélium pigmentaire, le réseau se termine par de petites poches arrondies, les polypes.
+
 ##### Type 1 : sous le rez-de-chaussée (les « occultes »)
 
 Les plus fréquents. Venus du sous-sol, ils s’étalent **sous l’épithélium pigmentaire** sans le traverser. Longtemps discrets, d’où leur ancien nom de néovaisseaux « occultes » (cachés), ils fuient à bas bruit : déformations modérées, baisse lente.
@@ -1873,7 +1885,7 @@ Non traitée, la forme humide altère en revanche rapidement la vision centrale 
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 4 décembre 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 4 décembre 2026 · Dernière mise à jour : 30 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -1947,11 +1959,19 @@ La vision reste le plus souvent normale ; l’OCT suit leur évolution, à un ry
 
 Des drusen mous voisins peuvent se rejoindre en une nappe qui soulève l’épithélium pigmentaire : c’est le **décollement de l’épithélium pigmentaire drusénoïde**. Il justifie une surveillance rapprochée, car il peut évoluer vers l’[atrophie](https://docteurmajoulet.com/dmla-seche) et, plus rarement, se compliquer de [néovaisseaux](https://docteurmajoulet.com/dmla-humide).
 
+**Drusen durs.** De petits dépôts bien délimités, sous l’épithélium pigmentaire.
+
+**Drusen mous.** Plus larges, à bords flous, ils tendent à se toucher.
+
+**Décollement drusénoïde.** Des drusen mous se sont rejoints en une nappe qui soulève l’épithélium pigmentaire.
+
 #### Les pseudodrusen réticulés : des dépôts au-dessus, pas en dessous
 
 Les **pseudodrusen réticulés** sont des dépôts de même nature que les drusen, mais situés **au-dessus** de l’épithélium pigmentaire, au contact des cellules visuelles (autre nom : dépôts drusénoïdes sous-rétiniens). Ils se disposent en réseau : « réticulé » veut dire en filet.
 
 Discrets au fond d’œil, ils se voient mieux en lumière infrarouge et en OCT.
+
+**Pseudodrusen réticulés.** Les dépôts se trouvent au-dessus de l’épithélium pigmentaire, au contact des cellules visuelles.
 
 Ils s’accompagnent d’un risque d’évolution plus élevé, vers l’atrophie comme vers les [néovaisseaux de type 3](https://docteurmajoulet.com/dmla-humide#les-sous-types-de-neovaisseaux). Ils peuvent gêner la vision de nuit alors même que l’acuité reste bonne.
 
@@ -2039,7 +2059,7 @@ Beaucoup de porteurs de drusen n’atteindront jamais ce stade : c’est tout l�
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et de l’[échelle de sévérité simplifiée de l’étude AREDS (2005)](https://doi.org/10.1001/archopht.123.11.1570). / Dernière révision : 4 décembre 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et de l’[échelle de sévérité simplifiée de l’étude AREDS (2005)](https://doi.org/10.1001/archopht.123.11.1570). / Dernière révision : 4 décembre 2026 · Dernière mise à jour : 30 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -2240,6 +2260,8 @@ Une injection à chaque visite ; si l’œil reste « sec » à l’OCT, l’int
 
 Intervalle fixe entre les injections (souvent un ou deux mois), sans adaptation à la réponse. Utilisé dans certains essais ou quand le suivi est difficile.
 
+**Trois rythmes possibles, sur un an.** Exemples schématiques : les chiffres sont des intervalles en semaines. À la demande, l’injection n’a lieu qu’en cas de reprise. En Treat & Extend, l’intervalle s’allonge tant que l’œil reste sec. Avec le rythme fixe, il ne change pas.
+
 #### Risques et complications
 
 - **Endophtalmie** (infection de l’œil) : grave mais **rare** (environ 1 sur 3 000 à 5 000), grâce à l’asepsie.
@@ -2294,7 +2316,7 @@ Au Cabinet Ophtalife, elles ont lieu dans une **salle dédiée** aux normes ISO 
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de la SFO et de la Société française d’hygiène hospitalière sur les injections intravitréennes (2019)](https://doi.org/10.1016/j.jfo.2019.11.002) et du [consensus EURETINA sur les injections intravitréennes (2018)](https://doi.org/10.1159/000486145). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir des [recommandations de la SFO et de la Société française d’hygiène hospitalière sur les injections intravitréennes (2019)](https://doi.org/10.1016/j.jfo.2019.11.002) et du [consensus EURETINA sur les injections intravitréennes (2018)](https://doi.org/10.1159/000486145). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 30 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -2486,6 +2508,10 @@ Dans le [décollement de rétine par déchirure (rhegmatogène)](https://docteur
 
 Chaque cas fait l’objet d’une discussion individualisée avec le patient.
 
+**Indentation sclérale.** Un matériau de silicone placé contre la paroi de l’œil la rapproche de la rétine et referme la déchirure.
+
+**Vitrectomie.** Par trois micro-incisions, le vitré est retiré, le liquide sous la rétine aspiré et la déchirure traitée.
+
 ##### Chirurgie maculaire (trou, membrane épirétinienne)
 
 La vitrectomie est associée au **pelage d’une fine membrane de la rétine**, la membrane limitante interne (MLI).
@@ -2493,6 +2519,10 @@ La vitrectomie est associée au **pelage d’une fine membrane de la rétine**, 
 Pour le trou maculaire, le gaz (SF6 ou C2F6) est choisi selon la taille et l’ancienneté du trou ; la posture dure 48 heures.
 
 Pour la membrane épirétinienne seule, il n’y a en règle pas de gaz ; chaque dossier est jugé au cas par cas.
+
+**Trou maculaire.** La fine membrane retirée à la surface de la rétine est la limitante interne.
+
+**Membrane épirétinienne.** La membrane est retirée à la pince, avec la limitante interne.
 
 ##### Chirurgie combinée cataracte + vitrectomie (*phaco-vitrectomie*)
 
@@ -2681,7 +2711,7 @@ La durée de l’arrêt de travail dépend de votre métier et de la technique u
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 1er septembre 2026 · Dernière mise à jour : 26 décembre 2026.
+Dernière révision : 1er septembre 2026 · Dernière mise à jour : 30 décembre 2026.
 
 ### Vitrectomie
 
@@ -3051,6 +3081,10 @@ Du liquide s’accumule sous la rétine, sans déchirure. Causes possibles : une
 
 Le traitement est d’abord médical : celui de la cause.
 
+**Décollement tractionnel.** Des membranes tirent sur la rétine et la soulèvent.
+
+**Décollement exsudatif.** Du liquide, venu ici d’une lésion de la choroïde, s’accumule sous une rétine qui n’est pas déchirée.
+
 #### Facteurs de risque
 
 - **Myopie forte** (au moins 6 dioptries) : risque multiplié par 5 à 10
@@ -3205,7 +3239,7 @@ La reprise de la conduite est rediscutée lors de la **consultation de contrôle
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Signes d’alerte et prévention des déchirures : [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 24 août 2026 · Dernière mise à jour : 29 décembre 2026.
+Signes d’alerte et prévention des déchirures : [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 24 août 2026 · Dernière mise à jour : 30 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -4289,6 +4323,10 @@ Si le chirurgien a laissé de l’huile de silicone à la place du gaz, elle ne 
 
 En altitude, quand la pression de l’air baisse, la bulle gonfle et la pression monte dans l’œil. Elle peut bloquer la circulation du sang dans la rétine.
 
+**Au sol.** La bulle flotte au-dessus du liquide de l’œil.
+
+**En altitude.** La bulle gonfle et pousse sur la paroi de l’œil.
+
 **Le protoxyde d’azote.** Ce gaz sert contre la douleur (sous le nom de MEOPA) aux urgences, au SAMU ou chez certains dentistes, et parfois pendant une anesthésie générale. Il regonfle la bulle, et des patients ont perdu la vue de cette façon.
 
 Il est contre-indiqué tant qu’il reste du gaz, et au moins 3 mois après l’opération.
@@ -4355,7 +4393,7 @@ La pupille est souvent dilatée ce jour-là, et la conduite déconseillée penda
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des fiches d’information de la [Société française d’ophtalmologie sur la vitrectomie (2024)](https://www.sfo-online.fr/sites/www.sfo-online.fr/files/medias/documents/12a_Vitrectomie_0.pdf) et sur [l’opération de la cataracte (2026)](https://www.sfo-online.fr/sites/www.sfo-online.fr/files/medias/documents/1%20Cataracte%20Fiche%20SFO%201.pdf). / Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir des fiches d’information de la [Société française d’ophtalmologie sur la vitrectomie (2024)](https://www.sfo-online.fr/sites/www.sfo-online.fr/files/medias/documents/12a_Vitrectomie_0.pdf) et sur [l’opération de la cataracte (2026)](https://www.sfo-online.fr/sites/www.sfo-online.fr/files/medias/documents/1%20Cataracte%20Fiche%20SFO%201.pdf). / Dernière mise à jour : 30 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -4705,6 +4743,8 @@ Passagère, les premiers jours, quand le vitré se détache.
 
 Le vitré est normalement attaché à la rétine autour du nerf optique, autour de la macula et en périphérie (**base du vitré**).
 
+**Vitré en place.** Avant le décollement, le gel remplit l’œil et reste au contact de la rétine.
+
 Si une attache est anormalement forte, le vitré peut **tirer sur la rétine** en se décollant et provoquer :
 
 - Une **déchirure rétinienne** (environ 1 cas sur 7 lorsque les corps flottants ou les éclairs sont récents : 14 % dans une [méta-analyse de 17 études (JAMA, 2009)](https://doi.org/10.1001/jama.2009.1714)). Voir [Déchirure rétinienne](https://docteurmajoulet.com/dechirure-retine-corps-flottants).
@@ -4830,7 +4870,7 @@ Un fond d’œil dilaté soigneux est indispensable, et un suivi plus rapproché
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 28 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré, les déchirures de la rétine et les palissades (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 19 août 2026 · Dernière mise à jour : 30 décembre 2026.
 
 ### Baisse brutale de la vision
 
@@ -4885,6 +4925,18 @@ En cas de doute, consultez le jour même.
 Si l’une de ces étapes vous retarde, partez sans la faire.
 
 #### Les causes possibles
+
+**La même moitié manque aux deux yeux.** C’est le signe d’un AVC de la zone visuelle du cerveau : appelez le 15.
+
+**Voile noir.** Une ombre avance depuis un côté de la vision, dans le décollement de rétine.
+
+**Voile rouge et taches mobiles.** Du sang s’est répandu dans le gel qui remplit l’œil.
+
+**La moitié haute ou basse manque à un œil.** Le nerf optique manque de sang.
+
+**Tache au centre.** La macula, le centre de la rétine, est touchée.
+
+**Lignes déformées.** Du liquide ou des vaisseaux anormaux se trouvent sous la macula.
 
 ##### Une artère ou une veine bouchée
 
@@ -4955,7 +5007,7 @@ S’il s’y ajoute une faiblesse d’un membre, un trouble de la parole ou un v
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 22 décembre 2026 · Dernière mise à jour : 22 décembre 2026.
+Dernière révision : 22 décembre 2026 · Dernière mise à jour : 30 décembre 2026.
 
 ## Cataracte et implants
 
@@ -5466,6 +5518,8 @@ La puissance de l’implant est calculée par **biométrie optique**, sans conta
 - La **courbure de la cornée** (kératométrie).
 - La **profondeur de chambre antérieure** et l’épaisseur cristallinienne.
 
+**Trois mesures de la biométrie.** Elles entrent dans le calcul de la puissance de l’implant.
+
 Le cabinet utilise des formules de calcul de **dernière génération** (Barrett Universal II, Kane, Hill-RBF, EVO). Selon les études publiées, elles font partie des plus précises.
 
 Le bilan comprend aussi une **OCT maculaire** systématique, pour dépister une maladie de la rétine (DMLA, membrane épimaculaire, œdème diabétique). S’y ajoutent un examen à la lampe à fente et, en cas d’astigmatisme, une topographie de la cornée.
@@ -5539,7 +5593,7 @@ La chirurgie de la cataracte est une intervention courante et très encadrée ; 
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 30 décembre 2026.
 
 #### Prendre rendez-vous
 
@@ -5589,6 +5643,10 @@ Les **contre-indications relatives** : maladie de la rétine gênant la fixation
 #### Principe et choix de l’implant
 
 L’implant torique est une lentille monofocale classique à laquelle s’ajoute un **cylindre correcteur** sur l’une des faces. Des **marques gravées** sur l’optique indiquent l’axe du cylindre : le chirurgien aligne l’implant sur l’axe prévu de la cornée.
+
+**Œil astigmate.** La cornée n’a pas la même courbure dans toutes les directions : les rayons forment deux foyers.
+
+**Avec l’implant torique.** Le cylindre compense la cornée : il n’y a plus qu’un foyer, sur la rétine.
 
 Les implants modernes en acrylique hydrophobe, à haptiques fermées ou en plaque, sont les plus stables. Les implants actuels tournent peu : moins de 4° en moyenne à un an dans l’essai randomisé le plus large.
 
@@ -5653,7 +5711,7 @@ Anesthésie locale avec sédation, hospitalisation ambulatoire, durée de l’in
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir des [recommandations de l’ESCRS sur la chirurgie de la cataracte (2024)](https://doi.org/10.1097/j.jcrs.0000000000002012). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 30 décembre 2026.
 
 #### Prendre rendez-vous
 
@@ -5976,6 +6034,10 @@ Elle se fait en consultation, sans hospitalisation, sous anesthésie par collyre
 - Les lasers pattern délivrent 5 à 25 impacts à la fois : le traitement est trois fois plus court.
 - Pour un barrage sur déchirure : une seule séance de 15 à 30 minutes (2 à 3 rangs d’impacts autour de la déchirure).
 
+**Photocoagulation panrétinienne (PPR).** Les impacts couvrent la périphérie, à distance de la macula et du nerf optique.
+
+**Barrage vu de face.** Deux à trois rangs d’impacts entourent la déchirure.
+
 #### Suites immédiates
 
 - **Vision trouble et éblouissement** pendant 1 à 3 heures après la séance (dilatation + impacts).
@@ -6031,7 +6093,7 @@ Pour un bilan de rétinopathie diabétique, une suspicion de déchirure rétinie
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Principales indications : [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) ; [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré et les déchirures de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 26 décembre 2026.
+Principales indications : [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) ; [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré et les déchirures de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / Dernière révision : 22 avril 2026 · Dernière mise à jour : 30 décembre 2026.
 
 ## Rétine médicale
 
@@ -6060,6 +6122,10 @@ L’excès de sucre dans le sang abîme peu à peu les petits vaisseaux de la r�
 - Ils **fuient** : du liquide fait gonfler la rétine et laisse des dépôts (exsudats). Au centre (macula), c’est l’**œdème maculaire diabétique**.
 - Ils **se bouchent** peu à peu : la rétine manque de sang (ischémie). Pour compenser, elle fabrique des facteurs de croissance (VEGF) qui font pousser des vaisseaux anormaux, les **néovaisseaux**. Fragiles, ils peuvent saigner ([hémorragie intravitréenne](https://docteurmajoulet.com/hemorragie-intravitreenne)) ou entraîner un décollement de rétine par traction.
 
+**Des capillaires qui fuient.** Leur paroi abîmée laisse passer du liquide et des dépôts jaunes, les exsudats.
+
+**Des capillaires qui se bouchent.** Des néovaisseaux poussent au bord de la zone privée de sang.
+
 #### Classification de la rétinopathie diabétique
 
 ##### Rétinopathie diabétique non proliférante (RDNP)
@@ -6069,6 +6135,10 @@ Stade de début. On distingue la **forme minime** (microanévrismes isolés), la
 ##### Rétinopathie diabétique proliférante (RDP)
 
 Des **néovaisseaux** apparaissent à la surface de la rétine ou de la papille (la tête du nerf optique). Ce stade est grave : il expose à l’**hémorragie intravitréenne**, au **décollement de rétine par traction** et au **glaucome néovasculaire**.
+
+**Forme non proliférante.** Microanévrismes, petites hémorragies et exsudats, sans néovaisseau.
+
+**Forme proliférante.** Des néovaisseaux poussent sur la papille et sur la rétine. Ils peuvent saigner.
 
 ##### Œdème maculaire diabétique (OMD)
 
@@ -6134,6 +6204,8 @@ Le traitement de référence est la **[photocoagulation panrétinienne au laser 
 
 Les **anti-VEGF** peuvent compléter le laser, notamment avant une opération, ou le remplacer dans des situations particulières (essais PROTEUS, CLARITY).
 
+**Photocoagulation panrétinienne.** Les impacts couvrent la périphérie de la rétine. La macula et la papille sont épargnées.
+
 #### Place de la vitrectomie
 
 Une opération, la **[vitrectomie](https://docteurmajoulet.com/vitrectomie)**, est indiquée en cas de :
@@ -6142,6 +6214,8 @@ Une opération, la **[vitrectomie](https://docteurmajoulet.com/vitrectomie)**, e
 - **Décollement de rétine tractionnel** menaçant la macula.
 - **Décollement mixte** : par traction et par déchirure (rhegmatogène).
 - **Œdème maculaire diabétique tractionnel** : le vitré tire sur la macula, ce que montre l’OCT.
+
+**Décollement par traction.** Des membranes de fibres et de vaisseaux tirent sur la rétine et la soulèvent.
 
 #### Questions fréquentes
 
@@ -6201,7 +6275,7 @@ Mais une baisse trop rapide de l’HbA1c peut **l’aggraver pendant un temps** 
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) et des [recommandations EURETINA sur l’œdème maculaire diabétique (2017)](https://doi.org/10.1159/000458539). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020) et des [recommandations EURETINA sur l’œdème maculaire diabétique (2017)](https://doi.org/10.1159/000458539). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 30 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -6235,6 +6309,10 @@ Quand une veine de la rétine se bouche, le sang stagne. En cause : une artère 
 Les petits vaisseaux fuient : **hémorragies**, dépôts (**exsudats**) et **œdème**.
 
 Si l’occlusion est sévère, la rétine manque d’oxygène (**ischémie**). Elle produit alors des facteurs de croissance (**VEGF**), à l’origine de néovaisseaux, des vaisseaux anormaux.
+
+**Circulation normale.** L’artère et la veine se croisent. La flèche montre le sens du sang dans la veine.
+
+**Veine bouchée.** Un caillot s’est formé au croisement, où l’artère comprime la veine. En amont, la veine se dilate et la rétine saigne.
 
 - **2e** — Cause vasculaire rétinienne
 - **+60 ans** — Âge moyen de survenue
@@ -6368,7 +6446,7 @@ Une surveillance régulière de l’autre œil est recommandée.
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations EURETINA sur les occlusions veineuses rétiniennes (2019)](https://doi.org/10.1159/000502041). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir des [recommandations EURETINA sur les occlusions veineuses rétiniennes (2019)](https://doi.org/10.1159/000502041). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 30 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -6867,6 +6945,8 @@ La paroi de l’œil se déforme à l’arrière et forme une poche. On la voit 
 
 Le staphylome est un **signe de sévérité** de la myopie forte. Il favorise les complications de la macula, le centre de la rétine.
 
+**Staphylome postérieur.** L’arrière de l’œil forme une poche. Les pointillés montrent la courbure habituelle.
+
 ##### [Néovaisseaux choroïdiens myopiques](https://docteurmajoulet.com/neovaisseaux-choroidiens-myope-fort) (mCNV)
 
 Des vaisseaux anormaux poussent sous la rétine, souvent à partir de **craquelures (lacquer cracks)** ou d’une zone d’atrophie. Ils touchent **5 à 11 %** des yeux atteints de myopie pathologique.
@@ -6886,6 +6966,8 @@ Les couches de la rétine se séparent (fovéoschisis) et le centre de la macula
 L’évolution est lente, vers le **trou maculaire myopique** ou le **décollement de la macula**.
 
 Si la vision est nettement altérée, une opération est envisagée : la **[vitrectomie](https://docteurmajoulet.com/vitrectomie)**, avec ou sans gaz.
+
+**Fovéoschisis.** Les couches de la rétine se séparent. De fins piliers les relient encore.
 
 ##### Trou maculaire myopique
 
@@ -7000,7 +7082,7 @@ Ce score sert à **mesurer la sévérité** et à estimer le risque d’aggravat
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Néovaisseaux choroïdiens myopiques : [consensus international sur les néovaisseaux choroïdiens du myope fort (2017)](https://doi.org/10.1016/j.ophtha.2017.04.028). Glaucome du myope fort : [recommandations de la Société française du glaucome et du Club francophone des spécialistes de la rétine (2026)](https://doi.org/10.1016/j.jfo.2026.104958). Staphylome postérieur : [classification des staphylomes postérieurs (2014)](https://doi.org/10.1016/j.ophtha.2014.03.035). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 décembre 2026.
+Néovaisseaux choroïdiens myopiques : [consensus international sur les néovaisseaux choroïdiens du myope fort (2017)](https://doi.org/10.1016/j.ophtha.2017.04.028). Glaucome du myope fort : [recommandations de la Société française du glaucome et du Club francophone des spécialistes de la rétine (2026)](https://doi.org/10.1016/j.jfo.2026.104958). Staphylome postérieur : [classification des staphylomes postérieurs (2014)](https://doi.org/10.1016/j.ophtha.2014.03.035). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 30 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -7212,6 +7294,10 @@ Elle fait aussi **barrière** : les vaisseaux de la choroïde restent dessous.
 
 Avec l’âge, la membrane s’épaissit, se charge de dépôts et de calcium, et devient moins souple, plus cassante. Une **rupture** est une fissure de cette membrane, souvent accompagnée d’une atrophie de l’épithélium pigmentaire qui la recouvre.
 
+**Membrane intacte.** Elle laisse passer l’oxygène et les nutriments vers la rétine, et les déchets en sens inverse.
+
+**Membrane rompue.** L’épithélium pigmentaire a disparu au-dessus de la fissure.
+
 #### Pourquoi se rompt-elle ?
 
 ##### Après un choc sur l’œil
@@ -7235,6 +7321,12 @@ Ce sont des ruptures en lignes brun-rouge qui rayonnent autour du nerf optique, 
 Elles touchent en général les deux yeux et révèlent souvent une maladie générale : le **pseudoxanthome élastique** (maladie génétique qui calcifie les fibres élastiques de la peau, des artères et de l’œil), la maladie de Paget osseuse, certaines anémies héréditaires (drépanocytose, thalassémie), plus rarement un syndrome d’Ehlers-Danlos.
 
 Leur complication majeure est l’apparition de néovaisseaux.
+
+**Après un choc.** La rupture choroïdienne dessine un croissant autour du nerf optique.
+
+**Myopie forte.** Les lacquer cracks sont de fines lignes jaunâtres.
+
+**Stries angioïdes.** Des lignes brun-rouge rayonnent autour du nerf optique.
 
 ##### Avec l’âge, sans cause retrouvée
 
@@ -7283,6 +7375,8 @@ Demandées au moindre doute sur un néovaisseau. L’**OCT-angiographie** montre
 La fissure ouvre un passage. Des vaisseaux anormaux, nés de la choroïde, peuvent s’y glisser et pousser sous la rétine : ce sont des **néovaisseaux choroïdiens**.
 
 Ils laissent fuir du liquide et du sang et peuvent abîmer rapidement la vision centrale.
+
+**Néovaisseau choroïdien.** Né dans la choroïde, il passe par la fissure et pousse sous la rétine.
 
 Le risque dépend de la **cause** (environ 11 % après un choc, environ 30 % chez le myope fort qui a des ruptures, complication majeure des stries angioïdes) et de la **position** de la rupture : plus elle est proche du centre de la macula, plus l’enjeu visuel est grand.
 
@@ -7351,7 +7445,7 @@ Dans la myopie forte et surtout dans les stries angioïdes, les deux yeux sont s
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [série de ruptures choroïdiennes traumatiques d’Ament et coll. (2006)](https://doi.org/10.1001/archopht.124.7.957), de l’[étude des *lacquer cracks* d’Ohno-Matsui et coll. (2003)](https://doi.org/10.1136/bjo.87.5.570), de la [classification internationale de la maculopathie myopique (META-PM, 2015)](https://pubmed.ncbi.nlm.nih.gov/25634530/), des revues sur les [stries angioïdes (2019)](https://doi.org/10.1097/IAE.0000000000002327) et leurs [néovaisseaux (2013)](https://doi.org/10.1097/IAE.0b013e3182914d2b), sur le [pseudoxanthome élastique (2017)](https://doi.org/10.1186/s13023-017-0639-8) et sur le [vieillissement de la membrane de Bruch (2010)](https://doi.org/10.1016/j.preteyeres.2009.08.003). / RPPS : 10101500121 · Dernière révision : 3 décembre 2026 · Dernière mise à jour : 3 décembre 2026.
+Rédigé à partir de la [série de ruptures choroïdiennes traumatiques d’Ament et coll. (2006)](https://doi.org/10.1001/archopht.124.7.957), de l’[étude des *lacquer cracks* d’Ohno-Matsui et coll. (2003)](https://doi.org/10.1136/bjo.87.5.570), de la [classification internationale de la maculopathie myopique (META-PM, 2015)](https://pubmed.ncbi.nlm.nih.gov/25634530/), des revues sur les [stries angioïdes (2019)](https://doi.org/10.1097/IAE.0000000000002327) et leurs [néovaisseaux (2013)](https://doi.org/10.1097/IAE.0b013e3182914d2b), sur le [pseudoxanthome élastique (2017)](https://doi.org/10.1186/s13023-017-0639-8) et sur le [vieillissement de la membrane de Bruch (2010)](https://doi.org/10.1016/j.preteyeres.2009.08.003). / RPPS : 10101500121 · Dernière révision : 3 décembre 2026 · Dernière mise à jour : 30 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -7395,11 +7489,17 @@ L’hémorragie prend souvent la forme d’une **flammèche**, plus étendue que
 
 Elle est en général bénigne, mais le même décollement du vitré peut déchirer la rétine en périphérie : le fond d’œil dilaté vérifie toute la rétine.
 
+**Papille en coupe.** Le vitré, resté accroché au bord de la papille, tire sur un petit vaisseau, qui saigne.
+
+**La même hémorragie au fond d’œil.** Le sang suit les fibres nerveuses et dessine une flammèche.
+
 ##### La papille du myope
 
 Chez le myope, surtout jeune, la papille est souvent petite, inclinée et un peu bombée. Elle peut saigner brutalement, sans cause retrouvée ou après un effort : du sang dans la papille, souvent un croissant de sang sous la rétine sur son bord nasal, parfois un peu de sang dans le vitré.
 
 Dans une série de 38 yeux, tous myopes, suivis deux ans, le sang s’est résorbé seul en un peu moins de **trois mois** en moyenne, sans séquelle ni récidive. Voir [Myopie forte](https://docteurmajoulet.com/myopie-forte).
+
+**Papille du myope.** Elle est petite et inclinée. Le sang forme un croissant sous la rétine, du côté du nez.
 
 ##### Le glaucome
 
@@ -7408,6 +7508,8 @@ Une petite hémorragie fine, en écharde, au bord de la papille (**hémorragie d
 Chez près de 1 600 patients à la pression oculaire élevée suivis environ huit ans, son apparition multipliait par 3,7 le risque de glaucome ; la plupart de ces yeux n’en ont pourtant pas développé pendant l’étude.
 
 Elle justifie un bilan : pression oculaire, OCT des fibres optiques, champ visuel. Voir [Glaucome](https://docteurmajoulet.com/glaucome).
+
+**Hémorragie de Drance.** Une fine écharde de sang, au bord d’une papille creusée par le glaucome.
 
 ##### D’autres causes, plus rares
 
@@ -7515,7 +7617,7 @@ Des corps flottants ou des éclairs nouveaux : fond d’œil dilaté sous **24-4
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [série de Katz et coll. sur les hémorragies de la papille liées à la traction du vitré (1995)](https://doi.org/10.1016/s0161-6420(95)31018-4), des séries de [Kokame et coll. (2004)](https://doi.org/10.1016/j.ophtha.2003.08.040) et de [Zou et coll. (2020)](https://doi.org/10.1186/s12886-020-01426-9) sur les hémorragies de la papille du myope, de la [comparaison des hémorragies liées au décollement du vitré et au glaucome (2023)](https://doi.org/10.1038/s41598-023-32327-8), de l’[étude OHTS sur les hémorragies papillaires (2006)](https://doi.org/10.1016/j.ophtha.2006.06.022), de la [série internationale d’anses vasculaires prépapillaires (2021)](https://doi.org/10.1038/s41433-020-0859-3) et des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré et les déchirures de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / RPPS : 10101500121 · Dernière révision : 27 décembre 2026 · Dernière mise à jour : 27 décembre 2026.
+Rédigé à partir de la [série de Katz et coll. sur les hémorragies de la papille liées à la traction du vitré (1995)](https://doi.org/10.1016/s0161-6420(95)31018-4), des séries de [Kokame et coll. (2004)](https://doi.org/10.1016/j.ophtha.2003.08.040) et de [Zou et coll. (2020)](https://doi.org/10.1186/s12886-020-01426-9) sur les hémorragies de la papille du myope, de la [comparaison des hémorragies liées au décollement du vitré et au glaucome (2023)](https://doi.org/10.1038/s41598-023-32327-8), de l’[étude OHTS sur les hémorragies papillaires (2006)](https://doi.org/10.1016/j.ophtha.2006.06.022), de la [série internationale d’anses vasculaires prépapillaires (2021)](https://doi.org/10.1038/s41433-020-0859-3) et des [recommandations de l’American Academy of Ophthalmology sur le décollement postérieur du vitré et les déchirures de la rétine (2025)](https://doi.org/10.1016/j.ophtha.2024.12.023). / RPPS : 10101500121 · Dernière révision : 27 décembre 2026 · Dernière mise à jour : 30 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -7577,6 +7679,12 @@ Forme souvent sévère chez le garçon.
 
 Dans environ 30 % des cas, aucun autre membre de la famille n’est atteint (cas isolés).
 
+**Transmission dominante.** Un parent est atteint. En moyenne, un enfant sur deux hérite du gène muté. Les ronds sont les femmes, les carrés les hommes.
+
+**Transmission récessive.** Les deux parents sont porteurs. En moyenne, un enfant sur quatre est atteint et deux sur quatre sont porteurs.
+
+**Transmission liée à l’X.** La mère est porteuse. En moyenne, un fils sur deux est atteint et une fille sur deux est porteuse.
+
 ##### Formes syndromiques
 
 La RP peut s’inscrire dans un syndrome plus complexe :
@@ -7597,6 +7705,8 @@ Triade classique :
 - **Papille pâle cireuse**.
 
 Aspect de « poivre et sel » ou formes sine pigmento aux stades précoces.
+
+**Fond d’œil typique.** Pigment en périphérie, artères très fines et papille pâle.
 
 ##### Électrorétinogramme (ERG)
 
@@ -7704,7 +7814,7 @@ La filière **SENSGENE** (maladies rares sensorielles) coordonne un réseau nati
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 décembre 2026.
+Dernière révision : 20 avril 2026 · Dernière mise à jour : 30 décembre 2026.
 
 ### Diabète et hypertension : le suivi ophtalmologique
 
@@ -7740,6 +7850,10 @@ Les petits vaisseaux de la rétine s’abîment (microangiopathie) : ils fuient 
 
 Détails cliniques et traitements dans la fiche sur la [rétinopathie diabétique](https://docteurmajoulet.com/retinopathie-diabetique).
 
+**Rétinopathie non proliférante.** Microanévrysmes, petites hémorragies et exsudats, sans néovaisseau.
+
+**Rétinopathie proliférante.** Des néovaisseaux poussent sur la papille et sur la rétine.
+
 **Œdème maculaire diabétique.** Épaississement de la macula par accumulation de liquide et d’exsudats, à partir de capillaires qui fuient.
 
 #### Rythme du suivi
@@ -7768,6 +7882,10 @@ L’HTA abîme les vaisseaux de la rétine : la paroi des petites artères s’�
 - **Stade II** : signe du croisement artério-veineux (l’artère comprime la veine).
 - **Stade III** : hémorragies rétiniennes, exsudats cotonneux.
 - **Stade IV** : œdème papillaire (gonflement de la tête du nerf optique), HTA maligne : urgence.
+
+**Stade II.** Au croisement, l’artère épaissie pince la veine.
+
+**Stade IV.** La papille est gonflée, à bords flous. Autour, des hémorragies et des exsudats cotonneux.
 
 Le fond d’œil est systématiquement réalisé au bilan initial d’une HTA et à la recherche de complications cardiovasculaires.
 
@@ -7837,7 +7955,7 @@ Certains traitements (injections intravitréennes d’anti-VEGF) sont contre-ind
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rétinopathie diabétique : [recommandation de la HAS sur le dépistage (2010)](https://www.has-sante.fr/jcms/c_1028305/fr/depistage-de-la-retinopathie-diabetique-par-lecture-differee-de-photographies-du-fond-d-oeil) et [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 décembre 2026.
+Rétinopathie diabétique : [recommandation de la HAS sur le dépistage (2010)](https://www.has-sante.fr/jcms/c_1028305/fr/depistage-de-la-retinopathie-diabetique-par-lecture-differee-de-photographies-du-fond-d-oeil) et [recommandations de l’American Academy of Ophthalmology sur la rétinopathie diabétique (2025)](https://doi.org/10.1016/j.ophtha.2024.12.020). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 30 décembre 2026.
 
 ## Glaucome
 
@@ -8010,6 +8128,10 @@ Chaque séance dure environ 4 minutes, après une goutte de collyre anesthésian
 
 L’iridotomie traite les **angles étroits** et les **crises de fermeture aiguë de l’angle**. Le laser YAG perce un petit trou en périphérie de l’iris : la pression s’équilibre de part et d’autre de l’iris, et le blocage est levé.
 
+**Laser SLT.** À travers un verre posé sur l’œil, le laser vise le trabéculum, le filtre de l’œil.
+
+**Iridotomie.** L’humeur aqueuse passe par le trou percé dans l’iris.
+
 #### Chirurgie du glaucome
 
 La chirurgie est indiquée lorsque :
@@ -8026,6 +8148,8 @@ La **trabéculectomie** reste la référence historique. Le chirurgien crée un 
 Très efficace, elle expose à des complications non négligeables : pression trop basse, fuite, cataracte, cicatrisation excessive, infection tardive.
 
 La **sclérectomie profonde non perforante** est une autre opération, plus sûre, mais un peu moins efficace.
+
+**Trabéculectomie.** L’humeur aqueuse sort par le passage créé dans la paroi de l’œil et forme une bulle de filtration sous la conjonctive.
 
 ##### Chirurgies filtrantes micro-invasives ab-externo : XEN 45 et PreserFlo MicroShunt
 
@@ -8143,7 +8267,7 @@ Majoulet A, Scemla B, Hamard P, et al. *Safety and Efficacy of the Preserflo Mic
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de la Société européenne du glaucome (EGS, 6e édition, 2025)](https://doi.org/10.1136/bjophthalmol-2025-egsguidelines). / Dernière révision : 20 août 2026 · Dernière mise à jour : 27 décembre 2026.
+Rédigé à partir des [recommandations de la Société européenne du glaucome (EGS, 6e édition, 2025)](https://doi.org/10.1136/bjophthalmol-2025-egsguidelines). / Dernière révision : 20 août 2026 · Dernière mise à jour : 30 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -8430,6 +8554,8 @@ Au fond, la **sclère**, la coque blanche et solide du globe.
 
 Dans l’épisclérite, c’est la couche du milieu qui s’enflamme : ses vaisseaux se dilatent et dessinent une plaque rouge sous la conjonctive. La sclère, elle, n’est pas touchée.
 
+**Paroi normale de l’œil, en coupe.** La conjonctive recouvre l’épisclère, qui recouvre la sclère.
+
 On en distingue deux formes, selon la [classification de référence](https://doi.org/10.1136/bjo.60.3.163).
 
 ##### L’épisclérite simple (environ 4 cas sur 5)
@@ -8463,6 +8589,10 @@ Elle se traite par voie générale et doit être vue rapidement.
 - **La profondeur des vaisseaux** : dans l’épisclérite, les vaisseaux enflammés sont superficiels et glissent avec la conjonctive quand on la mobilise ; dans la sclérite, ils sont profonds et fixes, sur une sclère épaissie.
 - **Le test à la néosynéphrine** : une goutte de phényléphrine (la « néosynéphrine »), un collyre qui contracte les vaisseaux, fait pâlir en quelques minutes les vaisseaux superficiels de l’épisclérite. Ceux de la sclérite, plus profonds, ne réagissent pas ou peu. Le test est simple et indolore ; la pupille peut rester un peu dilatée quelques heures.
 
+**Épisclérite.** Les vaisseaux dilatés sont superficiels, dans l’épisclère.
+
+**Sclérite.** L’inflammation est dans la sclère, qui s’épaissit. Ses vaisseaux sont profonds.
+
 ##### Un cas, en images : le test à la néosynéphrine
 
 Un homme d’une trentaine d’années consulte pour un œil droit rouge depuis trois ou quatre jours, avec une sensation de grain de sable déjà moins gênante. Sa vision est normale : 10/10, et il lit les plus petits caractères.
@@ -8490,6 +8620,18 @@ Traitement : un collyre à la cortisone pendant deux semaines, à doses dégress
 | Uvéite antérieure (iritis) | Rougeur en couronne autour de la cornée, douleur, lumière insupportable, vision trouble | Le jour même |
 | Kératite, abcès de cornée | Douleur vive, larmoiement, lumière insupportable, souvent chez le porteur de lentilles | Le jour même |
 | Glaucome aigu | Œil rouge et très douloureux, vision brouillée, halos, maux de tête, nausées | < 6 h : le cabinet aux heures d’ouverture, sinon les urgences ophtalmologiques 24h/24 |
+
+**Conjonctivite.** Rougeur diffuse et sécrétions.
+
+**Hémorragie sous la conjonctive.** Tache rouge vif et uniforme.
+
+**Sclérite.** Plaque violacée, très douloureuse.
+
+**Uvéite antérieure.** Rougeur en couronne autour de la cornée.
+
+**Kératite, abcès de cornée.** Tache blanche sur la cornée et larmoiement.
+
+**Glaucome aigu.** Cornée trouble et pupille dilatée, sur un œil rouge et très douloureux.
 
 #### D’où vient-elle ? Causes et bilan
 
@@ -8574,7 +8716,7 @@ Pas pendant la poussée : retirez-les jusqu’à la guérison et la fin du colly
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [classification de Watson et Hayreh (1976)](https://doi.org/10.1136/bjo.60.3.163), de la [mise au point sur les sclérites et épisclérites de La Revue de médecine interne (2014)](https://doi.org/10.1016/j.revmed.2014.02.004), de trois séries de patients ([1999](https://doi.org/10.1016/S0161-6420(99)90157-4), [2012](https://doi.org/10.1016/j.ophtha.2011.07.013) et [2013](https://doi.org/10.1097/ICO.0b013e3182a407c3)) et d’un [essai randomisé sur le traitement par collyre (2005)](https://doi.org/10.1038/sj.eye.6701632). / Dernière révision : 5 décembre 2026 · Dernière mise à jour : 28 décembre 2026.
+Rédigé à partir de la [classification de Watson et Hayreh (1976)](https://doi.org/10.1136/bjo.60.3.163), de la [mise au point sur les sclérites et épisclérites de La Revue de médecine interne (2014)](https://doi.org/10.1016/j.revmed.2014.02.004), de trois séries de patients ([1999](https://doi.org/10.1016/S0161-6420(99)90157-4), [2012](https://doi.org/10.1016/j.ophtha.2011.07.013) et [2013](https://doi.org/10.1097/ICO.0b013e3182a407c3)) et d’un [essai randomisé sur le traitement par collyre (2005)](https://doi.org/10.1038/sj.eye.6701632). / Dernière révision : 5 décembre 2026 · Dernière mise à jour : 30 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -8648,6 +8790,16 @@ Adaptation et surveillance avec un contactologue référent.
 
 [En savoir plus](https://docteurmajoulet.com/suivi-diabete-hta)
 
+##### Les défauts de la vue en images
+
+**Myopie.** L’œil est trop long : l’image de loin se forme en avant de la rétine.
+
+**Hypermétropie.** L’œil est trop court : sans accommodation, l’image se formerait en arrière de la rétine.
+
+**Astigmatisme.** Les deux courbures de la cornée donnent deux foyers au lieu d’un.
+
+**Presbytie.** Le cristallin ne se bombe plus assez : l’image d’un texte proche se forme en arrière de la rétine.
+
 ##### Parcours patient
 
 1. **Interrogatoire** : symptômes visuels, antécédents ophtalmologiques et généraux, traitements en cours, conditions de travail.
@@ -8664,7 +8816,7 @@ Le suivi ne se limite pas aux lunettes : c’est le moment de dépister le glauc
 
 Un renouvellement de correction est l’occasion d’un bilan complet ; le suivi spécialisé (diabète, glaucome, après une opération) suit un protocole adapté à chaque maladie.
 
-Dr Alexandre Majoulet · RPPS 10101500121 · ORCID 0000-0003-1116-1937 · Cabinet Ophtalife, 37 rue d’Aguesseau, 92100 Boulogne-Billancourt. / Dernière révision : 6 juillet 2026 · Dernière mise à jour : 26 décembre 2026.
+Dr Alexandre Majoulet · RPPS 10101500121 · ORCID 0000-0003-1116-1937 · Cabinet Ophtalife, 37 rue d’Aguesseau, 92100 Boulogne-Billancourt. / Dernière révision : 6 juillet 2026 · Dernière mise à jour : 30 décembre 2026.
 
 #### Questions fréquentes
 
@@ -8698,7 +8850,7 @@ Le besoin de lunettes dépend du type et de l’importance du trouble, de l’â
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Sources : recommandations HAS, SFO, ANSM, littérature indexée sur PubMed. / Dernière révision : 6 juillet 2026 · Dernière mise à jour : 26 décembre 2026.
+Sources : recommandations HAS, SFO, ANSM, littérature indexée sur PubMed. / Dernière révision : 6 juillet 2026 · Dernière mise à jour : 30 décembre 2026.
 
 ### Myopie
 
@@ -8746,6 +8898,8 @@ C’est la solution simple, à tout âge.
 
 Pour une forte myopie, des verres à indice élevé (1.67, 1.74) limitent l’épaisseur et le poids. La monture doit être adaptée au visage, et les verres bien centrés.
 
+**Myopie corrigée.** Le verre concave écarte les rayons, qui se focalisent alors sur la rétine.
+
 ##### Lentilles de contact
 
 Elles sont souples (journalières, mensuelles) ou rigides perméables.
@@ -8785,6 +8939,10 @@ Deux technologies de verres à microlentilles existent : HALT et DIMS. Ces verre
 Dans les essais cliniques (2 ans, 3 ans), la progression de la myopie est réduite de **50 à 60 %** par rapport aux verres standards.
 
 Ils sont pris en charge en partie (LPP), sous conditions.
+
+**Verre classique.** Au centre, l’image se forme sur la rétine. Sur les côtés, elle se forme en arrière, ce qui pousserait l’œil à s’allonger.
+
+**Verre à microlentilles.** Sur les côtés, les microlentilles ramènent des images en avant de la rétine. Ce signal freine l’allongement de l’œil.
 
 ##### 3. Atropine en collyre faible dose
 
@@ -8838,7 +8996,7 @@ Ces interventions sont réalisées par mon associé, le Dr Alexandre Hage.
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur les troubles de la réfraction (2023)](https://doi.org/10.1016/j.ophtha.2022.10.031) et, pour la freination chez l’enfant, des [recommandations cliniques de l’International Myopia Institute (2019)](https://doi.org/10.1167/iovs.18-25977). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur les troubles de la réfraction (2023)](https://doi.org/10.1016/j.ophtha.2022.10.031) et, pour la freination chez l’enfant, des [recommandations cliniques de l’International Myopia Institute (2019)](https://doi.org/10.1167/iovs.18-25977). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 30 décembre 2026.
 
 ### Hypermétropie
 
@@ -8867,6 +9025,8 @@ Les rayons lumineux se focaliseraient derrière la rétine, mais le cristallin p
 **Œil normal.** Les rayons venant de loin se focalisent exactement sur la rétine.
 
 **Hypermétropie.** L’œil est trop court : sans accommodation, les rayons se focaliseraient en arrière de la rétine.
+
+**Accommodation.** Le cristallin se bombe et ramène les rayons sur la rétine.
 
 #### Symptômes selon l’âge
 
@@ -8903,6 +9063,8 @@ Chez l’enfant, correction totale de l’hypermétropie (mesurée sous cyclopl�
 
 Chez l’adulte, correction adaptée au ressenti.
 
+**Hypermétropie corrigée.** Le verre convexe rapproche les rayons. Le cristallin n’a plus à forcer.
+
 ##### Lentilles de contact
 
 Adaptées à partir de l’adolescence. Offrent un champ visuel plus large et sont esthétiquement préférées par certains patients.
@@ -8927,6 +9089,10 @@ Cet angle peut se fermer brutalement (crise de glaucome aigu), entraînant une h
 - Pupille en semi-mydriase aréactive.
 
 Traitement en urgence : collyres hypotonisants, acétazolamide (Diamox®), puis iridotomie laser YAG dès que la crise est maîtrisée. Voir la fiche sur le [glaucome](https://docteurmajoulet.com/glaucome).
+
+**Angle ouvert.** L’humeur aqueuse, le liquide clair de l’œil, rejoint l’angle et s’évacue par un filtre, le trabéculum.
+
+**Angle fermé.** L’iris bouche l’angle : le liquide ne s’évacue plus et la pression monte.
 
 En prévention, le bilan ophtalmologique comprend l’examen de l’angle (**gonioscopie**). Si l’angle est très étroit et le risque élevé (notamment chez la femme hypermétrope après 50 ans), une **iridotomie préventive au laser YAG** peut être proposée.
 
@@ -8958,7 +9124,7 @@ Selon vos attentes et votre mode de vie, l’implant peut être monofocal (visio
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur les troubles de la réfraction (2023)](https://doi.org/10.1016/j.ophtha.2022.10.031) et, pour le risque de fermeture de l’angle, des [recommandations de la Société européenne du glaucome (2025)](https://doi.org/10.1136/bjophthalmol-2025-egsguidelines). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur les troubles de la réfraction (2023)](https://doi.org/10.1016/j.ophtha.2022.10.031) et, pour le risque de fermeture de l’angle, des [recommandations de la Société européenne du glaucome (2025)](https://doi.org/10.1136/bjophthalmol-2025-egsguidelines). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 30 décembre 2026.
 
 ## Enfant
 
@@ -9044,6 +9210,10 @@ La **réfraction sous cycloplégie** (collyre atropine ou cyclopentolate) est l�
 
 Le strabisme est un défaut d’alignement des yeux qui touche 2 à 4 % des enfants. Un strabisme permanent est anormal à tout âge ; après 4 mois, même un strabisme intermittent impose un examen ophtalmologique.
 
+**Yeux alignés.** Le reflet d’une lumière tombe au centre des deux pupilles.
+
+**Strabisme.** Sur l’œil dévié, le reflet est décalé.
+
 L’enjeu principal : prévenir l’amblyopie. Pour éviter la vision double, le cerveau « éteint » l’image de l’œil dévié, aux dépens de son développement visuel.
 
 La prise en charge associe ophtalmologue, orthoptiste et, si besoin, strabologue.
@@ -9120,6 +9290,10 @@ Elle touche environ **2 à 3 % des enfants** en Europe. Traitée tôt, elle réc
 | Amblyopie bilatérale (isométropique) | Fort défaut optique des deux yeux, non corrigé (typiquement hypermétropie au-delà de +5 D). |
 | Amblyopie de privation | Obstacle à la formation d’une image nette : cataracte congénitale, ptosis sévère, opacité cornéenne, hémangiome palpébral obstructif. C’est la forme la plus sévère et la plus difficile à récupérer. |
 
+**Vision normale.** Les deux yeux envoient au cerveau des images de même qualité.
+
+**Amblyopie.** Un œil envoie une image de moins bonne qualité, et le cerveau la néglige.
+
 #### Dépistage et signes d’alerte
 
 ##### Signes devant faire consulter un ophtalmologue
@@ -9159,6 +9333,8 @@ Un traitement actif n’est ajouté que si l’amblyopie persiste.
 
 Références : *Pediatric Eye Disease Investigator Group* (PEDIG), ATS1 (occlusion vs atropine, Arch Ophthalmol 2002), ATS2, ATS3 (enfants > 7 ans), ATS5 (lunettes seules).
 
+**Cache sur l’œil dominant.** Le cerveau doit utiliser les images de l’œil amblyope.
+
 ##### Étape 3 : traitement d’une cause organique
 
 Opération précoce d’une cataracte congénitale (avant 6 semaines si un seul œil est atteint), levée d’un ptosis obstructif, traitement d’un strabisme résiduel après rééducation. La chirurgie du strabisme est réalisée par un strabologue.
@@ -9182,7 +9358,7 @@ Environ 1 enfant sur 4 récidive dans l’année qui suit l’arrêt, d’où un
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur l’amblyopie (2023)](https://doi.org/10.1016/j.ophtha.2022.11.003) et de l’[AFSOP sur le dépistage visuel de l’enfant (2021)](https://doi.org/10.1016/j.jfo.2020.07.005). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 26 décembre 2026.
+Rédigé à partir des [recommandations de l’American Academy of Ophthalmology sur l’amblyopie (2023)](https://doi.org/10.1016/j.ophtha.2022.11.003) et de l’[AFSOP sur le dépistage visuel de l’enfant (2021)](https://doi.org/10.1016/j.jfo.2020.07.005). / Dernière révision : 20 avril 2026 · Dernière mise à jour : 30 décembre 2026.
 
 ### Daltonisme
 
