@@ -8775,7 +8775,7 @@ body.cabinet-ferme .sticky-rdv .sticky-tel {
     border-radius: var(--radius-sm);
     background: var(--blanc-naturel);
 }
-.schema-planche video[height="1920"] {   /* vidéo verticale des téléphones (nav.js) : entière sous l’en-tête et la barre du sommaire */
+.schema-planche video[height="1920"] {   /* vidéo verticale des téléphones, à la lecture (nav.js) : entière sous l’en-tête et la barre du sommaire */
     aspect-ratio: 9 / 16;
     width: min(100%, max(14rem, (100vh - 10rem) * 0.5625));
     width: min(100%, max(14rem, (100svh - 10rem) * 0.5625));
@@ -10397,6 +10397,43 @@ footer.site-footer.site-footer {
     .vue,
     .atlas-cadre,
     .plan-bouton {
+        display: none;
+    }
+}
+/* TECH70M-2026-12-29 — les vidéos en début de texte (demande du Dr Majoulet, 29/12) : sous les premières phrases, avant « En bref », les chiffres
+   clés et le sommaire. Intertitre discret, vidéo sans cadre autour, à la largeur du texte. Les autres vidéos d’une fiche ouvrent leur rubrique. */
+.video-bloc {
+    margin: 28px 0 32px;
+}
+article.pathology-content h2.video-nom {
+    margin: 0 0 12px;
+    font-size: 1.25rem;
+    line-height: 1.35;
+    letter-spacing: 0;
+}
+.video-bloc > h3 {
+    margin: 0 0 12px;
+}
+.video-bloc .schema-planche {
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+}
+.video-bloc .schema-planche video {
+    box-sizing: border-box;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+.video-bloc .schema-planche figcaption {
+    margin-top: 8px;
+}
+.video-bloc .video-texte {
+    margin: 0;
+}
+@media print {
+    .video-bloc {
         display: none;
     }
 }

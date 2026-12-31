@@ -1240,7 +1240,7 @@ def check(root):
                 if re.search(r'24\s*(?:-|à)\s*48', _s) and re.search(r'(?<!sans )(?:pluie|nuée) (?:soudaine )?de|voile rouge|filaments rouges|brouillard rouge', _s, re.I) and 'jour même' not in _s: E(f'{name} : pluie de points noirs ou voile rouge « sous 24-48 h » — c’est le jour même (TECH70K) : {_s[:90]}')
                 # TECH70L-2026-12-28 : œil rouge et douloureux avec vision qui baisse ou lumière insupportable : le jour même, partout (décision du 28/12) ;
                 # la crise de glaucome (halos, nausées) garde « sous 6 heures ».
-                if re.search(r'24\s*(?:-|à)\s*(?:48|72)|<\s*24|dans la journée', _s) and re.search(r'rouge.{0,40}doulou|uvéite|kératite|sclérite|lumière.{0,12}insupportable', _s, re.I): E(f'{name} : œil rouge et douloureux sous 24-48 h ou « dans la journée » — c’est le jour même (TECH70L) : {_s[:90]}')
+                if re.search(r'24\s*(?:-|à)\s*(?:48|72)|<\s*24|dans la journée', _s) and re.search(r'rouge(?! peu douloureux).{0,40}doulou|uvéite|kératite|sclérite|lumière.{0,12}insupportable', _s, re.I): E(f'{name} : œil rouge et douloureux sous 24-48 h ou « dans la journée » — c’est le jour même (TECH70L) : {_s[:90]}')
     _FERME69AP = {'baisse-brutale-vision': 'urgences', 'dechirure-retine-corps-flottants': 'urgences', 'decollement-posterieur-vitre': 'urgences',
                   'decollement-retine': 'urgences', 'flashs-phosphenes-myodesopsies': 'urgences', '404': 'urgences', 'pathologies': 'urgences',
                   'cataracte': 'urgences', 'myopie-forte': 'urgences', 'luxation-cristallin-implant': 'urgences', 'chirurgie-retine': 'urgences',
@@ -1512,8 +1512,9 @@ def check(root):
         if len(_obj) != len(_lus): E(f'{name} : {len(_lus)} vidéo(s), {len(_obj)} VideoObject — TECH70J')
         for _att, _src, _lien, _mo, _m, _s in _lus:
             _v = re.search(r'data-vertical="([^"]+)"', _att)
-            if not _v or 'preload="none"' not in _att or _lien != _src + '.mp4' or f'data-affiche="{_src}-960.jpg"' not in _att or 'poster="data:image/gif' not in _att: E(f'{name} : {_src}, attributs de la vidéo (format vertical, affiche, preload) — TECH70J'); continue
-            for _f in (_src + '.mp4', _src + '.jpg', _src + '-960.jpg', _v.group(1) + '.mp4', _v.group(1) + '-720.jpg'):
+            _tete = f'poster="{_src}-960.webp"' in _att and 'data-affiche' not in _att   # en début de page : l'affiche est dans la page ; plus bas, nav.js la pose à l'approche
+            if not _v or 'preload="none"' not in _att or _lien != _src + '.mp4' or not (_tete or (f'data-affiche="{_src}-960.webp"' in _att and 'poster="data:image/gif' in _att)): E(f'{name} : {_src}, attributs de la vidéo (format vertical, affiche, preload) — TECH70J'); continue
+            for _f in (_src + '.mp4', _src + '.jpg', _src + '-960.webp', _v.group(1) + '.mp4'):
                 _vid70.add(_f)
                 if not os.path.exists(os.path.join(root, _f[1:])): E(f'{name} : {_f} absent — TECH70J')
             if os.path.exists(os.path.join(root, _src[1:] + '.mp4')) and round(os.path.getsize(os.path.join(root, _src[1:] + '.mp4')) / 1e6) != int(_mo): E(f'{name} : poids de {_src}.mp4 différent de « {_mo} Mo » — TECH70J')
@@ -1523,6 +1524,23 @@ def check(root):
         if name in ('decollement-posterieur-vitre.html', 'dechirure-retine-corps-flottants.html') and re.search(r'4 à 6(?:&nbsp;| )semaines', pg.txt): E(f'{name} : contrôle à 4 à 6 semaines (un mois) — TECH70J')
     for _f in sorted(glob.glob(os.path.join(root, 'video', '*'))):
         if '/video/' + os.path.basename(_f) not in _vid70: E(f'video/{os.path.basename(_f)} : fichier sans usage — TECH70J')
+    # ---- TECH70M-2026-12-29 : « Les vidéos […] au début du texte et non à la fin […] les simulateurs doivent être à la fin » (Dr Majoulet, 29/12).
+    #      Chaque fiche commence par sa vidéo : après l'encadré d'alerte s'il ouvre la page, avant « En bref », les chiffres clés, le sommaire et les rubriques.
+    #      Un simulateur ne vient qu'après la dernière question, dernière entrée du contenu avant les sources, l'auteur et le rendez-vous.
+    _SANS70M = {'404', 'index', 'en', 'daltonisme', 'pathologies', 'chirurgie-retine', 'chirurgien-retine-paris', 'ophtalmologue-boulogne-billancourt', 'le-dr-majoulet', 'publications', 'contact', 'confidentialite', 'mentions-legales', 'apres-operation', 'suivi-diabete-hta'}
+    for name, pg in pages.items():
+        _n, _m = name[:-5], re.search(r'<main.*?</main>', pg.txt, re.S); _t = _m.group(0) if _m else pg.txt
+        _i = _t.find('<section class="video-bloc video-bloc--tete"')
+        if (_i < 0) != (_n in _SANS70M): E(f'{name} : vidéo en début de texte {"absente" if _i < 0 else "non prévue"} — TECH70M'); continue
+        if _i >= 0:
+            _apres = [_x for _x in (_t.find(_r) for _r in ('class="toc"', 'class="key-facts"', 'class="enbref', 'class="simulation"')) if _x >= 0]
+            _h2 = [_x.start() for _x in re.finditer(r'<h2(?! id="que-faire-maintenant")', _t)]
+            if any(_x < _i for _x in _apres) or _h2[0] < _i or 'class="video-nom"' not in _t[_h2[0]:_h2[0] + 60]: E(f'{name} : la vidéo ne précède pas « En bref », les chiffres clés, le sommaire et les rubriques — TECH70M')
+            if len(re.sub(r'<[^>]+>', ' ', re.sub(r'<(div|section) class="(?:alert|hors-horaires|maintenant).*?</\1>', '', _t[_t.index('<article'):_i], flags=re.S)).split()) > 420: E(f'{name} : trop de texte avant la vidéo — TECH70M')
+        _k = _t.find('<section class="simulation"')
+        if _k >= 0 and _n != 'pathologies':
+            _q = max(_t.rfind('class="q"'), _t.find('id="alternatives'))
+            if _k < _q or not 0 < _t.find('<div class="eeat-block"') - _k < 6000 or '<li><a href="#simulation-titre">' not in _t: E(f'{name} : simulateur avant la fin de la fiche, ou absent du sommaire — TECH70M')
     # ---- cohérence des versions
     if len(css_versions) != 1: E(f'main.css référencé avec {len(css_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in css_versions.items()))
     if len(js_versions) != 1: E(f'nav.js référencé avec {len(js_versions)} versions différentes : ' + ', '.join(f'{k} ×{len(v)}' for k, v in js_versions.items()))

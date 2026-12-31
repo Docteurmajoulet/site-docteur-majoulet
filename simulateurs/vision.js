@@ -33,7 +33,7 @@ const MALADIES = {
         duo: [['10', 'Corps flottants seuls'], ['100', 'Avec des éclairs']],
         stade: v => v < 50 ? 'Corps flottants seuls' : 'Corps flottants et éclairs sur le côté',
         texte: 'Des filaments ou des taches suivent le regard avec un léger retard. Des éclairs brefs, sur le côté, viennent d’une traction sur la rétine.',
-        conduite: 'Corps flottants ou éclairs récents : fond d’œil dilaté sous 24-48 h. Voile noir ou baisse brutale de la vision : le jour même.', alerte: true, lien: URGENCES
+        conduite: 'Corps flottants ou éclairs récents : fond d’œil dilaté sous 24-48 h. Pluie de points noirs, voile noir ou baisse brutale de la vision : le jour même.', alerte: true, lien: URGENCES
     },
     decollement: {
         nom: 'Décollement de rétine', depart: 40,
@@ -45,7 +45,7 @@ const MALADIES = {
         nom: 'Rétinopathie diabétique', depart: 50,
         stade: v => v < 30 ? 'Au début : aucun symptôme' : v < 70 ? 'Œdème de la macula : centre flou' : 'Saignement dans l’œil : taches sombres',
         texte: 'La maladie reste longtemps sans aucun symptôme. Plus tard, le centre devient flou (œdème de la macula), ou des taches sombres apparaissent (saignement dans le vitré).',
-        conduite: 'Taches sombres ou corps flottants apparus d’un coup : fond d’œil sous 24-48 h. Voile noir ou baisse brutale de la vision : le jour même. Sans aucune gêne : un dépistage au moins une fois par an est proposé au cabinet.', alerte: true, lien: URGENCES
+        conduite: 'Pluie de points noirs, taches sombres apparues d’un coup, voile rouge ou noir, baisse brutale de la vision : examen le jour même. Sans aucune gêne : un dépistage au moins une fois par an est proposé au cabinet.', alerte: true, lien: URGENCES
     }
 };
 

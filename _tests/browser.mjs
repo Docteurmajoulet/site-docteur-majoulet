@@ -18,6 +18,7 @@
 // Puis Trusted Types : sur la home à 1 366 px, une chaîne confiée à innerHTML est refusée (TypeError + violation require-trusted-types-for) (TECH19AR-2026-09-15).
 import { chromium } from 'playwright';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { pages, urlFor, startServer, figerHeureCabinet } from './lib.mjs';
 import { readingLines } from './reading.mjs';
@@ -1622,33 +1623,41 @@ try {
     }
     await ctx.close();
   }
-  // TECH70J-2026-12-28 — vidéos : verticale sur un téléphone tenu droit, horizontale ailleurs ; entière à l'écran ; aucun MP4 demandé avant la lecture
-  for (const [w, h, haute] of [[390, 844, true], [844, 390, false], [768, 1024, false], [1366, 900, false]]) {
-    const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1, locale: 'fr-FR' });
+  // TECH70J-2026-12-28, TECH70M-2026-12-29 — vidéos : à l'arrivée, une image horizontale peu haute, et aucun MP4 demandé ; à la lecture, sur un téléphone
+  // tenu droit, le cadre devient vertical et tient entier à l'écran (sauf iPhone, qui lit en plein écran) ; horizontale ailleurs.
+  for (const [w, h, haute, iphone] of [[390, 844, true, false], [390, 844, true, true], [844, 390, false, false], [768, 1024, false, false], [1366, 900, false, false]]) {
+    const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1, locale: 'fr-FR', ...(iphone ? { userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1' } : {}) });
     await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
-    for (const slug of ['chirurgie-cataracte', 'membrane-epiretinienne', 'trou-maculaire', 'decollement-retine', 'decollement-posterieur-vitre', 'dechirure-retine-corps-flottants', 'secheresse-oculaire']) {
-      if (!slugs.includes(slug)) continue;
+    for (const slug of slugs) {
+      const partout = w === 1366 || (w === 390 && !iphone);
+      if (!partout && !['chirurgie-cataracte', 'trou-maculaire', 'decollement-posterieur-vitre', 'secheresse-oculaire', 'glaucome'].includes(slug)) continue;
+      if (!readFileSync(fileURLToPath(new URL(`../${slug}.html`, import.meta.url)), 'utf8').includes('<video ')) continue;
       const page = await ctx.newPage(); const mp4 = [];
       page.on('request', r => { if (r.url().endsWith('.mp4')) mp4.push(r.url()); });
       try {
         await page.goto(urlFor(slug, PORT), { waitUntil: 'load' }); loads++;
-        const bad = await page.evaluate(async ([haute, h]) => {
+        const bad = await page.evaluate(async ([haute, h, iphone]) => {
           const out = [], vs = [...document.querySelectorAll('video')];
-          if (!vs.length) out.push('aucune vidéo');
           for (const v of vs) {
             const avant = v.getBoundingClientRect().height;
-            v.scrollIntoView({ block: 'center' });
+            v.scrollIntoView({ block: 'center', behavior: 'instant' });
             for (let i = 0; i < 40 && !v.poster.includes('/video/'); i++) await new Promise(r => setTimeout(r, 50));
             const img = new Image(); img.src = v.poster; await img.decode().catch(() => out.push('affiche illisible : ' + v.poster));
             const r = v.getBoundingClientRect(), src = v.getAttribute('src') || v.querySelector('source').src;
-            if (src.includes('-vertical.mp4') !== haute || v.poster.includes('-vertical-') !== haute) out.push(`mauvais format : ${src}`);
-            if (haute !== img.naturalHeight > img.naturalWidth) out.push(`affiche ${img.naturalWidth} × ${img.naturalHeight}`);
+            if (src.includes('-vertical.mp4') !== haute) out.push(`mauvais format : ${src}`);
+            if (Math.abs(img.naturalWidth / img.naturalHeight - 16 / 9) > 0.01) out.push(`affiche ${img.naturalWidth} × ${img.naturalHeight}`);
             if (Math.abs(r.height - avant) > 1) out.push(`cadre de ${Math.round(avant)} px avant l’affiche, ${Math.round(r.height)} px après`);
-            if (r.height > h * 0.9 || r.width > innerWidth || r.height < 150) out.push(`vidéo de ${Math.round(r.width)} × ${Math.round(r.height)} px`);
+            if (r.height > h * 0.9 || r.width > innerWidth || (Math.abs(r.width / r.height - 16 / 9) > 0.03 && r.height < h * 0.87)) out.push(`vidéo de ${Math.round(r.width)} × ${Math.round(r.height)} px à l’arrivée`);
+            if (haute) {
+              v.dispatchEvent(new Event('play')); await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+              const l = v.getBoundingClientRect(), vertical = Math.abs(l.width / l.height - 9 / 16) < 0.03;
+              if (vertical === iphone) out.push(`cadre de ${Math.round(l.width)} × ${Math.round(l.height)} px à la lecture`);
+              if (!iphone && (l.top < 0 || l.bottom > innerHeight)) out.push(`vidéo coupée à la lecture (${Math.round(l.top)} à ${Math.round(l.bottom)} px)`);
+            }
           }
           return out;
-        }, [haute, h]);
-        for (const x of bad) failures.push(`${slug} @${w} — vidéo : ${x} (TECH70J)`);
+        }, [haute, h, iphone]);
+        for (const x of bad) failures.push(`${slug} @${w}${iphone ? ' iPhone' : ''} — vidéo : ${x} (TECH70M)`);
         if (mp4.length) failures.push(`${slug} @${w} — vidéo téléchargée avant la lecture : ${mp4[0]} (TECH70J)`);
       } catch (e) { failures.push(`${slug} @${w} — vidéo : ${String(e).slice(0, 160)} (TECH70J)`); }
       await page.close();

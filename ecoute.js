@@ -11,7 +11,7 @@ const lanceur = document.querySelector('.page-header [data-ecouter]');
 
 /* ---------- 1. Ce qui se lit ---------- */
 const IGNORES = 'nav, svg, picture, img, video, script, noscript, [aria-hidden="true"], .sr-only, .cta-actions, [class*="btn"], .cta-block, .eeat-block, .related-pathologies, .simulation, ' +
-    '.travaux-block, .video-texte, .carte-gaz, .carte-gaz-intro, .frise-imprimer, thead';
+    '.travaux-block, .video-bloc, .carte-gaz, .carte-gaz-intro, .frise-imprimer, thead';
 const SOURCES = /^(sources-et-references|pour-aller-plus-loin-donnees-scientifiques|publications-scientifiques)$/;
 const BLOCS = /^(ADDRESS|ARTICLE|ASIDE|BLOCKQUOTE|DD|DETAILS|DIV|DL|DT|FIGCAPTION|FIGURE|H[1-6]|LI|OL|P|SECTION|SUMMARY|TABLE|TBODY|TR|UL)$/;
 const affiche = el => getComputedStyle(el).display !== 'none' || el.matches('.qr-reponse');

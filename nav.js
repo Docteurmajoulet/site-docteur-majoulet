@@ -780,25 +780,34 @@
         });
     }
 
-    /* ---------- TECH70J-2026-12-28 : sur un téléphone tenu droit, la vidéo verticale ----------
-       Le texte des vidéos s’affiche à l’écran : dans une vidéo horizontale réduite à la largeur d’un téléphone, il serait illisible.
+    /* ---------- TECH70J-2026-12-28, TECH70M-2026-12-29 : les vidéos sur un téléphone tenu droit ----------
+       Le texte des vidéos s’affiche à l’écran : dans une vidéo horizontale réduite à la largeur d’un téléphone, il serait illisible. On lit donc la verticale.
+       Les vidéos sont en début de page (demande du Dr Majoulet du 29/12) : à l’arrivée, une image horizontale peu haute laisse le texte à portée ;
+       le cadre ne devient vertical qu’à la lecture. Sur iPhone, la lecture se fait en plein écran : le cadre ne change pas.
        Le choix se fait au chargement et ne change plus (tourner le téléphone n’interrompt pas la lecture). Sans JavaScript : vidéo horizontale.
        On écrit video.src, jamais video.load() : Chrome oublierait preload="none" et téléchargerait la vidéo avant la lecture.
-       L’affiche (data-affiche) n’est demandée qu’à l’approche de la vidéo : elle ne retarde pas l’affichage de la page. En attendant, une image vide laisse voir le fond clair (sans elle : un rectangle noir). */
+       Vidéos placées plus bas (data-affiche) : l’image n’est demandée qu’à leur approche ; en attendant, une image vide laisse voir le fond clair. */
     var videos = document.querySelectorAll('video[data-vertical]');
     if (videos.length) {
         var telephone = window.matchMedia('(max-width: 40em) and (orientation: portrait)').matches;
-        var poserAffiche = function (video) { video.poster = telephone ? video.getAttribute('data-vertical') + '-720.jpg' : video.getAttribute('data-affiche'); };
+        var pleinEcran = /iPhone|iPod/.test(navigator.userAgent);
+        var poserAffiche = function (video) { video.poster = video.getAttribute('data-affiche'); };
         var guetAffiche = 'IntersectionObserver' in window ? new IntersectionObserver(function (entrees) {
             entrees.forEach(function (e) { if (e.isIntersecting) { poserAffiche(e.target); guetAffiche.unobserve(e.target); } });
         }, { rootMargin: '800px 0px' }) : null;
         Array.prototype.forEach.call(videos, function (video) {
             if (telephone) {
-                video.width = 1080;
-                video.height = 1920;
                 video.src = video.getAttribute('data-vertical') + '.mp4';
+                video.addEventListener('play', function () {
+                    if (pleinEcran || video.height === 1920) { return; }
+                    video.width = 1080;
+                    video.height = 1920;
+                    video.scrollIntoView({ block: 'center', behavior: 'instant' });
+                });
             }
-            if (guetAffiche) { guetAffiche.observe(video); } else { poserAffiche(video); }
+            if (video.hasAttribute('data-affiche')) {
+                if (guetAffiche) { guetAffiche.observe(video); } else { poserAffiche(video); }
+            }
             /* Au clavier : les commandes, en bas de la vidéo, passent au-dessus de la barre fixe */
             video.addEventListener('focus', function () {
                 if (video.matches(':focus-visible')) { video.scrollIntoView({ block: 'end', behavior: 'instant' }); }
