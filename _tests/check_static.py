@@ -1241,6 +1241,12 @@ def check(root):
                 # TECH70L-2026-12-28 : œil rouge et douloureux avec vision qui baisse ou lumière insupportable : le jour même, partout (décision du 28/12) ;
                 # la crise de glaucome (halos, nausées) garde « sous 6 heures ».
                 if re.search(r'24\s*(?:-|à)\s*(?:48|72)|<\s*24|dans la journée', _s) and re.search(r'rouge(?! peu douloureux).{0,40}doulou|uvéite|kératite|sclérite|lumière.{0,12}insupportable', _s, re.I): E(f'{name} : œil rouge et douloureux sous 24-48 h ou « dans la journée » — c’est le jour même (TECH70L) : {_s[:90]}')
+                # TECH70P-2026-12-31, réponses du Dr Majoulet du 31/12 : halos avec œil rouge, sous 6 heures partout ; sans maladie connue, un contrôle tous les 2 ans dès 40 ans,
+                # puis chaque année à partir de 50 ans ; après dilatation, vision floue 1 à 3 heures ; métier de nuit : implant monofocal ; après une cataracte, coque la nuit une semaine.
+                if re.search(r'halos', _s, re.I) and 'œil rouge' in _s.lower() and 'jour même' in _s and '6 h' not in _s: E(f'{name} : halos avec œil rouge « le jour même » — c’est sous 6 heures (TECH70P) : {_s[:90]}')
+                if re.search(r'tous les 1 à 2 ans|(?:après|dès|à partir de) (?:50-)?(?:55|60) ans', _s, re.I) and re.search(r'fond d’œil|dépistage|contrôle|tous les ans|chaque année', _s): E(f'{name} : rythme des contrôles (tous les 2 ans dès 40 ans, chaque année à partir de 50 ans) — TECH70P : {_s[:90]}')
+                if re.search(r'\b3\s*(?:-|à)\s*[46] heures', _s) and re.search(r'dilat|condui[srt]|floue', _s): E(f'{name} : durée après dilatation (1 à 3 heures) — TECH70P : {_s[:90]}')
+                if re.search(r'EDOF.{0,30}préférable|coque.{0,40}(?:premi(?:er|ère)s? (?:jours|nuits)|5 à 7 nuits)', _s, re.I): E(f'{name} : implant pour un métier de nuit (monofocal) ou coque après une cataracte (une semaine) — TECH70P : {_s[:90]}')
     _FERME69AP = {'baisse-brutale-vision': 'urgences', 'dechirure-retine-corps-flottants': 'urgences', 'decollement-posterieur-vitre': 'urgences',
                   'decollement-retine': 'urgences', 'flashs-phosphenes-myodesopsies': 'urgences', '404': 'urgences', 'pathologies': 'urgences',
                   'cataracte': 'urgences', 'myopie-forte': 'urgences', 'luxation-cristallin-implant': 'urgences', 'chirurgie-retine': 'urgences',

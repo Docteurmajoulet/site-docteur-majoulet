@@ -384,7 +384,7 @@ Du lundi au jeudi : 9 h – 20 h / Vendredi et samedi : 9 h – 18 h / Dimanche 
 - **Reste à charge d’une consultation, avant mutuelle :** 60 à 100 €, selon la consultation et les examens pratiqués (montants au 28 octobre 2026).
 - **Carte Vitale :** à présenter à chaque consultation pour le tiers-payant éventuel.
 - **Ordonnances & examens antérieurs :** apporter toutes les ordonnances de lunettes ou de gouttes en cours, ainsi que les examens ophtalmologiques récents (OCT, champ visuel, photographies du fond d’œil).
-- **Pupille dilatée :** nécessaire pour certaines consultations (fond d’œil détaillé, première consultation rétinienne). La vision de près est ensuite floue et la conduite déconseillée pendant 3 à 4 heures.
+- **Pupille dilatée :** nécessaire pour certaines consultations (fond d’œil détaillé, première consultation rétinienne). Ne conduisez pas tant que la vision reste floue, 1 à 3 heures en général.
 - **Accompagnant :** bienvenu pour les personnes âgées, malvoyantes ou anxieuses.
 
 #### Urgence ophtalmologique ?
@@ -399,7 +399,7 @@ En dehors des heures d’ouverture du cabinet ou en cas d’urgence vitale : **S
 
 Rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris.
 
-Informations pratiques mises à jour : 26 décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
+Informations pratiques mises à jour : 31 décembre 2026 · Sources : recommandations SFO (Société Française d’Ophtalmologie), HAS, et publications scientifiques indexées PubMed.
 
 ### Ophtalmologue à Boulogne-Billancourt
 
@@ -467,7 +467,7 @@ Le Dr Majoulet exerce en **secteur 2 conventionné** (honoraires libres).
 
 - Apporter toutes les **ordonnances en cours** (lunettes, gouttes, traitements généraux).
 - Apporter les **examens ophtalmologiques antérieurs** (OCT, champ visuel, photographies du fond d’œil) si vous en avez.
-- Pour une **première consultation rétine** ou un fond d’œil détaillé, prévoir une **dilatation pupillaire** : la vision de près reste floue 3 à 4 heures, la conduite est déconseillée à la sortie. Prévoyez un accompagnant ou un transport adapté.
+- Pour une **première consultation rétine** ou un fond d’œil détaillé, prévoir une **dilatation pupillaire** : la vision reste floue 1 à 3 heures en général, la conduite est déconseillée à la sortie. Prévoyez un accompagnant ou un transport adapté.
 
 #### Où consulter et se faire opérer de la rétine près de Boulogne-Billancourt ?
 
@@ -563,7 +563,7 @@ Les urgences ophtalmologiques d’Île-de-France sont assurées 24 h/24 par le C
 
 Page rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife.
 
-Dernière mise à jour : 26 décembre 2026.
+Dernière mise à jour : 31 décembre 2026.
 
 ### Chirurgien de la rétine à Paris
 
@@ -644,7 +644,7 @@ Le cabinet est à une station de métro de la Porte de Saint-Cloud (ligne 9) et 
 
 #### Le parcours
 
-1. **Consultation au cabinet**, avec OCT et fond d’œil dilaté. La vision de près reste floue 3 à 4 heures : venez accompagné ou en transport.
+1. **Consultation au cabinet**, avec OCT et fond d’œil dilaté. La vision reste floue 1 à 3 heures en général : venez accompagné ou en transport.
 2. Si une opération est utile, elle est expliquée et préparée lors d’une **consultation au cabinet**.
 3. **Opération à la Clinique Jouvenet**, en ambulatoire.
 4. **Contrôles au cabinet.**
@@ -686,7 +686,7 @@ Si une opération est décidée, elle a lieu à la Clinique Jouvenet, à Paris 1
 
 ##### Que faut-il apporter à la consultation ?
 
-Vos examens récents (OCT, photographies du fond d’œil, champ visuel), toutes vos ordonnances, y compris les traitements généraux, et votre carte Vitale. La pupille est dilatée : la conduite est déconseillée pendant 3 à 4 heures.
+Vos examens récents (OCT, photographies du fond d’œil, champ visuel), toutes vos ordonnances, y compris les traitements généraux, et votre carte Vitale. La pupille est dilatée : ne conduisez pas tant que la vision reste floue, 1 à 3 heures en général.
 
 ##### Peut-on opérer la cataracte en même temps que la rétine ?
 
@@ -704,7 +704,7 @@ La durée de l’arrêt de travail dépend de votre métier et de la technique u
 
 Page rédigée et relue par le **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue (RPPS 10101500121), Praticien Contractuel au CHNO des Quinze-Vingts (service du Pr Baudouin) et co-fondateur du Cabinet Ophtalife.
 
-Dernière mise à jour : 26 décembre 2026.
+Dernière mise à jour : 31 décembre 2026.
 
 ### Urgences ophtalmologiques
 
@@ -1392,7 +1392,7 @@ Après 65 ans, la DMLA est la **première cause de malvoyance** dans les pays in
 
 #### La DMLA en vidéo
 
-Vidéo de 2 min 02, sans son : le texte s’affiche à l’écran.
+Vidéo de 2 min 03, sans son : le texte s’affiche à l’écran.
 
 Lire le texte de la vidéo
 
@@ -1432,7 +1432,7 @@ Une forme sèche peut devenir humide.
 
 Un fond d’œil, puis un OCT : une image en coupe de la rétine, sans douleur.
 
-Après 55 ans, faites faire un fond d’œil chaque année.
+À partir de 50 ans, faites faire un fond d’œil chaque année.
 
 **Forme humide**
 
@@ -1549,7 +1549,7 @@ Ce n’est pas encore une DMLA déclarée, mais ce stade justifie une **surveill
 - **Tabagisme** : facteur modifiable majeur (risque multiplié par 2 à 3, y compris tabagisme ancien).
 - **Facteurs cardiovasculaires** (hypertension, surpoids) et alimentation pauvre en antioxydants et oméga-3.
 
-Pour prévenir la DMLA : **arrêter le tabac**, manger des légumes verts (lutéine, zéaxanthine) et des poissons gras, se protéger du soleil. Après 55 ans, faire un **fond d’œil chaque année**.
+Pour prévenir la DMLA : **arrêter le tabac**, manger des légumes verts (lutéine, zéaxanthine) et des poissons gras, se protéger du soleil. À partir de 50 ans, faire un **fond d’œil chaque année**.
 
 #### Quels examens pour diagnostiquer la DMLA ?
 
@@ -1618,7 +1618,7 @@ Un accompagnement peut être organisé avec les orthoptistes et opticiens spéci
 
 ##### À partir de quel âge faut-il dépister la DMLA ?
 
-Le dépistage de la DMLA est recommandé à partir de **55 ans**, surtout si un proche parent est atteint : un fond d’œil chaque année, pour un diagnostic précoce.
+Un fond d’œil chaque année est conseillé à partir de **50 ans**, surtout si un proche parent est atteint, pour un diagnostic précoce.
 
 ##### Les injections intravitréennes sont-elles douloureuses ?
 
@@ -2381,7 +2381,7 @@ Pour des drusen durs isolés, ou en prévention chez une personne sans drusen, a
 
 L’hérédité compte : un antécédent de DMLA chez un parent au premier degré multiplie le risque par 3 à 4.
 
-Le bon réflexe pour vos proches n’est pas un dépistage précoce, mais un fond d’œil régulier à partir de 50-55 ans, et sans attendre en cas de symptôme. Dire à son ophtalmologiste « mon père ou ma mère a une DMLA » suffit à adapter le suivi.
+Le bon réflexe pour vos proches n’est pas un dépistage précoce, mais un fond d’œil chaque année à partir de 50 ans, et sans attendre en cas de symptôme. Dire à son ophtalmologiste « mon père ou ma mère a une DMLA » suffit à adapter le suivi.
 
 ##### Quelle différence entre drusen et DMLA sèche ?
 
@@ -4936,7 +4936,7 @@ Elle relève de la chirurgie vitréo-rétinienne, le cœur de mon activité chir
 
 #### Quand l’implant ou le cristallin se déplace, en vidéo
 
-Vidéo de 1 min 56, sans son : le texte s’affiche à l’écran.
+Vidéo de 2 min 00, sans son : le texte s’affiche à l’écran.
 
 Lire le texte de la vidéo
 
@@ -4964,7 +4964,9 @@ Cela peut arriver plus de dix ans après une opération de la cataracte.
 
 La lentille ne se remet pas en place toute seule.
 
-Baisse brutale de la vision, douleur, ou halos avec œil rouge : examen le jour même.
+Halos autour des lumières avec un œil rouge : examen sous 6 heures.
+
+Baisse brutale de la vision ou douleur : examen le jour même.
 
 Appelez le cabinet. S’il est fermé : urgences ophtalmologiques des hôpitaux, ouvertes 24h/24.
 
@@ -5029,7 +5031,7 @@ Des éblouissements, ou le bord de l’implant visible dans le champ de vision.
 
 Parfois des corps flottants.
 
-**Quand consulter le jour même :** baisse brutale de la vision, douleur oculaire, halos avec œil rouge, ou lentille visible dans la pupille. Ces signes peuvent témoigner d’une hypertonie oculaire ou d’un contact avec la cornée ; créneaux dédiés au cabinet, appelez le [01 84 19 11 66](tel:+33184191166).
+**Sous 6 heures :** halos autour des lumières avec un œil rouge. / **Le jour même :** baisse brutale de la vision, douleur oculaire, ou lentille visible dans la pupille. / Ces signes peuvent témoigner d’une hypertonie oculaire ou d’un contact avec la cornée ; créneaux dédiés au cabinet, appelez le [01 84 19 11 66](tel:+33184191166).
 
 #### Est-ce une urgence ?
 
@@ -5172,7 +5174,9 @@ Vous ne savez pas si de l’air ou du gaz a été laissé dans votre œil ? Dema
 |---|---|---|---|
 | Collyres | Pendant 1 mois | Pendant 1 mois | Pendant 1 mois |
 | Position | Selon les consignes de sortie | Pas de position particulière | Trou maculaire : 48 heures, face vers le bas le jour, sur le ventre la nuit. Décollement de rétine : position indiquée à la sortie, en général 48 heures. Ne dormez pas sur le dos sans l’accord du chirurgien |
-| Protection la nuit | Coque, les premiers jours | Selon les consignes de sortie | Selon les consignes de sortie |
+| Protection la nuit | Coque pour dormir, pendant 1 semaine | Coque pour dormir, pendant 1 semaine | Coque pour dormir, pendant 1 semaine |
+| Se doucher | Dès le lendemain, sans mettre d’eau dans l’œil | Dès le lendemain, sans mettre d’eau dans l’œil | Dès le lendemain, sans mettre d’eau dans l’œil |
+| Se maquiller les yeux | Pas avant 10 jours | Pas avant 10 jours | Pas avant 10 jours |
 | Conduire | Après le contrôle d’une semaine, si votre vision le permet | Après le contrôle d’une semaine, si votre vision le permet | Pas avant le contrôle d’une semaine, où l’on en reparle. Trou maculaire : en général 2 à 4 semaines |
 | Travailler | Arrêt d’une semaine, si nécessaire | Selon votre métier : l’arrêt est remis le jour de l’opération | Selon votre métier : l’arrêt est remis le jour de l’opération |
 | Sport et efforts | Sport doux après 1 semaine, le reste après 1 mois | Après 1 mois | Après 1 mois. Décollement de rétine : 4 à 6 semaines, sauna compris |
@@ -5261,7 +5265,7 @@ Après une opération de la rétine : une semaine, un mois et trois mois après.
 
 Après une cataracte : une semaine, puis un mois après.
 
-La pupille est souvent dilatée ce jour-là, et la conduite déconseillée pendant 3 à 4 heures : venez accompagné si possible.
+La pupille est souvent dilatée ce jour-là. Ne conduisez pas tant que la vision reste floue, 1 à 3 heures en général. Venez accompagné si possible.
 
 #### Sources et références
 
@@ -5277,7 +5281,7 @@ La pupille est souvent dilatée ce jour-là, et la conduite déconseillée penda
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des fiches d’information de la [Société française d’ophtalmologie sur la vitrectomie (2024)](https://www.sfo-online.fr/sites/www.sfo-online.fr/files/medias/documents/12a_Vitrectomie_0.pdf) et sur [l’opération de la cataracte (2026)](https://www.sfo-online.fr/sites/www.sfo-online.fr/files/medias/documents/1%20Cataracte%20Fiche%20SFO%201.pdf). / Dernière mise à jour : 30 décembre 2026.
+Rédigé à partir des fiches d’information de la [Société française d’ophtalmologie sur la vitrectomie (2024)](https://www.sfo-online.fr/sites/www.sfo-online.fr/files/medias/documents/12a_Vitrectomie_0.pdf) et sur [l’opération de la cataracte (2026)](https://www.sfo-online.fr/sites/www.sfo-online.fr/files/medias/documents/1%20Cataracte%20Fiche%20SFO%201.pdf). / Dernière mise à jour : 31 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -6124,7 +6128,7 @@ En cas de doute, consultez le jour même.
 - Cachez un œil, puis l’autre, pour savoir si un seul œil est atteint.
 - Notez l’heure de début, et si la baisse est totale, partielle ou passagère.
 - Prenez votre ordonnance, vos lunettes et vos derniers comptes rendus.
-- Ne conduisez pas. Les pupilles seront dilatées pour l’examen, et la vision de près reste floue 3 à 4 heures.
+- Ne conduisez pas. Les pupilles seront dilatées pour l’examen, et la vision reste floue 1 à 3 heures en général.
 
 Si l’une de ces étapes vous retarde, partez sans la faire.
 
@@ -6231,7 +6235,7 @@ La technique de référence en France est la phacoémulsification : le cristalli
 
 #### L’opération de la cataracte en vidéo
 
-Vidéo de 2 min 20, sans son : le texte s’affiche à l’écran.
+Vidéo de 2 min 21, sans son : le texte s’affiche à l’écran.
 
 Lire le texte de la vidéo
 
@@ -6283,7 +6287,7 @@ L’opération dure 10 à 15 minutes.
 
 Des collyres pendant un mois.
 
-Une coque de protection la nuit, les premiers jours.
+Une coque de protection la nuit, pendant une semaine.
 
 Un contrôle au cabinet une semaine, puis un mois après.
 
@@ -6311,7 +6315,7 @@ L’opération de la cataracte se fait en ambulatoire, sous anesthésie locale, 
 
 Par de petites incisions dans la cornée, le chirurgien ouvre l’enveloppe du cristallin (capsule), fragmente le cristallin par ultrasons, l’aspire, puis place l’implant souple dans cette enveloppe. Les incisions, étanches, ne demandent en règle pas de suture.
 
-Le patient rentre chez lui le jour même, avec une coque de protection pour les premières nuits.
+Le patient rentre chez lui le jour même, avec une coque de protection à porter la nuit pendant 1 semaine.
 
 Le Dr Majoulet fait le bilan et choisit l’implant avec le patient au Cabinet Ophtalife de Boulogne-Billancourt.
 
@@ -6491,7 +6495,7 @@ Le seul traitement est la **chirurgie** : aucun collyre ni médicament ne la fai
 
 #### L’opération de la cataracte en vidéo
 
-Vidéo de 2 min 20, sans son : le texte s’affiche à l’écran.
+Vidéo de 2 min 21, sans son : le texte s’affiche à l’écran.
 
 Lire le texte de la vidéo
 
@@ -6543,7 +6547,7 @@ L’opération dure 10 à 15 minutes.
 
 Des collyres pendant un mois.
 
-Une coque de protection la nuit, les premiers jours.
+Une coque de protection la nuit, pendant une semaine.
 
 Un contrôle au cabinet une semaine, puis un mois après.
 
@@ -6707,7 +6711,7 @@ Les étapes sont :
 
 - **Récupération visuelle rapide** : 24 à 72 heures dans la majorité des cas.
 - **Collyres** antibiotique et corticoïde pendant 1 mois.
-- **Coque de protection** la nuit, les premiers jours.
+- **Coque de protection** la nuit, pendant 1 semaine.
 - Éviter de se frotter l’œil, la natation et la piscine pendant 1 mois.
 - Arrêt de travail d’une semaine, si nécessaire.
 - **Conduite** : après le contrôle d’une semaine, si la vision le permet.
@@ -6934,7 +6938,7 @@ L’intervention est indolore. Le deuxième œil est opéré habituellement 1 à
 #### Suites opératoires et récupération
 
 - **Collyres** : antibiotique et anti-inflammatoire pendant 1 mois.
-- **Protection oculaire** : coque nocturne 5 à 7 nuits ; lunettes de soleil en extérieur.
+- **Protection oculaire** : coque la nuit pendant 1 semaine ; lunettes de soleil en extérieur.
 - **Récupération visuelle** : nette amélioration dès les premiers jours, stabilité complète à 4-6 semaines.
 - **Activités** : arrêt de travail d’une semaine, si nécessaire ; conduite après le contrôle d’une semaine, si la vision le permet ; sport sans impact à partir de 1 semaine, piscine et sports de contact à partir de 1 mois.
 - **Lunettes définitives** : prescrites après stabilisation, en général vers la 4e semaine.
@@ -7116,7 +7120,7 @@ Anesthésie locale avec sédation, hospitalisation ambulatoire, durée de l’in
 #### Suites opératoires
 
 - Collyres antibiotique et anti-inflammatoire pendant 1 mois.
-- Coque oculaire nocturne 5 à 7 nuits.
+- Coque de protection la nuit, pendant 1 semaine.
 - Contrôles une semaine, puis un mois après l’opération. Mesure de l’axe de l’implant et de l’astigmatisme résiduel.
 - Évitez les chocs et les frottements de l’œil les premiers jours : une rotation significative survient, si elle doit survenir, dans les 2 premières semaines.
 - Correction définitivement stable à 4-6 semaines.
@@ -7274,7 +7278,7 @@ Les contre-indications, absolues ou relatives, comptent autant que les indicatio
 - Sécheresse oculaire sévère non contrôlée : elle dégrade l’image et accentue halos et éblouissements.
 - Kératocône, astigmatisme irrégulier, cornée déjà opérée au laser (LASIK, PKR), qui demande un calcul particulier de l’implant.
 - Dystrophie endothéliale avancée (Fuchs).
-- Métiers ou loisirs qui demandent une très bonne vision de nuit : chauffeur de nuit, pilote, chirurgien intervenant de nuit. Pour ces profils, un **implant EDOF** modéré est préférable au trifocal.
+- Métiers ou loisirs qui demandent une très bonne vision de nuit : chauffeur de nuit, pilote, chirurgien intervenant de nuit. Pour ces profils, un **implant monofocal** est à privilégier.
 - Personnalité perfectionniste ou anxieuse : facteur majeur d’insatisfaction.
 
 #### Les grandes familles d’implants
@@ -7373,7 +7377,7 @@ Le traitement, indolore, dure quelques minutes au cabinet : la **capsulotomie au
 
 #### La cataracte secondaire en vidéo
 
-Vidéo de 1 min 52, sans son : le texte s’affiche à l’écran.
+Vidéo de 1 min 53, sans son : le texte s’affiche à l’écran.
 
 Lire le texte de la vidéo
 
@@ -7411,7 +7415,7 @@ La lumière passe de nouveau.
 
 **Et ensuite ?**
 
-Ne conduisez pas en sortant : la vue reste floue 3 à 6 heures.
+Ne conduisez pas tant que la vue reste floue : 1 à 3 heures en général.
 
 Elle s’améliore dans les heures ou les jours suivants.
 
@@ -7482,7 +7486,7 @@ Il est **indolore** : vous percevez un bruit sec et une légère sensation visue
 ##### Suites immédiates
 
 - Retour à domicile après quelques minutes d’observation.
-- Vision **transitoirement floue** (dilatation) pendant 3-6 heures : il est donc recommandé de **ne pas conduire** dans les heures qui suivent.
+- Vision **transitoirement floue** (dilatation), 1 à 3 heures en général : **ne conduisez pas** tant qu’elle n’est pas redevenue nette.
 - Collyre anti-inflammatoire (AINS et/ou corticoïde) pendant 5 à 7 jours.
 - Dans certains cas, pression de l’œil contrôlée à 1 heure, surtout en cas de glaucome.
 - Visite de contrôle à 1 mois.
@@ -7527,7 +7531,7 @@ Non, la cataracte ne revient pas : le cristallin opacifié est retiré définiti
 
 ##### Puis-je conduire après un laser YAG ?
 
-Non, pas juste après un laser YAG : la pupille dilatée et la vision floue contre-indiquent la conduite pendant quelques heures. Prévoyez un accompagnant ou un taxi.
+Non, pas juste après un laser YAG : la pupille est dilatée et la vision floue. Attendez qu’elle soit redevenue nette, 1 à 3 heures en général. Prévoyez un accompagnant ou un taxi.
 
 ##### Le laser YAG est-il douloureux ?
 
@@ -10296,7 +10300,7 @@ Une **pression de l’œil (pression intraoculaire, PIO)** élevée est le princ
 
 #### Le glaucome en vidéo
 
-Vidéo de 2 min 03, sans son : le texte s’affiche à l’écran.
+Vidéo de 2 min 04, sans son : le texte s’affiche à l’écran.
 
 Lire le texte de la vidéo
 
@@ -10320,7 +10324,7 @@ Ici, ce filtre fonctionne mal : la pression peut monter et comprimer le nerf opt
 
 **Le dépistage**
 
-Dès 40 ans pour tous : un dépistage tous les 2 ans, puis tous les ans après 60 ans.
+Dès 40 ans pour tous : un dépistage tous les 2 ans, puis chaque année à partir de 50 ans.
 
 Plus tôt en cas de myopie forte, de glaucome dans la famille ou de corticoïdes prolongés.
 
@@ -10372,7 +10376,7 @@ Seul un dépistage régulier peut révéler la maladie avant qu’elle gêne.
 
 - À partir de **40 ans** pour tout le monde.
 - **Plus tôt** en cas de myopie forte, d’origine africaine, de glaucome dans la famille, de pseudo-exfoliation, de traitement prolongé par corticoïdes ou d’apnées du sommeil sévères.
-- Tous les **2 ans** ; **tous les ans** après 60 ans ou en cas de facteur de risque.
+- Tous les **2 ans** ; **chaque année** à partir de 50 ans, ou en cas de facteur de risque.
 
 #### Bilan diagnostique
 
@@ -11481,7 +11485,7 @@ Le Dr Majoulet propose des consultations de bilan ophtalmologique, de prescripti
 
 #### La presbytie en vidéo
 
-Vidéo de 1 min 56, sans son : le texte s’affiche à l’écran.
+Vidéo de 1 min 58, sans son : le texte s’affiche à l’écran.
 
 Lire le texte de la vidéo
 
@@ -11537,7 +11541,7 @@ Le bilan mesure la vision de loin et de près, un œil après l’autre.
 
 Il sert aussi à dépister des maladies silencieuses, comme le glaucome.
 
-Après 40 ans, il est conseillé tous les 1 à 2 ans.
+Il est conseillé tous les 2 ans dès 40 ans, puis chaque année à partir de 50 ans.
 
 **Quand consulter en urgence ?**
 
@@ -11553,7 +11557,9 @@ Consultation au Cabinet Ophtalife, à Boulogne-Billancourt.
 
 Examen de référence pour dépister et suivre les maladies des yeux, en 30 à 45 minutes : **acuité visuelle et réfraction**, examen de l’avant de l’œil, **tonométrie** (dépistage du glaucome), fond d’œil dilaté et **OCT** si indiqué.
 
-Rythme conseillé : tous les 1 à 2 ans après 40 ans, annuel en cas de facteur de risque (diabète, glaucome familial, myopie forte).
+Rythme conseillé : tous les 2 ans dès 40 ans, puis chaque année à partir de 50 ans.
+
+Chaque année aussi en cas de facteur de risque (diabète, glaucome familial, myopie forte).
 
 ##### [Myopie](https://docteurmajoulet.com/myopie)
 
@@ -11635,7 +11641,7 @@ Dr Alexandre Majoulet · RPPS 10101500121 · ORCID 0000-0003-1116-1937 · Cabine
 
 ##### À quelle fréquence faut-il consulter ?
 
-Adulte sans maladie des yeux : tous les 1 à 2 ans (tous les ans après 50 ans).
+Adulte sans maladie des yeux : tous les 2 ans dès 40 ans, puis chaque année à partir de 50 ans.
 
 Enfant : contrôle systématique vers 3 ans, 6 ans, puis tous les 2 ans.
 

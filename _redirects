@@ -180,10 +180,30 @@ http://www.docteurmajoulet.com/*   https://docteurmajoulet.com/:splat     301!
 # /ancienne-page   /nouvelle-page   301
 
 # ---------- Vidéos refaites le 28/12/2026 (TECH70J) : les anciens fichiers mènent aux nouveaux ----------
-/video/operation-cataracte.mp4        /video/operation-cataracte-2.mp4        301
-/video/operation-cataracte.jpg        /video/operation-cataracte-2.jpg        301
+/video/operation-cataracte.mp4        /video/operation-cataracte-3.mp4        301
+/video/operation-cataracte.jpg        /video/operation-cataracte-3.jpg        301
 /video/membrane-epiretinienne.mp4     /video/membrane-epiretinienne-2.mp4     301
 /video/membrane-epiretinienne.jpg     /video/membrane-epiretinienne-2.jpg     301
+
+# ---------- Vidéos refaites le 31/12/2026 (TECH70P) ----------
+/video/luxation-implant.mp4                 /video/luxation-implant-2.mp4               301
+/video/luxation-implant-vertical.mp4        /video/luxation-implant-2-vertical.mp4      301
+/video/luxation-implant.jpg                 /video/luxation-implant-2.jpg               301
+/video/glaucome.mp4                         /video/glaucome-2.mp4                       301
+/video/glaucome-vertical.mp4                /video/glaucome-2-vertical.mp4              301
+/video/glaucome.jpg                         /video/glaucome-2.jpg                       301
+/video/presbytie.mp4                        /video/presbytie-2.mp4                      301
+/video/presbytie-vertical.mp4               /video/presbytie-2-vertical.mp4             301
+/video/presbytie.jpg                        /video/presbytie-2.jpg                      301
+/video/dmla.mp4                             /video/dmla-2.mp4                           301
+/video/dmla-vertical.mp4                    /video/dmla-2-vertical.mp4                  301
+/video/dmla.jpg                             /video/dmla-2.jpg                           301
+/video/cataracte-secondaire.mp4             /video/cataracte-secondaire-2.mp4           301
+/video/cataracte-secondaire-vertical.mp4    /video/cataracte-secondaire-2-vertical.mp4  301
+/video/cataracte-secondaire.jpg             /video/cataracte-secondaire-2.jpg           301
+/video/operation-cataracte-2.mp4            /video/operation-cataracte-3.mp4            301
+/video/operation-cataracte-2-vertical.mp4   /video/operation-cataracte-3-vertical.mp4   301
+/video/operation-cataracte-2.jpg            /video/operation-cataracte-3.jpg            301
 
 # ---------- 5. 404 personnalisée ----------
 # Netlify sert automatiquement /404.html si présent.
