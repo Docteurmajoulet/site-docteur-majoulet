@@ -182,8 +182,12 @@ http://www.docteurmajoulet.com/*   https://docteurmajoulet.com/:splat     301!
 # ---------- Vidéos refaites le 28/12/2026 (TECH70J) : les anciens fichiers mènent aux nouveaux ----------
 /video/operation-cataracte.mp4        /video/operation-cataracte-3.mp4        301
 /video/operation-cataracte.jpg        /video/operation-cataracte-3.jpg        301
-/video/membrane-epiretinienne.mp4     /video/membrane-epiretinienne-2.mp4     301
-/video/membrane-epiretinienne.jpg     /video/membrane-epiretinienne-2.jpg     301
+/video/membrane-epiretinienne.mp4     /video/membrane-epiretinienne-3.mp4     301
+/video/membrane-epiretinienne.jpg     /video/membrane-epiretinienne-3.jpg     301
+/video/membrane-epiretinienne-2.mp4                /video/membrane-epiretinienne-3.mp4                301
+/video/membrane-epiretinienne-2-vertical.mp4       /video/membrane-epiretinienne-3-vertical.mp4       301
+/video/membrane-epiretinienne-2.jpg                /video/membrane-epiretinienne-3.jpg                301
+/video/membrane-epiretinienne-2-960.webp           /video/membrane-epiretinienne-3-960.webp           301
 
 # ---------- Vidéos refaites le 31/12/2026 (TECH70P) ----------
 /video/luxation-implant.mp4                 /video/luxation-implant-2.mp4               301

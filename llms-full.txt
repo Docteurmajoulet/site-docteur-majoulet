@@ -1553,11 +1553,11 @@ Pour prévenir la DMLA : **arrêter le tabac**, manger des légumes verts (luté
 
 #### Quels examens pour diagnostiquer la DMLA ?
 
-Trois examens sans douleur se complètent pour poser le diagnostic :
+Le fond d’œil et l’OCT se font dans tous les cas, sans douleur. Un troisième examen les complète au besoin :
 
 - **Fond d’œil** après dilatation pupillaire : recherche de drusen, altérations pigmentaires, hémorragies.
 - **OCT maculaire** (tomographie en cohérence optique) : l’examen de référence. En quelques secondes, il donne une image en coupe de la rétine et montre œdème, néovaisseaux et atrophie.
-- **OCT-angiographie** ou **angiographie à la fluorescéine / vert d’indocyanine** : visualise directement les néovaisseaux lorsqu’une forme exsudative est suspectée.
+- **OCT-angiographie** ou **angiographie à la fluorescéine / vert d’indocyanine** : visualise directement les néovaisseaux, quand l’OCT ne suffit pas à confirmer une forme humide.
 
 Au Cabinet Ophtalife, l’**OCT maculaire est réalisé sur place, le jour même de la consultation**. Si une forme humide est suspectée : consultation en urgence et, si l’indication est confirmée, **injection intravitréenne sans délai** dans la salle dédiée du cabinet.
 
@@ -1584,7 +1584,7 @@ Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
 
 Le protocole habituel est :
 
-1. **Au début** (phase d’induction) : 3 à 4 injections mensuelles pour contrôler l’œdème et les néovaisseaux.
+1. **Au début** (phase d’induction) : 3 à 4 injections mensuelles pour contrôler l’œdème et les néovaisseaux. La première se fait dans la semaine qui suit le diagnostic.
 2. **Ensuite** (« Treat & Extend ») : l’intervalle entre les injections est adapté peu à peu, de 6 à 16 semaines, selon l’OCT à chaque visite.
 
 Une injection intravitréenne permet d’administrer un médicament dans le vitré, le gel transparent à l’intérieur de l’œil, au contact de la rétine. L’aiguille, ultra-fine, entre en arrière du limbe, en pars plana.
@@ -1658,7 +1658,7 @@ Une consultation est nécessaire **dans les 24 à 48 heures** : le cabinet prév
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 31 décembre 2026.
+Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2026)](https://doi.org/10.1159/oph/aeeag010). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 31 décembre 2026.
 
 **Votre suivi rétinien à Boulogne-Billancourt**
 
@@ -1824,7 +1824,9 @@ Ce rythme est adapté au stade, et resserré en cas de signe d’activité.
 
 ##### Autosurveillance quotidienne : la grille d’Amsler
 
-Faites le test de la [**grille d’Amsler**](https://docteurmajoulet.com/grille-amsler) une fois par jour, chaque œil séparément. C’est le meilleur moyen de repérer, entre deux consultations, une déformation nouvelle des lignes, premier signe d’un éventuel passage à la forme humide.
+Faites le test de la [**grille d’Amsler**](https://docteurmajoulet.com/grille-amsler) une fois par jour, chaque œil séparément. C’est un moyen simple de repérer, entre deux consultations, une déformation nouvelle des lignes, premier signe d’un éventuel passage à la forme humide.
+
+La grille ne voit pas tout. Si, en dehors du test, des lignes ondulent ou une tache apparaît, consultez sous 24 à 48 heures, même si la grille vous paraît normale.
 
 **Le risque à connaître : la conversion en forme humide.** Une DMLA sèche peut se compliquer de néovaisseaux ([forme humide](https://docteurmajoulet.com/dmla-humide)), en particulier quand l’autre œil en est déjà atteint. Déformation nouvelle des lignes, tache centrale, baisse rapide de la vision : consultation **sous 24-48 h**. Créneaux d’urgence au cabinet, OCT sur place, [injection sans délai](https://docteurmajoulet.com/injection-intravitreenne) si l’indication est confirmée.
 
@@ -1881,7 +1883,7 @@ Rédigé à partir des [recommandations de la Fédération France Macula sur la 
 ### DMLA humide (exsudative)
 
 - URL : https://docteurmajoulet.com/dmla-humide
-- Description : DMLA humide : néovaisseaux de type 1, 2 ou 3, vasculopathie polypoïdale. Diagnostic OCT et injections anti-VEGF sans délai au cabinet, à Boulogne.
+- Description : DMLA humide ou exsudative : comprendre votre compte rendu (néovaisseaux de type 1, 2 ou 3) et les injections anti-VEGF, sans délai au cabinet, à Boulogne.
 - Relu le : 2026-12-04
 
 Néovaisseaux de type 1, 2 ou 3, vasculopathie polypoïdale : comprendre votre compte rendu
@@ -2058,7 +2060,7 @@ Le traitement de fond reste le même pour tous : les anti-VEGF. Le sous-type éc
 
 - **OCT maculaire** : en quelques secondes, une « coupe » de la rétine montre le liquide, les décollements et les bosses de l’épithélium pigmentaire. C’est l’examen du suivi, répété à chaque visite.
 - **OCT-angiographie** : sans piqûre ni colorant, elle dessine le réseau des néovaisseaux et aide à les classer.
-- **Angiographie à la fluorescéine ou au vert d’indocyanine** : un colorant injecté dans une veine du bras éclaire les vaisseaux du fond d’œil. Le vert d’indocyanine est l’examen de référence pour les néovaisseaux de type 1 et la recherche de polypes. Ces examens servent surtout au bilan initial et aux formes atypiques.
+- **Angiographie à la fluorescéine ou au vert d’indocyanine** : un colorant injecté dans une veine du bras éclaire les vaisseaux du fond d’œil. Le vert d’indocyanine est l’examen de référence pour les néovaisseaux de type 1 et la recherche de polypes. Ces examens ne sont plus systématiques : ils servent quand l’OCT ne suffit pas à confirmer le diagnostic, ou quand les injections n’agissent pas comme prévu.
 
 Au Cabinet Ophtalife, l’**OCT est réalisé sur place, le jour même**. Si une forme humide est suspectée : consultation en urgence et, si l’indication est confirmée, **injection sans délai** dans la salle dédiée du cabinet.
 
@@ -2067,6 +2069,8 @@ Au Cabinet Ophtalife, l’**OCT est réalisé sur place, le jour même**. Si une
 Le traitement de référence est l’**injection intravitréenne d’anti-VEGF**, quelle que soit la variété de néovaisseaux.
 
 Les médicaments disponibles et remboursés en France sont l’aflibercept (Eylea et ses biosimilaires, et la forme haute dose Eylea 8 mg), le ranibizumab (Lucentis et ses biosimilaires) et le faricimab (Vabysmo).
+
+La première injection se fait **dans la semaine qui suit le diagnostic**.
 
 Le schéma habituel : une phase de démarrage de 3 à 4 injections mensuelles, puis un espacement progressif, de 6 à 16 semaines, réglé sur l’OCT à chaque visite (« Treat & Extend »).
 
@@ -2113,9 +2117,19 @@ Seule la vasculopathie polypoïdale fait exception partielle, avec une photothé
 
 ##### Combien d’injections faut-il ?
 
-Trois ou quatre injections mensuelles au début. Ensuite, elles sont de plus en plus espacées tant que la rétine reste sèche à l’OCT, jusqu’à 12 à 16 semaines chez certains patients.
+Trois ou quatre injections mensuelles au début. Ensuite, elles sont de plus en plus espacées tant que la maladie reste calme à l’OCT, jusqu’à 12 à 16 semaines chez certains patients.
 
 Le nombre total varie d’une personne à l’autre : le traitement dure le plus souvent plusieurs années. Le rythme est revu à chaque visite.
+
+##### Il reste du liquide sur mon OCT, est-ce grave ?
+
+Pas toujours : tout dépend de l’endroit.
+
+**Sous la rétine** (liquide « sous-rétinien »), une petite quantité qui reste stable peut être tolérée.
+
+**Dans la rétine** (liquide « intrarétinien »), il faut le réduire le plus possible, car il est associé à une moins bonne vision.
+
+Si le liquide augmente ou revient, les injections sont rapprochées.
 
 ##### Les injections seront-elles à vie ?
 
@@ -2123,7 +2137,9 @@ Le traitement est prolongé, souvent sur plusieurs années, car la maladie reste
 
 Chez beaucoup de patients stabilisés, les injections sont espacées à 12-16 semaines ; chez certains, une pause sous surveillance rapprochée est possible.
 
-L’arrêt complet expose à la récidive : la décision se prend au cas par cas, sur l’OCT.
+L’arrêt complet expose à la récidive : la maladie reprend chez 20 à 50 % des patients dans les 1 à 2 ans.
+
+La décision se prend au cas par cas, sur l’OCT.
 
 ##### L’injection fait-elle mal ?
 
@@ -2159,7 +2175,7 @@ Non traitée, la forme humide altère en revanche rapidement la vision centrale 
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 4 décembre 2026 · Dernière mise à jour : 31 décembre 2026.
+Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2026)](https://doi.org/10.1159/oph/aeeag010). / Dernière révision : 4 décembre 2026 · Dernière mise à jour : 31 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -2662,13 +2678,13 @@ OCT chaque mois, injection seulement en cas de reprise (œdème, liquide, baisse
 
 **Le protocole de référence actuel pour la DMLA humide**.
 
-Une injection à chaque visite ; si l’œil reste « sec » à l’OCT, l’intervalle s’allonge de 2 semaines à chaque fois, jusqu’à 12 à 16 semaines selon le médicament. Visites et injections sont réduites au minimum nécessaire.
+Une injection à chaque visite ; si la maladie reste calme à l’OCT, l’intervalle s’allonge de 2 à 4 semaines à chaque fois, jusqu’à 12 à 16 semaines selon le médicament. Visites et injections sont réduites au minimum nécessaire.
 
 ##### Schéma fixe
 
 Intervalle fixe entre les injections (souvent un ou deux mois), sans adaptation à la réponse. Utilisé dans certains essais ou quand le suivi est difficile.
 
-**Trois rythmes possibles, sur un an.** Exemples schématiques : les chiffres sont des intervalles en semaines. À la demande, l’injection n’a lieu qu’en cas de reprise. En Treat & Extend, l’intervalle s’allonge tant que l’œil reste sec. Avec le rythme fixe, il ne change pas.
+**Trois rythmes possibles, sur un an.** Exemples schématiques : les chiffres sont des intervalles en semaines. À la demande, l’injection n’a lieu qu’en cas de reprise. En Treat & Extend, l’intervalle s’allonge tant que la maladie reste calme. Avec le rythme fixe, il ne change pas.
 
 #### Risques et complications
 
@@ -2714,6 +2730,8 @@ Il est recommandé de venir accompagné ou d’utiliser un transport adapté.
 
 Arrêter les injections expose à une **récidive** : les néovaisseaux repoussent dans la DMLA, l’œdème revient dans l’OMD ou l’OVR, avec une **baisse de vision parfois définitive**. D’où l’importance de respecter le suivi.
 
+Dans la DMLA humide, la maladie reprend chez 20 à 50 % des patients dans les 1 à 2 ans qui suivent l’arrêt.
+
 ##### Les injections se font-elles en hôpital ou en cabinet ?
 
 Les deux : les injections se font au **cabinet**, dans une salle dédiée aux normes, ou à l’**hôpital** ou en **clinique**.
@@ -2724,7 +2742,7 @@ Au Cabinet Ophtalife, elles ont lieu dans une **salle dédiée** aux normes ISO 
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de la SFO et de la Société française d’hygiène hospitalière sur les injections intravitréennes (2019)](https://doi.org/10.1016/j.jfo.2019.11.002) et du [consensus EURETINA sur les injections intravitréennes (2018)](https://doi.org/10.1159/000486145). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 31 décembre 2026.
+Rédigé à partir des [recommandations de la SFO et de la Société française d’hygiène hospitalière sur les injections intravitréennes (2019)](https://doi.org/10.1016/j.jfo.2019.11.002), du [consensus EURETINA sur les injections intravitréennes (2018)](https://doi.org/10.1159/000486145) et des [recommandations EURETINA sur la DMLA néovasculaire (2026)](https://doi.org/10.1159/oph/aeeag010). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 31 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -2840,6 +2858,8 @@ La grille d’Amsler est un outil de **dépistage**, pas de diagnostic : elle ne
 Certaines lésions débutantes ne donnent aucune anomalie visible sur la grille, car le cerveau « comble » les petites zones manquantes. L’œil dominant peut aussi masquer l’atteinte de l’autre.
 
 Testez donc **chaque œil séparément** et gardez votre **suivi ophtalmologique régulier**, même quand le test est normal.
+
+Si, en dehors du test, des lignes ondulent ou une tache apparaît, consultez sous 24 à 48 heures, même si la grille vous paraît normale.
 
 #### Questions fréquentes
 
@@ -3871,7 +3891,7 @@ Il existe deux types de membranes épirétiniennes : certaines restent stables p
 
 #### La membrane épirétinienne en vidéo
 
-Vidéo de 2 min 48, sans son : le texte s’affiche à l’écran.
+Vidéo de 2 min 48, commentée par le Dr Majoulet. / Le texte s’affiche aussi à l’écran.
 
 Lire le texte de la vidéo
 
@@ -10776,7 +10796,7 @@ Rédigé à partir des [recommandations de la Société européenne du glaucome 
 
 - URL : https://docteurmajoulet.com/secheresse-oculaire
 - Description : Yeux secs, blépharite, chalazions à répétition : bilan de la surface oculaire et traitements (soins des paupières, IPL, bouchons méatiques) à Boulogne (92).
-- Relu le : 2026-09-01
+- Relu le : 2026-12-31
 
 Yeux secs, paupières irritées, chalazions : les comprendre et les traiter (soins des paupières, IPL, bouchons méatiques)
 
@@ -11244,7 +11264,7 @@ Signalez vos yeux secs dès le bilan avant l’[opération de la cataracte](http
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Society) : [rapport sur le diagnostic de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.033) et [rapport sur la prise en charge de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.039). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 31 décembre 2026.
+Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Society) : [rapport sur le diagnostic de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.033) et [rapport sur la prise en charge de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.039). / Dernière révision : 31 décembre 2026 · Dernière mise à jour : 31 décembre 2026.
 
 #### Sources et références
 

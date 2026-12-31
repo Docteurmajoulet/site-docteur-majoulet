@@ -123,6 +123,13 @@ for (const nom of choisis) {
     await lancer(page); await page.waitForFunction(() => !document.querySelector('.ecoute'), null, { timeout: 60000 });
     const tout = (await dit(page)).join(' '); assert.match(tout, /À faire examiner immédiatement : Rougeur qui apparaît/); assert.match(tout, /N 2 O|protoxyde/); assert.match(tout, /24 heures sur 24/);
   }, { duree: 1 });
+  // TECH70Q : une vidéo commentée et la lecture de la page ne parlent jamais en même temps
+  await essai('une seule voix à la fois, page ou vidéo', 390, 'membrane-epiretinienne', async page => {
+    await lancer(page); await page.waitForFunction(() => window.dit.length === 1);
+    await page.evaluate(() => { document.querySelector('video').play().catch(() => {}); });
+    await page.waitForFunction(() => document.querySelector('.ecoute-principal').textContent === 'Reprendre'); assert.equal(await page.evaluate(() => window.speechSynthesis.speaking), false, 'la page parle pendant la vidéo');
+    await page.locator('.ecoute-principal').click(); await page.waitForFunction(() => window.dit.length === 2); assert.equal(await page.evaluate(() => document.querySelector('video').paused), true, 'la vidéo parle pendant la lecture');
+  }, { duree: 60000 });
   await essai('page quittée : la voix s’arrête', 390, 'dmla', async page => {
     await lancer(page); await page.waitForFunction(() => window.dit.length === 1); const n = await page.evaluate(() => window.annule);
     await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pagehide'))); assert.ok(await page.evaluate(() => window.annule) > n); assert.equal(await page.locator('.ecoute').count(), 0);
