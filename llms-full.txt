@@ -1658,7 +1658,7 @@ Une consultation est nécessaire **dans les 24 à 48 heures** : le cabinet prév
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 31 décembre 2026.
+Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2026)](https://doi.org/10.1159/oph/aeeag010). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 31 décembre 2026.
 
 **Votre suivi rétinien à Boulogne-Billancourt**
 
@@ -1881,7 +1881,7 @@ Rédigé à partir des [recommandations de la Fédération France Macula sur la 
 ### DMLA humide (exsudative)
 
 - URL : https://docteurmajoulet.com/dmla-humide
-- Description : DMLA humide : néovaisseaux de type 1, 2 ou 3, vasculopathie polypoïdale. Diagnostic OCT et injections anti-VEGF sans délai au cabinet, à Boulogne.
+- Description : DMLA humide ou exsudative : comprendre votre compte rendu (néovaisseaux de type 1, 2 ou 3) et les injections anti-VEGF, sans délai au cabinet, à Boulogne.
 - Relu le : 2026-12-04
 
 Néovaisseaux de type 1, 2 ou 3, vasculopathie polypoïdale : comprendre votre compte rendu
@@ -2159,7 +2159,7 @@ Non traitée, la forme humide altère en revanche rapidement la vision centrale 
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2014)](https://doi.org/10.1136/bjophthalmol-2014-305702). / Dernière révision : 4 décembre 2026 · Dernière mise à jour : 31 décembre 2026.
+Rédigé à partir de la [fiche mémo de la HAS sur la DMLA (2022)](https://www.has-sante.fr/jcms/p_3383781/fr/degenerescence-maculaire-liee-a-l-age) et des [recommandations EURETINA sur la DMLA néovasculaire (2026)](https://doi.org/10.1159/oph/aeeag010). / Dernière révision : 4 décembre 2026 · Dernière mise à jour : 31 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 

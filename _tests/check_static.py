@@ -1025,6 +1025,13 @@ def check(root):
     for name, pg in pages.items():
         _bad = len(re.findall(r'<span class="btn-more">[^\s<]', pg.txt))
         if _bad: E(f'{name} : {_bad} <span class="btn-more"> sans espace en tête (nom accessible « rendez-voussur Doctolib ») — TECH21BG')
+    # ---- TECH70O-2026-12-31 : même règle pour « Appeler le cabinet » et la rangée de liens .cta-links. L'écart visible vient du CSS ; sans espace
+    # dans le HTML, les robots, les assistants et la copie du texte lisent « Appelerle cabinet » et « horairesVenir de Paris »
+    for name, pg in pages.items():
+        _bad = len(re.findall(r'[^\s>]<span class="lbl-more">[^\s<]', pg.txt))
+        if _bad: E(f'{name} : {_bad} <span class="lbl-more"> collé au mot précédent (« Appelerle cabinet ») — TECH70O')
+        _bad = sum(x.count('</a><a') for x in re.findall(r'<p class="[^"]*\bcta-links\b[^"]*">(.*?)</p>', pg.txt, re.S))
+        if _bad: E(f'{name} : {_bad} lien(s) de la rangée .cta-links collés l’un à l’autre, sans espace dans le HTML — TECH70O')
     _bg = css_txt.count('TECH21BG-2026-09-16')
     if _bg != 1: E(f'main.css : bloc TECH21BG (nom accessible des boutons Doctolib) attendu une fois, trouvé {_bg}')
     else:

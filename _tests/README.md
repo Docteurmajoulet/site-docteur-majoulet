@@ -298,6 +298,8 @@ Depuis le tour 21 (TECH21BG-2026-09-16), le complément « sur Doctolib » des b
 (46 occurrences) et sa marge CSS est annulée : l'arbre d'accessibilité lisait « PRENDRE RENDEZ-VOUSSUR DOCTOLIB » / « CRÉNEAU URGENCESUR DOCTOLIB »
 (l'espace n'était qu'une marge). `check_static.py` refuse tout `span.btn-more` sans espace en tête et exige la règle ; `browser.mjs` lit les noms
 accessibles des liens Doctolib dans l'arbre CDP sur /dmla, /decollement-retine et /pathologies à 1 366 px (aucun « …VOUSSUR… », « … SUR DOCTOLIB » présent).
+Depuis le 31/12/2026 (TECH70O), même règle pour « Appeler le cabinet » (`span.lbl-more` précédé d'un espace) et pour les liens de la rangée
+`.cta-links`, séparés par un espace : l'écart visible vient du CSS, mais le texte lu par les robots donnait « Appelerle cabinet ».
 
 Depuis le tour 21 (TECH21BH-2026-09-16), un `.key-facts` sans tuile `.key-fact` (dix-sept blocs de sept pages : « titre + paragraphe » de
 /le-dr-majoulet, /contact et /ophtalmologue-boulogne-billancourt, « L'essentiel en 30 secondes » des fiches implants et de /photocoagulation-laser, écrits
