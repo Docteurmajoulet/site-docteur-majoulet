@@ -9776,6 +9776,15 @@ body.page-pathologies .hub:has(+ .vue) {
         grid-column: 2;
     }
 }
+/* Ordinateur : le croquis prend la hauteur du texte (titre compris, 518 px). Plus large que sa colonne, il déborde
+   dans la marge de gauche ; la colonne de texte ne bouge pas. */
+@media (min-width: 75em) {
+    .accueil-croquis {
+        justify-self: end;
+        width: min(44.25rem, 50vw - 4rem);
+        margin-right: -1.5rem;
+    }
+}
 body.page-index .accueil-pratique h2 {
     margin: 0;
     grid-area: 1 / 2;
