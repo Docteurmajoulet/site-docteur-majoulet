@@ -1584,7 +1584,7 @@ Dr Alexandre Majoulet, chirurgien ophtalmologue – rétinologue
 
 Le protocole habituel est :
 
-1. **Au début** (phase d’induction) : 3 à 4 injections mensuelles pour contrôler l’œdème et les néovaisseaux.
+1. **Au début** (phase d’induction) : 3 à 4 injections mensuelles pour contrôler l’œdème et les néovaisseaux. La première se fait dans la semaine qui suit le diagnostic.
 2. **Ensuite** (« Treat & Extend ») : l’intervalle entre les injections est adapté peu à peu, de 6 à 16 semaines, selon l’OCT à chaque visite.
 
 Une injection intravitréenne permet d’administrer un médicament dans le vitré, le gel transparent à l’intérieur de l’œil, au contact de la rétine. L’aiguille, ultra-fine, entre en arrière du limbe, en pars plana.
@@ -2070,6 +2070,8 @@ Le traitement de référence est l’**injection intravitréenne d’anti-VEGF**
 
 Les médicaments disponibles et remboursés en France sont l’aflibercept (Eylea et ses biosimilaires, et la forme haute dose Eylea 8 mg), le ranibizumab (Lucentis et ses biosimilaires) et le faricimab (Vabysmo).
 
+La première injection se fait **dans la semaine qui suit le diagnostic**.
+
 Le schéma habituel : une phase de démarrage de 3 à 4 injections mensuelles, puis un espacement progressif, de 6 à 16 semaines, réglé sur l’OCT à chaque visite (« Treat & Extend »).
 
 Dans les grands essais, plus de 9 patients traités sur 10 ont évité une baisse de vision importante (essais [MARINA (NEJM, 2006)](https://doi.org/10.1056/NEJMoa054481) et [ANCHOR (NEJM, 2006)](https://doi.org/10.1056/NEJMoa062655)).
@@ -2119,13 +2121,25 @@ Trois ou quatre injections mensuelles au début. Ensuite, elles sont de plus en 
 
 Le nombre total varie d’une personne à l’autre : le traitement dure le plus souvent plusieurs années. Le rythme est revu à chaque visite.
 
+##### Il reste du liquide sur mon OCT, est-ce grave ?
+
+Pas toujours : tout dépend de l’endroit.
+
+**Sous la rétine** (liquide « sous-rétinien »), une petite quantité qui reste stable peut être tolérée.
+
+**Dans la rétine** (liquide « intrarétinien »), il faut le réduire le plus possible, car il est associé à une moins bonne vision.
+
+Si le liquide augmente ou revient, les injections sont rapprochées.
+
 ##### Les injections seront-elles à vie ?
 
 Le traitement est prolongé, souvent sur plusieurs années, car la maladie reste chronique.
 
 Chez beaucoup de patients stabilisés, les injections sont espacées à 12-16 semaines ; chez certains, une pause sous surveillance rapprochée est possible.
 
-L’arrêt complet expose à la récidive : la décision se prend au cas par cas, sur l’OCT.
+L’arrêt complet expose à la récidive : la maladie reprend chez 20 à 50 % des patients dans les 1 à 2 ans.
+
+La décision se prend au cas par cas, sur l’OCT.
 
 ##### L’injection fait-elle mal ?
 
@@ -2715,6 +2729,8 @@ Il est recommandé de venir accompagné ou d’utiliser un transport adapté.
 ##### Que se passe-t-il si j’arrête les injections ?
 
 Arrêter les injections expose à une **récidive** : les néovaisseaux repoussent dans la DMLA, l’œdème revient dans l’OMD ou l’OVR, avec une **baisse de vision parfois définitive**. D’où l’importance de respecter le suivi.
+
+Dans la DMLA humide, la maladie reprend chez 20 à 50 % des patients dans les 1 à 2 ans qui suivent l’arrêt.
 
 ##### Les injections se font-elles en hôpital ou en cabinet ?
 
