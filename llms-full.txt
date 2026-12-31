@@ -1998,7 +1998,7 @@ Tant que la fuite coule, le mur s’abîme ; asséché vite, il retrouve en gran
 
 #### D’où viennent les néovaisseaux ?
 
-Sous la rétine se trouve la **choroïde**, une couche très riche en vaisseaux qui la nourrit. Les deux sont séparées par un film d’appui, la **membrane de Bruch**, doublé d’une couche de cellules nourricières, l’**épithélium pigmentaire**.
+Sous la rétine se trouve la **choroïde**, une couche très riche en vaisseaux qui la nourrit. Les deux sont séparées par un film d’appui, la [**membrane de Bruch**](https://docteurmajoulet.com/rupture-membrane-bruch#qu-est-ce-que-la-membrane-de-bruch), doublé d’une couche de cellules nourricières, l’**épithélium pigmentaire**.
 
 Avec l’âge et l’accumulation de [**drusen**](https://docteurmajoulet.com/drusen), ce plancher s’abîme. La rétine en souffrance émet alors un signal chimique de détresse, le **VEGF**, qui commande la pousse de vaisseaux de secours.
 
@@ -2279,7 +2279,7 @@ OCT maculaire sur place, le jour même : les drusen sont mesurés et comparés d
 
 Les cellules visuelles comptent parmi les plus actives du corps : elles se renouvellent en permanence et produisent beaucoup de déchets. Sous elles, une couche de cellules nourricières, l’**épithélium pigmentaire**, joue les éboueurs : elle digère ces déchets et les évacue vers la **choroïde**, le réseau de vaisseaux qui tapisse le fond de l’œil.
 
-Avec les années, le service d’évacuation se fatigue. Une partie des déchets (des graisses et des protéines) reste sur place et s’entasse en petits monticules entre l’épithélium pigmentaire et sa membrane d’appui, la membrane de Bruch. Ce sont les drusen : au fond d’œil, de petites taches jaune pâle.
+Avec les années, le service d’évacuation se fatigue. Une partie des déchets (des graisses et des protéines) reste sur place et s’entasse en petits monticules entre l’épithélium pigmentaire et sa membrane d’appui, la [membrane de Bruch](https://docteurmajoulet.com/rupture-membrane-bruch#qu-est-ce-que-la-membrane-de-bruch). Ce sont les drusen : au fond d’œil, de petites taches jaune pâle.
 
 **Macula normale.** Au centre de la macula, la rétine forme un léger creux : la fovéa.
 
@@ -2759,6 +2759,8 @@ Test quotidien d’autosurveillance de la macula : DMLA et maculopathies
 La **grille d’Amsler** est un test simple pour **surveiller soi-même sa macula**, le centre de la rétine. Fait chez soi en moins d’une minute, il sert à repérer tôt une [**DMLA**](https://docteurmajoulet.com/dmla), ou l’aggravation d’une DMLA connue.
 
 Il s’adresse aux plus de 55 ans, surtout en cas de **drusen**, de DMLA déjà connue sur un œil ou d’antécédents familiaux.
+
+Il sert aussi à surveiller une [rupture de la membrane de Bruch](https://docteurmajoulet.com/rupture-membrane-bruch), une fissure sous la rétine.
 
 #### La grille d’Amsler en vidéo
 
@@ -5714,6 +5716,8 @@ Ses signes habituels :
 
 Voir [le décollement du vitré en vidéo](https://docteurmajoulet.com/decollement-posterieur-vitre#video-vitre-titre).
 
+Le vitré peut aussi tirer sur un vaisseau au bord du nerf optique : voir [Hémorragie prépapillaire](https://docteurmajoulet.com/hemorragie-prepapillaire).
+
 **Décollement postérieur du vitré.** Avec l’âge, le gel vitréen se décolle de la surface de la rétine. Là où une adhérence est anormalement forte, il tire sur la rétine.
 
 **Corps flottants et éclairs.** Mouches, filaments ou anneau qui bougent avec le regard ; éclairs lumineux brefs, souvent latéraux.
@@ -6599,7 +6603,7 @@ Opération à la Clinique Jouvenet, à Paris.
 
 - **Baisse progressive et indolore** de la vision.
 - **Éblouissement**, halos autour des lumières (surtout en conduite nocturne).
-- **Contrastes et couleurs moins bien perçus** : teintes « jaunies ».
+- **Contrastes et [couleurs](https://docteurmajoulet.com/daltonisme#trouble-acquis) moins bien perçus** : teintes « jaunies ».
 - **Myopisation** : lunettes à changer souvent ; un presbyte peut lire sans lunettes.
 - **Vision dédoublée d’un seul œil** (diplopie monoculaire).
 - Aucune douleur ni rougeur : la cataracte est **toujours indolore**.
@@ -8531,7 +8535,7 @@ Les symptômes sont habituellement **progressifs** et augmentent avec l’œdèm
 - **Baisse de la vision centrale**, parfois ressentie d’abord comme une lecture « laborieuse ».
 - **Métamorphopsies** (lignes droites déformées) sur la grille d’Amsler.
 - **Scotome relatif central** (zone floue ou grise au centre).
-- Perception de **couleurs ternes** (dyschromatopsie).
+- Perception de **couleurs ternes** ([dyschromatopsie](https://docteurmajoulet.com/daltonisme#trouble-acquis)).
 - Dans le syndrome d’Irvine-Gass : baisse visuelle inattendue plusieurs semaines après une chirurgie de cataracte réputée simple.
 
 #### Diagnostic par OCT maculaire
@@ -8751,7 +8755,7 @@ La CRSC fait partie des **pachychoroïdopathies** (choroïde anormalement épais
 - **Baisse de la vision** d’un œil, généralement modérée (5-8/10).
 - **Métamorphopsies** (lignes déformées).
 - **Micropsie** : objets perçus plus petits par l’œil atteint.
-- **Dyschromatopsie** : couleurs « ternes », « délavées ».
+- **[Dyschromatopsie](https://docteurmajoulet.com/daltonisme#trouble-acquis)** : couleurs « ternes », « délavées ».
 - **Scotome central relatif** avec sensation de « tache grise » au centre.
 - Aucune douleur, aucune rougeur : la CRSC est **toujours indolore**.
 
@@ -10033,7 +10037,7 @@ Essais cliniques en cours (thérapie génique, médicaments).
 
 ##### Dystrophie des cônes / cônes-bâtonnets
 
-Les cônes sont surtout atteints : photophobie intense, baisse de la vision centrale et couleurs mal perçues (dyschromatopsie).
+Les cônes sont surtout atteints : photophobie intense, baisse de la vision centrale et couleurs mal perçues ([dyschromatopsie](https://docteurmajoulet.com/daltonisme#trouble-acquis)).
 
 ##### Maladie de Best (vitelliforme)
 

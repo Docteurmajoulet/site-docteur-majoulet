@@ -12,6 +12,7 @@ page, sans chiffre ni promesse. L'accueil et /le-dr-majoulet gardent le portrait
 import glob, hashlib, html, json, os, re, subprocess, sys, tempfile
 
 ICI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, ICI); import schemas_images
 DOMAINE = 'https://docteurmajoulet.com'
 PORTRAIT = {'index', 'le-dr-majoulet'}
 SIGNATURE = ('Dr Alexandre Majoulet', 'Ophtalmologue rétinologue • Boulogne & Paris 16')
@@ -76,8 +77,10 @@ CARTES = {
 
 
 def schema(t, n):
-    s = re.findall(r'<svg class="schema-svg".*?</svg>', t, re.S)
-    return re.sub(r' (?:aria-hidden|role|aria-label)="[^"]*"', '', s[n])
+    """Le n-ième schéma de la page ; s'il est affiché en image (TECH70R), son original dans _tests/schemas/."""
+    s = re.findall(r'<svg class="schema-svg".*?</svg>|<img class="schema-svg"[^>]*>', t, re.S)[n]
+    if s.startswith('<img'): s = schemas_images.source(re.search(r'src="/img/schema-([a-z0-9-]+)-\d+\.jpg"', s).group(1))
+    return re.sub(r' (?:aria-hidden|role|aria-label)="[^"]*"', '', s)
 
 
 def cartes(root):

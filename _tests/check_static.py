@@ -1302,6 +1302,14 @@ def check(root):
             if 'aria-hidden="true"' in _m.group(0):
                 if not re.match(r'\s*<figcaption\b[^>]*>\s*\S', pg.txt[_m.start() + len(_bloc):]): E(f'{name} : schéma masqué aux lecteurs d’écran sans légende juste après — TECH69BB')
             elif not re.search(r'role="img"[^>]*aria-label="[^"]{20,}"', _m.group(0)): E(f'{name} : schéma ni décoratif (aria-hidden) ni décrit (role="img" + aria-label) — TECH69BB')
+    # ---- TECH70R-2026-12-31 : schémas affichés en image, avec le filigrane du cabinet (_tests/schemas_images.py), pour Google Images. Chacun
+    # garde son original vectoriel, une description, le chargement différé et sa légende.
+    for name, pg in pages.items():
+        for _m in re.finditer(r'<img [^>]*src="/img/schema-([^"]*)"[^>]*>', pg.txt):
+            _o = re.fullmatch(r'([a-z0-9-]+)-\d+\.jpg', _m.group(1))
+            if not _o or not os.path.isfile(os.path.join(root, '_tests/schemas', _o.group(1) + '.svg')): E(f'{name} : schéma en image sans original dans _tests/schemas/ ({_m.group(1)}) — TECH70R')
+            if 'class="schema-svg"' not in _m.group(0) or 'loading="lazy"' not in _m.group(0) or not re.search(r'alt="[^"]{20,}"', _m.group(0)): E(f'{name} : schéma en image sans classe, description ou chargement différé ({_m.group(1)}) — TECH70R')
+            if not re.match(r'\s*</picture>\s*<figcaption\b[^>]*>\s*\S', pg.txt[_m.end():]): E(f'{name} : schéma en image sans légende juste après ({_m.group(1)}) — TECH70R')
     # ---- TECH70A-2026-12-26 : après une opération, la même consigne sur toutes les fiches de chirurgie. Neuf fiches ne donnaient aucun
     # signe d'alerte ; chacune porte la phrase ci-dessous, mot pour mot, et renvoie à /apres-operation. Le protoxyde d'azote est contre-indiqué
     # tant qu'il reste du gaz ET au moins 3 mois après l'opération (résumé des caractéristiques du produit, ANSM) : jamais l'un sans l'autre.

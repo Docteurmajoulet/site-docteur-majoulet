@@ -141,6 +141,10 @@ références en anglais sont balisés `<em lang="en">` (WCAG 3.1.2).
 Les chapôs en `<div>` des familles m2/m3 gardent le `padding: 60px 0` sous 30 em de leurs anciennes `<section>` (règle en fin de `main.css`, exigée par
 `check_static.py`) : rendu identique au pixel (captures 390/1366 comparées).
 
+Depuis le 31/12/2026 (TECH70R), dix schémas sont affichés en images (`img/schema-*`, avec le filigrane du cabinet) pour Google Images,
+qui ne documente pas les SVG écrits dans la page. L'original vectoriel est dans `_tests/schemas/` ; `python3 _tests/schemas_images.py --write`
+refait les images (voir son en-tête : un dessin modifié change de nom, à cause du cache d'un an).
+
 ## Vocabulaire schema.org
 
 `check_static.py` confronte chaque bloc JSON-LD au vocabulaire schema.org (`_tests/schemaorg_vocab.json` : types, propriétés

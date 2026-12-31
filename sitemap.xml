@@ -57,6 +57,9 @@
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
         <image:image>
+            <image:loc>https://docteurmajoulet.com/img/schema-decollement-de-retine-1200.jpg</image:loc>
+        </image:image>
+        <image:image>
             <image:loc>https://docteurmajoulet.com/img/fond-oeil-decollement-retine-800.jpg</image:loc>
         </image:image>
         <image:image>
@@ -78,6 +81,9 @@
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
         <image:image>
+            <image:loc>https://docteurmajoulet.com/img/schema-trou-maculaire-1280.jpg</image:loc>
+        </image:image>
+        <image:image>
             <image:loc>https://docteurmajoulet.com/img/oct-trou-maculaire-768.jpg</image:loc>
         </image:image>
         <image:image>
@@ -89,6 +95,9 @@
         <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://docteurmajoulet.com/img/schema-membrane-epiretinienne-1280.jpg</image:loc>
+        </image:image>
         <image:image>
             <image:loc>https://docteurmajoulet.com/img/oct-membrane-epiretinienne-768.jpg</image:loc>
         </image:image>
@@ -113,6 +122,9 @@
         <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://docteurmajoulet.com/img/schema-cataracte-1280.jpg</image:loc>
+        </image:image>
     </url>
     <url>
         <loc>https://docteurmajoulet.com/occlusions-veineuses</loc>
@@ -131,6 +143,9 @@
         <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://docteurmajoulet.com/img/schema-dechirure-de-la-retine-1200.jpg</image:loc>
+        </image:image>
     </url>
     <url>
         <loc>https://docteurmajoulet.com/chorioretinopathie-sereuse-centrale</loc>
@@ -171,6 +186,9 @@
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
         <image:image>
+            <image:loc>https://docteurmajoulet.com/img/schema-vitrectomie-1200.jpg</image:loc>
+        </image:image>
+        <image:image>
             <image:loc>https://docteurmajoulet.com/img/lampe-fente-cataracte-dessiccation-600.jpg</image:loc>
         </image:image>
     </url>
@@ -195,6 +213,9 @@
         <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://docteurmajoulet.com/img/schema-decollement-posterieur-du-vitre-1200.jpg</image:loc>
+        </image:image>
         <image:image>
             <image:loc>https://docteurmajoulet.com/img/fond-oeil-anneau-de-weiss-800.jpg</image:loc>
         </image:image>
@@ -282,6 +303,9 @@
         <lastmod>2026-12-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
+        <image:image>
+            <image:loc>https://docteurmajoulet.com/img/schema-transmission-daltonisme-1200.jpg</image:loc>
+        </image:image>
     </url>
     <url>
         <loc>https://docteurmajoulet.com/depistage-visuel-enfant</loc>
@@ -424,6 +448,9 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
+            <image:loc>https://docteurmajoulet.com/img/schema-dmla-seche-1280.jpg</image:loc>
+        </image:image>
+        <image:image>
             <image:loc>https://docteurmajoulet.com/img/fond-oeil-dmla-atrophique-800.jpg</image:loc>
         </image:image>
         <image:image>
@@ -435,6 +462,9 @@
         <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://docteurmajoulet.com/img/schema-dmla-humide-1280.jpg</image:loc>
+        </image:image>
     </url>
     <url>
         <loc>https://docteurmajoulet.com/drusen</loc>
