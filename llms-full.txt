@@ -1553,11 +1553,11 @@ Pour prévenir la DMLA : **arrêter le tabac**, manger des légumes verts (luté
 
 #### Quels examens pour diagnostiquer la DMLA ?
 
-Trois examens sans douleur se complètent pour poser le diagnostic :
+Le fond d’œil et l’OCT se font dans tous les cas, sans douleur. Un troisième examen les complète au besoin :
 
 - **Fond d’œil** après dilatation pupillaire : recherche de drusen, altérations pigmentaires, hémorragies.
 - **OCT maculaire** (tomographie en cohérence optique) : l’examen de référence. En quelques secondes, il donne une image en coupe de la rétine et montre œdème, néovaisseaux et atrophie.
-- **OCT-angiographie** ou **angiographie à la fluorescéine / vert d’indocyanine** : visualise directement les néovaisseaux lorsqu’une forme exsudative est suspectée.
+- **OCT-angiographie** ou **angiographie à la fluorescéine / vert d’indocyanine** : visualise directement les néovaisseaux, quand l’OCT ne suffit pas à confirmer une forme humide.
 
 Au Cabinet Ophtalife, l’**OCT maculaire est réalisé sur place, le jour même de la consultation**. Si une forme humide est suspectée : consultation en urgence et, si l’indication est confirmée, **injection intravitréenne sans délai** dans la salle dédiée du cabinet.
 
@@ -1824,7 +1824,9 @@ Ce rythme est adapté au stade, et resserré en cas de signe d’activité.
 
 ##### Autosurveillance quotidienne : la grille d’Amsler
 
-Faites le test de la [**grille d’Amsler**](https://docteurmajoulet.com/grille-amsler) une fois par jour, chaque œil séparément. C’est le meilleur moyen de repérer, entre deux consultations, une déformation nouvelle des lignes, premier signe d’un éventuel passage à la forme humide.
+Faites le test de la [**grille d’Amsler**](https://docteurmajoulet.com/grille-amsler) une fois par jour, chaque œil séparément. C’est un moyen simple de repérer, entre deux consultations, une déformation nouvelle des lignes, premier signe d’un éventuel passage à la forme humide.
+
+La grille ne voit pas tout. Si, en dehors du test, des lignes ondulent ou une tache apparaît, consultez sous 24 à 48 heures, même si la grille vous paraît normale.
 
 **Le risque à connaître : la conversion en forme humide.** Une DMLA sèche peut se compliquer de néovaisseaux ([forme humide](https://docteurmajoulet.com/dmla-humide)), en particulier quand l’autre œil en est déjà atteint. Déformation nouvelle des lignes, tache centrale, baisse rapide de la vision : consultation **sous 24-48 h**. Créneaux d’urgence au cabinet, OCT sur place, [injection sans délai](https://docteurmajoulet.com/injection-intravitreenne) si l’indication est confirmée.
 
@@ -2058,7 +2060,7 @@ Le traitement de fond reste le même pour tous : les anti-VEGF. Le sous-type éc
 
 - **OCT maculaire** : en quelques secondes, une « coupe » de la rétine montre le liquide, les décollements et les bosses de l’épithélium pigmentaire. C’est l’examen du suivi, répété à chaque visite.
 - **OCT-angiographie** : sans piqûre ni colorant, elle dessine le réseau des néovaisseaux et aide à les classer.
-- **Angiographie à la fluorescéine ou au vert d’indocyanine** : un colorant injecté dans une veine du bras éclaire les vaisseaux du fond d’œil. Le vert d’indocyanine est l’examen de référence pour les néovaisseaux de type 1 et la recherche de polypes. Ces examens servent surtout au bilan initial et aux formes atypiques.
+- **Angiographie à la fluorescéine ou au vert d’indocyanine** : un colorant injecté dans une veine du bras éclaire les vaisseaux du fond d’œil. Le vert d’indocyanine est l’examen de référence pour les néovaisseaux de type 1 et la recherche de polypes. Ces examens ne sont plus systématiques : ils servent quand l’OCT ne suffit pas à confirmer le diagnostic, ou quand les injections n’agissent pas comme prévu.
 
 Au Cabinet Ophtalife, l’**OCT est réalisé sur place, le jour même**. Si une forme humide est suspectée : consultation en urgence et, si l’indication est confirmée, **injection sans délai** dans la salle dédiée du cabinet.
 
@@ -2113,7 +2115,7 @@ Seule la vasculopathie polypoïdale fait exception partielle, avec une photothé
 
 ##### Combien d’injections faut-il ?
 
-Trois ou quatre injections mensuelles au début. Ensuite, elles sont de plus en plus espacées tant que la rétine reste sèche à l’OCT, jusqu’à 12 à 16 semaines chez certains patients.
+Trois ou quatre injections mensuelles au début. Ensuite, elles sont de plus en plus espacées tant que la maladie reste calme à l’OCT, jusqu’à 12 à 16 semaines chez certains patients.
 
 Le nombre total varie d’une personne à l’autre : le traitement dure le plus souvent plusieurs années. Le rythme est revu à chaque visite.
 
@@ -2662,13 +2664,13 @@ OCT chaque mois, injection seulement en cas de reprise (œdème, liquide, baisse
 
 **Le protocole de référence actuel pour la DMLA humide**.
 
-Une injection à chaque visite ; si l’œil reste « sec » à l’OCT, l’intervalle s’allonge de 2 semaines à chaque fois, jusqu’à 12 à 16 semaines selon le médicament. Visites et injections sont réduites au minimum nécessaire.
+Une injection à chaque visite ; si la maladie reste calme à l’OCT, l’intervalle s’allonge de 2 à 4 semaines à chaque fois, jusqu’à 12 à 16 semaines selon le médicament. Visites et injections sont réduites au minimum nécessaire.
 
 ##### Schéma fixe
 
 Intervalle fixe entre les injections (souvent un ou deux mois), sans adaptation à la réponse. Utilisé dans certains essais ou quand le suivi est difficile.
 
-**Trois rythmes possibles, sur un an.** Exemples schématiques : les chiffres sont des intervalles en semaines. À la demande, l’injection n’a lieu qu’en cas de reprise. En Treat & Extend, l’intervalle s’allonge tant que l’œil reste sec. Avec le rythme fixe, il ne change pas.
+**Trois rythmes possibles, sur un an.** Exemples schématiques : les chiffres sont des intervalles en semaines. À la demande, l’injection n’a lieu qu’en cas de reprise. En Treat & Extend, l’intervalle s’allonge tant que la maladie reste calme. Avec le rythme fixe, il ne change pas.
 
 #### Risques et complications
 
@@ -2724,7 +2726,7 @@ Au Cabinet Ophtalife, elles ont lieu dans une **salle dédiée** aux normes ISO 
 
 **[Dr Alexandre Majoulet](https://docteurmajoulet.com/le-dr-majoulet)**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir des [recommandations de la SFO et de la Société française d’hygiène hospitalière sur les injections intravitréennes (2019)](https://doi.org/10.1016/j.jfo.2019.11.002) et du [consensus EURETINA sur les injections intravitréennes (2018)](https://doi.org/10.1159/000486145). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 31 décembre 2026.
+Rédigé à partir des [recommandations de la SFO et de la Société française d’hygiène hospitalière sur les injections intravitréennes (2019)](https://doi.org/10.1016/j.jfo.2019.11.002), du [consensus EURETINA sur les injections intravitréennes (2018)](https://doi.org/10.1159/000486145) et des [recommandations EURETINA sur la DMLA néovasculaire (2026)](https://doi.org/10.1159/oph/aeeag010). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 31 décembre 2026.
 
 *Cette page a un but d’information et ne se substitue pas à une consultation médicale.*
 
@@ -2840,6 +2842,8 @@ La grille d’Amsler est un outil de **dépistage**, pas de diagnostic : elle ne
 Certaines lésions débutantes ne donnent aucune anomalie visible sur la grille, car le cerveau « comble » les petites zones manquantes. L’œil dominant peut aussi masquer l’atteinte de l’autre.
 
 Testez donc **chaque œil séparément** et gardez votre **suivi ophtalmologique régulier**, même quand le test est normal.
+
+Si, en dehors du test, des lignes ondulent ou une tache apparaît, consultez sous 24 à 48 heures, même si la grille vous paraît normale.
 
 #### Questions fréquentes
 
