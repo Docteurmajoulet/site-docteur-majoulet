@@ -142,8 +142,11 @@ function construire() {
     lecteur.append(boutons.titre, rangee);
     document.body.appendChild(lecteur);
 }
+/* une seule voix à la fois : la page qu’on écoute, ou une vidéo commentée (TECH70Q) */
+const taireVideos = sauf => document.querySelectorAll('video').forEach(v => { if (v !== sauf && !v.paused) { v.pause(); } });
 function afficherEtat(e) {
     etat = e;
+    if (e === 'lecture') { taireVideos(null); }
     if (boutons.pause) { boutons.pause.textContent = e === 'lecture' ? 'Pause' : 'Reprendre'; }
     lanceur.setAttribute('aria-pressed', String(e !== 'arret'));
 }
@@ -255,6 +258,8 @@ async function demarrer() {
         if (essais > 2) { essais = 0; interrompre(); } else { dire(); }
     }, 1000);
 }
+
+document.addEventListener('play', e => { taireVideos(e.target); if (etat === 'lecture') { pause(); } }, true);
 
 if (synthese && window.SpeechSynthesisUtterance && article && lanceur) {
     synthese.getVoices();

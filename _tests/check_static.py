@@ -1524,6 +1524,18 @@ def check(root):
         if name in ('decollement-posterieur-vitre.html', 'dechirure-retine-corps-flottants.html') and re.search(r'4 à 6(?:&nbsp;| )semaines', pg.txt): E(f'{name} : contrôle à 4 à 6 semaines (un mois) — TECH70J')
     for _f in sorted(glob.glob(os.path.join(root, 'video', '*'))):
         if '/video/' + os.path.basename(_f) not in _vid70: E(f'video/{os.path.basename(_f)} : fichier sans usage — TECH70J')
+    # ---- TECH70Q-2026-12-31 : vidéos commentées par le Dr Majoulet (sa voix, enregistrée). Ce que dit la page suit le fichier : une piste sonore, dans les deux
+    #      formats, si et seulement si la légende et les données structurées annoncent son commentaire ; sinon « sans son ». Anciens fichiers redirigés en une fois.
+    _son70 = lambda f: bool(re.search(rb'hdlr.{8}soun', open(os.path.join(root, f[1:]), 'rb').read(2_000_000), re.S)) if os.path.exists(os.path.join(root, f[1:])) else None
+    for name, pg in pages.items():
+        for _b in re.findall(r'<section class="video-bloc.*?</section>', pg.txt, re.S):
+            _s = re.search(r'<source src="(/video/[^"]+)\.mp4"', _b).group(1); _v = re.search(r'data-vertical="([^"]+)"', _b).group(1); _a, _z = _son70(_s + '.mp4'), _son70(_v + '.mp4')
+            _o = next((o for o in re.findall(r'"@type": "VideoObject".*?</script>', pg.txt, re.S) if _s + '.mp4' in o), '')
+            if _a != _z or ('commentée par le Dr&nbsp;Majoulet' in _b) != bool(_a) or (', sans son&nbsp;:' in _b) == bool(_a) or ('Vidéo commentée par le Dr Alexandre Majoulet' in _o) != bool(_a) or ('Vidéo sans son' in _o) == bool(_a):
+                E(f'{name} : {_s}, son du fichier et texte de la page en désaccord — TECH70Q')
+    _red70 = dict(re.findall(r'^(/video/\S+)\s+(/video/\S+)\s+301', open(os.path.join(root, '_redirects'), encoding='utf-8').read(), re.M))
+    for _d, _c in _red70.items():
+        if not os.path.exists(os.path.join(root, _c[1:])) or os.path.exists(os.path.join(root, _d[1:])): E(f'_redirects : {_d} → {_c}, cible absente ou ancien fichier encore là — TECH70Q')
     # ---- TECH70M-2026-12-29 : « Les vidéos […] au début du texte et non à la fin […] les simulateurs doivent être à la fin » (Dr Majoulet, 29/12).
     #      Chaque fiche commence par sa vidéo : après l'encadré d'alerte s'il ouvre la page, avant « En bref », les chiffres clés, le sommaire et les rubriques.
     #      Un simulateur ne vient qu'après la dernière question, dernière entrée du contenu avant les sources, l'auteur et le rendez-vous.
