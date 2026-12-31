@@ -6483,6 +6483,8 @@ Oui. Si l’opération s’est bien déroulée, il n’y a pas de contre-indicat
 
 Oui, la cataracte peut s’opérer en cas de glaucome, de DMLA, de rétinopathie diabétique ou de sécheresse oculaire. La décision d’opérer et l’implant sont adaptés à chaque situation : pas d’implant multifocal en cas de DMLA, par exemple.
 
+Une [sécheresse oculaire](https://docteurmajoulet.com/secheresse-oculaire) se traite de préférence avant l’opération, car elle peut fausser les mesures qui servent à choisir l’implant.
+
 ##### Quelle est la durée de vie de l’implant ?
 
 L’implant est prévu pour toute la vie et ne demande aucun entretien. Il peut rarement s’opacifier, surtout certains implants hydrophiles après une injection de gaz dans l’œil (vitrectomie, greffe de cornée) ; il est alors changé.
@@ -10881,7 +10883,7 @@ La sécheresse oculaire est une **maladie aux causes multiples, qui donne toujou
 
 Deux mécanismes s’associent, à des degrés divers :
 
-- la **sécheresse par évaporation**, de loin la plus fréquente, liée à une **dysfonction des glandes de Meibomius** (DGM) : ces glandes des paupières produisent la couche grasse qui empêche la larme de s’évaporer ; lorsqu’elles s’obstruent ou s’atrophient, la larme s’évapore trop vite ;
+- la **sécheresse par évaporation**, la plus fréquente (au moins deux cas sur trois), liée à une **dysfonction des glandes de Meibomius** (DGM) : ces glandes des paupières produisent la couche grasse qui empêche la larme de s’évaporer ; lorsqu’elles s’obstruent ou s’atrophient, la larme s’évapore trop vite ;
 - la **sécheresse par manque de larmes** (déficit de production), plus rare, notamment dans le syndrome de Gougerot-Sjögren et après certains traitements.
 
 **Œil bien lubrifié, vu de face.** Les glandes de Meibomius sont alignées dans l’épaisseur des paupières et s’ouvrent sur leur bord. Les larmes couvrent tout l’œil.
@@ -10892,13 +10894,23 @@ Deux mécanismes s’associent, à des degrés divers :
 
 **Dysfonction des glandes de Meibomius, vue de profil.** Lorsqu’elles s’obstruent ou s’atrophient, la larme s’évapore trop vite.
 
-Le consensus classe les causes en trois groupes, souvent associés chez un même patient :
+Ces deux mécanismes n’expliquent pas tout : chez 2 à 3 patients sur 10, l’examen ne retrouve ni l’un ni l’autre.
+
+Le consensus classe donc les causes en trois groupes, souvent associés chez un même patient :
 
 - **les larmes** : il leur manque du gras, de l’eau ou du mucus (la couche qui les fait tenir sur l’œil) ;
 - **les paupières** : elles clignent trop peu, ferment mal ou ont un bord malade (blépharite) ;
 - **la surface de l’œil** : elle est enflammée ou abîmée, son relief est irrégulier, ou ses nerfs fonctionnent mal.
 
-Beaucoup de facteurs la favorisent : âge et ménopause, travail prolongé sur écran (on cligne moins), climatisation et air sec, lentilles de contact, rosacée, collyres avec conservateurs (traitement du glaucome au long cours), certains médicaments (antihistaminiques, antidépresseurs, isotrétinoïne), opération au laser pour corriger la vue (chirurgie réfractive), maladies auto-immunes.
+Beaucoup de facteurs la favorisent :
+
+- **le terrain** : l’âge, le fait d’être une femme (le rôle propre de la ménopause reste discuté), les maladies auto-immunes, celles de la thyroïde, le diabète ;
+- **la peau et les paupières** : rosacée, blépharite, allergies ;
+- **le mode de vie** : écrans (on cligne moins), air sec, climatisation, lentilles de contact ;
+- **les médicaments** : antihistaminiques, antidépresseurs, isotrétinoïne, collyres avec conservateurs (traitement du glaucome au long cours) ;
+- **les gestes sur l’œil** : laser pour corriger la vue (chirurgie réfractive), opération de la cataracte, du glaucome ou de la rétine, injections dans l’œil, chirurgie des paupières.
+
+N’arrêtez pas un médicament de vous-même : parlez-en au médecin qui l’a prescrit.
 
 #### Blépharite et dysfonction des glandes de Meibomius
 
@@ -10907,6 +10919,10 @@ La **blépharite** est une inflammation chronique du bord des paupières.
 La blépharite postérieure est la dysfonction des glandes de Meibomius décrite plus haut. Très souvent associée à la rosacée (rougeurs du visage, couperose), elle explique les chalazions à répétition.
 
 La blépharite antérieure touche la base des cils : pellicules, croûtes, parfois un acarien, le *Demodex*.
+
+Des démangeaisons à la base des cils et de petits manchons autour d’eux font penser au *Demodex*.
+
+Beaucoup de gens en ont sans aucune gêne. Le traitement cherche donc à en réduire le nombre, pas à tous les éliminer. Il dure en général 4 à 6 semaines.
 
 **Blépharite antérieure, vue de face.** Le bord de la paupière est rouge et des croûtes entourent la base des cils.
 
@@ -10920,7 +10936,9 @@ Brûlures, picotements, sensation de sable ou de corps étranger, yeux rouges le
 
 La vision fluctue et s’éclaircit quand on cligne. L’œil irrité peut aussi pleurer (larmes réflexes de mauvaise qualité).
 
-Les symptômes s’aggravent typiquement devant l’écran, au vent, sous la climatisation et en fin de journée.
+Les symptômes s’aggravent typiquement au réveil, devant l’écran, au vent, sous la climatisation et en fin de journée.
+
+La sécheresse touche en général les deux yeux. Si un seul œil est gêné, ou si les démangeaisons dominent, il faut chercher autre chose : une allergie, une infection, une petite plaie de la cornée.
 
 **Ce n’est pas une sécheresse banale si :** l’œil est rouge *et* douloureux, la lumière est insupportable, la vision baisse, ou vous portez des lentilles de contact. Ces signes évoquent une **kératite** ou une inflammation intraoculaire et imposent un examen **le jour même**. Si vous portez des lentilles, retirez-les.
 
@@ -10942,7 +10960,7 @@ Si un manque de larmes est suspecté, le test de Schirmer mesure leur production
 
 Le consensus TFOS DEWS III demande des symptômes (au moins 4 points au questionnaire court OSDI-6) et au moins un de ces signes :
 
-- un film de larmes qui se rompt en moins de 10 secondes, mesuré sans colorant ;
+- un film de larmes qui se rompt trop vite : en moins de 10 secondes sans colorant, ou en moins de 5 secondes avec la fluorescéine ;
 - des larmes trop concentrées (osmolarité d’au moins 308 mOsm/L, ou plus de 8 mOsm/L d’écart entre les deux yeux) ;
 - une cornée, une conjonctive ou un bord de paupière abîmés, que les colorants font apparaître.
 
@@ -11004,15 +11022,17 @@ Si vous portez des lentilles, retirez-les.
 
 Consultation au Cabinet Ophtalife, à Boulogne-Billancourt.
 
+Un linge chaud refroidit vite : il faut le réchauffer toutes les 2 minutes. Un masque chauffant est plus simple.
+
 Les mesures de base valent pour tous.
 
 Les autres traitements sont **choisis selon les causes en jeu** (larmes, paupières, surface de l’œil) et souvent associés. Le consensus de 2025 ne raisonne plus par paliers : si plusieurs causes sont en jeu, plusieurs traitements peuvent commencer ensemble.
 
 | Cause | Traitements | Prise en charge |
 |---|---|---|
-| Les bases, pour tous | **Larmes artificielles sans conservateur** plusieurs fois par jour (avec lipides si les glandes de Meibomius sont en cause ; gel ou pommade le soir). **Soins des paupières** quotidiens : chaleur 5 à 10 minutes, massage doux du bord des paupières, nettoyage des cils. Pauses et clignements sur écran, air humidifié, boire assez. Oméga-3 (bénéfice non démontré dans le plus grand essai). Collyres avec conservateurs remplacés par des unidoses, avec votre médecin. | Sur ordonnance |
+| Les bases, pour tous | **Larmes artificielles sans conservateur** plusieurs fois par jour (avec lipides si les glandes de Meibomius sont en cause ; gel ou pommade le soir). **Soins des paupières** quotidiens : chaleur (10 minutes une fois par jour, ou 5 minutes deux fois par jour), massage doux du bord des paupières, nettoyage des cils. Sur écran, pauses et clignements complets, paupières bien fermées. Air humidifié, lunettes enveloppantes contre le vent. Oméga-3 : études contradictoires. Collyres avec conservateurs remplacés par des unidoses, avec votre médecin. | Sur ordonnance |
 | Larmes : l’œil n’en produit pas assez | Bouchons méatiques, pour garder les larmes plus longtemps sur l’œil. | Pris en charge par l’Assurance maladie (secteur 2, avec dépassement d’honoraires) |
-| Paupières : glandes bouchées, blépharite | IPL (dysfonction des glandes de Meibomius, rosacée oculaire). **Cyclines orales** (doxycycline à faible dose), plusieurs semaines à quelques mois (glandes de Meibomius, rosacée oculaire). Traitement du *Demodex* si blépharite antérieure. Incision de chalazion si échec des soins locaux au-delà de 4 à 6 semaines. | IPL non remboursée : 150 € la séance (montant au 28 octobre 2026) ; cyclines et traitement du *Demodex* sur ordonnance ; incision prise en charge par l’Assurance maladie (secteur 2, avec dépassement d’honoraires) |
+| Paupières : glandes bouchées, blépharite | IPL (dysfonction des glandes de Meibomius, rosacée oculaire). **Cyclines orales** (doxycycline à faible dose), plusieurs semaines à quelques mois (glandes de Meibomius, rosacée oculaire) ; jamais pendant la grossesse, ni en même temps que l’IPL. Traitement du *Demodex* si blépharite antérieure. Incision de chalazion si échec des soins locaux au-delà de 4 à 6 semaines. | IPL non remboursée : 150 € la séance (montant au 28 octobre 2026) ; cyclines et traitement du *Demodex* sur ordonnance ; incision prise en charge par l’Assurance maladie (secteur 2, avec dépassement d’honoraires) |
 | Surface de l’œil : inflammation | **Ciclosporine en collyre** (Ikervis®) au long cours, dans les sécheresses sévères qui abîment la cornée. Corticoïdes locaux en cure courte et surveillée, lors des poussées. | Sur ordonnance |
 | Les formes sévères | Sérum autologue, lentilles sclérales, greffe de membrane amniotique, fermeture définitive des points lacrymaux. Les patients sont orientés vers le service du CHNO des Quinze-Vingts, où j’exerce. | Prise en charge hospitalière |
 
@@ -11036,9 +11056,26 @@ Les soins des paupières doivent être poursuivis : l’IPL les complète, elle 
 
 **Ce que disent les études :** après IPL, les larmes sont plus stables et les glandes de Meibomius fonctionnent mieux.
 
-L’effet sur les symptômes est moins bien établi. Le niveau de preuve reste faible (protocoles différents, suivi souvent court), et le bénéfice s’entretient par les séances de rappel.
+La gêne diminue souvent aussi, mais cet effet est moins bien établi.
 
-**Contre-indications :** peau très foncée (phototypes V et VI), bronzage récent, grossesse, traitement photosensibilisant en cours, lésion cutanée suspecte ou tatouage dans la zone traitée.
+L’ampleur et la durée du bénéfice varient beaucoup d’une étude à l’autre. L’IPL semble plus efficace quand les glandes sont encore peu atrophiées.
+
+Le niveau de preuve reste faible (protocoles différents, suivi souvent court), et le bénéfice s’entretient par les séances de rappel.
+
+**L’IPL est contre-indiquée** dans ces situations :
+
+- grossesse ou allaitement ;
+- pacemaker ou défibrillateur cardiaque ;
+- épilepsie ;
+- peau très foncée (phototypes V et VI) ;
+- bronzage récent, y compris avec une crème autobronzante ;
+- allergie au soleil ;
+- médicament qui rend la peau sensible à la lumière, dont les cyclines ;
+- radiothérapie ou chimiothérapie récente ou prévue ;
+- uvéite (inflammation à l’intérieur de l’œil) ;
+- lésion suspecte de la peau ou tatouage dans la zone traitée.
+
+Signalez aussi un diabète, une hémophilie, un bouton de fièvre, un eczéma ou une infection de la peau, un maquillage permanent ou un grain de beauté sur la zone : la séance peut être adaptée, reportée ou déconseillée.
 
 Les effets indésirables se limitent en règle à une rougeur transitoire de la peau.
 
@@ -11155,7 +11192,7 @@ Se frotter les yeux soulage une seconde la démangeaison mais entretient l’inf
 
 ##### La sécheresse oculaire peut-elle guérir ?
 
-La sécheresse oculaire est le plus souvent chronique, surtout quand elle est liée à l’âge, à la ménopause, à la rosacée ou à une maladie auto-immune.
+La sécheresse oculaire est le plus souvent chronique, surtout quand elle est liée à l’âge, à la rosacée ou à une maladie auto-immune.
 
 Les traitements ne la font pas toujours disparaître, mais ils améliorent nettement le confort, stabilisent la vision et protègent la cornée.
 
@@ -11183,11 +11220,41 @@ S’il revient toujours au même endroit, surtout après 50 ans, il doit être a
 
 Souvent oui : vous pouvez garder vos lentilles une fois la surface de l’œil traitée, de préférence journalières, en respectant les durées de port. Mais si un œil devient rouge et douloureux, retirez-les et consultez le jour même.
 
+##### Au bout de combien de temps les larmes artificielles agissent-elles ?
+
+La gêne diminue en général en un mois, avec environ quatre applications par jour. La surface de l’œil met plus de temps à s’améliorer, autour de quatre mois.
+
+Environ un patient sur quatre n’est pas soulagé par un produit donné. Si rien n’a changé après un mois d’usage régulier, il faut en essayer un autre ou revoir le traitement.
+
+Certains flacons sans conservateur sont durs à presser. Si vos mains vous gênent, demandez une autre présentation.
+
 ##### Les larmes artificielles créent-elles une dépendance ?
 
 Non, les larmes artificielles ne créent pas de dépendance. Sans conservateur, elles s’utilisent aussi souvent que nécessaire.
 
 Ce sont les collyres avec conservateurs qui, au long cours, peuvent aggraver la sécheresse.
+
+##### Faut-il boire davantage ou prendre des oméga-3 ?
+
+Aucun essai ne montre que boire davantage soulage les yeux secs.
+
+Pour les oméga-3, les études se contredisent. Dans le plus grand essai, ils n’ont pas fait mieux que l’huile d’olive.
+
+Ils ne remplacent ni les larmes artificielles ni les soins des paupières.
+
+##### Mes yeux me gênent mais l’examen est presque normal, est-ce possible ?
+
+Oui. La gêne ressentie et ce que montre l’examen ne vont pas toujours ensemble : on peut avoir très mal avec une cornée presque intacte, ou l’inverse.
+
+Quand la douleur persiste malgré les larmes artificielles et que la surface de l’œil paraît saine, elle peut venir des nerfs de la cornée. Le traitement est alors différent.
+
+##### Faut-il traiter une sécheresse avant une opération de la cataracte ?
+
+Oui, de préférence. Une surface de l’œil irrégulière peut fausser les mesures qui servent à choisir l’implant.
+
+L’opération peut aussi aggraver une sécheresse, ou en faire apparaître une.
+
+Signalez vos yeux secs dès le bilan avant l’[opération de la cataracte](https://docteurmajoulet.com/chirurgie-cataracte).
 
 ##### Auteur et révision médicale
 
