@@ -203,6 +203,23 @@ for (const nom of choisis) {
       assert.deepEqual(await page.evaluate(() => [...document.querySelectorAll('.atlas > [class^="at-"]')].filter(g => { const c = getComputedStyle(g); return c.visibility === 'visible' && c.opacity > 0.9; }).map(g => g.getAttribute('class'))), ['at-' + zone]);
     }
   });
+  // 31/12, demande du Dr Majoulet : sur téléphone, l’œil en petit, en haut à droite du texte ; il disparaissait dans Safari (écran de moins de 704 px de haut)
+  for (const [largeur, hauteur] of [[320, 568], [390, 664], [390, 844]]) await essai(`œil en haut à droite du texte lu, écran de ${hauteur} px`, largeur, '', async page => {
+    await page.setViewportSize({ width: largeur, height: hauteur });
+    const releve = () => page.evaluate(() => {
+      const oeil = document.querySelector('.atlas-cadre'), l = document.querySelector(`.accueil-ligne[data-zone="${oeil.dataset.zone}"]`), r = document.createRange(); r.selectNodeContents(l.querySelector('h3'));
+      const a = oeil.getBoundingClientRect(), b = l.getBoundingClientRect(), p = l.querySelector('p').getBoundingClientRect(), e = document.querySelector('header.site-header').getBoundingClientRect();
+      return { zone: oeil.dataset.zone, sousEntete: a.top - e.bottom, bas: a.bottom, surTexte: p.top - a.bottom, dansLigne: a.top - b.top, droite: Math.abs(b.right - a.right), titre: a.left - r.getBoundingClientRect().right };
+    });
+    const vues = new Set(); const [debut, fin] = await page.evaluate(() => { const l = document.querySelectorAll('.accueil-ligne[data-zone]'), e = document.querySelector('header.site-header').getBoundingClientRect().bottom; return [l[0], l[5]].map((x, i) => x.getBoundingClientRect().top + scrollY - e - (i ? 4 : 120)); });
+    const pas = Array.from({ length: 25 }, (_, i) => debut + (fin - debut) * i / 24);
+    for (const y of [...pas, ...pas.toReversed()]) {
+      await page.evaluate(y => scrollTo({ top: y, behavior: 'instant' }), Math.floor(y)); await page.waitForTimeout(60); const m = await releve(); vues.add(m.zone);
+      assert.ok(m.surTexte >= 0 && m.dansLigne >= 8 && m.droite <= 1 && m.titre >= 4, `${m.zone} : œil mal placé ${JSON.stringify(m)}`);
+      assert.ok(m.sousEntete >= 0 && m.bas <= hauteur - 69, `${m.zone} : œil hors de la partie visible ${JSON.stringify(m)}`);
+    }
+    assert.equal(vues.size, 6, `parties éclairées : ${[...vues].join(', ')}`);
+  }, { reducedMotion: 'reduce' });
   // 28/12, demande du Dr Majoulet : « la souris est sur le texte, mais le schéma n’est pas en regard »
   for (const largeur of [1024, 1366, 1920]) await essai('œil en face de la spécialité survolée, puis de celle lue au défilement', largeur, '', async page => {
     const mesure = i => page.evaluate(i => { const l = document.querySelectorAll('.accueil-ligne[data-zone]')[i], r = l.getBoundingClientRect(), a = document.querySelector('.atlas').getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, ecart: Math.abs(a.top + a.height / 2 - r.top - r.height / 2), zone: document.querySelector('.atlas-cadre').dataset.zone === l.dataset.zone, chapo: a.top - document.querySelector('#specialites .accueil-chapo').getBoundingClientRect().bottom }; }, i);

@@ -821,14 +821,21 @@
     var atlas = document.querySelector('.atlas-cadre');
     if (atlas) {
         var lignesOeil = Array.prototype.slice.call(document.querySelectorAll('.accueil-ligne[data-zone]'));
-        /* Sur ordinateur, l’œil vient se placer en face de la ligne lue (demande du 28/12) ; en dessous de 64 em, il reste collé en haut de l’écran */
+        /* Sur ordinateur, l’œil vient se placer en face de la ligne lue (demande du 28/12) ; sur téléphone, en petit, en haut à droite de son texte
+           (demande du 31/12 ; main.css le passe alors en position absolue) ; entre les deux, il reste collé en haut de l’écran */
         var ligneLue = null;
+        var enPetit = function () { return getComputedStyle(atlas).position === 'absolute'; };
         var placerOeil = function () {
             var ligne = (ligneLue || lignesOeil[0]).getBoundingClientRect();
-            var ecart = ligne.top + ligne.height / 2 - atlas.parentNode.getBoundingClientRect().top - atlas.offsetHeight / 2;
-            atlas.style.transform = window.matchMedia('(min-width: 64em)').matches ? 'translateY(' + Math.round(ecart) + 'px)' : '';
+            var petit = enPetit();
+            var ecart = (petit ? ligne.top + 18 : ligne.top + ligne.height / 2 - atlas.offsetHeight / 2) - atlas.parentNode.getBoundingClientRect().top;
+            atlas.style.transform = petit || window.matchMedia('(min-width: 64em)').matches ? 'translateY(' + Math.round(ecart) + 'px)' : '';
         };
         var eclairer = function (ligne) {
+            /* En petit, il ne glisse pas par-dessus le texte : il réapparaît en fondu à sa nouvelle place */
+            if (ligne !== ligneLue && atlas.animate && enPetit() && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                atlas.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 450, easing: 'ease-out' });
+            }
             ligneLue = ligne;
             atlas.setAttribute('data-zone', ligne.getAttribute('data-zone'));
             lignesOeil.forEach(function (l) { l.classList.toggle('lue', l === ligne); });
@@ -848,12 +855,27 @@
         });
         if ('IntersectionObserver' in window) {
             var guetteur = new IntersectionObserver(function (entrees) {
-                entrees.forEach(function (e) { if (e.isIntersecting && !ligneTenue()) { eclairer(e.target); } });
+                entrees.forEach(function (e) { if (e.isIntersecting && !enPetit() && !ligneTenue()) { eclairer(e.target); } });
             }, { rootMargin: '-55% 0px -44% 0px' });
             lignesOeil.forEach(function (l) { guetteur.observe(l); });
         }
+        /* En petit : la dernière ligne commencée dans la moitié haute de l’écran ; quand la place de l’œil y passe sous l’en-tête, la suivante.
+           L’œil reste ainsi visible d’un bout à l’autre de la section */
+        var entete = document.querySelector('header.site-header'), suiviPrevu = false;
+        var suivreEnPetit = function () {
+            suiviPrevu = false;
+            if (!enPetit() || ligneTenue()) { return; }
+            var hauts = lignesOeil.map(function (l) { return l.getBoundingClientRect().top; });
+            var rang = Math.max(0, hauts.filter(function (h) { return h <= window.innerHeight / 2; }).length - 1);
+            if (hauts[rang] + 18 < entete.getBoundingClientRect().bottom && rang < lignesOeil.length - 1) { rang += 1; }
+            if (lignesOeil[rang] !== ligneLue) { eclairer(lignesOeil[rang]); }
+        };
+        window.addEventListener('scroll', function () {
+            if (!suiviPrevu) { suiviPrevu = true; window.requestAnimationFrame(suivreEnPetit); }
+        }, { passive: true });
         atlas.classList.add('atlas-cadre--suit');
         placerOeil();
+        suivreEnPetit();
         window.addEventListener('resize', placerOeil);
         window.addEventListener('load', placerOeil);
     }

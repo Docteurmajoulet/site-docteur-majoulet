@@ -10391,6 +10391,60 @@ footer.site-footer.site-footer {
         grid-template-columns: 7.5rem minmax(0, 1fr);
     }
 }
+/* Téléphone (demandes du 31/12) : l’œil, en petit, se pose en haut à droite du texte lu, à côté de l’intitulé ; nav.js le place.
+   Collé en haut, il disparaissait sur les écrans de moins de 44 em de haut (iPhone dans Safari). Sans JavaScript, il reste en tête de section.
+   Texte du système très agrandi (moins de 20 em de large) : pas la place à côté de l’intitulé, l’œil reste en tête aussi. */
+@media (min-width: 20em) and (max-width: 47.9375em), (min-width: 20em) and (max-width: 56.25em) and (max-height: 44em) {
+    .js .accueil-atlas {
+        --oeil: min(80px, 20vw);
+        position: relative;
+    }
+    html.js.texte-3 .accueil-atlas {
+        --oeil: 12vw;
+    }
+    .js body.page-index.page-index .accueil-atlas .accueil-ligne h3 {   /* l’intitulé laisse la place de l’œil, à sa droite */
+        min-height: calc(var(--oeil) * 0.7667);
+        padding-right: calc(var(--oeil) + 8px);
+    }
+    html.js .accueil-atlas .atlas-cadre {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: var(--oeil);
+        height: calc(var(--oeil) * 0.7667);
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background: none;
+        -webkit-mask-image: linear-gradient(to right, transparent, #000 7%);
+        mask-image: linear-gradient(to right, transparent, #000 7%);   /* le faisceau s’estompe au bord du cadre */
+        pointer-events: none;
+        transition: none;
+    }
+    .js .atlas-cadre:not(.atlas-cadre--suit) {
+        visibility: hidden;
+    }
+    /* L’œil seul : le dessin est cadré sur 420 × 322 de ses 660 × 350 unités, sans les noms, illisibles à cette taille */
+    .js .atlas {
+        width: calc(var(--oeil) * 1.5714);
+        max-width: none;
+        margin: calc(var(--oeil) * -0.0571) 0 0 calc(var(--oeil) * -0.0952);
+    }
+    .js .atlas :is(text, [stroke="#ffffff"], [fill="#fff"]) {
+        display: none;
+    }
+    .js .atlas :is([stroke-width="2.2"], [stroke-width="2"], [stroke-width="1.8"], [stroke-width="1.6"]) {
+        stroke-width: 4.5;
+    }
+    .js .atlas :is([stroke-width="1.2"], [stroke-width="1"]) {
+        stroke-width: 2;
+    }
+}
+@media (min-width: 20em) and (max-width: 21.5em) {
+    html.js:not(.texte-3) .accueil-atlas {   /* « ophtalmologique » passe tout juste à gauche de l’œil */
+        --oeil: 16vw;
+    }
+}
 /* Au clavier, l’élément choisi ne passe pas sous la scène ou sous l’œil, qui restent collés en haut */
 @media (max-width: 56.25em) {
     .vue :is(.vue-signe, .vue-reponse a) {
