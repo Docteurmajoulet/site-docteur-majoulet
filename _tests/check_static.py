@@ -1244,7 +1244,7 @@ def check(root):
     _FERME69AP = {'baisse-brutale-vision': 'urgences', 'dechirure-retine-corps-flottants': 'urgences', 'decollement-posterieur-vitre': 'urgences',
                   'decollement-retine': 'urgences', 'flashs-phosphenes-myodesopsies': 'urgences', '404': 'urgences', 'pathologies': 'urgences',
                   'cataracte': 'urgences', 'myopie-forte': 'urgences', 'luxation-cristallin-implant': 'urgences', 'chirurgie-retine': 'urgences',
-                  'neovaisseaux-choroidiens-myope-fort': 'urgences', 'rupture-membrane-bruch': 'urgences', 'hemorragie-prepapillaire': 'urgences', 'hemorragie-intravitreenne': 'urgences', 'episclerite': 'urgences', 'secheresse-oculaire': 'urgences', 'index': 'urgences', 'apres-operation': 'urgences', 'vitrectomie': 'urgences',
+                  'neovaisseaux-choroidiens-myope-fort': 'urgences', 'rupture-membrane-bruch': 'urgences', 'hemorragie-prepapillaire': 'urgences', 'hemorragie-intravitreenne': 'urgences', 'episclerite': 'urgences', 'daltonisme': 'urgences', 'secheresse-oculaire': 'urgences', 'index': 'urgences', 'apres-operation': 'urgences', 'vitrectomie': 'urgences',
                   'trou-maculaire': 'urgences', 'membrane-epiretinienne': 'urgences', 'chirurgie-cataracte': 'urgences', 'implants-monofocaux': 'urgences', 'implants-toriques': 'urgences', 'implants-multifocaux': 'urgences',
                   'occlusion-artere-centrale-retine': 'rothschild'}
     for name, pg in pages.items():
