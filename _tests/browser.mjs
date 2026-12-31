@@ -369,6 +369,10 @@ try {
           const r = img.getBoundingClientRect(), c = col.getBoundingClientRect();
           const natural = parseInt(img.getAttribute('width'), 10) / parseInt(img.getAttribute('height'), 10);
           const shown = r.width / r.height;
+          // TECH70N-2026-12-31 : « Ma pratique », le croquis à gauche, le texte à droite (demande du Dr Majoulet) ; sur téléphone, le croquis à gauche du titre, le texte dessous
+          const [cr, ti, mo] = ['.accueil-croquis img', '#ma-pratique', '.accueil-mots'].map(q => document.querySelector(q).getBoundingClientRect());
+          if (cr.right > ti.left - 8 || (innerWidth < 768 && (cr.top > ti.top || cr.bottom < ti.bottom))) out.push('« Ma pratique » : le croquis n’est pas à gauche du titre (TECH70N)');
+          if (innerWidth >= 768 ? cr.right > mo.left - 8 || cr.top > mo.bottom || cr.bottom < mo.top || Math.abs(ti.left - mo.left) > 1 : mo.top < cr.bottom || mo.width < innerWidth - 40) out.push('« Ma pratique » : texte mal placé par rapport au croquis (TECH70N)');
           if (Math.abs(shown / natural - 1) > 0.01) out.push(`portrait recadré : boîte ${Math.round(r.width)}×${Math.round(r.height)} (ratio ${shown.toFixed(3)}) pour une image de ratio ${natural.toFixed(3)}`);
           if (innerWidth <= 900) {   // TECH70H-2026-12-27 : sur téléphone et tablette, des cheveux (15 % du haut du fichier) au menton (79 %), rien sous l’en-tête ni sous le nom
             const entete = document.querySelector('.site-header').getBoundingClientRect().bottom, nom = document.querySelector('.h1-name').getBoundingClientRect().top;
@@ -1413,7 +1417,7 @@ try {
           if (w === 390) {
             const hero = document.querySelector('.hero'); const hors = new Map();
             for (const bloc of document.querySelectorAll('main :is(p, h2, h3, h4, li, dt, dd, .tc-title, .tc-text)')) {
-              if (hero.contains(bloc) || bloc.closest('.sr-only, [hidden], .map-facade, .alert-actions, .cv12-action, .cv12-map-note, .vue-legende') || !bloc.getClientRects().length) continue;
+              if (hero.contains(bloc) || bloc.closest('.sr-only, [hidden], .map-facade, .alert-actions, .cv12-action, .cv12-map-note, .vue-legende, #ma-pratique') || !bloc.getClientRects().length) continue;
               if (bloc.querySelector('p, li, dt, dd, h3, h4')) continue;   // conteneur : ses blocs sont mesurés
               const r = document.createRange(); r.selectNodeContents(bloc); const rs = [...r.getClientRects()].filter(x => x.width > 2 && x.height > 6);
               if (!rs.length) continue;

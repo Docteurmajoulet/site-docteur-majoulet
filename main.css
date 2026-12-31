@@ -9742,32 +9742,43 @@ body.page-pathologies .hub:has(+ .vue) {
 .accueil-mots {
     margin-top: 24px;
 }
-@media (min-width: 64em) {
-    .accueil-pratique > .container {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
-        column-gap: 56px;
-        align-items: start;
-    }
-    .accueil-mots {
-        margin-top: 6px;
-    }
+/* Le croquis de la devanture : à gauche, le texte à droite (demande du 31/12) ; fondu dans la page, sans cadre ni légende.
+   Téléphone : petit croquis à gauche du titre, le texte en dessous sur toute la largeur. */
+.accueil-pratique > .container {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    column-gap: 20px;
+    align-items: center;
 }
-/* Le croquis de la devanture : centré sous le texte, fondu dans la page, sans cadre ni légende (demande du 28/12) */
 .accueil-croquis {
-    grid-column: 1 / -1;
-    margin: 40px 0 0;
+    grid-area: 1 / 1;
+    margin: 0;
 }
 .accueil-croquis img {
     display: block;
     width: 100%;
-    max-width: 35rem;
     height: auto;
-    margin-inline: auto;
     mix-blend-mode: multiply;
+}
+.accueil-mots {
+    grid-column: 1 / -1;
+}
+@media (min-width: 48em) {
+    .accueil-pratique > .container {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+        grid-template-rows: auto auto;
+        column-gap: clamp(32px, 5vw, 72px);
+    }
+    .accueil-croquis {
+        grid-area: 1 / 1 / span 2;
+    }
+    .accueil-mots {
+        grid-column: 2;
+    }
 }
 body.page-index .accueil-pratique h2 {
     margin: 0;
+    grid-area: 1 / 2;
     text-transform: none;
     color: var(--prusse);
 }
@@ -10431,6 +10442,9 @@ article.pathology-content h2.video-nom {
 }
 .video-bloc .video-texte {
     margin: 0;
+}
+.video-bloc .video-texte p {
+    max-width: 36em;   /* 85 caractères par ligne au plus : la même largeur en donnait 92 sur la machine de contrôle (Linux) */
 }
 @media print {
     .video-bloc {
