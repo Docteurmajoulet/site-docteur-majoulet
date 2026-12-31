@@ -1531,7 +1531,7 @@ def check(root):
         for _b in re.findall(r'<section class="video-bloc.*?</section>', pg.txt, re.S):
             _s = re.search(r'<source src="(/video/[^"]+)\.mp4"', _b).group(1); _v = re.search(r'data-vertical="([^"]+)"', _b).group(1); _a, _z = _son70(_s + '.mp4'), _son70(_v + '.mp4')
             _o = next((o for o in re.findall(r'"@type": "VideoObject".*?</script>', pg.txt, re.S) if _s + '.mp4' in o), '')
-            if _a != _z or ('commentée par le Dr&nbsp;Majoulet' in _b) != bool(_a) or (', sans son&nbsp;:' in _b) == bool(_a) or ('Vidéo commentée par le Dr Alexandre Majoulet' in _o) != bool(_a) or ('Vidéo sans son' in _o) == bool(_a):
+            if _a != _z or ('commentée par&nbsp;le&nbsp;Dr&nbsp;Majoulet' in _b) != bool(_a) or (', sans son&nbsp;:' in _b) == bool(_a) or ('Vidéo commentée par le Dr Alexandre Majoulet' in _o) != bool(_a) or ('Vidéo sans son' in _o) == bool(_a):
                 E(f'{name} : {_s}, son du fichier et texte de la page en désaccord — TECH70Q')
     _red70 = dict(re.findall(r'^(/video/\S+)\s+(/video/\S+)\s+301', open(os.path.join(root, '_redirects'), encoding='utf-8').read(), re.M))
     for _d, _c in _red70.items():
