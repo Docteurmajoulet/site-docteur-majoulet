@@ -10792,7 +10792,7 @@ Rédigé à partir des [recommandations de la Société européenne du glaucome 
 
 - URL : https://docteurmajoulet.com/secheresse-oculaire
 - Description : Yeux secs, blépharite, chalazions à répétition : bilan de la surface oculaire et traitements (soins des paupières, IPL, bouchons méatiques) à Boulogne (92).
-- Relu le : 2026-09-01
+- Relu le : 2026-12-31
 
 Yeux secs, paupières irritées, chalazions : les comprendre et les traiter (soins des paupières, IPL, bouchons méatiques)
 
@@ -11260,7 +11260,7 @@ Signalez vos yeux secs dès le bilan avant l’[opération de la cataracte](http
 
 **Dr Alexandre Majoulet**, chirurgien ophtalmologue – rétinologue, cofondateur du Cabinet Ophtalife (Boulogne-Billancourt). / Praticien Contractuel au Centre Hospitalier National d’Ophtalmologie des Quinze-Vingts (Paris), ancien Assistant des Hôpitaux de Paris (Quinze-Vingts) et ancien Interne des Hôpitaux de Paris. / Titulaire du DES d’Ophtalmologie (UVSQ, 2023) et du DIU de Chirurgie Vitréo-Rétinienne (Paris-Saclay, 2024). **FEBO** (Fellow of the European Board of Ophthalmology) depuis 2022.
 
-Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Society) : [rapport sur le diagnostic de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.033) et [rapport sur la prise en charge de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.039). / Dernière révision : 1er septembre 2026 · Dernière mise à jour : 31 décembre 2026.
+Rédigé à partir du consensus TFOS DEWS III (Tear Film & Ocular Surface Society) : [rapport sur le diagnostic de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.033) et [rapport sur la prise en charge de l’œil sec (2025)](https://doi.org/10.1016/j.ajo.2025.05.039). / Dernière révision : 31 décembre 2026 · Dernière mise à jour : 31 décembre 2026.
 
 #### Sources et références
 
